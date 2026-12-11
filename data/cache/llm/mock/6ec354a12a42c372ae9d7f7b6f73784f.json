@@ -1,0 +1,15 @@
+{
+ "request": {
+  "backend": "mock",
+  "json_mode": true,
+  "max_tokens": 300,
+  "model": "mock-judge",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Prior work studied parameter-efficient fine-tuning in large language models: a survey of methodologies [R1].\"\"\"\n\nCited paper:\nTitle: Parameter-efficient fine-tuning in large language models: a survey of methodologies\nAbstract: The large language models, as predicted by scaling law forecasts, have made groundbreaking progress in many fields, particularly in natural language generation tasks, where they have approached or even surpassed human levels. However, the unprecedented scale of their parameters brings significant computational and storage costs. These large language models require substantial computational resources and GPU memory to operate. When adapting large language models to specific downstream tasks, their massive parameter scale poses a significant challenge in fine-tuning on hardware platforms with limited computational power and GPU memory. To address this issue, parameter-efficient fine-tuning (PEFT) offers a practical solution by efficiently adjusting the parameters of large pre-trained models to suit various downstream tasks. Specifically, PEFT adjusts the parameters of pre-trained large language models to adapt to specific tasks or domains, minimizing the introduction of additional parameters and the computational resources required. This review mainly introduces the preliminary knowledge of PEFT, the core ideas and principles of various PEFT algorithms, the applications of PEFT, and potential future research directions. By reading this review, we believe that interested parties can quickly grasp the PEFT methodology, thereby accelerating its development and innovation.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n"
+ },
+ "response": {
+  "meta": {
+   "model": "mock-judge"
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"lexical overlap 1.00\"}"
+ }
+}

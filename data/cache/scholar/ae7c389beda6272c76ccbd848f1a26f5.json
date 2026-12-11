@@ -1,0 +1,60 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Retrieval Augment Generation (RAG) is a recent advancement in Open-Domain Question Answering (ODQA). RAG has only been trained and explored with a Wikipedia-based external knowledge base and is not optimized for use in other specialized domains such as healthcare and news. In this paper, we evaluate the impact of joint training of the retriever and generator components of RAG for the task of domain adaptation in ODQA. We propose RAG-end2end, an extension to RAG that can adapt to a domain-specific knowledge base by updating all components of the external knowledge base during training. In addition, we introduce an auxiliary training signal to inject more domain-specific knowledge. This auxiliary signal forces RAG-end2end to reconstruct a given sentence by accessing the relevant information from the external knowledge base. Our novel contribution is that, unlike RAG, RAG-end2end does joint training of the retriever and generator for the end QA task and domain adaptation. We evaluate our approach with datasets from three domains: COVID-19, News, and Conversations, and achieve significant performance improvements compared to the original RAG model. Our work has been open-sourced through the HuggingFace Transformers library, attesting to our work’s credibility and technical consistency.",
+    "authors": [
+     {
+      "authorId": "51516859",
+      "name": "Shamane Siriwardhana"
+     },
+     {
+      "authorId": "52001535",
+      "name": "Rivindu Weerasekera"
+     },
+     {
+      "authorId": "16473898",
+      "name": "Elliott Wen"
+     },
+     {
+      "authorId": "1992921690",
+      "name": "Tharindu Kaluarachchi"
+     },
+     {
+      "authorId": "1814487",
+      "name": "R. Rana"
+     },
+     {
+      "authorId": "1486464114",
+      "name": "Suranga Nanayakkara"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2023.tacl-1.1",
+     "ArXiv": "2210.02627",
+     "CorpusId": 252735056,
+     "DBLP": "journals/tacl/SiriwardhanaWKWRN23",
+     "DOI": "10.1162/tacl_a_00530"
+    },
+    "matchScore": 294.71265,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.02627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00530/2067834/tacl_a_00530.pdf"
+    },
+    "paperId": "6fcdad7b8d6b60b23bc51859e736c29f913b249a",
+    "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2022
+   }
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+  "candidates": [
+    {
+      "abstract": "We propose Generation-Augmented Retrieval (GAR) for answering open-domain questions, which augments a query through text generation of heuristically discovered relevant contexts without external resources as supervision. We demonstrate that the generated contexts substantially enrich the semantics of the queries and GAR with sparse representations (BM25) achieves comparable or better performance than state-of-the-art dense retrieval methods such as DPR. We show that generating diverse contexts for a query is beneficial as fusing their results consistently yields better retrieval accuracy. Moreover, as sparse and dense representations are often complementary, GAR can be easily combined with DPR to achieve even better performance. GAR achieves state-of-the-art performance on Natural Questions and TriviaQA datasets under the extractive QA setup when equipped with an extractive reader, and consistently outperforms other retrieval methods when the same generative reader is used.",
+      "authors": [
+        "Yuning Mao",
+        "Pengcheng He",
+        "Xiaodong Liu",
+        "Yelong Shen",
+        "Jianfeng Gao",
+        "Jiawei Han",
+        "Weizhu Chen"
+      ],
+      "doi": "10.18653/v1/2021.acl-long.316",
+      "id": "https://openalex.org/W3176182290",
+      "key": "R1",
+      "source": "openalex",
+      "title": "Generation-Augmented Retrieval for Open-Domain Question Answering",
+      "venue": "",
+      "year": 2021
+    },
+    {
+      "abstract": "Retrieval Augment Generation (RAG) is a recent advancement in Open-Domain Question Answering (ODQA). RAG has only been trained and explored with a Wikipedia-based external knowledge base and is not optimized for use in other specialized domains such as healthcare and news. In this paper, we evaluate the impact of joint training of the retriever and generator components of RAG for the task of domain adaptation in ODQA. We propose RAG-end2end, an extension to RAG that can adapt to a domain-specific knowledge base by updating all components of the external knowledge base during training. In addition, we introduce an auxiliary training signal to inject more domain-specific knowledge. This auxiliary signal forces RAG-end2end to reconstruct a given sentence by accessing the relevant information from the external knowledge base. Our novel contribution is that, unlike RAG, RAG-end2end does joint training of the retriever and generator for the end QA task and domain adaptation. We evaluate our approach with datasets from three domains: COVID-19, News, and Conversations, and achieve significant performance improvements compared to the original RAG model. Our work has been open-sourced through the HuggingFace Transformers library, attesting to our work’s credibility and technical consistency.",
+      "authors": [
+        "Shamane Siriwardhana",
+        "Rivindu Weerasekera",
+        "Elliott Wen",
+        "Tharindu Indrajith Kaluarachchi",
+        "Rajib Kumar Rana",
+        "Suranga Chandima Nanayakkara"
+      ],
+      "doi": "10.1162/tacl_a_00530",
+      "id": "https://openalex.org/W4317898419",
+      "key": "R2",
+      "source": "openalex",
+      "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "year": 2023
+    },
+    {
+      "abstract": "In this work, we benchmark various graph-based retrieval-augmented generation (RAG) systems across a broad spectrum of query types, including OLTP-style (fact-based) and OLAP-style (thematic) queries, to address the complex demands of open-domain question answering (QA). Traditional RAG methods often fall short in handling nuanced, multi-document synthesis tasks. By structuring knowledge as graphs, we can facilitate the retrieval of context that captures greater semantic depth and enhances language model operations. We explore graph-based RAG methodologies and introduce TREX, a novel, cost-effective alternative that combines graph-based indexing and vector-based retrieval techniques. Our benchmarking across four diverse datasets highlights the strengths of different RAG methodologies, demonstrates TREX’s ability to handle multiple open-domain QA types, and reveals the limitations of current evaluation methods. We publicly release these datasets to facilitate further research and benchmarking at https://github.com/microsoft/graphrag-benchmarking-datasets . Our findings underscore the potential of augmenting large language models with advanced retrieval capabilities and scalable graph-based AI solutions.",
+      "authors": [
+        "Joyce Cahoon",
+        "Prerna Singh",
+        "Nick Litombe",
+        "Jonathan Larson",
+        "Ha Trinh",
+        "Yiwen Zhu",
+        "Andreas Mueller",
+        "Fotis Psallidas",
+        "Carlo Curino"
+      ],
+      "doi": "10.1145/3737412.3743489",
+      "id": "https://openalex.org/W4413342373",
+      "key": "R3",
+      "source": "openalex",
+      "title": "Optimizing open-domain question answering with graph-based retrieval augmented generation",
+      "venue": "",
+      "year": 2025
+    },
+    {
+      "abstract": "Adaptive retrieval-augmented generation (ARAG) aims to dynamically determine the necessity of retrieval for queries instead of retrieving indiscriminately to enhance the efficiency and relevance of the sourced information. However, previous works largely overlook the evaluation of ARAG approaches, leading to their effectiveness being understudied. This work presents a benchmark, RetrievalQA, comprising 1,271 short-form questions covering new world and long-tail knowledge. The knowledge necessary to answer the questions is absent from LLMs; therefore, external information must be retrieved to answer correctly. This makes RetrievalQA a suitable testbed to evaluate existing ARAG methods. We observe that calibration-based methods heavily rely on threshold tuning, while vanilla prompting is inadequate for guiding LLMs to make reliable retrieval decisions. Based on our findings, we propose Time-Aware Adaptive Retrieval (TA-ARE), a simple yet effective method that helps LLMs assess the necessity of retrieval without calibration or additional training.",
+      "authors": [
+        "Zihan Zhang",
+        "Meng Fang",
+        "Ling Chen"
+      ],
+      "doi": "10.18653/v1/2024.findings-acl.415",
+      "id": "https://openalex.org/W4402669975",
+      "key": "R4",
+      "source": "openalex",
+      "title": "RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "year": 2024
+    },
+    {
+      "abstract": "This paper proposes a method called Metadata Retrieval-Augmented Generation (M-RAG) for effective search in open-domain Question Answering (ODQA) systems for one or more documents and compares its performance. To achieve this, it utilizes embeddings that include metadata and employs generative models such as gpt-3.5-turbo-16k and gpt-4 for automated answer generation. Through this approach, the generative models (gpt-3.5, gpt-4) are able to understand the order and context of query documents through metadata. Additionally, by incorporating source information and original text requirements through prompt engineering, it activates source attribution capabilities in question-answering (QA), thereby enhancing answer accuracy. As a result of this paper, information that LLM does not have can be retrieved from external sources and an appropriate response can be found.. Experimental results show that this method exhibited up to a 46% performance improvement compared to the same external inference ODQA system and a 6% improvement over the existing RAG method..",
+      "authors": [
+        "Seokhoon Kang",
+        "Sung Jin Kim"
+      ],
+      "doi": "10.6109/jkiice.2023.27.12.1489",
+      "id": "https://openalex.org/W4390894258",
+      "key": "R5",
+      "source": "openalex",
+      "title": "M-RAG: Enhancing Open-domain Question Answering with Metadata Retrieval-Augmented Generation",
+      "venue": "The Journal of the Korean Institute of Information and Communication Engineering",
+      "year": 2023
+    },
+    {
+      "abstract": "Open-domain table question answering (OD-TQA) aims to retrieve relevant evidence tables from a large-scale table corpus based on a given question and subsequently generate accurate answers. However, semantically similar queries often result in highly redundant retrieval outputs, and the conventional two stage pipeline: retrieval followed by answer generation, tends to suffer from error propagation, ultimately degrading both retrieval precision and answer quality. To address these challenges, we propose a Multi-Agent Enhanced Retrieval-Augmented Generation (RAG) framework for OD-TQA. Specifically, we design a Refiner Agent to augment the semantic diversity of the input question by generating varied paraphrases, thereby enriching the informative of the question. To overcome the limitations of large language models (LLMs) in encoding structured table data, we transform tables into textual descriptions to better align with LLM embeddings. Furthermore, we introduce a Filter Agent and a Solver Agent to mitigate error accumulation by filtering irrelevant tables and performing fine-grained reasoning over the retained evidence. These three agents operate in a sequential and collaborative manner, forming a robust pipeline for the OD-TQA task. Experimental results on two OD-TQA benchmarks demonstrate that our method substantially improves answer accuracy, validating the effectiveness of the proposed framework.",
+      "authors": [
+        "Yu Yao",
+        "Xiaozhong Lyu"
+      ],
+      "doi": "10.1109/icacte66284.2025.11412132",
+      "id": "https://openalex.org/W7134200080",
+      "key": "R6",
+      "source": "openalex",
+      "title": "Multi-Agent Enhanced Retrieval-Augmented Generation for Open-Domain Table Question Answering",
+      "venue": "International Conference on Advanced Computer Theory and Engineering",
+      "year": 2025
+    },
+    {
+      "abstract": "Large language models suffer from factual hallucination and outdated knowledge when handling open-domain question answering. Retrieval-augmented generation has become a mainstream solution, but existing frameworks struggle with mixed queries of varying complexity: they either underperform on multi-hop reasoning tasks due to insufficient retrieval, or incur redundant computation on simple queries. To address this issue, this paper proposes an adaptive fault-tolerant three-stage RAG framework. First, a fine-tuned complexity classifier with 95.5% human-consistent accuracy categorizes queries into simple and complex types, and decomposes complex ones into dependency-aware sub-queries. Second, a dynamic fault-tolerant mechanism with answerability judgment and query expansion is embedded into each sub-query solving process to compensate for retrieval failures. Third, a fusion module integrates intermediate results to generate the final answer for multi-hop queries. Experiments on six mainstream open-domain QA datasets show that the proposed method outperforms the state-of-the-art baseline by 4.6% on average, and maintains strong generalization ability under low-resource settings and different base models.",
+      "authors": [
+        "Pufan Liu",
+        "Bo Li",
+        "Shixuan Li",
+        "Xinliang Ge",
+        "Zhongyang Ran",
+        "Kaiyang Li"
+      ],
+      "doi": "10.1109/dis72268.2026.11725720",
+      "id": "https://openalex.org/W7222409013",
+      "key": "R7",
+      "source": "openalex",
+      "title": "Adaptive Fault-Tolerant Retrieval-Augmented Generation for Multi-Hop Open-Domain Question Answering",
+      "venue": "International Conference of Data and Information Systems (DIS)",
+      "year": 2026
+    },
+    {
+      "abstract": "Large Language Models (LLMs) offer promising solutions for various downstream tasks. However, hallucination, limited reasoning capabilities, and high resource consumption remain significant challenges. Retrieval-Augmented Generation (RAG) addresses these issues by providing factual context from external sources. A notable application of RAG is in open-domain question answering, which can be implemented in multiple languages, including Bahasa Indonesia. This study investigates RAG in terms of both its retrieval and generation components. A grid search was conducted to compare sparse and dense retrieval methods. SahabatAI-Gemma-9B and its base model, Gemma-2-9B, are utilized as generative backbones. Additionally, the Synergizing Reasoning and Acting (ReAct) method is explored as a prompt engineering technique to enhance the reasoning capabilities of LLMs. The evaluation compares standard prompting with the ReAct approach. The experimental results show that BM25 is the most effective retriever among the tested methods. SahabatAI-Gemma-9B does not significantly outperform its base model. However, incorporating ReAct improves the recall of METEOR and BERTScore by approximately 2% and enables the generation of more relevant answers through structured reasoning. ReAct facilitates a step-by-step reasoning process, allowing the model to locate specific entities more effectively and to determine when to answer or express uncertainty, thus enhancing control over its responses.",
+      "authors": [
+        "Andrew Lomaksan Manuel Tampubolon",
+        "Ratih Nur Esti Anggraini",
+        "Shintami Chusnul Hidayati"
+      ],
+      "doi": "10.1109/icodsa67155.2025.11157319",
+      "id": "https://openalex.org/W4414198296",
+      "key": "R8",
+      "source": "openalex",
+      "title": "Retrieval Augmented Generation with Synergizing Reasoning and Acting Prompt Engineering for Indonesian Open-Domain Question Answering",
+      "venue": "International Conference on Data Science and Its Applications (ICoDSA)",
+      "year": 2025
+    },
+    {
+      "abstract": "To address the limitations of large language models (LLMs) in handling long-tail knowledge for open-domain question answering tasks, this paper proposes SOFTRAG, a novel framework that integrates Retrieval-Augmented Generation (RAG) with soft prompt optimization. The framework aims to enhance the utilization efficiency of low-frequency knowledge and mitigate the constraints of traditional approaches. The study combines RAG with soft prompt optimization techniques, introducing a Perceiver-based soft prompt adapter for extracting critical information and employing the LoRAMoE method for parameter-efficient fine-tuning. Evaluated on datasets including PopQA, TriviaQA, PubHealth, and ASQA, the SOFTRAG framework demonstrates significant improvements in accuracy, reasoning precision, and generalization capabilities compared to retrieval-free baselines and conventional RAG methods. Ablation experiments further validate the critical contributions of soft prompting, retrieval modules, and fine-tuning techniques to performance enhancement. This approach effectively balances performance with computational resource requirements, substantially improving LLMs’ performance on long-tail knowledge tasks and offering new optimization insights for open-domain question answering.",
+      "authors": [
+        "浩然 刘"
+      ],
+      "doi": "10.12677/mos.2025.144340",
+      "id": "https://openalex.org/W4409897857",
+      "key": "R9",
+      "source": "openalex",
+      "title": "LLMs Open-Domain Question Answering Method Based on Retrieval-Augmented Generation and Soft Prompt Optimization",
+      "venue": "Modeling and Simulation",
+      "year": 2025
+    },
+    {
+      "abstract": "Retrieval‑Augmented Generation (RAG) systems encounter persistent challenges when processing heterogeneous query streams that span factual recall, single‑step evidence lookup, and multi‑hop cross‑document reasoning. Ex‑isting adaptive frameworks rely on hard routing thresholds derived from post‑hoc confidence calibration, mak‑ing them brittle under distribution shifts at complexity boundaries. This paper proposes the Uncertainty‑Guided Graph‑Enhanced Retrieval‑Augmented Generation framework (UG‑GRAG), which replaces threshold‑based rout‑ing with a continuous Bayesian uncertainty encoder that produces distributional complexity scores. These scores drive a dynamic graph expansion mechanism that grows entity‑relation subgraphs proportionally to predicted un‑ certainty, collapsing multi‑hop evidence chains through message‑passing aggregation in a single differentiable pass. A Graph‑Conditioned Confidence‑Aware Reciprocal Rank Fusion module (GCA‑RRF) then re‑weights evi‑dence passages jointly by source reliability, subgraph relevance, and uncertainty magnitude. Experiments on MS MARCO and HotpotQA demonstrate that UG‑GRAG achieves a classifier accuracy of 87.3% and a Macro‑F1 of 86.8%, with an Expected Calibration Error of 1.4%. End‑to‑end evaluation yields Exact Match of 53.1%, token‑level F1 of 65.7%, and nDCG@5 of 0.861 at a retrieval latency of 538 ms. These results represent consistent gains over fixed‑pipeline RAG and state‑of‑the‑art adaptive baselines, confirming that continuous uncertainty quantification cou‑pled with graph‑structured retrieval improves both answer quality and evidence coverage across heterogeneous",
+      "authors": [
+        "Iqra Yaseen",
+        "Kashif Mehmood"
+      ],
+      "doi": "10.20474/japs-12.1.2",
+      "id": "https://openalex.org/W7161544874",
+      "key": "R10",
+      "source": "openalex",
+      "title": "Uncertainty‑Guided Graph‑Enhanced Retrieval‑ Augmented Generation for Adaptive Open‑Domain Question Answering",
+      "venue": "Journal of Applied and Physical Sciences",
+      "year": 2026
+    }
+  ],
+  "topic": {
+    "id": "t01",
+    "topic": "retrieval-augmented generation for open-domain question answering"
+  }
+}

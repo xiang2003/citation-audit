@@ -1,0 +1,59 @@
+# Smoke test: mock generator + mock judge, real Semantic Scholar / Crossref /
+# OpenAlex lookups. Runs in a few minutes with no API key and no local model.
+# Its outputs go to separate folders so they never mix with real results.
+
+run_name: smoke
+seed: 1
+
+paths:
+  cache: data/cache
+  retrieval: data/retrieval
+  generations: data/smoke/generations
+  results: data/smoke/results
+  annotations: data/smoke/annotations
+  paper: data/smoke/paper
+
+topics_file: configs/topics.yaml
+n_topics: 2
+
+conditions: [closed, retrieval]
+
+generation:
+  n_citations: 8
+  max_tokens: 4000
+  seed: 0
+
+retrieval:
+  source: openalex
+  top_k: 10
+  abstract_chars: 400
+
+models:
+  - name: mock-a
+    backend: mock
+    model: mock-generator
+    enabled: true
+
+judge:
+  name: mock-judge
+  backend: mock
+  model: mock-judge
+  max_tokens: 300
+
+second_judge:
+  name: mock-judge-2
+  backend: mock
+  model: mock-judge-2
+  max_tokens: 300
+
+verification:
+  title_match: 0.90
+  title_partial: 0.75
+  year_tolerance: 1
+
+annotation:
+  n_per_stratum: 3
+  n_exist_per_label: 3
+
+analysis:
+  n_bootstrap: 200

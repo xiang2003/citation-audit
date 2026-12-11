@@ -1,0 +1,41 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Multi-Agent Enhanced Retrieval-Augmented Generation for Open-Domain Table Question Answering"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Open-domain table question answering (OD-TQA) aims to retrieve relevant evidence tables from a large-scale table corpus based on a given question and subsequently generate accurate answers. However, semantically similar queries often result in highly redundant retrieval outputs, and the conventional two stage pipeline: retrieval followed by answer generation, tends to suffer from error propagation, ultimately degrading both retrieval precision and answer quality. To address these challenges, we propose a Multi-Agent Enhanced Retrieval-Augmented Generation (RAG) framework for OD-TQA. Specifically, we design a Refiner Agent to augment the semantic diversity of the input question by generating varied paraphrases, thereby enriching the informative of the question. To overcome the limitations of large language models (LLMs) in encoding structured table data, we transform tables into textual descriptions to better align with LLM embeddings. Furthermore, we introduce a Filter Agent and a Solver Agent to mitigate error accumulation by filtering irrelevant tables and performing fine-grained reasoning over the retained evidence. These three agents operate in a sequential and collaborative manner, forming a robust pipeline for the OD-TQA task. Experimental results on two OD-TQA benchmarks demonstrate that our method substantially improves answer accuracy, validating the effectiveness of the proposed framework.",
+    "authors": [
+     {
+      "authorId": "2116471547",
+      "name": "Yu Yao"
+     },
+     {
+      "authorId": "35308280",
+      "name": "Xiaozhong Lyu"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 286328779,
+     "DOI": "10.1109/ICACTE66284.2025.11412132"
+    },
+    "matchScore": 257.93762,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICACTE66284.2025.11412132?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICACTE66284.2025.11412132, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "6821a4da2925c90ba83b590bf84749c33b2280ba",
+    "title": "Multi-Agent Enhanced Retrieval-Augmented Generation for Open-Domain Table Question Answering",
+    "venue": "International Conference on Advanced Computer Theory and Engineering",
+    "year": 2025
+   }
+  ]
+ }
+}

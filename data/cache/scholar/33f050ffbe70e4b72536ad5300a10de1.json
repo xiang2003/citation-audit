@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "CiteAudit: You Cited It, But Did You Read It? A Benchmark for Verifying Scientific References in the LLM Era"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Scientific research relies on citation integrity, yet large language models (LLMs) have introduced a critical risk: fabricated references that appear plausible but correspond to no real publications. As manual verification becomes infeasible and existing automated tools remain fragile, we introduce CiteAudit, a comprehensive benchmark and detection framework for hallucinated citations. We design a multi-agent verification pipeline that decomposes citation checking into metadata extraction, memory lookup, web-based retrieval, and final judgment. To evaluate this, we construct a large-scale, human-validated dataset spanning diverse domains and hallucination types. Experiments demonstrate that our framework achieves superior verification performance over state-of-the-art LLMs and commercial baselines. Our work provides the necessary infrastructure to audit citations at scale and safeguard the trustworthiness of scholarly discourse. Code is available at https://github.com/shiiiikw/CiteAudit.",
+    "authors": [
+     {
+      "authorId": "2277045534",
+      "name": "Zheng-Qing Yuan"
+     },
+     {
+      "authorId": "2381838218",
+      "name": "Kai-Wen Shi"
+     },
+     {
+      "authorId": "2284184904",
+      "name": "Zhe-Yuan Zhang"
+     },
+     {
+      "authorId": "2324639072",
+      "name": "Li-Chao Sun"
+     },
+     {
+      "authorId": "2286872295",
+      "name": "Nitesh V. Chawla"
+     },
+     {
+      "authorId": "2279157256",
+      "name": "Yan-Fang Ye"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2602.23452",
+     "CorpusId": 286170858,
+     "DBLP": "journals/corr/abs-2602-23452",
+     "DOI": "10.48550/arXiv.2602.23452"
+    },
+    "matchScore": 370.11044,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.23452, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "5ba4844abb70d7c0ab589f386ddbc6ed23346066",
+    "title": "CiteAudit: You Cited It, But Did You Read It? A Benchmark for Verifying Scientific References in the LLM Era",
+    "venue": "arXiv.org",
+    "year": 2026
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+% Real but Wrong -- main paper.
+% Built with the arXiv preprint style (arxiv.sty) from the Overleaf template
+% "Style and Template for Preprints (arXiv, bio-arXiv)". Copy arxiv.sty from
+% that template next to this file, or upload this folder into the template.
+%
+% Every result number comes from numbers.tex / tables/*.tex, which
+% `python scripts/run_all.py` regenerates. Never type a result by hand;
+% `python -m citeaudit.audit_numbers paper/main.tex` checks this.
+
+\documentclass{article}
+\usepackage{arxiv}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{natbib}
+\usepackage{xcolor}
+
+\input{numbers}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\title{Real but Wrong: How Much Do Existence Checks Miss in LLM-Generated Citations?}
+
+\author{
+  \todo{Your Name} \\
+  \todo{Department, University} \\
+  \texttt{\todo{email}}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\todo{Write last. One sentence each: problem (LLM citations are checked only for existence),
+gap (a real paper can still fail to support the sentence citing it), method (two-layer audit of
+\NInstancesTotal{} citation instances from \NModels{} models under closed-book and
+retrieval-grounded prompting), main result (hidden ratio \AllHiddenRatio{}), implication.}
+\end{abstract}
+
+\keywords{citation hallucination \and AI-assisted writing \and citation faithfulness \and LLM evaluation}
+
+\section{Introduction}
+\todo{AI-assisted academic writing is common. Fabricated references are well documented
+\citep{walters2023fabrication,naser2026cite,zhao2026deployment}, and detection tools check whether a cited
+paper exists \citep{badalova2026tools}. But existence is not correctness: a real paper can be cited
+for a claim it does not make. State RQ1--RQ3 and the contributions.}
+
+\section{Related Work}
+\paragraph{Fabricated references.} \todo{Prevalence studies \citep{walters2023fabrication,naser2026cite,zhao2026deployment}.}
+\paragraph{Detection tools.} \todo{Existence checkers and their limits \citep{badalova2026tools}; CiteAudit \citep{shi2026citeaudit}.}
+\paragraph{Citation faithfulness.} \todo{Attribution of generated text to sources, e.g.\ ALCE \citep{gao2023alce}.}
+
+\section{Method}
+\subsection{Generation}
+\todo{Topics, models, the two conditions, structured JSON output, prompts (Appendix).}
+\subsection{Layer 1: existence and metadata}
+\todo{Semantic Scholar, Crossref, OpenAlex; title similarity thresholds; first author and year; labels.}
+\subsection{Layer 2: support}
+\todo{Abstract retrieval; judge model (different family from all generators); labels; human annotation and $\kappa$.
+Layer-1 validation: \verb|\ExistHumanN| references sampled per pipeline label and looked up by hand;
+report \verb|\ExistKappa|, the precision of each label (\verb|\ExistPrecFabricated|, ...), the share of
+unresolved that is fabricated (\verb|\ExistUnresolvedFabricated|), and the re-weighted fabricated share
+(\verb|\ExistCorrectedPctFabricated|, per reference). Compare with the $\kappa$ that Zhao et al.\ report for their existence pipeline.
+Remove the \verb|\verb| wrappers once annotation is done.}
+\subsection{Metrics}
+\todo{Unit of analysis = citation instance. Existence-flagged vs.\ fully flagged; hidden ratio;
+topic-level cluster bootstrap with \texttt{n\_bootstrap} resamples.}
+
+\section{Results}
+\subsection{RQ1: what existence checks miss}
+\todo{Existence-only checking flags \AllPctExistFlag{} of citation instances; the two-layer check
+flags \AllPctFullFlag{} [\AllPctFullFlagLo, \AllPctFullFlagHi], a hidden ratio of \AllHiddenRatio.}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.75\linewidth]{figures/fig1_breakdown.pdf}
+  \caption{Outcome of every citation instance, by model and condition.}
+  \label{fig:breakdown}
+\end{figure}
+
+\begin{table}[t]
+  \centering
+  \caption{Error rates per model and condition (share of citation instances).}
+  \label{tab:main}
+  \small
+  \input{tables/main_table}
+\end{table}
+
+\subsection{RQ2: does retrieval grounding help?}
+\todo{Fabrication closed \ClosedPctFabricated{} vs retrieval \RetrievalPctFabricated;
+unsupported given existence closed \ClosedUnsupGivenExists{} vs retrieval \RetrievalUnsupGivenExists.}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.55\linewidth]{figures/fig2_detection.pdf}
+  \caption{Share of citations flagged by an existence-only check versus the two-layer check (95\% bootstrap CI).}
+  \label{fig:detection}
+\end{figure}
+
+\subsection{RQ3: is the LLM judge reliable?}
+\todo{Agreement with human labels on the stratified sample: local judge (Phi-4) $\kappa$ = \verb|\JudgeOneKappa|,
+commercial judge (Gemini Flash-Lite) $\kappa$ = \verb|\JudgeTwoKappa|; replace the \verb|\verb| wrappers with the
+macros once annotation is done (they are undefined until then).}
+
+\section{Limitations}
+\todo{Abstract-only evidence (hence the topical-only label); single annotator; CS topics only;
+model versions drift; database coverage drives the unresolved share.}
+
+\section{Conclusion}
+\todo{}
+
+\section*{AI Usage Statement}
+\todo{Which tools (e.g.\ Claude Code for code and drafting), for which parts, and what you changed
+or verified yourself. Keep it specific.}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\appendix
+\section{Prompts}
+\todo{Include prompts/generate\_closed.txt, prompts/generate\_retrieval.txt, prompts/judge\_support.txt.}
+
+\end{document}

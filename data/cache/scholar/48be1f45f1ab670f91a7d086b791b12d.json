@@ -1,0 +1,314 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "M-RAG: Enhancing Open-domain Question Answering with Metadata Retrieval-Augmented Generation",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.6109/jkiice.2023.27.12.1489",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Kang",
+       "given": "Seok-Hoon",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Kim",
+       "given": "Sung-Jin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Journal of the Korea Institute of Information and Communication Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        12,
+        31
+       ]
+      ]
+     },
+     "title": [
+      "M-RAG: Enhancing Open-domain Question Answering with Metadata Retrieval-Augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.6530458",
+     "abstract": "<jats:p>This study examines the use of Retrieval-Augmented Generation (RAG) for question answering (QA) in the construction domain. The purpose of the study is to analyze a RAG architecture and compare its retrieval quality with previously reported results for earlier retrieval-based QA approaches. Methodologically, the study first reviews earlier retrieval-based QA approaches used in the construction field. A RAG-based prototype was then implemented and evaluated on 86 construction-related questions. Retrieval quality was measured with Mean Reciprocal Rank (MRR), while answer correctness was evaluated manually using answer accuracy. The system combines vector-based passage retrieval with answer generation by a GPT model. The findings show that the prototype achieved an MRR of 0.65 for passage retrieval, which is slightly higher than previously reported values of about 0.55 for earlier retrieval-based QA in the same domain. The answer accuracy was 0.79. These results indicate that even a simple RAG architecture can provide useful answers in a specialized domain. The originality of the study lies in a methodological comparison between RAG-based and earlier retrieval-based QA results in the construction domain. In practical terms, the results highlight the value of RAG for professional information systems and digital libraries by enabling users to obtain direct answers instead of full documents. At the same time, expert verification remains important because generated answers may include unsupported details.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Busch",
+       "given": "Dimitri",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Question Answering in the Construction Domain Using Retrieval-Augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.1162/tacl_a_00530",
+     "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Retrieval Augment Generation (RAG) is a recent advancement in Open-Domain Question Answering (ODQA). RAG has only been trained and explored with a Wikipedia-based external knowledge base and is not optimized for use in other specialized domains such as healthcare and news. In this paper, we evaluate the impact of joint training of the retriever and generator components of RAG for the task of domain adaptation in ODQA. We propose RAG-end2end, an extension to RAG that can adapt to a domain-specific knowledge base by updating all components of the external knowledge base during training. In addition, we introduce an auxiliary training signal to inject more domain-specific knowledge. This auxiliary signal forces RAG-end2end to reconstruct a given sentence by accessing the relevant information from the external knowledge base. Our novel contribution is that, unlike RAG, RAG-end2end does joint training of the retriever and generator for the end QA task and domain adaptation. We evaluate our approach with datasets from three domains: COVID-19, News, and Conversations, and achieve significant performance improvements compared to the original RAG model. Our work has been open-sourced through the HuggingFace Transformers library, attesting to our work’s credibility and technical consistency.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Augmented Human Lab, Auckland Bioengineering Institute, The University of Auckland, New Zealand. Shamane@ahlab.org"
+        }
+       ],
+       "family": "Siriwardhana",
+       "given": "Shamane",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Augmented Human Lab, Auckland Bioengineering Institute, The University of Auckland, New Zealand"
+        }
+       ],
+       "family": "Weerasekera",
+       "given": "Rivindu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Augmented Human Lab, Auckland Bioengineering Institute, The University of Auckland, New Zealand"
+        }
+       ],
+       "family": "Wen",
+       "given": "Elliott",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Augmented Human Lab, Auckland Bioengineering Institute, The University of Auckland, New Zealand"
+        }
+       ],
+       "family": "Kaluarachchi",
+       "given": "Tharindu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Southern Queensland, Australia. Rajib.Rana@usq.edu.au"
+        }
+       ],
+       "family": "Rana",
+       "given": "Rajib",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Department of Information Systems & Analytics, National University of Singapore, Singapore"
+        },
+        {
+         "name": "Augmented Human Lab, Auckland Bioengineering Institute, The University of Auckland, New Zealand"
+        }
+       ],
+       "family": "Nanayakkara",
+       "given": "Suranga",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Transactions of the Association for Computational Linguistics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "title": [
+      "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.22541/au.177499050.00368942/v1",
+     "abstract": "<jats:p>Multi-hop question answering in high-stakes professional domains presents significant challenges, as Large Language Models (LLMs) often suffer from hallucinations and lack specific domain knowledge. Existing Retrieval-Augmented Generation (RAG) frameworks, while grounding LLM responses, often struggle with multi-hop reasoning due to static retrieval, inadequate contextual fusion, and lack of self-correction. To address these limitations, we propose Dynamic Multi-Hop RAG (DMH-RAG), built upon the LLaMA model. DMH-RAG integrates iterative query refinement with dynamic retrieval, a Contextual Belief Graph (CBG) for knowledge structuring, and a belief-driven self-correction for factual consistency. Experiments on financial QA benchmarks demonstrate DMH-RAG's superior performance in retrieval and answer generation, surpassing state-of-the-art baselines. Ablation studies and human evaluations further validate the critical contribution of each component to enhanced factuality, coherence, and completeness. While incurring increased computational overhead, DMH-RAG offers a significant step towards reliable and precise multi-hop QA in critically sensitive professional applications.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-8106-3675",
+       "affiliation": [
+        {
+         "name": "Xihua University"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhu",
+       "given": "Jingxuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Xihua University"
+        }
+       ],
+       "family": "Tong",
+       "given": "Yunxi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        31
+       ]
+      ]
+     },
+     "title": [
+      "Dynamic Multi-Hop Retrieval-Augmented Generation Framework for Professional Domain Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.1101/2024.09.11.24313513",
+     "abstract": "<jats:title>Abstract</jats:title>\n                <jats:sec>\n                  <jats:title>Objective</jats:title>\n                  <jats:p>To enhance the accuracy and reliability of dietary supplement (DS) question answering by integrating a novel Retrieval-Augmented Generation (RAG) LLM system with an updated and integrated DS knowledge base and providing a user-friendly interface. With.</jats:p>\n                </jats:sec>\n                <jats:sec>\n                  <jats:title>Materials and Methods</jats:title>\n                  <jats:p>We developed iDISK2.0 by integrating updated data from multiple trusted sources, including NMCD, MSKCC, DSLD, and NHPD, and applied advanced integration strategies to reduce noise. We then applied the iDISK2.0 with a RAG system, leveraging the strengths of large language models (LLMs) and a biomedical knowledge graph (BKG) to address the hallucination issues inherent in standalone LLMs. The system enhances answer generation by using LLMs (GPT-4.0) to retrieve contextually relevant subgraphs from the BKG based on identified entities in the query. A user-friendly interface was built to facilitate easy access to DS knowledge through conversational text inputs.</jats:p>\n                </jats:sec>\n                <jats:sec>\n                  <jats:title>Results</jats:title>\n                  <jats:p>The iDISK2.0 encompasses 174,317 entities across seven types, six types of relationships, and 471,063 attributes. The iDISK2.0-RAG system significantly improved the accuracy of DS-related information retrieval. Our evaluations showed that the system achieved over 95% accuracy in answering True/False and multiple-choice questions, outperforming standalone LLMs. Additionally, the user-friendly interface enabled efficient interaction, allowing users to input free-form text queries and receive accurate, contextually relevant responses. The integration process minimized data noise and ensured the most up-to-date and comprehensive DS information was available to users.</jats:p>\n                </jats:sec>\n                <jats:sec>\n                  <jats:title>Conclusion</jats:title>\n                  <jats:p>The integration of iDISK2.0 with an RAG system effectively addresses the limitations of LLMs, providing a robust solution for accurate DS information retrieval. This study underscores the importance of combining structured knowledge graphs with advanced language models to enhance the precision and reliability of information retrieval systems, ultimately supporting better-informed decisions in DS-related research and healthcare.</jats:p>\n                </jats:sec>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-7184-6592",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Hou",
+       "given": "Yu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8258-3585",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Zhang",
+       "given": "Rui",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        12
+       ]
+      ]
+     },
+     "title": [
+      "Enhancing Dietary Supplement Question Answer via Retrieval-Augmented Generation (RAG) with LLM"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 54549
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

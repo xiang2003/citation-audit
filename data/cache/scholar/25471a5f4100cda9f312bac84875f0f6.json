@@ -1,0 +1,538 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.6109/jkiice.2023.27.12.1489",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 11,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.6109/jkiice.2023.27.12.1489",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.6109/jkiice.2023.27.12.1489"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.6109%2Fjkiice.2023.27.12.1489",
+    "x_new_oql": "get works where DOI is https://doi.org/10.6109/jkiice.2023.27.12.1489"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(M-RAG)": [
+      9
+     ],
+     "(ODQA)": [
+      17
+     ],
+     "(QA),": [
+      90
+     ],
+     "(gpt-3.5,": [
+      56
+     ],
+     "46%": [
+      130
+     ],
+     "6%": [
+      143
+     ],
+     "Additionally,": [
+      71
+     ],
+     "Answering": [
+      16
+     ],
+     "As": [
+      95
+     ],
+     "Experimental": [
+      120
+     ],
+     "Generation": [
+      8
+     ],
+     "LLM": [
+      103
+     ],
+     "Metadata": [
+      6
+     ],
+     "ODQA": [
+      139
+     ],
+     "Question": [
+      15
+     ],
+     "RAG": [
+      148
+     ],
+     "Retrieval-Augmented": [
+      7
+     ],
+     "This": [
+      0
+     ],
+     "Through": [
+      50
+     ],
+     "To": [
+      28
+     ],
+     "a": [
+      3,
+      96,
+      129,
+      142
+     ],
+     "able": [
+      59
+     ],
+     "accuracy.": [
+      94
+     ],
+     "achieve": [
+      29
+     ],
+     "activates": [
+      84
+     ],
+     "an": [
+      114
+     ],
+     "and": [
+      24,
+      37,
+      44,
+      64,
+      76,
+      113,
+      141
+     ],
+     "answer": [
+      48,
+      93
+     ],
+     "approach,": [
+      52
+     ],
+     "appropriate": [
+      115
+     ],
+     "are": [
+      58
+     ],
+     "as": [
+      42
+     ],
+     "attribution": [
+      86
+     ],
+     "automated": [
+      47
+     ],
+     "be": [
+      108,
+      118
+     ],
+     "by": [
+      72
+     ],
+     "called": [
+      5
+     ],
+     "can": [
+      107,
+      117
+     ],
+     "capabilities": [
+      87
+     ],
+     "compared": [
+      133
+     ],
+     "compares": [
+      25
+     ],
+     "context": [
+      65
+     ],
+     "documents": [
+      23,
+      68
+     ],
+     "does": [
+      104
+     ],
+     "effective": [
+      11
+     ],
+     "embeddings": [
+      33
+     ],
+     "employs": [
+      38
+     ],
+     "engineering,": [
+      82
+     ],
+     "enhancing": [
+      92
+     ],
+     "exhibited": [
+      126
+     ],
+     "existing": [
+      147
+     ],
+     "external": [
+      111,
+      137
+     ],
+     "for": [
+      10,
+      19,
+      46
+     ],
+     "found..": [
+      119
+     ],
+     "from": [
+      110
+     ],
+     "generation.": [
+      49
+     ],
+     "generative": [
+      39,
+      54
+     ],
+     "gpt-3.5-turbo-16k": [
+      43
+     ],
+     "gpt-4": [
+      45
+     ],
+     "gpt-4)": [
+      57
+     ],
+     "have": [
+      106
+     ],
+     "improvement": [
+      132,
+      144
+     ],
+     "in": [
+      13,
+      88
+     ],
+     "include": [
+      35
+     ],
+     "incorporating": [
+      73
+     ],
+     "inference": [
+      138
+     ],
+     "information": [
+      75,
+      101
+     ],
+     "it": [
+      31,
+      83
+     ],
+     "its": [
+      26
+     ],
+     "metadata": [
+      36
+     ],
+     "metadata.": [
+      70
+     ],
+     "method": [
+      4,
+      125
+     ],
+     "method..": [
+      149
+     ],
+     "models": [
+      40,
+      55
+     ],
+     "more": [
+      22
+     ],
+     "not": [
+      105
+     ],
+     "of": [
+      66,
+      98
+     ],
+     "one": [
+      20
+     ],
+     "open-domain": [
+      14
+     ],
+     "or": [
+      21
+     ],
+     "order": [
+      63
+     ],
+     "original": [
+      77
+     ],
+     "over": [
+      145
+     ],
+     "paper": [
+      1
+     ],
+     "paper,": [
+      100
+     ],
+     "performance": [
+      131
+     ],
+     "performance.": [
+      27
+     ],
+     "prompt": [
+      81
+     ],
+     "proposes": [
+      2
+     ],
+     "query": [
+      67
+     ],
+     "question-answering": [
+      89
+     ],
+     "requirements": [
+      79
+     ],
+     "response": [
+      116
+     ],
+     "result": [
+      97
+     ],
+     "results": [
+      121
+     ],
+     "retrieved": [
+      109
+     ],
+     "same": [
+      136
+     ],
+     "search": [
+      12
+     ],
+     "show": [
+      122
+     ],
+     "source": [
+      74,
+      85
+     ],
+     "sources": [
+      112
+     ],
+     "such": [
+      41
+     ],
+     "system": [
+      140
+     ],
+     "systems": [
+      18
+     ],
+     "text": [
+      78
+     ],
+     "that": [
+      34,
+      102,
+      123
+     ],
+     "the": [
+      53,
+      62,
+      135,
+      146
+     ],
+     "thereby": [
+      91
+     ],
+     "this": [
+      51,
+      99,
+      124
+     ],
+     "this,": [
+      30
+     ],
+     "through": [
+      69,
+      80
+     ],
+     "to": [
+      60,
+      128,
+      134
+     ],
+     "understand": [
+      61
+     ],
+     "up": [
+      127
+     ],
+     "utilizes": [
+      32
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I146429904"
+        ],
+        "raw_affiliation_string": "인천대학교"
+       }
+      ],
+      "author": {
+       "display_name": "Seokhoon Kang",
+       "id": "https://openalex.org/A5111745025",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Incheon National University",
+        "id": "https://openalex.org/I146429904",
+        "lineage": [
+         "https://openalex.org/I146429904"
+        ],
+        "ror": "https://ror.org/02xf7p935",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "인천대학교"
+      ],
+      "raw_author_name": "Seok-Hoon Kang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "TecAce Software"
+       }
+      ],
+      "author": {
+       "display_name": "Sung Jin Kim",
+       "id": "https://openalex.org/A5100458111",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8799-771X",
+        "https://orcid.org/0009-0009-8256-6019"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8799-771X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "TecAce Software"
+      ],
+      "raw_author_name": "Sung-Jin Kim",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.6109/jkiice.2023.27.12.1489",
+    "id": "https://openalex.org/W4390894258",
+    "primary_location": {
+     "doi": "https://doi.org/10.6109/jkiice.2023.27.12.1489",
+     "id": "doi:10.6109/jkiice.2023.27.12.1489",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.6109/jkiice.2023.27.12.1489",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Journal of the Korea Institute of Information and Communication Engineering",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "The Journal of the Korean Institute of Information and Communication Engineering",
+      "host_organization": "https://openalex.org/P4322699558",
+      "host_organization_lineage": [
+       "https://openalex.org/P4322699558"
+      ],
+      "host_organization_lineage_names": [
+       "The Korean Institute of Information and Communication Sciences"
+      ],
+      "host_organization_name": "The Korean Institute of Information and Communication Sciences",
+      "id": "https://openalex.org/S4210232202",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2234-4772",
+       "2288-4165"
+      ],
+      "issn_l": "2234-4772",
+      "listed_in": [
+       "kci-registered"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "M-RAG: Enhancing Open-domain Question Answering with Metadata Retrieval-Augmented Generation"
+   }
+  ]
+ }
+}

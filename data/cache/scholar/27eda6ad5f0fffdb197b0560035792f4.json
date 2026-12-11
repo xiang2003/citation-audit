@@ -1,0 +1,55 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Exploring Parameter-Efficient Fine-Tuning of Large Language Model on Automated Program Repair"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Automated Program Repair (APR) aims to fix bugs by generating patches. And existing work has demonstrated that \"pre-training and fine-tuning\" paradigm enables Large Language Models (LLMs) improve fixing capabilities on APR. However, existing work mainly focuses on Full-Model Fine-Tuning (FMFT) for APR and limited research has been conducted on the execution-based evaluation of Parameter-Efficient Fine-Tuning (PEFT) for APR. Comparing to FMFT, PEFT can reduce computing resource consumption without compromising performance and has been widely adopted to other software engineering tasks.To fill this gap, we enhance the existing APR dataset by employing prompt engineering to create an instruction dataset, APR-Instruction, at first. Secondly, we fine-tune four pre-trained LLMs using four different PEFT methods with APR-Instruction. The best fine-tuned model fixes 58% more bugs than the state-of-the-art LLM-based APR techniques. The results also show that (IA)3 improves the creativity of LLMs more effectively through fine-tuning and achieves the highest fixing capability compared to the other three PEFT methods. Thirdly, we explore the optimal configuration of PEFT hyperparameters, and assess the impact of instruction dataset size, showing that a larger number of parameters and a larger training dataset do not necessarily result in better performance for PEFT. Lastly, we analyze peak memory usage and trainable parameters to show the efficiency of PEFT.This work provides a comprehensive exploration of PEFT on APR and suggests potentially promising directions for extension to other software engineering downstream tasks. APR-Instruction, PEFT weights, and the fine-tuning code are publicly available as open-source resources.",
+    "authors": [
+     {
+      "authorId": "2305608281",
+      "name": "Guo-Chang Li"
+     },
+     {
+      "authorId": "2247816929",
+      "name": "Chen Zhi"
+     },
+     {
+      "authorId": "2305647145",
+      "name": "Jialiang Chen"
+     },
+     {
+      "authorId": "52175948",
+      "name": "Jun-Xiao Han"
+     },
+     {
+      "authorId": "2267046299",
+      "name": "Shui-Guang Deng"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2406.05639",
+     "CorpusId": 270371731,
+     "DBLP": "conf/kbse/LiZCHD24",
+     "DOI": "10.1145/3691620.3695066"
+    },
+    "matchScore": 243.1231,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.05639, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "https://arxiv.org/pdf/2406.05639"
+    },
+    "paperId": "b5ce2efc3c83d0153e9c1bc0b377079cadeba087",
+    "title": "Exploring Parameter-Efficient Fine-Tuning of Large Language Model on Automated Program Repair",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2024
+   }
+  ]
+ }
+}

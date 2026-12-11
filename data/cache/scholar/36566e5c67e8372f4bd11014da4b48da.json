@@ -1,0 +1,51 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Enabling Large Language Models to Generate Text with Citations"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models (LLMs) have emerged as a widely-used tool for information seeking, but their generated outputs are prone to hallucination. In this work, our aim is to allow LLMs to generate text with citations, improving their factual correctness and verifiability. Existing work mainly relies on commercial search engines and human evaluation, making it challenging to reproduce and compare different modeling approaches. We propose ALCE, the first benchmark for Automatic LLMs' Citation Evaluation. ALCE collects a diverse set of questions and retrieval corpora and requires building end-to-end systems to retrieve supporting evidence and generate answers with citations. We develop automatic metrics along three dimensions -- fluency, correctness, and citation quality -- and demonstrate their strong correlation with human judgements. Our experiments with state-of-the-art LLMs and novel prompting strategies show that current systems have considerable room for improvement -- For example, on the ELI5 dataset, even the best models lack complete citation support 50% of the time. Our analyses further highlight promising future directions, including developing better retrievers, advancing long-context LLMs, and improving the ability to synthesize information from multiple sources.",
+    "authors": [
+     {
+      "authorId": "4800645",
+      "name": "Tianyu Gao"
+     },
+     {
+      "authorId": "2287806228",
+      "name": "Howard Yen"
+     },
+     {
+      "authorId": "2275621499",
+      "name": "Jia-Tong Yu"
+     },
+     {
+      "authorId": "50536468",
+      "name": "Danqi Chen"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2305.14627",
+     "CorpusId": 258865710,
+     "DBLP": "conf/emnlp/GaoYYC23",
+     "DOI": "10.48550/arXiv.2305.14627"
+    },
+    "matchScore": 196.18156,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.14627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": "http://arxiv.org/pdf/2305.14627"
+    },
+    "paperId": "e7c97e953849f1a8e5d85ceb4cfcc0a5d54d2365",
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023
+   }
+  ]
+ }
+}

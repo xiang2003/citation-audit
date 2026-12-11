@@ -1,0 +1,84 @@
+# Main experiment configuration.
+# Every number in the paper is regenerated from this file plus the cached
+# responses under data/cache/ (see README "Reproduce").
+
+run_name: main
+seed: 20261211            # used for sampling (annotation sample, bootstrap)
+
+paths:
+  cache: data/cache
+  retrieval: data/retrieval
+  generations: data/generations
+  results: results
+  annotations: data/annotations
+  paper: paper
+
+topics_file: configs/topics.yaml
+# Use only the first N topics (null = all). The MVP uses 10.
+n_topics: null
+
+conditions: [closed, retrieval]   # closed-book vs retrieval-grounded
+
+generation:
+  n_citations: 8          # citations requested per related-work paragraph
+  max_tokens: 4000
+  seed: 0                 # passed to backends that accept a seed (Ollama)
+
+retrieval:
+  source: openalex        # openalex (no key needed) | s2 (needs S2_API_KEY in practice)
+  top_k: 20             # Semantic Scholar candidates shown in the retrieval condition
+  abstract_chars: 600     # abstracts truncated to this many characters in the prompt
+
+# Generator models (three families: Meta, Alibaba, Google). Enable the ones you can run.
+# backend: ollama    -> local Ollama server (no key; free)
+# backend: gemini    -> google-genai SDK; key in GEMINI_API_KEY; throttled to `rpm`
+# backend: anthropic -> official anthropic SDK; credentials from `ant auth login`
+#                       or ANTHROPIC_API_KEY
+models:
+  - name: llama3.1-8b
+    backend: ollama
+    model: llama3.1:8b
+    enabled: true
+  - name: qwen2.5-7b
+    backend: ollama
+    model: qwen2.5:7b
+    enabled: true
+  - name: gemini-3.5-flash-lite
+    backend: gemini
+    model: gemini-3.5-flash-lite   # confirm with: python -m citeaudit.list_gemini_models
+    rpm: 15                        # free tier: 15 requests/min, 500 requests/day
+    enabled: true
+  - name: claude-opus-5.5
+    backend: anthropic
+    model: claude-opus-5-5   # swap to claude-haiku-5-5 to cut cost
+    effort: low
+    enabled: false
+
+# Support judge for every citation: a different family (Microsoft) from every
+# generator, so no judge grades its own family's output. Runs locally: no quota.
+judge:
+  name: phi4-14b
+  backend: ollama
+  model: phi4:14b
+  max_tokens: 600
+
+# Second judge, run only on the human-annotated sample (RQ3: does a small local
+# judge agree with humans as well as a commercial one?). ~150 calls.
+second_judge:
+  name: gemini-3.5-flash-lite
+  backend: gemini
+  model: gemini-3.5-flash-lite
+  rpm: 15
+  max_tokens: 600
+
+verification:
+  title_match: 0.90       # >= this title similarity counts as "exists"
+  title_partial: 0.75     # [partial, match) -> unresolved; below partial -> fabricated
+  year_tolerance: 1       # preprint vs. publication year
+
+annotation:
+  n_per_stratum: 25       # human sample per (model, condition); 3 models x 2 = 150
+  n_exist_per_label: 15       # layer-1 human check per pipeline label; 4 labels x 15 = 60
+
+analysis:
+  n_bootstrap: 1000

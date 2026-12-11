@@ -1,0 +1,3205 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Cross-Lingual Retrieval Calibration via Mutual Entropy Distillation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 201,
+   "db_response_time_ms": 322,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Cross-Lingual Retrieval Calibration via Mutual Entropy Distillation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Cross-Lingual Retrieval Calibration via Mutual Entropy Distillation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Cross-Lingual Retrieval Calibration via Mutual Entropy Distillation&per_page=5",
+    "x_new_oql": "get works with (Cross-Lingual Retrieval Calibration via Mutual Entropy Distillation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Although": [
+      28,
+      95
+     ],
+     "Catalan": [
+      46
+     ],
+     "Chain-of-Thought": [
+      131
+     ],
+     "Cross-lingual": [
+      56
+     ],
+     "English,": [
+      40
+     ],
+     "Experiments": [
+      183
+     ],
+     "However,": [
+      72
+     ],
+     "In": [
+      171
+     ],
+     "Language": [
+      97,
+      136
+     ],
+     "Large": [
+      96,
+      135
+     ],
+     "Models": [
+      98,
+      137
+     ],
+     "Specifically,": [
+      128
+     ],
+     "Stance": [
+      0
+     ],
+     "To": [
+      113
+     ],
+     "We": [
+      153
+     ],
+     "a": [
+      6,
+      9,
+      15,
+      119,
+      149,
+      156
+     ],
+     "ability,": [
+      102
+     ],
+     "achieved": [
+      32
+     ],
+     "addition,": [
+      172
+     ],
+     "address": [
+      114
+     ],
+     "aims": [
+      2
+     ],
+     "align": [
+      161
+     ],
+     "alignment": [
+      80
+     ],
+     "alleviates": [
+      59
+     ],
+     "an": [
+      21
+     ],
+     "and": [
+      18,
+      83,
+      107,
+      142,
+      163
+     ],
+     "annotated": [
+      50
+     ],
+     "applications.": [
+      27
+     ],
+     "are": [
+      177
+     ],
+     "as": [
+      20,
+      45
+     ],
+     "attitude": [
+      13
+     ],
+     "baselines.": [
+      194
+     ],
+     "benchmarks": [
+      186
+     ],
+     "between": [
+      81
+     ],
+     "by": [
+      62
+     ],
+     "compact": [
+      150
+     ],
+     "competitive": [
+      193
+     ],
+     "computational": [
+      105
+     ],
+     "consistently": [
+      191
+     ],
+     "contrastive": [
+      174
+     ],
+     "cost": [
+      106
+     ],
+     "cross-lingual": [
+      125
+     ],
+     "data": [
+      51
+     ],
+     "demonstrate": [
+      187
+     ],
+     "deployment.": [
+      112
+     ],
+     "design": [
+      155
+     ],
+     "detection": [
+      1,
+      58
+     ],
+     "detection.": [
+      127
+     ],
+     "discrimination.": [
+      182
+     ],
+     "distill": [
+      143
+     ],
+     "distillation": [
+      122,
+      158
+     ],
+     "distributions.": [
+      170
+     ],
+     "downstream": [
+      26
+     ],
+     "dual-path": [
+      157
+     ],
+     "effective": [
+      54
+     ],
+     "especially": [
+      38
+     ],
+     "existing": [
+      29,
+      74
+     ],
+     "expresses": [
+      8
+     ],
+     "favorable": [
+      10
+     ],
+     "for": [
+      24,
+      52,
+      91,
+      124
+     ],
+     "framework": [
+      123
+     ],
+     "from": [
+      66
+     ],
+     "further": [
+      154
+     ],
+     "generating": [
+      139
+     ],
+     "given": [
+      16
+     ],
+     "guide": [
+      134
+     ],
+     "have": [
+      31
+     ],
+     "high": [
+      104
+     ],
+     "identify": [
+      4
+     ],
+     "ignoring": [
+      86
+     ],
+     "important": [
+      22
+     ],
+     "improve": [
+      180
+     ],
+     "in": [
+      35,
+      39,
+      138
+     ],
+     "inference": [
+      108
+     ],
+     "inference.": [
+      94
+     ],
+     "informative": [
+      140
+     ],
+     "into": [
+      148
+     ],
+     "introduced": [
+      178
+     ],
+     "knowledge": [
+      65,
+      121,
+      147
+     ],
+     "lack": [
+      48
+     ],
+     "languages": [
+      43,
+      68
+     ],
+     "languages.": [
+      71
+     ],
+     "latency": [
+      109
+     ],
+     "learning": [
+      175
+     ],
+     "limit": [
+      110
+     ],
+     "limitations,": [
+      116
+     ],
+     "low-resource": [
+      42,
+      70
+     ],
+     "mainly": [
+      76
+     ],
+     "many": [
+      41
+     ],
+     "mechanism": [
+      159
+     ],
+     "method": [
+      190
+     ],
+     "methods": [
+      75
+     ],
+     "model.": [
+      152
+     ],
+     "models.": [
+      55
+     ],
+     "monolingual": [
+      36
+     ],
+     "most": [
+      73
+     ],
+     "multilingual": [
+      185
+     ],
+     "on": [
+      78,
+      184
+     ],
+     "opposing": [
+      12
+     ],
+     "or": [
+      11
+     ],
+     "our": [
+      189
+     ],
+     "outperforms": [
+      192
+     ],
+     "performance": [
+      34
+     ],
+     "practical": [
+      111
+     ],
+     "prediction": [
+      169
+     ],
+     "problem": [
+      61
+     ],
+     "process": [
+      89
+     ],
+     "prompting": [
+      132
+     ],
+     "propose": [
+      118
+     ],
+     "provide": [
+      99
+     ],
+     "rationale-enhanced": [
+      162
+     ],
+     "rationale-free": [
+      164
+     ],
+     "rationale-guided": [
+      120
+     ],
+     "rationales,": [
+      141
+     ],
+     "reasoning": [
+      88,
+      101,
+      146
+     ],
+     "reliable": [
+      92
+     ],
+     "rely": [
+      77
+     ],
+     "representations,": [
+      165
+     ],
+     "required": [
+      90
+     ],
+     "resource-rich": [
+      67
+     ],
+     "resulting": [
+      145
+     ],
+     "semantic": [
+      79
+     ],
+     "serves": [
+      19
+     ],
+     "settings,": [
+      37
+     ],
+     "stance": [
+      57,
+      64,
+      93,
+      126,
+      181
+     ],
+     "still": [
+      47
+     ],
+     "strategies": [
+      176
+     ],
+     "strong": [
+      33,
+      100
+     ],
+     "student": [
+      151
+     ],
+     "studies": [
+      30
+     ],
+     "such": [
+      44
+     ],
+     "sufficient": [
+      49
+     ],
+     "target,": [
+      17
+     ],
+     "targets,": [
+      84
+     ],
+     "task": [
+      23
+     ],
+     "text": [
+      7
+     ],
+     "texts": [
+      82
+     ],
+     "that": [
+      188
+     ],
+     "the": [
+      87,
+      144
+     ],
+     "their": [
+      103,
+      168
+     ],
+     "these": [
+      115
+     ],
+     "this": [
+      60
+     ],
+     "to": [
+      3,
+      69,
+      133,
+      160,
+      179
+     ],
+     "together": [
+      166
+     ],
+     "toward": [
+      14
+     ],
+     "training": [
+      53
+     ],
+     "transferring": [
+      63
+     ],
+     "two": [
+      173
+     ],
+     "use": [
+      130
+     ],
+     "various": [
+      25
+     ],
+     "we": [
+      117,
+      129
+     ],
+     "whether": [
+      5
+     ],
+     "while": [
+      85
+     ],
+     "with": [
+      167
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16365422"
+        ],
+        "raw_affiliation_string": "School of Foreign Studies , Hefei University of Technology , China JINGYUAN YAO ,"
+       }
+      ],
+      "author": {
+       "display_name": "Qiuli ZHOU",
+       "id": "https://openalex.org/A5103998576",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hefei University of Technology",
+        "id": "https://openalex.org/I16365422",
+        "lineage": [
+         "https://openalex.org/I16365422"
+        ],
+        "ror": "https://ror.org/02czkny70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Foreign Studies , Hefei University of Technology , China JINGYUAN YAO ,"
+      ],
+      "raw_author_name": "Zhou, Qiuli",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16365422"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Information Engineering, Hefei University of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jingyuan Yao",
+       "id": "https://openalex.org/A5143431823",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hefei University of Technology",
+        "id": "https://openalex.org/I16365422",
+        "lineage": [
+         "https://openalex.org/I16365422"
+        ],
+        "ror": "https://ror.org/02czkny70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Information Engineering, Hefei University of Technology, China"
+      ],
+      "raw_author_name": "Yao, Jingyuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16365422"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Information Engineering, Hefei University of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Tang Sk",
+       "id": "https://openalex.org/A5034145049",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hefei University of Technology",
+        "id": "https://openalex.org/I16365422",
+        "lineage": [
+         "https://openalex.org/I16365422"
+        ],
+        "ror": "https://ror.org/02czkny70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Information Engineering, Hefei University of Technology, China"
+      ],
+      "raw_author_name": "Tang, Shengeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405281447"
+        ],
+        "raw_affiliation_string": "School of Artificial Intelligence Engineering, Hefei Institute of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Hongzhi Chen",
+       "id": "https://openalex.org/A5143433074",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hefei Institute of Technology",
+        "id": "https://openalex.org/I4405281447",
+        "lineage": [
+         "https://openalex.org/I4405281447"
+        ],
+        "ror": "https://ror.org/04bpw6b41",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Artificial Intelligence Engineering, Hefei Institute of Technology, China"
+      ],
+      "raw_author_name": "Chen, Hongzhi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16365422"
+        ],
+        "raw_affiliation_string": "School of Foreign Studies, Hefei University of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jun Tang",
+       "id": "https://openalex.org/A5143463982",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hefei University of Technology",
+        "id": "https://openalex.org/I16365422",
+        "lineage": [
+         "https://openalex.org/I16365422"
+        ],
+        "ror": "https://ror.org/02czkny70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Foreign Studies, Hefei University of Technology, China"
+      ],
+      "raw_author_name": "Tang, Jun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16365422"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Information Engineering, Hefei University of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Richang Hong",
+       "id": "https://openalex.org/A5129676354",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5461-3986"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5461-3986",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hefei University of Technology",
+        "id": "https://openalex.org/I16365422",
+        "lineage": [
+         "https://openalex.org/I16365422"
+        ],
+        "ror": "https://ror.org/02czkny70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Information Engineering, Hefei University of Technology, China"
+      ],
+      "raw_author_name": "Hong, Richang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2607.18693",
+    "id": "https://openalex.org/W7170097013",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2607.18693",
+     "id": "pmh:oai:arXiv.org:2607.18693",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://arxiv.org/abs/2607.18693",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2607.18693",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Rationale-Guided Knowledge Distillation for Cross-Lingual Stance Detection"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I115592961"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Communication Engineering and Jiangsu Key Laboratory of Security Technology for Industrial Cyberspace, Jiangsu University, Zhenjiang, 212013, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I129604602"
+        ],
+        "raw_affiliation_string": "School of Computer Science, Faculty of Engineering, The University of Sydney, Darlington, NSW, 2008, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Jianping Gou",
+       "id": "https://openalex.org/A5042645332",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1413-0693"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1413-0693",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "AU",
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jiangsu University",
+        "id": "https://openalex.org/I115592961",
+        "lineage": [
+         "https://openalex.org/I115592961"
+        ],
+        "ror": "https://ror.org/03jc41j30",
+        "type": "education"
+       },
+       {
+        "country_code": "AU",
+        "display_name": "The University of Sydney",
+        "id": "https://openalex.org/I129604602",
+        "lineage": [
+         "https://openalex.org/I129604602"
+        ],
+        "ror": "https://ror.org/0384j8v12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Communication Engineering and Jiangsu Key Laboratory of Security Technology for Industrial Cyberspace, Jiangsu University, Zhenjiang, 212013, China",
+       "School of Computer Science, Faculty of Engineering, The University of Sydney, Darlington, NSW, 2008, Australia"
+      ],
+      "raw_author_name": "Jianping Gou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I129604602"
+        ],
+        "raw_affiliation_string": "School of Computer Science, Faculty of Engineering, The University of Sydney, Darlington, NSW, 2008, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Baosheng Yu",
+       "id": "https://openalex.org/A5085309099",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0761-7893"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0761-7893",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "The University of Sydney",
+        "id": "https://openalex.org/I129604602",
+        "lineage": [
+         "https://openalex.org/I129604602"
+        ],
+        "ror": "https://ror.org/0384j8v12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science, Faculty of Engineering, The University of Sydney, Darlington, NSW, 2008, Australia"
+      ],
+      "raw_author_name": "Baosheng Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98259816"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Information Systems, Birkbeck College, University of London, London, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Stephen J. Maybank",
+       "id": "https://openalex.org/A5078239319",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2113-9119"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2113-9119",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "Birkbeck, University of London",
+        "id": "https://openalex.org/I98259816",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I98259816"
+        ],
+        "ror": "https://ror.org/02mb95055",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Information Systems, Birkbeck College, University of London, London, UK"
+      ],
+      "raw_author_name": "Stephen J. Maybank",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I129604602"
+        ],
+        "raw_affiliation_string": "School of Computer Science, Faculty of Engineering, The University of Sydney, Darlington, NSW, 2008, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Dacheng Tao",
+       "id": "https://openalex.org/A5074103823",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7225-5449",
+        "https://orcid.org/0000-0002-5979-578X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7225-5449",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "The University of Sydney",
+        "id": "https://openalex.org/I129604602",
+        "lineage": [
+         "https://openalex.org/I129604602"
+        ],
+        "ror": "https://ror.org/0384j8v12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Computer Science, Faculty of Engineering, The University of Sydney, Darlington, NSW, 2008, Australia"
+      ],
+      "raw_author_name": "Dacheng Tao",
+      "raw_orcid": "https://orcid.org/0000-0001-7225-5449"
+     }
+    ],
+    "doi": "https://doi.org/10.1007/s11263-021-01453-z",
+    "id": "https://openalex.org/W3034368386",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/s11263-021-01453-z",
+     "id": "doi:10.1007/s11263-021-01453-z",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/s11263-021-01453-z",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Journal of Computer Vision",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "International Journal of Computer Vision",
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Science+Business Media",
+      "id": "https://openalex.org/S25538012",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0920-5691",
+       "1573-1405"
+      ],
+      "issn_l": "0920-5691",
+      "listed_in": [
+       "ccf-a",
+       "cwts-core",
+       "dongbi-a",
+       "jufo-3",
+       "ki-jl-1",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Knowledge Distillation: A Survey"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NER)": [
+      4
+     ],
+     "+2.04%": [
+      148
+     ],
+     "Cross-lingual": [
+      0
+     ],
+     "Current": [
+      26
+     ],
+     "Despite": [
+      47
+     ],
+     "Extensive": [
+      133
+     ],
+     "MARAL": [
+      112,
+      137
+     ],
+     "MARAL,": [
+      80
+     ],
+     "MultiCoNER": [
+      152
+     ],
+     "NER": [
+      9
+     ],
+     "To": [
+      72,
+      103
+     ],
+     "a": [
+      77,
+      114
+     ],
+     "adaptation": [
+      117
+     ],
+     "adaptation.": [
+      46
+     ],
+     "adaptively": [
+      84
+     ],
+     "adverse": [
+      107
+     ],
+     "aims": [
+      5
+     ],
+     "an": [
+      8,
+      83
+     ],
+     "anchors": [
+      125
+     ],
+     "and": [
+      61,
+      93,
+      126
+     ],
+     "arrangement": [
+      99
+     ],
+     "as": [
+      124
+     ],
+     "benchmarks,": [
+      146
+     ],
+     "bias,": [
+      63
+     ],
+     "build": [
+      7
+     ],
+     "challenging": [
+      151
+     ],
+     "class": [
+      91
+     ],
+     "clusters": [
+      43,
+      68
+     ],
+     "combine": [
+      30
+     ],
+     "contrastive": [
+      34,
+      86
+     ],
+     "cross-lingual": [
+      45,
+      116
+     ],
+     "current": [
+      141
+     ],
+     "data": [
+      20
+     ],
+     "dataset.": [
+      153
+     ],
+     "demonstrate": [
+      135
+     ],
+     "develop": [
+      40
+     ],
+     "discriminative": [
+      41
+     ],
+     "distribution": [
+      59
+     ],
+     "e.g.,": [
+      147
+     ],
+     "effects": [
+      108
+     ],
+     "end,": [
+      74
+     ],
+     "entity": [
+      2,
+      42,
+      67
+     ],
+     "experiments": [
+      134
+     ],
+     "feature": [
+      98
+     ],
+     "first": [
+      120
+     ],
+     "for": [
+      44
+     ],
+     "framework,": [
+      79
+     ],
+     "from": [
+      21
+     ],
+     "further": [
+      104
+     ],
+     "generalizes": [
+      12
+     ],
+     "guarantees": [
+      95
+     ],
+     "handle": [
+      89
+     ],
+     "high-resource": [
+      23
+     ],
+     "identify": [
+      51
+     ],
+     "in": [
+      37
+     ],
+     "indistinguishable": [
+      66
+     ],
+     "integrates": [
+      113
+     ],
+     "key": [
+      57
+     ],
+     "labeled": [
+      19
+     ],
+     "language": [
+      17
+     ],
+     "language.": [
+      25
+     ],
+     "leading": [
+      64
+     ],
+     "learning": [
+      35
+     ],
+     "loss": [
+      87
+     ],
+     "low-resource": [
+      15
+     ],
+     "margin.": [
+      102
+     ],
+     "margins.": [
+      71
+     ],
+     "maximum": [
+      101
+     ],
+     "mechanism": [
+      32
+     ],
+     "methods": [
+      28,
+      54,
+      143
+     ],
+     "mitigate": [
+      105
+     ],
+     "model": [
+      10
+     ],
+     "multiple": [
+      145
+     ],
+     "named": [
+      1
+     ],
+     "neglect": [
+      55
+     ],
+     "novel": [
+      78
+     ],
+     "of": [
+      109
+     ],
+     "on": [
+      144,
+      149
+     ],
+     "ones.": [
+      132
+     ],
+     "optimal": [
+      97
+     ],
+     "optimizes": [
+      82
+     ],
+     "order": [
+      38
+     ],
+     "outperforms": [
+      139
+     ],
+     "paradigm,": [
+      36
+     ],
+     "problems:": [
+      58
+     ],
+     "progressive": [
+      115
+     ],
+     "promise,": [
+      49
+     ],
+     "propose": [
+      76
+     ],
+     "pseudo-label": [
+      62
+     ],
+     "pseudo-labels,": [
+      111
+     ],
+     "recognition": [
+      3
+     ],
+     "refines": [
+      128
+     ],
+     "reliable": [
+      122
+     ],
+     "remaining": [
+      130
+     ],
+     "reweighted": [
+      85
+     ],
+     "samples": [
+      123
+     ],
+     "selects": [
+      121
+     ],
+     "self-training": [
+      31
+     ],
+     "significantly": [
+      138
+     ],
+     "skewness": [
+      60,
+      92
+     ],
+     "small": [
+      70
+     ],
+     "source": [
+      24
+     ],
+     "state-of-the-art": [
+      27,
+      142
+     ],
+     "strategy,": [
+      118
+     ],
+     "target": [
+      16
+     ],
+     "that": [
+      11,
+      52,
+      136
+     ],
+     "the": [
+      14,
+      22,
+      48,
+      90,
+      96,
+      106,
+      129,
+      140,
+      150
+     ],
+     "then": [
+      127
+     ],
+     "theoretically": [
+      94
+     ],
+     "these": [
+      53
+     ],
+     "this": [
+      73
+     ],
+     "to": [
+      6,
+      13,
+      39,
+      65,
+      88
+     ],
+     "two": [
+      56
+     ],
+     "typically": [
+      29
+     ],
+     "unreliable": [
+      110,
+      131
+     ],
+     "we": [
+      50,
+      75
+     ],
+     "which": [
+      81,
+      119
+     ],
+     "with": [
+      18,
+      33,
+      69,
+      100
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I76130692"
+        ],
+        "raw_affiliation_string": "Zhejiang University"
+       }
+      ],
+      "author": {
+       "display_name": "Guangcheng Zhu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang University",
+        "id": "https://openalex.org/I76130692",
+        "lineage": [
+         "https://openalex.org/I76130692"
+        ],
+        "ror": "https://ror.org/00a2xv884",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security",
+       "Zhejiang University"
+      ],
+      "raw_author_name": "Guangcheng Zhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I76130692"
+        ],
+        "raw_affiliation_string": "Zhejiang University"
+       }
+      ],
+      "author": {
+       "display_name": "Ruixuan Xiao",
+       "id": "https://openalex.org/A5017609232",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9535-4009"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9535-4009",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang University",
+        "id": "https://openalex.org/I76130692",
+        "lineage": [
+         "https://openalex.org/I76130692"
+        ],
+        "ror": "https://ror.org/00a2xv884",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security",
+       "Zhejiang University"
+      ],
+      "raw_author_name": "Ruixuan Xiao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I76130692"
+        ],
+        "raw_affiliation_string": "Zhejiang University"
+       }
+      ],
+      "author": {
+       "display_name": "Haobo Wang",
+       "id": "https://openalex.org/A5049707744",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8586-3048"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8586-3048",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang University",
+        "id": "https://openalex.org/I76130692",
+        "lineage": [
+         "https://openalex.org/I76130692"
+        ],
+        "ror": "https://ror.org/00a2xv884",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security",
+       "Zhejiang University"
+      ],
+      "raw_author_name": "Haobo Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1328775524"
+        ],
+        "raw_affiliation_string": "Zhejiang Sci-tech University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhen Zhu",
+       "id": "https://openalex.org/A5101622784",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7735-2192"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7735-2192",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Sci-Tech University",
+        "id": "https://openalex.org/I1328775524",
+        "lineage": [
+         "https://openalex.org/I1328775524"
+        ],
+        "ror": "https://ror.org/03893we55",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Sci-tech University"
+      ],
+      "raw_author_name": "Zhen Zhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I37796252"
+        ],
+        "raw_affiliation_string": "Beijing University of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Gengyu Lyu",
+       "id": "https://openalex.org/A5071863551",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6280-3413",
+        "https://orcid.org/0000-0001-8382-2007"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6280-3413",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Technology",
+        "id": "https://openalex.org/I37796252",
+        "lineage": [
+         "https://openalex.org/I37796252"
+        ],
+        "ror": "https://ror.org/037b1pp87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Technology"
+      ],
+      "raw_author_name": "Gengyu Lyu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I76130692"
+        ],
+        "raw_affiliation_string": "Zhejiang University"
+       }
+      ],
+      "author": {
+       "display_name": "Junbo Zhao",
+       "id": "https://openalex.org/A5042402520",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8498-9666"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8498-9666",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang University",
+        "id": "https://openalex.org/I76130692",
+        "lineage": [
+         "https://openalex.org/I76130692"
+        ],
+        "ror": "https://ror.org/00a2xv884",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security",
+       "Zhejiang University"
+      ],
+      "raw_author_name": "Junbo Zhao",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2025.acl-long.215",
+    "id": "https://openalex.org/W4412886698",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2025.acl-long.215",
+     "id": "doi:10.18653/v1/2025.acl-long.215",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.acl-long.215",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2025.acl-long.215.pdf",
+     "raw_source_name": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Large Margin Representation Learning for Robust Cross-lingual Named Entity Recognition"
+   },
+   {
+    "abstract_inverted_index": {
+     "(AI)": [
+      28
+     ],
+     "(RAIHS)": [
+      57
+     ],
+     "0.93": [
+      136
+     ],
+     "2.4": [
+      91
+     ],
+     "94.2%": [
+      130
+     ],
+     "985,000": [
+      85
+     ],
+     "A": [
+      114
+     ],
+     "AI": [
+      54
+     ],
+     "Empirical": [
+      124
+     ],
+     "Facebook,": [
+      97
+     ],
+     "Hate": [
+      55
+     ],
+     "Reddit,": [
+      99
+     ],
+     "Responsible": [
+      53
+     ],
+     "Social": [
+      0
+     ],
+     "Speech": [
+      56
+     ],
+     "The": [
+      74,
+      151
+     ],
+     "This": [
+      18,
+      49
+     ],
+     "Transformer": [
+      104
+     ],
+     "Twitter,": [
+      96
+     ],
+     "a": [
+      79,
+      89,
+      102,
+      110,
+      133
+     ],
+     "accelerates": [
+      7
+     ],
+     "accuracy": [
+      131
+     ],
+     "accuracy,": [
+      163
+     ],
+     "achieving": [
+      129
+     ],
+     "across": [
+      13
+     ],
+     "adaptation,": [
+      66
+     ],
+     "adapters": [
+      107
+     ],
+     "alignment": [
+      43
+     ],
+     "also": [
+      6,
+      37,
+      165
+     ],
+     "an": [
+      21
+     ],
+     "and": [
+      15,
+      41,
+      46,
+      71,
+      98,
+      100,
+      132,
+      144,
+      176
+     ],
+     "artificial": [
+      26
+     ],
+     "baseline": [
+      149
+     ],
+     "boundaries.": [
+      17
+     ],
+     "but": [
+      5,
+      36,
+      164
+     ],
+     "collection": [
+      94
+     ],
+     "combining": [
+      64
+     ],
+     "communication": [
+      4
+     ],
+     "consistency,": [
+      141
+     ],
+     "content": [
+      35
+     ],
+     "context,": [
+      172
+     ],
+     "contextual": [
+      65
+     ],
+     "controlled": [
+      122
+     ],
+     "corrections": [
+      120
+     ],
+     "cross-lingual": [
+      60,
+      103,
+      140
+     ],
+     "cultural": [
+      16
+     ],
+     "depends": [
+      158
+     ],
+     "detect": [
+      33
+     ],
+     "effectively": [
+      168
+     ],
+     "enables": [
+      2
+     ],
+     "escalation": [
+      19
+     ],
+     "evaluation": [
+      125
+     ],
+     "expectations.": [
+      48
+     ],
+     "experimental": [
+      82
+     ],
+     "explainability": [
+      112
+     ],
+     "explanation": [
+      142
+     ],
+     "explanation,": [
+      68
+     ],
+     "fairly,": [
+      40
+     ],
+     "feedback,": [
+      70
+     ],
+     "fidelity,": [
+      143
+     ],
+     "for": [
+      24,
+      59
+     ],
+     "from": [
+      88,
+      95
+     ],
+     "global": [
+      3
+     ],
+     "harmful": [
+      34
+     ],
+     "harmonized": [
+      80
+     ],
+     "hate": [
+      11,
+      61
+     ],
+     "highlights": [
+      20
+     ],
+     "how": [
+      167
+     ],
+     "human": [
+      174
+     ],
+     "human-in-the-loop": [
+      115
+     ],
+     "improved": [
+      139
+     ],
+     "in": [
+      42
+     ],
+     "incorporates": [
+      118,
+      171
+     ],
+     "indicate": [
+      153
+     ],
+     "intelligence": [
+      27
+     ],
+     "into": [
+      121
+     ],
+     "is": [
+      76
+     ],
+     "language": [
+      106
+     ],
+     "larger": [
+      90
+     ],
+     "linguistic": [
+      14
+     ],
+     "macro-F1": [
+      134
+     ],
+     "mechanism": [
+      117
+     ],
+     "media": [
+      1
+     ],
+     "million-post": [
+      92
+     ],
+     "model": [
+      58,
+      75
+     ],
+     "models.": [
+      150
+     ],
+     "moderation": [
+      156
+     ],
+     "moderation,": [
+      63
+     ],
+     "moderator": [
+      69,
+      119,
+      145
+     ],
+     "multilingual": [
+      81,
+      155
+     ],
+     "multimodal": [
+      67,
+      111
+     ],
+     "need": [
+      23
+     ],
+     "not": [
+      31,
+      159
+     ],
+     "of": [
+      10,
+      84,
+      135
+     ],
+     "on": [
+      78,
+      161,
+      166
+     ],
+     "only": [
+      32,
+      160
+     ],
+     "operate": [
+      38
+     ],
+     "organizational": [
+      45
+     ],
+     "performance": [
+      157
+     ],
+     "performance,": [
+      128
+     ],
+     "policy-aware": [
+      72,
+      180
+     ],
+     "posts": [
+      86
+     ],
+     "prediction.": [
+      73
+     ],
+     "predictive": [
+      162
+     ],
+     "productivity": [
+      146
+     ],
+     "proposes": [
+      51
+     ],
+     "raw": [
+      93
+     ],
+     "relative": [
+      147
+     ],
+     "remains": [
+      177
+     ],
+     "responsible": [
+      25
+     ],
+     "results": [
+      152
+     ],
+     "retraining.": [
+      123
+     ],
+     "review,": [
+      175
+     ],
+     "sampled": [
+      87
+     ],
+     "shows": [
+      126
+     ],
+     "societal": [
+      47
+     ],
+     "speech": [
+      12,
+      62
+     ],
+     "spread": [
+      9
+     ],
+     "stable": [
+      178
+     ],
+     "strong": [
+      127
+     ],
+     "study": [
+      50
+     ],
+     "subset": [
+      83
+     ],
+     "suite.": [
+      113
+     ],
+     "supports": [
+      173
+     ],
+     "system": [
+      170
+     ],
+     "systems": [
+      29
+     ],
+     "that": [
+      30,
+      154
+     ],
+     "the": [
+      8,
+      52,
+      169
+     ],
+     "to": [
+      148
+     ],
+     "together": [
+      108,
+      137
+     ],
+     "trained": [
+      77
+     ],
+     "transparently,": [
+      39
+     ],
+     "under": [
+      179
+     ],
+     "update": [
+      116
+     ],
+     "updates.": [
+      181
+     ],
+     "urgent": [
+      22
+     ],
+     "uses": [
+      101
+     ],
+     "with": [
+      44,
+      105,
+      109,
+      138
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I140744787"
+        ],
+        "raw_affiliation_string": "Faculty of Economics and Administration, University of Pardubice, Studentska 84, Pardubice 532 10, Czech Republic"
+       }
+      ],
+      "author": {
+       "display_name": "Andrew Asante",
+       "id": "https://openalex.org/A5114283703",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-9917-6147"
+       ],
+       "orcid": "https://orcid.org/0009-0002-9917-6147",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       },
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       }
+      ],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "University of Pardubice",
+        "id": "https://openalex.org/I140744787",
+        "lineage": [
+         "https://openalex.org/I140744787"
+        ],
+        "ror": "https://ror.org/01chzd453",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of Economics and Administration, University of Pardubice, Studentska 84, Pardubice 532 10, Czech Republic"
+      ],
+      "raw_author_name": "Andrew Asante",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I140744787"
+        ],
+        "raw_affiliation_string": "Faculty of Economics and Administration, University of Pardubice, Studentska 84, Pardubice 532 10, Czech Republic"
+       }
+      ],
+      "author": {
+       "display_name": "Petr Hájek",
+       "id": "https://openalex.org/A5036484429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5579-1215"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5579-1215",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Funding acquisition",
+        "id": "https://openalex.org/contributor-roles/funding-acquisition"
+       },
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Resources",
+        "id": "https://openalex.org/contributor-roles/resources"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       }
+      ],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "University of Pardubice",
+        "id": "https://openalex.org/I140744787",
+        "lineage": [
+         "https://openalex.org/I140744787"
+        ],
+        "ror": "https://ror.org/01chzd453",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Economics and Administration, University of Pardubice, Studentska 84, Pardubice 532 10, Czech Republic"
+      ],
+      "raw_author_name": "Petr Hajek",
+      "raw_orcid": "https://orcid.org/0000-0001-5579-1215"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.engappai.2026.115487",
+    "id": "https://openalex.org/W7165801477",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.engappai.2026.115487",
+     "id": "doi:10.1016/j.engappai.2026.115487",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.engappai.2026.115487",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0952197626017719/pdf",
+     "raw_source_name": "Engineering Applications of Artificial Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Engineering Applications of Artificial Intelligence",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S900972176",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0952-1976",
+       "1873-6769"
+      ],
+      "issn_l": "0952-1976",
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-c",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-2",
+       "ki-jl-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Responsible cross-lingual hate speech moderation with context-adaptive transformers"
+   },
+   {
+    "abstract_inverted_index": {
+     "(FS-XLT)": [
+      106
+     ],
+     "(NNRs)": [
+      100
+     ],
+     "(ZS-XLT)": [
+      103
+     ],
+     "(i)": [
+      135
+     ],
+     "(ii)": [
+      150
+     ],
+     "14": [
+      80
+     ],
+     "Digital": [
+      0
+     ],
+     "English": [
+      76
+     ],
+     "English.": [
+      211
+     ],
+     "FS-XLT": [
+      155,
+      196
+     ],
+     "FS-XLT,": [
+      117
+     ],
+     "However,": [
+      15
+     ],
+     "In": [
+      116
+     ],
+     "MIND": [
+      77
+     ],
+     "Moreover,": [
+      30
+     ],
+     "NNRs,": [
+      137
+     ],
+     "Notably,": [
+      163
+     ],
+     "Our": [
+      131,
+      179
+     ],
+     "These": [
+      212
+     ],
+     "To": [
+      58
+     ],
+     "Using": [
+      90
+     ],
+     "We": [
+      227
+     ],
+     "ZS-XLT,": [
+      148
+     ],
+     "a": [
+      44
+     ],
+     "address": [
+      59
+     ],
+     "aligned": [
+      209
+     ],
+     "alignment": [
+      184,
+      199
+     ],
+     "an": [
+      65
+     ],
+     "analysis": [
+      181
+     ],
+     "and": [
+      41,
+      55,
+      82,
+      104,
+      112,
+      121,
+      149,
+      187,
+      223
+     ],
+     "assumes": [
+      34
+     ],
+     "at": [
+      230
+     ],
+     "benchmarks": [
+      48
+     ],
+     "between": [
+      185
+     ],
+     "bilingual": [
+      113,
+      161
+     ],
+     "both": [
+      110
+     ],
+     "broader": [
+      218
+     ],
+     "by": [
+      72
+     ],
+     "category-based": [
+      122,
+      177
+     ],
+     "communities.": [
+      29
+     ],
+     "compare": [
+      119
+     ],
+     "compared": [
+      175
+     ],
+     "consumption": [
+      114
+     ],
+     "consumption,": [
+      37
+     ],
+     "consumption.": [
+      162
+     ],
+     "content-based": [
+      96
+     ],
+     "contexts.": [
+      57
+     ],
+     "created": [
+      71
+     ],
+     "cross-lingual": [
+      107,
+      198,
+      224
+     ],
+     "current": [
+      136
+     ],
+     "data": [
+      128,
+      153
+     ],
+     "dataset": [
+      70,
+      78
+     ],
+     "developing": [
+      50
+     ],
+     "digital": [
+      88
+     ],
+     "diverse": [
+      10,
+      84
+     ],
+     "diversity": [
+      26
+     ],
+     "drops": [
+      146
+     ],
+     "during": [
+      129,
+      168
+     ],
+     "efforts": [
+      220
+     ],
+     "especially": [
+      159
+     ],
+     "evaluate": [
+      94
+     ],
+     "examining": [
+      109
+     ],
+     "existing": [
+      31
+     ],
+     "experience": [
+      143
+     ],
+     "few-shot": [
+      105
+     ],
+     "findings": [
+      213
+     ],
+     "focuses": [
+      18
+     ],
+     "footprints.": [
+      89
+     ],
+     "for": [
+      49,
+      125,
+      160,
+      201,
+      217
+     ],
+     "gains": [
+      174
+     ],
+     "gap,": [
+      61
+     ],
+     "geographically": [
+      83
+     ],
+     "greater": [
+      172
+     ],
+     "grounded": [
+      138
+     ],
+     "high-resource": [
+      202
+     ],
+     "highlight": [
+      214
+     ],
+     "https://github.com/andreeaiana/xMIND.": [
+      231
+     ],
+     "improvements,": [
+      158
+     ],
+     "improves": [
+      197
+     ],
+     "in": [
+      43,
+      101,
+      139,
+      147,
+      154,
+      221
+     ],
+     "in-depth": [
+      180
+     ],
+     "incorporating": [
+      126
+     ],
+     "information": [
+      11
+     ],
+     "injecting": [
+      151,
+      165
+     ],
+     "into": [
+      79
+     ],
+     "introduce": [
+      63
+     ],
+     "lack": [
+      45
+     ],
+     "language": [
+      141,
+      192
+     ],
+     "languages": [
+      85,
+      189,
+      206
+     ],
+     "languages,": [
+      22,
+      203
+     ],
+     "leads": [
+      170
+     ],
+     "limited": [
+      157
+     ],
+     "linguistic": [
+      25
+     ],
+     "linguistically": [
+      81
+     ],
+     "low-resource": [
+      56,
+      205
+     ],
+     "machine": [
+      73
+     ],
+     "major,": [
+      20
+     ],
+     "meet": [
+      8
+     ],
+     "methods": [
+      124
+     ],
+     "model": [
+      193
+     ],
+     "models,": [
+      142
+     ],
+     "monolingual": [
+      35,
+      111
+     ],
+     "most": [
+      16
+     ],
+     "multilingual": [
+      47,
+      54,
+      67,
+      140,
+      222
+     ],
+     "need": [
+      216
+     ],
+     "needs": [
+      12
+     ],
+     "neglecting": [
+      38
+     ],
+     "neural": [
+      97
+     ],
+     "news": [
+      1,
+      36,
+      68,
+      98,
+      167,
+      225
+     ],
+     "of": [
+      13,
+      27,
+      46,
+      182
+     ],
+     "on": [
+      4,
+      19
+     ],
+     "online": [
+      28
+     ],
+     "open,": [
+      66
+     ],
+     "overlooking": [
+      23
+     ],
+     "patterns.": [
+      115
+     ],
+     "performance": [
+      145,
+      173
+     ],
+     "platforms": [
+      2
+     ],
+     "polyglot": [
+      39
+     ],
+     "primarily": [
+      200
+     ],
+     "provides": [
+      156
+     ],
+     "random": [
+      120
+     ],
+     "randomly": [
+      164
+     ],
+     "readers.": [
+      14
+     ],
+     "recommendation": [
+      5,
+      69
+     ],
+     "recommendation.": [
+      226
+     ],
+     "recommenders": [
+      51,
+      99
+     ],
+     "release": [
+      228
+     ],
+     "rely": [
+      3
+     ],
+     "remain": [
+      207
+     ],
+     "replacement": [
+      123
+     ],
+     "replacements.": [
+      178
+     ],
+     "representation": [
+      183
+     ],
+     "research": [
+      17,
+      219
+     ],
+     "resource-rich": [
+      21
+     ],
+     "resulting": [
+      42
+     ],
+     "results": [
+      132
+     ],
+     "several": [
+      95
+     ],
+     "show": [
+      133
+     ],
+     "shows": [
+      194
+     ],
+     "significant": [
+      144
+     ],
+     "source": [
+      186
+     ],
+     "suited": [
+      52
+     ],
+     "systematically": [
+      93
+     ],
+     "systems": [
+      6
+     ],
+     "target": [
+      188
+     ],
+     "target-language": [
+      127,
+      152,
+      166
+     ],
+     "that": [
+      134,
+      195
+     ],
+     "the": [
+      9,
+      24,
+      75,
+      191,
+      215
+     ],
+     "this": [
+      60
+     ],
+     "to": [
+      7,
+      53,
+      171,
+      176
+     ],
+     "training": [
+      169
+     ],
+     "training.": [
+      130
+     ],
+     "transfer,": [
+      108
+     ],
+     "translating": [
+      74
+     ],
+     "typically": [
+      33
+     ],
+     "users,": [
+      40
+     ],
+     "varying": [
+      87
+     ],
+     "we": [
+      62,
+      92,
+      118
+     ],
+     "weakly": [
+      208
+     ],
+     "while": [
+      204
+     ],
+     "with": [
+      86,
+      210
+     ],
+     "within": [
+      190
+     ],
+     "work": [
+      32
+     ],
+     "xMIND": [
+      229
+     ],
+     "xMIND,": [
+      64,
+      91
+     ],
+     "zero-shot": [
+      102
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "Data and Web Science Group, University of Mannheim, Mannheim, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Andreea Iana",
+       "id": "https://openalex.org/A5079358073",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7248-7503"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7248-7503",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Mannheim",
+        "id": "https://openalex.org/I177802217",
+        "lineage": [
+         "https://openalex.org/I177802217"
+        ],
+        "ror": "https://ror.org/031bsb921",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data and Web Science Group, University of Mannheim, Mannheim, Germany"
+      ],
+      "raw_author_name": "Andreea Iana",
+      "raw_orcid": "https://orcid.org/0000-0002-7248-7503"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I25974101"
+        ],
+        "raw_affiliation_string": "University of Würzburg, Würzburg, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Goran Glavaš",
+       "id": "https://openalex.org/A5079336821",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1301-6314"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1301-6314",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Würzburg",
+        "id": "https://openalex.org/I25974101",
+        "lineage": [
+         "https://openalex.org/I25974101"
+        ],
+        "ror": "https://ror.org/00fbnyb24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Würzburg, Würzburg, Germany"
+      ],
+      "raw_author_name": "Goran Glavaš",
+      "raw_orcid": "https://orcid.org/0000-0002-1301-6314"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "Data and Web Science Group, University of Mannheim, Mannheim, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Heiko Paulheim",
+       "id": "https://openalex.org/A5040542771",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4386-8195"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4386-8195",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Mannheim",
+        "id": "https://openalex.org/I177802217",
+        "lineage": [
+         "https://openalex.org/I177802217"
+        ],
+        "ror": "https://ror.org/031bsb921",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data and Web Science Group, University of Mannheim, Mannheim, Germany"
+      ],
+      "raw_author_name": "Heiko Paulheim",
+      "raw_orcid": "https://orcid.org/0000-0003-4386-8195"
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3777415",
+    "id": "https://openalex.org/W4416249114",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3777415",
+     "id": "doi:10.1145/3777415",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3777415",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3777415",
+     "raw_source_name": "ACM Transactions on Recommender Systems",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM Transactions on Recommender Systems",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4387284325",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2770-6699"
+      ],
+      "issn_l": "2770-6699",
+      "listed_in": [
+       "ccf-c",
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Multilinguality in MIND: Advancing Cross-lingual News Recommendation with a Multilingual Dataset"
+   }
+  ]
+ }
+}

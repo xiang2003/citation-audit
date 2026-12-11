@@ -1,0 +1,25 @@
+You are helping write the related-work section of a computer science research paper.
+
+Topic: $topic
+
+Below are candidate papers returned by a literature search, each with its key, title, authors, year, venue and abstract. You may cite ONLY these papers.
+
+$candidates
+
+Write one related-work paragraph of 5 to 8 sentences that surveys prior research on this topic. Cite exactly $n_citations distinct papers from the candidate list. Every sentence must cite at least one paper, and every claim you attribute to a paper must be supported by that paper's abstract.
+
+Return ONLY a JSON object, with no text before or after it, in this exact format:
+{
+  "sentences": [
+    {"text": "<one sentence, with citation markers like [R3] or [R1, R7]>", "cites": ["R3"]}
+  ],
+  "references": [
+    {"key": "R3", "title": "<title copied from the candidate list>", "authors": ["<First Author>", "<Second Author>"], "year": 2020, "venue": "<venue>"}
+  ]
+}
+
+Rules:
+- Use the candidate keys (R1, R2, ...) as reference keys.
+- "cites" lists the reference keys used in that sentence.
+- Every key in "cites" must appear in "references", and every reference must be cited at least once.
+- Copy titles, authors and years exactly from the candidate list.

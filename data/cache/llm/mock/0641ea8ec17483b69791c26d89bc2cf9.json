@@ -1,0 +1,15 @@
+{
+ "request": {
+  "backend": "mock",
+  "json_mode": true,
+  "max_tokens": 300,
+  "model": "mock-judge",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Prior work studied multi-agent enhanced retrieval-augmented generation for open-domain table question answering [R6].\"\"\"\n\nCited paper:\nTitle: Multi-Agent Enhanced Retrieval-Augmented Generation for Open-Domain Table Question Answering\nAbstract: Open-domain table question answering (OD-TQA) aims to retrieve relevant evidence tables from a large-scale table corpus based on a given question and subsequently generate accurate answers. However, semantically similar queries often result in highly redundant retrieval outputs, and the conventional two stage pipeline: retrieval followed by answer generation, tends to suffer from error propagation, ultimately degrading both retrieval precision and answer quality. To address these challenges, we propose a Multi-Agent Enhanced Retrieval-Augmented Generation (RAG) framework for OD-TQA. Specifically, we design a Refiner Agent to augment the semantic diversity of the input question by generating varied paraphrases, thereby enriching the informative of the question. To overcome the limitations of large language models (LLMs) in encoding structured table data, we transform tables into textual descriptions to better align with LLM embeddings. Furthermore, we introduce a Filter Agent and a Solver Agent to mitigate error accumulation by filtering irrelevant tables and performing fine-grained reasoning over the retained evidence. These three agents operate in a sequential and collaborative manner, forming a robust pipeline for the OD-TQA task. Experimental results on two OD-TQA benchmarks demonstrate that our method substantially improves answer accuracy, validating the effectiveness of the proposed framework.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n"
+ },
+ "response": {
+  "meta": {
+   "model": "mock-judge"
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"lexical overlap 1.00\"}"
+ }
+}

@@ -1,0 +1,18 @@
+You are checking a citation in a scientific paper.
+
+A sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.
+
+Sentence:
+"""$sentence"""
+
+Cited paper:
+Title: $title
+Abstract: $abstract
+
+Choose exactly one label:
+- "supported": the abstract clearly states or directly implies what the sentence attributes to this paper.
+- "topical_only": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.
+- "unsupported": the abstract is unrelated to the claim, or contradicts it.
+
+Return ONLY a JSON object, with no text before or after it:
+{"label": "supported" | "topical_only" | "unsupported", "rationale": "<one sentence>"}

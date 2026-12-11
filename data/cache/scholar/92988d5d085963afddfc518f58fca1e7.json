@@ -1,0 +1,343 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.36227/techrxiv.173272996.63900291/v1",
+     "abstract": "<jats:p>Recently, there has been a surge in the development of advanced intelligent generative content (AIGC), especially large language models (LLMs). For many downstream tasks, it is necessary to fine-tune LLMs using private data. While federated learning offers a promising privacy-preserving solution to LLM fine-tuning, the substantial size of an LLM, combined with high computational and communication demands, makes it hard to apply to handle downstream tasks. More importantly, private edge servers often possess varying computing and network resources in real-world scenarios, introducing additional complexities to LLM fine-tuning. To tackle these problems, we design and implement an automated federated pipeline, named FedPipe, to fine-tune LLMs on heterogeneous edge servers with minimal training cost and no additional inference latency. FedPipe firstly identifies the weights to be fine-tuned based on their contributions to the LLM training. It then configures a low-rank adapter for each selected weight within the resource constraints of the edge server and aggregates these local adapters from all edge servers to fine-tune the whole LLM. Finally, it appropriately quantizes the parameters of LLM to reduce memory space according to the requirements of edge servers. Extensive experiments demonstrate that FedPipe expedites model training and achieves higher accuracy than the state-of-the-art benchmarks.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Fang",
+       "given": "Zihan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Lin",
+       "given": "Zheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3215-2696",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Chen",
+       "given": "Zhe",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Chen",
+       "given": "Xianhao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Gao",
+       "given": "Yue",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Fang",
+       "given": "Yuguang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        27
+       ]
+      ]
+     },
+     "title": [
+      "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.1109/tmc.2025.3649881",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-0844-9879",
+       "affiliation": [
+        {
+         "name": "Institute of Space Internet, Fudan University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Fang",
+       "given": "Zihan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4463-5652",
+       "affiliation": [
+        {
+         "name": "Department of Electrical and Electronic Engineering, University of Hong Kong, Hong Kong SAR, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Lin",
+       "given": "Zheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3215-2696",
+       "affiliation": [
+        {
+         "name": "Institute of Space Internet, Fudan University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Chen",
+       "given": "Zhe",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4295-940X",
+       "affiliation": [
+        {
+         "name": "Department of Electrical and Electronic Engineering, University of Hong Kong, Hong Kong SAR, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Chen",
+       "given": "Xianhao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6502-9910",
+       "affiliation": [
+        {
+         "name": "Institute of Space Internet, Fudan University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Gao",
+       "given": "Yue",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-1079-3871",
+       "affiliation": [
+        {
+         "name": "Department of Computer Science, City University of Hong Kong, Hong Kong SAR, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Fang",
+       "given": "Yuguang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "IEEE Transactions on Mobile Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "title": [
+      "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.36227/techrxiv.24191886.v1",
+     "abstract": "<jats:p>Artificial Intelligence (AI) Foundation Models (FMs), pre-trained on\nmassive datasets, have recently emerged as a pivotal asset in a wide\narray of tasks. Examples of FMs include Large Language Models (LLMs),\nLarge Vision Models (LVMs), and Large Multimodal Models (LMMs). The\nadaptability of FMs, achieved through finetuning, enables these models\nto perform exceptionally across diverse domains. However, the\nfine-tuning process often entails data centralization, which raises\nprivacy concerns. For instance, in healthcare, hospitals might want to\nfine-tune an AI model on patient records. Sending this data to a central\nserver for fine-tuning can raise privacy concerns. To mitigate the\nprivacy challenges, this research seeks to employ privacy-preserving\ntechnologies such as federated learning (FL), differential privacy (DP),\nand emulator-based tuning (i.e., offsite tuning) in combination with\nparameter-efficient fine-tuning (PEFT) techniques to refine FMs without\ncompromising data privacy.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3004-7091",
+       "affiliation": [
+        {
+         "name": "Nanyang Technological University"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhao",
+       "given": "Jun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        2
+       ]
+      ]
+     },
+     "title": [
+      "Privacy-Preserving Fine-Tuning of Artificial Intelligence (AI) Foundation Models with Federated Learning, Differential Privacy, Offsite Tuning, and Parameter-Efficient Fine-Tuning (PEFT)"
+     ]
+    },
+    {
+     "DOI": "10.36227/techrxiv.24191886",
+     "abstract": "<jats:p>&lt;p&gt;Artificial Intelligence (AI) Foundation Models (FMs), pre-trained on massive datasets, have recently emerged as a pivotal asset in a wide array of tasks. Examples of FMs include Large Language Models (LLMs), Large Vision Models (LVMs), and Large Multimodal Models (LMMs). The adaptability of FMs, achieved through finetuning, enables these models to perform exceptionally across diverse domains. However, the fine-tuning process often entails data centralization, which raises privacy concerns. For instance, in healthcare, hospitals might want to fine-tune an AI model on patient records. Sending this data to a central server for fine-tuning can raise privacy concerns. To mitigate the privacy challenges, this research seeks to employ privacy-preserving technologies such as federated learning (FL), differential privacy (DP), and emulator-based tuning (i.e., offsite tuning) in combination with parameter-efficient fine-tuning (PEFT) techniques to refine FMs without compromising data privacy.&lt;/p&gt;</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Zhao",
+       "given": "Jun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        2
+       ]
+      ]
+     },
+     "title": [
+      "Privacy-Preserving Fine-Tuning of Artificial Intelligence (AI) Foundation Models with Federated Learning, Differential Privacy, Offsite Tuning, and Parameter-Efficient Fine-Tuning (PEFT)"
+     ]
+    },
+    {
+     "DOI": "10.21275/sr24228092614",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Vangalapat",
+       "given": "Tharakesavulu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "International Journal of Science and Research (IJSR)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        1
+       ]
+      ]
+     },
+     "title": [
+      "Fine-Tuning Large Language Models with Domain-Specific Data: A Comprehensive Analysis of Parameter-Efficient Methods and Performance Optimization"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 184476
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}
