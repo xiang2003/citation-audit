@@ -213,10 +213,11 @@ automatically when this repository is opened:
 
 ## Building the paper
 
-`paper/main.tex` uses the arXiv preprint style. Upload the `paper/` folder into
-the Overleaf template "Style and Template for Preprints (arXiv, bio-arXiv)", or
-copy that template's `arxiv.sty` next to `main.tex` and run
-`pdflatex main && bibtex main && pdflatex main && pdflatex main`.
+`paper/main.tex` uses the arXiv preprint style; `paper/arxiv.sty` is included
+(from the Overleaf template "Style and Template for Preprints (arXiv,
+bio-arXiv)"). Upload the whole `paper/` folder to any Overleaf project and set
+`main.tex` as the main document, or run
+`pdflatex main && bibtex main && pdflatex main && pdflatex main` in `paper/`.
 
 ## License
 

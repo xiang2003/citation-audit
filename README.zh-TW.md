@@ -197,9 +197,9 @@ tests/              單元測試：python -m pytest
 
 ## 編譯論文
 
-`paper/main.tex` 使用 arXiv preprint 樣式。可將 `paper/` 資料夾上傳到 Overleaf 範本
-"Style and Template for Preprints (arXiv, bio-arXiv)"，或把該範本的 `arxiv.sty`
-複製到 `main.tex` 旁邊後執行
+`paper/main.tex` 使用 arXiv preprint 樣式，`paper/arxiv.sty` 已包含在 repo 中（取自
+Overleaf 範本 "Style and Template for Preprints (arXiv, bio-arXiv)"）。把整個 `paper/`
+資料夾上傳到任一 Overleaf 專案，並把 `main.tex` 設為主文件即可；或在 `paper/` 裡執行
 `pdflatex main && bibtex main && pdflatex main && pdflatex main`。
 
 ## 授權
