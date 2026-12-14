@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> | <a href="README.zh-TW.md">繁體中文</a></p>
+
 # Real but Wrong: auditing LLM-generated citations beyond existence
 
 Code, data and paper for the mini-thesis *"Real but Wrong: How Much Do Existence
