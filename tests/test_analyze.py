@@ -44,3 +44,26 @@ def test_metrics_handle_zero_denominator():
     sums["n"] = 1.0
     m = _metrics(sums)
     assert np.isnan(m["hidden_ratio"])
+
+
+def test_sensitivity_drops_metadata_error_references():
+    from citeaudit.analyze import sensitivity_exists_correct
+
+    df = _df([
+        ("t1", "g1", "supported", False),
+        ("t1", "g1", "topical_only", True),    # metadata error: excluded
+        ("t1", "g1", "fabricated", False),     # not an existing reference: excluded
+        ("t2", "g2", "topical_only", False),
+        ("t2", "g2", "unsupported", True),     # metadata error: excluded
+    ])
+    df["exist_label"] = np.where(df.category.eq("fabricated"), "fabricated",
+                                 np.where(df.meta_err, "exists_metadata_error", "exists_correct"))
+    df["model"], df["condition"] = "m", "closed"
+    s = sensitivity_exists_correct(df, ["m"], ["closed"], n_boot=100, rng=np.random.default_rng(0))
+    assert s["n_excluded_metadata_error"] == 2
+    a = s["ALL|ALL"]
+    assert a["n_instances"] == 2
+    assert a["pct_topical_only"]["value"] == 0.5
+    assert a["pct_unsupported"]["value"] == 0.0
+    assert a["unsup_or_topical_given_exists"]["value"] == 0.5
+    assert s["m|closed"]["n_instances"] == 2

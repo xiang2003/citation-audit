@@ -141,7 +141,98 @@
     "closed",
     "retrieval"
   ],
-  "exist_validation": null,
+  "exist_validation": {
+    "agreement": 0.688889,
+    "confusion_rows_pipeline_cols_human": [
+      [
+        12,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        8,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        11,
+        0
+      ]
+    ],
+    "corrected_share": {
+      "exists_correct": 0.538427,
+      "exists_metadata_error": 0.236255,
+      "fabricated": 0.225318
+    },
+    "human_given_pipeline": {
+      "exists_correct": {
+        "exists_correct": 0.8,
+        "exists_metadata_error": 0.2,
+        "fabricated": 0.0,
+        "n": 15
+      },
+      "exists_metadata_error": {
+        "exists_correct": 0.2,
+        "exists_metadata_error": 0.533333,
+        "fabricated": 0.266667,
+        "n": 15
+      },
+      "fabricated": {
+        "exists_correct": 0.0,
+        "exists_metadata_error": 0.266667,
+        "fabricated": 0.733333,
+        "n": 15
+      },
+      "unresolved": {
+        "exists_correct": 0.0,
+        "exists_metadata_error": 0.2,
+        "fabricated": 0.8,
+        "n": 15
+      }
+    },
+    "human_labels": [
+      "exists_correct",
+      "exists_metadata_error",
+      "fabricated",
+      "cannot_verify"
+    ],
+    "kappa_3way": 0.533333,
+    "kappa_binary": 0.6,
+    "n": 60,
+    "n_cannot_verify": 0,
+    "n_decided": 45,
+    "pipeline_labels": [
+      "exists_correct",
+      "exists_metadata_error",
+      "unresolved",
+      "fabricated"
+    ],
+    "pipeline_share": {
+      "exists_correct": 0.653933,
+      "exists_metadata_error": 0.076404,
+      "fabricated": 0.161798,
+      "unresolved": 0.107865
+    },
+    "precision": {
+      "exists_correct": 0.8,
+      "exists_metadata_error": 0.533333,
+      "fabricated": 0.733333
+    }
+  },
   "groups": {
     "ALL|ALL": {
       "hidden_ratio": {
@@ -1143,5 +1234,350 @@
   "n_bootstrap": 1000,
   "run_name": "main",
   "seed": 20261211,
+  "sensitivity_exists_correct": {
+    "ALL|ALL": {
+      "n_instances": 344,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.014165
+        ],
+        "value": 0.005814
+      },
+      "pct_supported": {
+        "ci95": [
+          0.689211,
+          0.828863
+        ],
+        "value": 0.755814
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.155478,
+          0.283187
+        ],
+        "value": 0.22093
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.003124,
+          0.034302
+        ],
+        "value": 0.017442
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.16876,
+          0.301943
+        ],
+        "value": 0.238372
+      }
+    },
+    "ALL|closed": {
+      "n_instances": 63,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.050847
+        ],
+        "value": 0.015873
+      },
+      "pct_supported": {
+        "ci95": [
+          0.291648,
+          0.560015
+        ],
+        "value": 0.412698
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.358457,
+          0.585754
+        ],
+        "value": 0.47619
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.01999,
+          0.184615
+        ],
+        "value": 0.095238
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.428513,
+          0.689721
+        ],
+        "value": 0.571429
+      }
+    },
+    "ALL|retrieval": {
+      "n_instances": 281,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.010639
+        ],
+        "value": 0.003559
+      },
+      "pct_supported": {
+        "ci95": [
+          0.755715,
+          0.90236
+        ],
+        "value": 0.83274
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.095559,
+          0.23677
+        ],
+        "value": 0.163701
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.095559,
+          0.23677
+        ],
+        "value": 0.163701
+      }
+    },
+    "gemini-3.5-flash-lite|closed": {
+      "n_instances": 52,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.058853
+        ],
+        "value": 0.019231
+      },
+      "pct_supported": {
+        "ci95": [
+          0.285647,
+          0.589286
+        ],
+        "value": 0.442308
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.310313,
+          0.615426
+        ],
+        "value": 0.442308
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.218182
+        ],
+        "value": 0.096154
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.396226,
+          0.695652
+        ],
+        "value": 0.538462
+      }
+    },
+    "gemini-3.5-flash-lite|retrieval": {
+      "n_instances": 90,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "pct_supported": {
+        "ci95": [
+          0.71875,
+          0.940476
+        ],
+        "value": 0.822222
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.059524,
+          0.28125
+        ],
+        "value": 0.177778
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.059524,
+          0.28125
+        ],
+        "value": 0.177778
+      }
+    },
+    "llama3.1-8b|closed": {
+      "n_instances": 7,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "pct_supported": {
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "value": 0.285714
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "value": 0.714286
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "value": 0.714286
+      }
+    },
+    "llama3.1-8b|retrieval": {
+      "n_instances": 148,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.020986
+        ],
+        "value": 0.006757
+      },
+      "pct_supported": {
+        "ci95": [
+          0.73387,
+          0.93431
+        ],
+        "value": 0.844595
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.064499,
+          0.259549
+        ],
+        "value": 0.148649
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.064499,
+          0.259549
+        ],
+        "value": 0.148649
+      }
+    },
+    "n_excluded_metadata_error": 41,
+    "qwen2.5-7b|closed": {
+      "n_instances": 4,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "pct_supported": {
+        "ci95": [
+          0.0,
+          0.333333
+        ],
+        "value": 0.25
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.333333,
+          1.0
+        ],
+        "value": 0.5
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.333333
+        ],
+        "value": 0.25
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.666667,
+          1.0
+        ],
+        "value": 0.75
+      }
+    },
+    "qwen2.5-7b|retrieval": {
+      "n_instances": 43,
+      "pct_cannot_judge": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "pct_supported": {
+        "ci95": [
+          0.704545,
+          0.928571
+        ],
+        "value": 0.813953
+      },
+      "pct_topical_only": {
+        "ci95": [
+          0.071429,
+          0.295455
+        ],
+        "value": 0.186047
+      },
+      "pct_unsupported": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "value": 0.0
+      },
+      "unsup_or_topical_given_exists": {
+        "ci95": [
+          0.071429,
+          0.295455
+        ],
+        "value": 0.186047
+      }
+    }
+  },
   "unparseable_generations": 0
 }

@@ -149,6 +149,11 @@ The analysis reports:
   references, not citation instances.
 - **Layer 2:** kappa for the main judge vs. human, the second judge vs. human,
   and the two judges against each other.
+- **Sensitivity (`sensitivity_exists_correct` in `summary.json`, `\Sens*`
+  macros):** layer-2 rates recomputed over `exists_correct` references only.
+  Some references the pipeline labels `exists_metadata_error` are fabricated
+  references whose generic title matches an unrelated paper, so the judge reads
+  the wrong abstract; this shows how much they move the layer-2 rates.
 
 ## Definitions
 

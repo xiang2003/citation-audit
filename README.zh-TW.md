@@ -137,6 +137,10 @@ python scripts/run_all.py --config configs/experiment.yaml --from judge2   # 第
   人工樣本重新加權管線標籤後的各標籤比例。樣本依管線標籤分層抽樣，因此各標籤精確率
   與重新加權的比例都是不偏的。這些比例以被引用的參考文獻計，而非引用實例。
 - **第二層：** 主判定者 vs. 人工、第二判定者 vs. 人工，以及兩位判定者之間的 kappa。
+- **敏感度分析（`summary.json` 的 `sensitivity_exists_correct`，巨集 `\Sens*`）：**
+  只用 `exists_correct` 的參考文獻重算第二層比例。有些被管線標成
+  `exists_metadata_error` 的參考文獻其實是捏造的，只是籠統的標題剛好對到一篇不相干的
+  論文，判定者因此讀到錯的摘要；這項分析顯示它們對第二層比例的影響有多大。
 
 ## 定義
 

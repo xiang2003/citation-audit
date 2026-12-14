@@ -123,6 +123,35 @@ def paired_condition_diff(df: pd.DataFrame, metric: str, n_boot: int, rng) -> di
     return {"value": _f(point), "ci95": [_f(lo), _f(hi)], "n_topics": len(topics)}
 
 
+SENSITIVITY_METRICS = ("pct_supported", "pct_topical_only", "pct_unsupported",
+                       "pct_cannot_judge", "unsup_or_topical_given_exists")
+
+
+def sensitivity_exists_correct(df: pd.DataFrame, models: list, conditions: list,
+                               n_boot: int, rng) -> dict:
+    """Layer-2 rates over citations whose reference is `exists_correct` only.
+
+    The layer-1 validation found that some references labelled
+    `exists_metadata_error` are really fabricated references whose generic title
+    matches an unrelated paper; the judge then reads that paper's abstract. Dropping
+    them shows how much they move the layer-2 rates. Every rate here is a share of
+    exists_correct citation instances (so pct_* equals "given exists").
+    """
+    sub = df[df.exist_label.eq("exists_correct")]
+    out = {"n_excluded_metadata_error": int(df.exist_label.eq("exists_metadata_error").sum())}
+    for model in models + ["ALL"]:
+        for cond in conditions + ["ALL"]:
+            if model != "ALL" and cond == "ALL":
+                continue
+            g = sub[((sub.model == model) | (model == "ALL"))
+                    & ((sub.condition == cond) | (cond == "ALL"))]
+            if len(g):
+                s = summarize(g, n_boot, rng)
+                out[f"{model}|{cond}"] = {"n_instances": s["n_instances"],
+                                          **{k: s[k] for k in SENSITIVITY_METRICS}}
+    return out
+
+
 def _f(x) -> float | None:
     x = float(x)
     return None if not np.isfinite(x) else round(x, 6)
@@ -295,6 +324,21 @@ def write_numbers_tex(summary: dict, path) -> None:
     for metric, d in summary.get("condition_diff", {}).get("ALL", {}).items():
         if d:
             add(f"diff {metric.replace('_', ' ')}", _pct(d["value"]))
+    # Sensitivity: layer 2 over exists_correct references only (e.g. \SensRetrievalPctTopicalOnly).
+    sens = summary.get("sensitivity_exists_correct") or {}
+    if sens:
+        add("sens n excluded metadata error", f"{sens['n_excluded_metadata_error']:,}")
+    for cond in ["ALL"] + summary["conditions"]:
+        g = sens.get(f"ALL|{cond}")
+        if not g:
+            continue
+        p = f"sens {cond} "
+        add(p + "n", f"{g['n_instances']:,}")
+        for k in SENSITIVITY_METRICS:
+            v = g[k]
+            add(p + k.replace("_", " "), _pct(v["value"]))
+            add(p + k.replace("_", " ") + " lo", _pct(v["ci95"][0]))
+            add(p + k.replace("_", " ") + " hi", _pct(v["ci95"][1]))
     ag = summary.get("judge_agreement") or {}
     for key, prefix in [("judge1_vs_human", "judge one"), ("judge2_vs_human", "judge two"),
                         ("judge2_vs_judge1", "judge two vs one")]:
@@ -386,10 +430,14 @@ def main(argv=None) -> None:
                             for m in ["pct_fabricated", "pct_unsupported", "unsup_given_exists",
                                       "pct_full_flag"]}
 
+    # Drawn after the main results so it does not shift their bootstrap draws.
+    sens = sensitivity_exists_correct(df, models, conditions, n_boot, rng)
+
     summary = {
         "run_name": cfg["run_name"], "seed": cfg["seed"], "n_bootstrap": n_boot,
         "models": models, "conditions": conditions, "groups": groups,
-        "condition_diff": diffs, "judge_agreement": judge_agreement(cfg),
+        "condition_diff": diffs, "sensitivity_exists_correct": sens,
+        "judge_agreement": judge_agreement(cfg),
         "exist_validation": exist_validation(cfg),
         "unparseable_generations": sum(1 for g in iter_generations(cfg) if not g["parsed"]),
     }
