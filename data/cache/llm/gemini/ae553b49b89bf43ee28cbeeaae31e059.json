@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Pretrained models have been widely used for abstractive text summarization, and have demonstrated new possibilities for improving the sequence-to-sequence attention framework [R16].\"\"\"\n\nCited paper:\nTitle: Survey on abstractive text summarization using pretraining models and their developments\nAbstract: In these years, pre-training models gain a lot of attention in the summary generation area and demonstrate new possibilities for improving the sequence-to-sequence attention framework. This survey conducts a comprehensive overview of BERT-based pre-training models that can be used in abstractive summaries. Firstly, the BERT model is introduced as a typical pre-training model, followed by baseline models inspired by it. Then problems and developments of previous models are discussed including some recent SOTA approaches. Apart from that, some datasets used for models are demonstrated with main features. Besides, the commonly used evaluation methods are introduced. Last but not least, several potential research directions are suggested.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 49,
+   "prompt_tokens": 386
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that pre-training models gain attention in summary generation and demonstrate new possibilities for improving the sequence-to-sequence attention framework, directly supporting the sentence's claim.\"}"
+ }
+}

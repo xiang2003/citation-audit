@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Pretrained models have been used for abstractive text summarization, and have achieved state-of-the-art results on several datasets [R11].\"\"\"\n\nCited paper:\nTitle: AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization\nAbstract: Like most natural language understanding and generation tasks, state-of-the-art models for summarization are transformer-based sequence-to-sequence architectures that are pretrained on large corpora. While most existing models focus on English, Arabic remains understudied. In this paper we propose AraBART, the first Arabic model in which the encoder and the decoder are pretrained end-to-end, based on BART. We show that AraBART achieves the best performance on multiple abstractive summarization datasets, outperforming strong baselines including a pretrained Arabic BERT-based model, multilingual BART, Arabic T5, and a multilingual T5 model. AraBART is publicly available.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 46,
+   "prompt_tokens": 392
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that the proposed model is a pretrained sequence-to-sequence model used for abstractive summarization and that it achieves the best performance on multiple datasets.\"}"
+ }
+}

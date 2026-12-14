@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Contrastive learning has been widely applied in natural language processing [c1, c2, c3, c4, c5, c6, c7, c8], demonstrating its effectiveness in learning sentence embeddings.\"\"\"\n\nCited paper:\nTitle: Smoothed Contrastive Learning for Unsupervised Sentence Embedding\nAbstract: Contrastive learning has been gradually applied to learn high-quality unsupervised sentence embedding. Among the previous un-supervised methods, the latest state-of-the-art method, as far as we know, is unsupervised SimCSE (unsup-SimCSE). Unsup-SimCSE uses the InfoNCE1loss function in the training stage by pulling semantically similar sentences together and pushing apart dis-similar ones. Theoretically, we expect to use larger batches in unsup-SimCSE to get more adequate comparisons among samples and avoid overfitting. However, increasing the batch size does not always lead to improvements, but instead even lead to performance degradation when the batch size exceeds a threshold. Through statistical observation, we find that this is probably due to the introduction of low-confidence negative pairs after in-creasing the batch size. To alleviate this problem, we introduce a simple smoothing strategy upon the InfoNCE loss function, termedGaussian Smoothing InfoNCE (GS-InfoNCE). Specifically, we add random Gaussian noise vectors as negative samples, which act asa smoothing of the negative sample space. Though being simple, the proposed smooth-ing strategy brings substantial improvements to unsup-SimCSE. We evaluate GS-InfoNCEon the standard semantic text similarity (STS)task. GS-InfoNCE outperforms the state-of-the-art unsup-SimCSE by an average Spear-man correlation of 1.38%, 0.72%, 1.17% and0.28% on the base of BERT-base, BERT-large,RoBERTa-base and RoBERTa-large, respectively.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 38,
+   "prompt_tokens": 588
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that contrastive learning has been applied to learn unsupervised sentence embeddings and evaluates its effectiveness on semantic text similarity tasks.\"}"
+ }
+}

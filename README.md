@@ -90,13 +90,13 @@ Keys are sent with requests but never written to `data/cache/`.
 # Smoke test: mock generator and judge, real scholarly APIs, 2 topics (~5 minutes)
 python scripts/run_all.py --config configs/smoke.yaml
 
-# MVP: first 10 topics
-python -m citeaudit.generate --config configs/experiment.yaml --topics 10
-python scripts/run_all.py --config configs/experiment.yaml --from verify_exist
-
-# Full run: 30 topics x 2 conditions x all enabled models
+# The paper's run: first 10 topics x 2 conditions x all enabled models
 python scripts/run_all.py --config configs/experiment.yaml
 ```
+
+The paper reports the first 10 of the 30 topics in `configs/topics.yaml`
+(`n_topics: 10` in `configs/experiment.yaml`). Setting `n_topics: null` runs all
+30; those extra topics are not in the cache, so that needs the models and APIs.
 
 Every stage can also be run alone: `python -m citeaudit.<stage> --config ...`
 with `<stage>` in `generate`, `verify_exist`, `verify_support`, `analyze`, `figures`.

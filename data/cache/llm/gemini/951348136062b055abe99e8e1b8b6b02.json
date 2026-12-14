@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Abstractive text summarization has been extensively explored, with [c1, c2] pioneering the use of recurrent neural networks (RNNs) and [c3, c4] introducing attention mechanisms to improve the quality of summaries. [c5] and [c6] further advanced the field by employing transformer models, which have since become the de facto standard for abstractive summarization. [c7] and [c8] explored the use of pretrained encoders, demonstrating significant improvements in efficiency and effectiveness.\"\"\"\n\nCited paper:\nTitle: BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension\nAbstract: We present BART, a denoising autoencoder for pretraining sequence-to-sequence models. BART is trained by (1) corrupting text with an arbitrary noising function, and (2) learning a model to reconstruct the original text. It uses a standard Tranformer-based neural machine translation architecture which, despite its simplicity, can be seen as generalizing BERT (due to the bidirectional encoder), GPT (with the left-to-right decoder), and other recent pretraining schemes. We evaluate a number of noising approaches, finding the best performance by both randomly shuffling the order of sentences and using a novel in-filling scheme, where spans of text are replaced with a single mask token. BART is particularly effective when fine tuned for text generation but also works well for comprehension tasks. It matches the performance of RoBERTa on GLUE and SQuAD, and achieves new state-of-the-art results on a range of abstractive dialogue, question answering, and summarization tasks, with gains of up to 3.5 ROUGE. BART also provides a 1.1 BLEU increase over a back-translation system for machine translation, with only target language pretraining. We also replicate other pretraining schemes within the BART framework, to understand their effect on end-task performance.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 49,
+   "prompt_tokens": 595
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that BART uses a Transformer-based architecture and is effective when fine-tuned for text summarization, which supports the claim that it explored pretrained encoders for improved effectiveness.\"}"
+ }
+}

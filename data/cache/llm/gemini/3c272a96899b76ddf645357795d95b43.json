@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Other efforts have explored multimodal information by combining visual and textual data via multimodal contrastive objectives to enhance semantic sentence embeddings [R8].\"\"\"\n\nCited paper:\nTitle: MCSE: Multimodal Contrastive Learning of Sentence Embeddings\nAbstract: Learning semantically meaningful sentence embeddings is an open problem in natural language processing. In this work, we propose a sentence embedding learning approach that exploits both visual and textual information via a multimodal contrastive objective. Through experiments on a variety of semantic textual similarity tasks, we demonstrate that our approach consistently improves the performance across various datasets and pre-trained encoders. In particular, combining a small amount of multimodal data with a large text-only corpus, we improve the state-of-the-art average Spearman’s correlation by 1.7%. By analyzing the properties of the textual embedding space, we show that our model excels in aligning semantically similar sentences, providing an explanation for its improved performance.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 37,
+   "prompt_tokens": 383
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that the paper proposes a sentence embedding learning approach exploiting visual and textual information via a multimodal contrastive objective.\"}"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Prior work has explored enhancing the reasoning capabilities of large language models (LLMs) through various prompting techniques, such as chain-of-thought (CoT) [R2, R14, R16, R17, R18, R19, R20], which has shown significant improvements in complex reasoning tasks, particularly in mathematics and symbolic reasoning [R14, R16, R19]. However, CoT prompting can be computationally intensive [R12], and recent studies have proposed methods to mitigate this issue, such as the Render-of-Thought (RoT) framework [R12], which reifies the reasoning chain by rendering textual steps into images, and the Duty-Distinct Chain-of-Thought (DDCoT) prompting [R18], which addresses challenges in multimodal reasoning contexts.\"\"\"\n\nCited paper:\nTitle: Towards Revealing the Mystery behind Chain of Thought: a Theoretical Perspective\nAbstract: Recent studies have discovered that Chain-of-Thought prompting (CoT) can dramatically improve the performance of Large Language Models (LLMs), particularly when dealing with complex tasks involving mathematics or reasoning. Despite the enormous empirical success, the underlying mechanisms behind CoT and how it unlocks the potential of LLMs remain elusive. In this paper, we take a first step towards theoretically answering these questions. Specifically, we examine the expressivity of LLMs with CoT in solving fundamental mathematical and decision-making problems. We start by giving an impossibility result showing that bounded-depth Transformers are unable to directly produce correct answers for basic arithmetic/equation tasks unless the model size grows super-polynomially with respect to the input length. In contrast, we then prove by construction that autoregressive Transformers of constant size suffice to solve both tasks by generating CoT derivations using a commonly-used math language format. Moreover, we show LLMs with CoT are capable of solving a general class of decision-making problems known as Dynamic Programming, thus justifying its power in tackling complex real-world tasks. Finally, extensive experiments on four tasks show that, while Transformers always fail to predict the answers directly, they can consistently learn to generate correct solutions step-by-step given sufficient CoT demonstrations.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 43,
+   "prompt_tokens": 648
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The cited paper discusses how Chain-of-Thought prompting dramatically improves LLM performance in complex reasoning and mathematics tasks, directly supporting the sentence's attribution.\"}"
+ }
+}

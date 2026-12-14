@@ -85,13 +85,13 @@ key 會隨請求送出，但絕不會寫入 `data/cache/`。
 # 冒煙測試：模擬的生成模型與判定者、真實的學術 API、2 個主題（約 5 分鐘）
 python scripts/run_all.py --config configs/smoke.yaml
 
-# MVP：前 10 個主題
-python -m citeaudit.generate --config configs/experiment.yaml --topics 10
-python scripts/run_all.py --config configs/experiment.yaml --from verify_exist
-
-# 完整實驗：30 個主題 x 2 種條件 x 所有啟用的模型
+# 論文使用的實驗：前 10 個主題 x 2 種條件 x 所有啟用的模型
 python scripts/run_all.py --config configs/experiment.yaml
 ```
+
+論文報告的是 `configs/topics.yaml` 30 個主題中的前 10 個（`configs/experiment.yaml`
+裡的 `n_topics: 10`）。把它設成 `n_topics: null` 就會跑全部 30 個；多出來的主題不在
+快取裡，所以需要模型和 API。
 
 每個階段也可以單獨執行：`python -m citeaudit.<stage> --config ...`，
 `<stage>` 可為 `generate`、`verify_exist`、`verify_support`、`analyze`、`figures`。

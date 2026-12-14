@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "gemini",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"As the application scope of LLMs expands into sensitive sectors, federated learning paradigms combined with PEFT techniques have gained traction to ensure collaborative model adaptation without exposing raw private data [R12].\"\"\"\n\nCited paper:\nTitle: A Survey on Federated Parameter-Efficient Fine-Tuning for Large Language Models\nAbstract: Large Language Models (LLMs) have demonstrated remarkable efficacy across diverse domains, yet their deployment in sensitive sectors is constrained by data privacy. Federated Learning (FL) offers a promising paradigm for collaborative model training without exposing raw data, while Parameter-Efficient Fine-Tuning (PEFT) techniques substantially reduce adaptation costs. This survey systematically reviews the integration of FL and PEFT for LLMs, elucidating foundational architectures, mainstream PEFT methodologies, and federated adaptation frameworks. We analyze representative approaches, highlight open challenges, including communication bottlenecks, task and model heterogeneity, parameter anonymity, and adaptation profile misalignment, and propose future research directions. Our work aims to provide a comprehensive reference for advancing privacy-preserving, scalable, and efficient LLM fine-tuning in federated environments.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": null
+ },
+ "response": {
+  "meta": {
+   "finish_reason": "FinishReason.STOP",
+   "model": "gemini-3.5-flash-lite",
+   "output_tokens": 51,
+   "prompt_tokens": 414
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that deploying LLMs in sensitive sectors is constrained by data privacy, and that combining Federated Learning and Parameter-Efficient Fine-Tuning enables collaborative model training without exposing raw data.\"}"
+ }
+}
