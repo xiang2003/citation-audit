@@ -1,0 +1,3376 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "A. B. Boulis, et al. Fairness-Aware Learning of Word Embeddings.",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 20,
+   "db_response_time_ms": 85,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (A. B. Boulis et al. Fairness-Aware Learning of Word Embeddings.) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "A. B. Boulis et al. Fairness-Aware Learning of Word Embeddings."
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:A. B. Boulis et al. Fairness-Aware Learning of Word Embeddings.&per_page=5",
+    "x_new_oql": "get works with (A. B. Boulis et al. Fairness-Aware Learning of Word Embeddings.) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "100": [
+      75
+     ],
+     "2017.": [
+      87
+     ],
+     "In": [
+      57
+     ],
+     "It": [
+      29
+     ],
+     "Text": [
+      0
+     ],
+     "We": [
+      88,
+      112
+     ],
+     "a": [
+      31,
+      62,
+      117
+     ],
+     "aims": [
+      12
+     ],
+     "also": [
+      113
+     ],
+     "an": [
+      4
+     ],
+     "and": [
+      26,
+      41,
+      95,
+      109
+     ],
+     "article,": [
+      59
+     ],
+     "articles": [
+      77
+     ],
+     "as": [
+      22,
+      98,
+      100
+     ],
+     "attention": [
+      46
+     ],
+     "attributes": [
+      16
+     ],
+     "brought": [
+      52
+     ],
+     "by": [
+      53
+     ],
+     "certain": [
+      15
+     ],
+     "control": [
+      14
+     ],
+     "data.": [
+      111
+     ],
+     "datasets": [
+      94
+     ],
+     "deep": [
+      54
+     ],
+     "development": [
+      125
+     ],
+     "discuss": [
+      89
+     ],
+     "discussions": [
+      115
+     ],
+     "emotion,": [
+      24
+     ],
+     "evaluation,": [
+      97
+     ],
+     "existing": [
+      93
+     ],
+     "field": [
+      36
+     ],
+     "first": [
+      80
+     ],
+     "formulation,": [
+      92
+     ],
+     "future": [
+      124
+     ],
+     "generated": [
+      19
+     ],
+     "generation,": [
+      10
+     ],
+     "has": [
+      30,
+      43
+     ],
+     "history": [
+      33
+     ],
+     "humor,": [
+      25
+     ],
+     "important": [
+      5,
+      120
+     ],
+     "in": [
+      7,
+      17,
+      34,
+      86,
+      104
+     ],
+     "is": [
+      3
+     ],
+     "language": [
+      9,
+      39
+     ],
+     "long": [
+      32
+     ],
+     "many": [
+      27
+     ],
+     "methodologies": [
+      103
+     ],
+     "models.": [
+      56
+     ],
+     "natural": [
+      8,
+      38
+     ],
+     "neural": [
+      55,
+      69,
+      81
+     ],
+     "non-parallel": [
+      110
+     ],
+     "of": [
+      37,
+      65,
+      107,
+      119,
+      126
+     ],
+     "on": [
+      68,
+      116
+     ],
+     "others.": [
+      28
+     ],
+     "over": [
+      74
+     ],
+     "parallel": [
+      108
+     ],
+     "performance": [
+      51
+     ],
+     "politeness,": [
+      23
+     ],
+     "presence": [
+      106
+     ],
+     "present": [
+      61
+     ],
+     "processing,": [
+      40
+     ],
+     "promising": [
+      50
+     ],
+     "provide": [
+      114
+     ],
+     "re-gained": [
+      44
+     ],
+     "recently": [
+      42
+     ],
+     "regarding": [
+      122
+     ],
+     "representative": [
+      76
+     ],
+     "research": [
+      67
+     ],
+     "rich": [
+      102
+     ],
+     "significant": [
+      45
+     ],
+     "since": [
+      78
+     ],
+     "spanning": [
+      73
+     ],
+     "style": [
+      1,
+      71,
+      83
+     ],
+     "subtasks,": [
+      96
+     ],
+     "such": [
+      21
+     ],
+     "survey": [
+      64
+     ],
+     "systematic": [
+      63
+     ],
+     "task": [
+      6,
+      91
+     ],
+     "task.1": [
+      128
+     ],
+     "text": [
+      70,
+      82
+     ],
+     "text,": [
+      20
+     ],
+     "thanks": [
+      47
+     ],
+     "the": [
+      18,
+      35,
+      49,
+      66,
+      79,
+      90,
+      101,
+      105,
+      123
+     ],
+     "this": [
+      58,
+      127
+     ],
+     "to": [
+      13,
+      48
+     ],
+     "topics": [
+      121
+     ],
+     "transfer": [
+      2,
+      84
+     ],
+     "transfer,": [
+      72
+     ],
+     "variety": [
+      118
+     ],
+     "we": [
+      60
+     ],
+     "well": [
+      99
+     ],
+     "which": [
+      11
+     ],
+     "work": [
+      85
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1311688040"
+        ],
+        "raw_affiliation_string": "Amazon, Alexa AI. djinamzn@amazon.com"
+       }
+      ],
+      "author": {
+       "display_name": "Di Jin",
+       "id": "https://openalex.org/A5112574959",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9587-1698"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9587-1698",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Amazon (United States)",
+        "id": "https://openalex.org/I1311688040",
+        "lineage": [
+         "https://openalex.org/I1311688040"
+        ],
+        "ror": "https://ror.org/04mv4n011",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amazon, Alexa AI. djinamzn@amazon.com"
+      ],
+      "raw_author_name": "Di Jin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088",
+         "https://openalex.org/I4210135521"
+        ],
+        "raw_affiliation_string": "Max Planck Institute for Intelligent Systems, Empirical Inference Department and ETH Zürich, Department of Computer Science. zjin@tue.mpg.de"
+       }
+      ],
+      "author": {
+       "display_name": "Zhijing Jin",
+       "id": "https://openalex.org/A5016724158",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0238-9024"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0238-9024",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CH",
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Max Planck Institute for Intelligent Systems",
+        "id": "https://openalex.org/I4210135521",
+        "lineage": [
+         "https://openalex.org/I149899117",
+         "https://openalex.org/I4210135521"
+        ],
+        "ror": "https://ror.org/04fq9j139",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Max Planck Institute for Intelligent Systems, Empirical Inference Department and ETH Zürich, Department of Computer Science. zjin@tue.mpg.de"
+      ],
+      "raw_author_name": "Zhijing Jin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I36258959"
+        ],
+        "raw_affiliation_string": "UC San Diego, Halıcıoğlu Data Science Institute (HDSI). zhh019@ucsd.edu"
+       }
+      ],
+      "author": {
+       "display_name": "Zhiting Hu",
+       "id": "https://openalex.org/A5085608858",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6239-5031"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6239-5031",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California San Diego",
+        "id": "https://openalex.org/I36258959",
+        "lineage": [
+         "https://openalex.org/I36258959"
+        ],
+        "ror": "https://ror.org/0168r3w48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "UC San Diego, Halıcıoğlu Data Science Institute (HDSI). zhh019@ucsd.edu"
+      ],
+      "raw_author_name": "Zhiting Hu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I151746483"
+        ],
+        "raw_affiliation_string": "University of Waterloo, Faculty of Engineering. ovechtom@uwaterloo.ca"
+       }
+      ],
+      "author": {
+       "display_name": "Olga Vechtomova",
+       "id": "https://openalex.org/A5028031104",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7371-0837"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7371-0837",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Waterloo",
+        "id": "https://openalex.org/I151746483",
+        "lineage": [
+         "https://openalex.org/I151746483"
+        ],
+        "ror": "https://ror.org/01aff2v68",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Waterloo, Faculty of Engineering. ovechtom@uwaterloo.ca"
+      ],
+      "raw_author_name": "Olga Vechtomova",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I27837315"
+        ],
+        "raw_affiliation_string": "University of Michigan, EECS, College of Engineering. mihalcea@umich.edu"
+       }
+      ],
+      "author": {
+       "display_name": "Rada F. Mihalcea",
+       "id": "https://openalex.org/A5082450455",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0767-6703"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0767-6703",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Michigan",
+        "id": "https://openalex.org/I27837315",
+        "lineage": [
+         "https://openalex.org/I27837315"
+        ],
+        "ror": "https://ror.org/00jmfr291",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Michigan, EECS, College of Engineering. mihalcea@umich.edu"
+      ],
+      "raw_author_name": "Rada Mihalcea",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1162/coli_a_00426",
+    "id": "https://openalex.org/W4205635927",
+    "primary_location": {
+     "doi": "https://doi.org/10.1162/coli_a_00426",
+     "id": "doi:10.1162/coli_a_00426",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1162/coli_a_00426",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": "https://direct.mit.edu/coli/article-pdf/48/1/155/2006608/coli_a_00426.pdf",
+     "raw_source_name": "Computational Linguistics",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Computational Linguistics",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S155526855",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0891-2017",
+       "1530-9312"
+      ],
+      "issn_l": "0891-2017",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "ccf-b",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Deep Learning for Text Style Transfer: A Survey"
+   },
+   {
+    "abstract_inverted_index": {
+     "(and": [
+      176
+     ],
+     "After": [
+      214
+     ],
+     "However,": [
+      109
+     ],
+     "In": [
+      0,
+      28,
+      55,
+      129
+     ],
+     "Using": [
+      155
+     ],
+     "We": [
+      188
+     ],
+     "a": [
+      110,
+      134,
+      163,
+      194,
+      204,
+      227,
+      233
+     ],
+     "about": [
+      64
+     ],
+     "activities": [
+      171
+     ],
+     "activities,": [
+      96
+     ],
+     "an": [
+      36,
+      100
+     ],
+     "and": [
+      23,
+      45,
+      97,
+      122,
+      140
+     ],
+     "applied": [
+      44,
+      145
+     ],
+     "approach": [
+      12,
+      37,
+      101,
+      192,
+      217,
+      236
+     ],
+     "article": [
+      225
+     ],
+     "article,": [
+      131
+     ],
+     "based": [
+      16
+     ],
+     "be": [
+      43,
+      47,
+      68,
+      103,
+      119,
+      124,
+      144,
+      238
+     ],
+     "been": [
+      7,
+      32,
+      62,
+      127
+     ],
+     "by": [
+      90,
+      198
+     ],
+     "can": [
+      102,
+      143
+     ],
+     "case": [
+      21
+     ],
+     "challenges": [
+      183
+     ],
+     "characterization": [
+      136
+     ],
+     "choices": [
+      88
+     ],
+     "complaining": [
+      33
+     ],
+     "conceived": [
+      121
+     ],
+     "concerns,": [
+      59
+     ],
+     "concrete": [
+      228
+     ],
+     "connected": [
+      174
+     ],
+     "context": [
+      51
+     ],
+     "could": [
+      123,
+      237
+     ],
+     "cultivation": [
+      210
+     ],
+     "current": [
+      11
+     ],
+     "daily": [
+      167
+     ],
+     "data": [
+      14,
+      53,
+      74,
+      91,
+      107,
+      152,
+      242
+     ],
+     "day-to-day": [
+      95
+     ],
+     "delineating": [
+      215
+     ],
+     "description": [
+      112
+     ],
+     "detail,": [
+      223
+     ],
+     "difficult": [
+      41
+     ],
+     "digital": [
+      170
+     ],
+     "digital/data": [
+      186
+     ],
+     "discussed": [
+      184
+     ],
+     "discusses": [
+      226
+     ],
+     "discussions": [
+      63
+     ],
+     "draws": [
+      177
+     ],
+     "effective.": [
+      27
+     ],
+     "embedding": [
+      219
+     ],
+     "emerge": [
+      84
+     ],
+     "emerging": [
+      157
+     ],
+     "especially": [
+      146
+     ],
+     "ethical": [
+      82,
+      182
+     ],
+     "ethics": [
+      15,
+      39,
+      66,
+      220
+     ],
+     "ethics,": [
+      139
+     ],
+     "ethics.": [
+      108,
+      154,
+      187
+     ],
+     "ethics’": [
+      235
+     ],
+     "example": [
+      229
+     ],
+     "few": [
+      3
+     ],
+     "foster": [
+      208
+     ],
+     "framework,": [
+      197
+     ],
+     "from)": [
+      178
+     ],
+     "full-fledged": [
+      135
+     ],
+     "general": [
+      24
+     ],
+     "goal": [
+      202
+     ],
+     "ground": [
+      189
+     ],
+     "has": [
+      126
+     ],
+     "have": [
+      6,
+      31,
+      61,
+      117
+     ],
+     "higher": [
+      19,
+      180
+     ],
+     "how": [
+      65,
+      81,
+      98,
+      114,
+      141,
+      231
+     ],
+     "in": [
+      13,
+      49,
+      70,
+      76,
+      85,
+      93,
+      169,
+      185,
+      221
+     ],
+     "into": [
+      193
+     ],
+     "is": [
+      26,
+      40,
+      173,
+      206
+     ],
+     "issues": [
+      83
+     ],
+     "lacking.": [
+      128
+     ],
+     "level": [
+      20,
+      181
+     ],
+     "made": [
+      89
+     ],
+     "microethical": [
+      191
+     ],
+     "microethics": [
+      205
+     ],
+     "model": [
+      158
+     ],
+     "moral": [
+      212
+     ],
+     "of": [
+      52,
+      73,
+      79,
+      113,
+      137,
+      150,
+      159,
+      165,
+      203,
+      211,
+      218,
+      230
+     ],
+     "on": [
+      17
+     ],
+     "operationalized": [
+      125
+     ],
+     "particular,": [
+      29
+     ],
+     "past": [
+      2
+     ],
+     "practically": [
+      239
+     ],
+     "practice": [
+      72
+     ],
+     "precise": [
+      111
+     ],
+     "principles": [
+      25
+     ],
+     "problem": [
+      149
+     ],
+     "proposals": [
+      116
+     ],
+     "propose": [
+      133,
+      162
+     ],
+     "questioning": [
+      8
+     ],
+     "response": [
+      56
+     ],
+     "responsibility": [
+      168
+     ],
+     "scholars": [
+      5
+     ],
+     "science": [
+      153,
+      243
+     ],
+     "science,": [
+      75
+     ],
+     "science.": [
+      54
+     ],
+     "scientists": [
+      92
+     ],
+     "sense": [
+      78
+     ],
+     "should": [
+      67
+     ],
+     "showing": [
+      80
+     ],
+     "small": [
+      86
+     ],
+     "some": [
+      30
+     ],
+     "stressing": [
+      199
+     ],
+     "students.": [
+      244
+     ],
+     "studies": [
+      22
+     ],
+     "such": [
+      35,
+      99,
+      115,
+      232
+     ],
+     "taught": [
+      48,
+      240
+     ],
+     "teach": [
+      106
+     ],
+     "teaching": [
+      151,
+      166
+     ],
+     "technical": [
+      87
+     ],
+     "that": [
+      34,
+      172,
+      200
+     ],
+     "the": [
+      1,
+      10,
+      18,
+      50,
+      71,
+      77,
+      148,
+      156,
+      179,
+      201,
+      209
+     ],
+     "their": [
+      94
+     ],
+     "theoretical": [
+      222
+     ],
+     "theoretically": [
+      120
+     ],
+     "theory": [
+      196
+     ],
+     "there": [
+      60
+     ],
+     "these": [
+      58
+     ],
+     "this": [
+      130,
+      142,
+      190,
+      216,
+      224
+     ],
+     "to": [
+      38,
+      42,
+      46,
+      57,
+      105,
+      118,
+      147,
+      175,
+      207,
+      241
+     ],
+     "used": [
+      104
+     ],
+     "virtue": [
+      195
+     ],
+     "virtues.": [
+      213
+     ],
+     "way": [
+      164
+     ],
+     "we": [
+      132,
+      161
+     ],
+     "whether": [
+      9
+     ],
+     "years,": [
+      4
+     ],
+     "‘embedding’": [
+      138
+     ],
+     "‘micro-virtue": [
+      234
+     ],
+     "‘microethics’,": [
+      160
+     ],
+     "“embedded”": [
+      69
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "Institute for Science, Innovation, and Society, University of Oxford, Oxford, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Louise M. Bezuidenhout",
+       "id": "https://openalex.org/A5062248602",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4328-3963"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4328-3963",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute for Science, Innovation, and Society, University of Oxford, Oxford, UK"
+      ],
+      "raw_author_name": "Louise Bezuidenhout",
+      "raw_orcid": "https://orcid.org/0000-0003-4328-3963"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I121883995"
+        ],
+        "raw_affiliation_string": "Institute of Philosophy and Scientific Method, Johannes Kepler University Linz, Linz, Austria"
+       }
+      ],
+      "author": {
+       "display_name": "Emanuele Ratti",
+       "id": "https://openalex.org/A5034977046",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1409-8240"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1409-8240",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "AT"
+      ],
+      "institutions": [
+       {
+        "country_code": "AT",
+        "display_name": "Johannes Kepler University of Linz",
+        "id": "https://openalex.org/I121883995",
+        "lineage": [
+         "https://openalex.org/I121883995"
+        ],
+        "ror": "https://ror.org/052r2xn60",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Institute of Philosophy and Scientific Method, Johannes Kepler University Linz, Linz, Austria"
+      ],
+      "raw_author_name": "Emanuele Ratti",
+      "raw_orcid": "https://orcid.org/0000-0003-1409-8240"
+     }
+    ],
+    "doi": "https://doi.org/10.1007/s00146-020-01112-w",
+    "id": "https://openalex.org/W3113322585",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/s00146-020-01112-w",
+     "id": "doi:10.1007/s00146-020-01112-w",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/s00146-020-01112-w",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00146-020-01112-w.pdf",
+     "raw_source_name": "AI &amp; SOCIETY",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "AI & Society",
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Nature",
+      "id": "https://openalex.org/S4210190517",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0951-5666",
+       "1435-5655"
+      ],
+      "issn_l": "0951-5666",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "What does it mean to embed ethics in data science? An integrative approach based on microethics and virtues"
+   },
+   {
+    "abstract_inverted_index": {
+     "AI-authored": [
+      219
+     ],
+     "AI-generated": [
+      196,
+      206
+     ],
+     "AI-mediated": [
+      102,
+      262
+     ],
+     "As": [
+      28
+     ],
+     "At": [
+      94
+     ],
+     "First,": [
+      131
+     ],
+     "However,": [
+      71
+     ],
+     "Linguistic": [
+      0
+     ],
+     "More": [
+      237
+     ],
+     "Recent": [
+      54
+     ],
+     "Second,": [
+      157
+     ],
+     "These": [
+      224
+     ],
+     "Third,": [
+      187
+     ],
+     "This": [
+      118
+     ],
+     "a": [
+      10,
+      134,
+      160,
+      190,
+      227
+     ],
+     "ability": [
+      78
+     ],
+     "across": [
+      257
+     ],
+     "adapt": [
+      20
+     ],
+     "advance": [
+      250
+     ],
+     "advances": [
+      55,
+      120
+     ],
+     "affects": [
+      221
+     ],
+     "an": [
+      64
+     ],
+     "analysis": [
+      211
+     ],
+     "and": [
+      8,
+      16,
+      24,
+      49,
+      85,
+      114,
+      145,
+      152,
+      201,
+      218,
+      233,
+      245,
+      261
+     ],
+     "applications.": [
+      53
+     ],
+     "approaches": [
+      73
+     ],
+     "as": [
+      63
+     ],
+     "become": [
+      42
+     ],
+     "benchmarks": [
+      203
+     ],
+     "between": [
+      216
+     ],
+     "both": [
+      46
+     ],
+     "broadly,": [
+      238
+     ],
+     "by": [
+      91,
+      141,
+      166
+     ],
+     "can": [
+      249
+     ],
+     "capable": [
+      111
+     ],
+     "capture": [
+      68
+     ],
+     "central": [
+      11
+     ],
+     "challenges": [
+      106
+     ],
+     "challenging": [
+      202
+     ],
+     "communication": [
+      31
+     ],
+     "communication.": [
+      263
+     ],
+     "communicative": [
+      22,
+      259
+     ],
+     "complementary": [
+      129
+     ],
+     "computational": [
+      35,
+      109,
+      122,
+      252
+     ],
+     "confounds.": [
+      156
+     ],
+     "construct": [
+      199
+     ],
+     "content": [
+      147
+     ],
+     "contexts,": [
+      23,
+      260
+     ],
+     "continues": [
+      32
+     ],
+     "contributions": [
+      225
+     ],
+     "contributions.": [
+      130
+     ],
+     "controlled": [
+      195
+     ],
+     "controlling": [
+      115
+     ],
+     "convey": [
+      25
+     ],
+     "cross-linguistic": [
+      143
+     ],
+     "demonstrates": [
+      241
+     ],
+     "detector": [
+      222
+     ],
+     "detectors,": [
+      208
+     ],
+     "develops": [
+      159
+     ],
+     "digital": [
+      30
+     ],
+     "dimensions": [
+      170
+     ],
+     "dissertation": [
+      119,
+      240
+     ],
+     "effective": [
+      65,
+      81
+     ],
+     "enable": [
+      177
+     ],
+     "enabling": [
+      209
+     ],
+     "encoded": [
+      90
+     ],
+     "establish": [
+      226
+     ],
+     "established": [
+      60
+     ],
+     "evaluating": [
+      205
+     ],
+     "existing": [
+      72
+     ],
+     "expand,": [
+      34
+     ],
+     "express": [
+      18
+     ],
+     "for": [
+      37,
+      45,
+      137,
+      162,
+      192,
+      204,
+      230
+     ],
+     "framework": [
+      136,
+      161,
+      191,
+      229
+     ],
+     "generalization": [
+      151
+     ],
+     "generate": [
+      182
+     ],
+     "generating": [
+      193
+     ],
+     "growing": [
+      99
+     ],
+     "have": [
+      41,
+      59
+     ],
+     "how": [
+      14,
+      213,
+      242
+     ],
+     "human-": [
+      217
+     ],
+     "identity,": [
+      19
+     ],
+     "important": [
+      44
+     ],
+     "improving": [
+      149
+     ],
+     "in": [
+      5,
+      13,
+      56,
+      76,
+      184
+     ],
+     "increasingly": [
+      43
+     ],
+     "information": [
+      89
+     ],
+     "instructions": [
+      175
+     ],
+     "interpret": [
+      86
+     ],
+     "interpreting": [
+      163
+     ],
+     "interpreting,": [
+      232
+     ],
+     "into": [
+      171
+     ],
+     "introduces": [
+      104
+     ],
+     "it": [
+      132,
+      158,
+      188
+     ],
+     "language": [
+      6,
+      51,
+      173,
+      179,
+      247
+     ],
+     "languages,": [
+      258
+     ],
+     "large": [
+      178,
+      246
+     ],
+     "large-scale": [
+      29
+     ],
+     "latent": [
+      168
+     ],
+     "learn": [
+      80
+     ],
+     "learning": [
+      58,
+      138,
+      244
+     ],
+     "learning,": [
+      231
+     ],
+     "leveraging": [
+      142,
+      234
+     ],
+     "limited": [
+      75
+     ],
+     "linguistic": [
+      39,
+      47,
+      116,
+      125,
+      255
+     ],
+     "masking,": [
+      148
+     ],
+     "meaning.": [
+      27
+     ],
+     "methods": [
+      36,
+      110
+     ],
+     "modeling": [
+      38,
+      113,
+      123
+     ],
+     "models": [
+      180,
+      248
+     ],
+     "multilingual": [
+      82,
+      135,
+      150
+     ],
+     "natural": [
+      50,
+      172
+     ],
+     "new": [
+      105
+     ],
+     "of": [
+      101,
+      112,
+      124,
+      212,
+      254
+     ],
+     "performance.": [
+      223
+     ],
+     "plays": [
+      9
+     ],
+     "prevalence": [
+      100
+     ],
+     "probabilistic": [
+      146
+     ],
+     "processing": [
+      52
+     ],
+     "proposes": [
+      133,
+      189
+     ],
+     "realistic": [
+      200
+     ],
+     "reflects": [
+      2
+     ],
+     "remain": [
+      74
+     ],
+     "representation": [
+      57,
+      243
+     ],
+     "representations": [
+      62,
+      84,
+      140,
+      165
+     ],
+     "representations.": [
+      93,
+      236
+     ],
+     "require": [
+      108
+     ],
+     "research": [
+      48
+     ],
+     "robustness": [
+      153
+     ],
+     "role": [
+      12
+     ],
+     "same": [
+      96
+     ],
+     "similarity": [
+      215
+     ],
+     "social": [
+      26
+     ],
+     "speakers": [
+      17
+     ],
+     "study": [
+      253
+     ],
+     "style": [
+      1,
+      40,
+      61,
+      83,
+      126,
+      139,
+      164,
+      174,
+      235,
+      256
+     ],
+     "style.": [
+      117
+     ],
+     "styles.": [
+      186
+     ],
+     "stylistic": [
+      69,
+      88,
+      169,
+      214
+     ],
+     "stylistically": [
+      194
+     ],
+     "systematic": [
+      3,
+      210
+     ],
+     "target": [
+      185
+     ],
+     "text": [
+      183,
+      197,
+      207,
+      220
+     ],
+     "that": [
+      107,
+      176
+     ],
+     "the": [
+      87,
+      95,
+      98,
+      121,
+      251
+     ],
+     "their": [
+      77
+     ],
+     "these": [
+      92
+     ],
+     "this": [
+      239
+     ],
+     "three": [
+      128
+     ],
+     "through": [
+      127
+     ],
+     "time,": [
+      97
+     ],
+     "to": [
+      21,
+      33,
+      67,
+      79,
+      154,
+      181,
+      198
+     ],
+     "topical": [
+      155
+     ],
+     "transfer": [
+      144
+     ],
+     "translating": [
+      167
+     ],
+     "unified": [
+      228
+     ],
+     "use": [
+      7
+     ],
+     "variation": [
+      4
+     ],
+     "variation.": [
+      70
+     ],
+     "way": [
+      66
+     ],
+     "writers": [
+      15
+     ],
+     "writing": [
+      103
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I27837315"
+        ],
+        "raw_affiliation_string": "Computer Science and Engineering, The University of Michigan"
+       }
+      ],
+      "author": {
+       "display_name": "Junghwan Kim",
+       "id": "https://openalex.org/A5158126428",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Michigan",
+        "id": "https://openalex.org/I27837315",
+        "lineage": [
+         "https://openalex.org/I27837315"
+        ],
+        "ror": "https://ror.org/00jmfr291",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Computer Science and Engineering, The University of Michigan"
+      ],
+      "raw_author_name": "Kim, Junghwan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.7302/dspace/30564",
+    "id": "https://openalex.org/W7221163239",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:deepblue.lib.umich.edu:2027.42/204446",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://hdl.handle.net/2027.42/204446",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://deepblue.lib.umich.edu/bitstreams/000ba658-f1ae-45ad-b727-0b67bb335fb7/download",
+     "raw_source_name": null,
+     "raw_type": "Thesis",
+     "source": {
+      "display_name": "Deep Blue (University of Michigan)",
+      "host_organization": "https://openalex.org/I27837315",
+      "host_organization_lineage": [
+       "https://openalex.org/I27837315"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "University of Michigan",
+      "id": "https://openalex.org/S4306400393",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Representation Learning for Linguistic Style: Method, Interpretation and Applications"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      4
+     ],
+     "(RL)": [
+      11
+     ],
+     "AdaSearch": [
+      128
+     ],
+     "AdaSearch,": [
+      102
+     ],
+     "Equipping": [
+      0
+     ],
+     "Extensive": [
+      124
+     ],
+     "F1-based": [
+      84
+     ],
+     "However,": [
+      16
+     ],
+     "Motivated": [
+      97
+     ],
+     "Prior": [
+      51
+     ],
+     "QA": [
+      144
+     ],
+     "RL": [
+      107
+     ],
+     "To": [
+      71
+     ],
+     "a": [
+      26,
+      103,
+      140
+     ],
+     "accuracy": [
+      145
+     ],
+     "adaptively": [
+      17
+     ],
+     "address": [
+      72
+     ],
+     "agents": [
+      81
+     ],
+     "agents.": [
+      15
+     ],
+     "always-search.": [
+      148
+     ],
+     "an": [
+      83
+     ],
+     "and": [
+      35,
+      65,
+      68,
+      122,
+      133
+     ],
+     "as": [
+      28
+     ],
+     "available": [
+      94
+     ],
+     "balancing": [
+      18
+     ],
+     "by": [
+      98
+     ],
+     "calls,": [
+      137
+     ],
+     "challenge,": [
+      27
+     ],
+     "conflates": [
+      66
+     ],
+     "content,": [
+      42
+     ],
+     "cost": [
+      34
+     ],
+     "decision": [
+      85,
+      114,
+      119
+     ],
+     "demonstrate": [
+      126
+     ],
+     "disentangles": [
+      110
+     ],
+     "effective": [
+      13
+     ],
+     "efforts": [
+      52
+     ],
+     "engineering": [
+      64
+     ],
+     "engines": [
+      7
+     ],
+     "evaluation": [
+      78
+     ],
+     "experiments": [
+      125
+     ],
+     "explicit": [
+      121
+     ],
+     "exposure": [
+      37
+     ],
+     "external": [
+      23
+     ],
+     "framework": [
+      108
+     ],
+     "from": [
+      112
+     ],
+     "hallucination.": [
+      50
+     ],
+     "heavy": [
+      62
+     ],
+     "improves": [
+      130
+     ],
+     "in": [
+      143
+     ],
+     "internal": [
+      19
+     ],
+     "interpretable.": [
+      123
+     ],
+     "introduces": [
+      32
+     ],
+     "knowledge": [
+      21,
+      48
+     ],
+     "knowledge.": [
+      96
+     ],
+     "language": [
+      2
+     ],
+     "large": [
+      1
+     ],
+     "learning": [
+      10
+     ],
+     "limitations,": [
+      74
+     ],
+     "making": [
+      117
+     ],
+     "malicious": [
+      41
+     ],
+     "methods": [
+      90
+     ],
+     "metric,": [
+      86
+     ],
+     "mitigate": [
+      53
+     ],
+     "models": [
+      3
+     ],
+     "necessary": [
+      67
+     ],
+     "noisy": [
+      39
+     ],
+     "of": [
+      79
+     ],
+     "often": [
+      91
+     ],
+     "on": [
+      30,
+      46
+     ],
+     "only": [
+      139
+     ],
+     "or": [
+      40
+     ],
+     "outcome-driven": [
+      106
+     ],
+     "overlook": [
+      92
+     ],
+     "overreliance": [
+      29
+     ],
+     "overuse": [
+      55
+     ],
+     "parametric": [
+      20,
+      47,
+      95
+     ],
+     "prior": [
+      89
+     ],
+     "problem-solving": [
+      111
+     ],
+     "process": [
+      120
+     ],
+     "promises": [
+      12
+     ],
+     "propose": [
+      101
+     ],
+     "quality": [
+      132
+     ],
+     "readily": [
+      93
+     ],
+     "reduces": [
+      134
+     ],
+     "reinforcement": [
+      9
+     ],
+     "relative": [
+      146
+     ],
+     "relying": [
+      44
+     ],
+     "remains": [
+      25
+     ],
+     "requires": [
+      61
+     ],
+     "revealing": [
+      87
+     ],
+     "revisit": [
+      76
+     ],
+     "reward": [
+      58,
+      63
+     ],
+     "risks": [
+      36,
+      49
+     ],
+     "search": [
+      6,
+      14,
+      24,
+      31,
+      54,
+      80,
+      136
+     ],
+     "search,": [
+      116
+     ],
+     "search-decision": [
+      131
+     ],
+     "search.": [
+      70
+     ],
+     "shaping,": [
+      59
+     ],
+     "significantly": [
+      129
+     ],
+     "simple": [
+      104
+     ],
+     "small": [
+      141
+     ],
+     "solely": [
+      45
+     ],
+     "that": [
+      88,
+      109,
+      127
+     ],
+     "the": [
+      77,
+      113,
+      118
+     ],
+     "these": [
+      73
+     ],
+     "this,": [
+      99
+     ],
+     "through": [
+      56,
+      82
+     ],
+     "to": [
+      38,
+      115,
+      147
+     ],
+     "tool-call": [
+      57
+     ],
+     "trade-off": [
+      142
+     ],
+     "two-stage,": [
+      105
+     ],
+     "unnecessary": [
+      33,
+      69,
+      135
+     ],
+     "via": [
+      8
+     ],
+     "we": [
+      75,
+      100
+     ],
+     "which": [
+      60
+     ],
+     "while": [
+      43
+     ],
+     "with": [
+      5,
+      22,
+      138
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I51556381"
+        ],
+        "raw_affiliation_string": "University of Virginia , Charlottesville , VA , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Tzu-Han Lin",
+       "id": "https://openalex.org/A5078048189",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0849-299X",
+        "https://orcid.org/0000-0003-1684-8025"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0849-299X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Virginia",
+        "id": "https://openalex.org/I51556381",
+        "lineage": [
+         "https://openalex.org/I51556381"
+        ],
+        "ror": "https://ror.org/0153tk833",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Virginia , Charlottesville , VA , USA"
+      ],
+      "raw_author_name": "Tzu-Han Lin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16733864"
+        ],
+        "raw_affiliation_string": "⋆ National Taiwan University , Taipei , Taiwan"
+       }
+      ],
+      "author": {
+       "display_name": "Wei-Lin Chen",
+       "id": "https://openalex.org/A5120900174",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "TW"
+      ],
+      "institutions": [
+       {
+        "country_code": "TW",
+        "display_name": "National Taiwan University",
+        "id": "https://openalex.org/I16733864",
+        "lineage": [
+         "https://openalex.org/I16733864"
+        ],
+        "ror": "https://ror.org/05bqach95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "⋆ National Taiwan University , Taipei , Taiwan"
+      ],
+      "raw_author_name": "Wei-Lin Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I51556381"
+        ],
+        "raw_affiliation_string": "University of Virginia , Charlottesville , VA , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Chen-An Li",
+       "id": "https://openalex.org/A5120898687",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Virginia",
+        "id": "https://openalex.org/I51556381",
+        "lineage": [
+         "https://openalex.org/I51556381"
+        ],
+        "ror": "https://ror.org/0153tk833",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Virginia , Charlottesville , VA , USA"
+      ],
+      "raw_author_name": "Chen-An Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Hung-yi Lee",
+       "id": "https://openalex.org/A5139212885",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Hung-yi Lee",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I51556381"
+        ],
+        "raw_affiliation_string": "University of Virginia , Charlottesville , VA , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Yun-Nung Chen",
+       "id": "https://openalex.org/A5126220772",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Virginia",
+        "id": "https://openalex.org/I51556381",
+        "lineage": [
+         "https://openalex.org/I51556381"
+        ],
+        "ror": "https://ror.org/0153tk833",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Virginia , Charlottesville , VA , USA"
+      ],
+      "raw_author_name": "Yun-Nung Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I16733864"
+        ],
+        "raw_affiliation_string": "⋆ National Taiwan University , Taipei , Taiwan"
+       }
+      ],
+      "author": {
+       "display_name": "Yu Meng",
+       "id": "https://openalex.org/A5120871820",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "TW"
+      ],
+      "institutions": [
+       {
+        "country_code": "TW",
+        "display_name": "National Taiwan University",
+        "id": "https://openalex.org/I16733864",
+        "lineage": [
+         "https://openalex.org/I16733864"
+        ],
+        "ror": "https://ror.org/05bqach95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "⋆ National Taiwan University , Taipei , Taiwan"
+      ],
+      "raw_author_name": "Yu Meng",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/2026.emnlp-main.2696",
+    "id": "https://openalex.org/W7116391219",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/2026.emnlp-main.2696",
+     "id": "doi:10.18653/2026.emnlp-main.2696",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/2026.emnlp-main.2696",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2026.emnlp-main.2696.pdf",
+     "raw_source_name": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "AdaSearch: Balancing Parametric Knowledge and Search in Large Language Models via Reinforcement Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(DL)": [
+      16
+     ],
+     "(LLMs)": [
+      23
+     ],
+     "(ML)": [
+      12
+     ],
+     "(Surveyed": [
+      171
+     ],
+     "(text": [
+      56
+     ],
+     ",": [
+      24
+     ],
+     "Additionally,": [
+      120
+     ],
+     "Augmentation": [
+      211,
+      215
+     ],
+     "DL": [
+      51
+     ],
+     "Deep": [
+      14
+     ],
+     "DeepSeek": [
+      184,
+      197,
+      201,
+      206
+     ],
+     "GPT": [
+      192
+     ],
+     "GitHub": [
+      173
+     ],
+     "Grok": [
+      180,
+      188
+     ],
+     "However,": [
+      42
+     ],
+     "Image": [
+      210
+     ],
+     "In": [
+      0
+     ],
+     "Keywords:": [
+      176
+     ],
+     "LLM": [
+      177,
+      218
+     ],
+     "LLM,": [
+      213,
+      217
+     ],
+     "LLM-based": [
+      71,
+      106
+     ],
+     "LLMs": [
+      84,
+      160
+     ],
+     "LLMs.": [
+      141
+     ],
+     "Language": [
+      21
+     ],
+     "Large": [
+      20
+     ],
+     "Learning": [
+      11,
+      15
+     ],
+     "ML": [
+      49
+     ],
+     "Machine": [
+      10
+     ],
+     "Models": [
+      22
+     ],
+     "Paper": [
+      172
+     ],
+     "R1": [
+      202,
+      207
+     ],
+     "Repo:": [
+      174
+     ],
+     "Text": [
+      214
+     ],
+     "This": [
+      73,
+      142
+     ],
+     "We": [
+      99
+     ],
+     "a": [
+      59,
+      93,
+      146
+     ],
+     "addressing": [
+      63
+     ],
+     "advancements": [
+      66
+     ],
+     "aiming": [
+      151
+     ],
+     "and": [
+      13,
+      33,
+      50,
+      67,
+      89,
+      109,
+      112,
+      154,
+      165
+     ],
+     "applications": [
+      69
+     ],
+     "applications)": [
+      224
+     ],
+     "applications.": [
+      170
+     ],
+     "approaches": [
+      17
+     ],
+     "approaches.": [
+      119
+     ],
+     "as": [
+      145
+     ],
+     "audio": [
+      90,
+      193
+     ],
+     "augment": [
+      86
+     ],
+     "augmentation": [
+      29,
+      137,
+      220
+     ],
+     "augmentation,": [
+      111,
+      179,
+      183,
+      187,
+      191,
+      194,
+      196,
+      200,
+      205,
+      209
+     ],
+     "by": [
+      78
+     ],
+     "combat": [
+      34
+     ],
+     "comprehensive": [
+      94
+     ],
+     "convolutional": [
+      39
+     ],
+     "current": [
+      118
+     ],
+     "data": [
+      28,
+      136,
+      178,
+      182,
+      186,
+      190,
+      199,
+      204,
+      219
+     ],
+     "data,": [
+      91
+     ],
+     "dataset": [
+      163
+     ],
+     "deep": [
+      38,
+      168,
+      222
+     ],
+     "discussed": [
+      113
+     ],
+     "diversity": [
+      166
+     ],
+     "efficacy": [
+      134
+     ],
+     "employed": [
+      103
+     ],
+     "enhance": [
+      31,
+      132
+     ],
+     "enhancing": [
+      162
+     ],
+     "existing": [
+      44
+     ],
+     "expand": [
+      155
+     ],
+     "exploring": [
+      79
+     ],
+     "fills": [
+      75
+     ],
+     "five": [
+      3
+     ],
+     "focus": [
+      47
+     ],
+     "for": [
+      27,
+      148,
+      167,
+      198,
+      221
+     ],
+     "foundation": [
+      147
+     ],
+     "from": [
+      8,
+      128
+     ],
+     "future": [
+      149
+     ],
+     "gap": [
+      60,
+      77
+     ],
+     "generalization,": [
+      32
+     ],
+     "has": [
+      6
+     ],
+     "https://github.com/WSUAgRobotics/data-aug-multi-modal-llm.": [
+      175
+     ],
+     "identified": [
+      116,
+      122
+     ],
+     "image": [
+      185,
+      208
+     ],
+     "image,": [
+      87,
+      107
+     ],
+     "images),": [
+      58
+     ],
+     "in": [
+      36,
+      62,
+      104,
+      117,
+      161
+     ],
+     "including": [
+      25
+     ],
+     "latest": [
+      65
+     ],
+     "learning": [
+      169,
+      223
+     ],
+     "leveraging": [
+      19
+     ],
+     "limitations": [
+      115,
+      127
+     ],
+     "limited": [
+      54
+     ],
+     "literature": [
+      81,
+      130
+     ],
+     "methods": [
+      102
+     ],
+     "methods.": [
+      72
+     ],
+     "modalities": [
+      55
+     ],
+     "multi-modal": [
+      68
+     ],
+     "multimodal": [
+      83,
+      140,
+      159
+     ],
+     "multimodality,": [
+      26
+     ],
+     "networks.": [
+      41
+     ],
+     "neural": [
+      40
+     ],
+     "of": [
+      70,
+      96,
+      135,
+      158
+     ],
+     "offering": [
+      92
+     ],
+     "on": [
+      48
+     ],
+     "or": [
+      53,
+      57
+     ],
+     "outlined": [
+      100
+     ],
+     "overfitting": [
+      35
+     ],
+     "past": [
+      2
+     ],
+     "potential": [
+      123
+     ],
+     "practices": [
+      138
+     ],
+     "predominantly": [
+      46
+     ],
+     "processes.": [
+      98
+     ],
+     "quality": [
+      164
+     ],
+     "recent": [
+      80
+     ],
+     "refine": [
+      153
+     ],
+     "remains": [
+      61
+     ],
+     "research": [
+      5
+     ],
+     "research,": [
+      150
+     ],
+     "serves": [
+      144
+     ],
+     "shifted": [
+      7
+     ],
+     "solutions": [
+      124
+     ],
+     "speech": [
+      110,
+      189
+     ],
+     "survey": [
+      74,
+      143
+     ],
+     "surveys": [
+      45
+     ],
+     "techniques": [
+      52
+     ],
+     "text": [
+      108,
+      181,
+      203
+     ],
+     "text,": [
+      88
+     ],
+     "that": [
+      76
+     ],
+     "the": [
+      1,
+      64,
+      105,
+      114,
+      129,
+      133,
+      156
+     ],
+     "these": [
+      97,
+      126
+     ],
+     "to": [
+      18,
+      30,
+      85,
+      125,
+      131,
+      152
+     ],
+     "traditional": [
+      9
+     ],
+     "training": [
+      37
+     ],
+     "understanding": [
+      95
+     ],
+     "use": [
+      157
+     ],
+     "using": [
+      139,
+      212,
+      216
+     ],
+     "utilizing": [
+      82
+     ],
+     "various": [
+      101
+     ],
+     "voice": [
+      195
+     ],
+     "we": [
+      121
+     ],
+     "while": [
+      43
+     ],
+     "years,": [
+      4
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Ranjan Sapkota",
+       "id": "https://openalex.org/A5025722346",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5417-6744"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5417-6744",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Cornell University, USA"
+      ],
+      "raw_author_name": "Sapkota, Ranjan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "Vector Institute, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Shaina Raza",
+       "id": "https://openalex.org/A5053939840",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1061-5845"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1061-5845",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Vector Institute, Canada"
+      ],
+      "raw_author_name": "Raza, Shaina",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I75027704"
+        ],
+        "raw_affiliation_string": "University of Tennessee, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Maged Shoman",
+       "id": "https://openalex.org/A5013968738",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4265-071X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4265-071X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Tennessee at Knoxville",
+        "id": "https://openalex.org/I75027704",
+        "lineage": [
+         "https://openalex.org/I75027704"
+        ],
+        "ror": "https://ror.org/020f3ap87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Tennessee, USA"
+      ],
+      "raw_author_name": "Shoman, Maged",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Orchard Robotics, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Achyut Paudel",
+       "id": "https://openalex.org/A5059408335",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2490-8043"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2490-8043",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Orchard Robotics, USA"
+      ],
+      "raw_author_name": "Paudel, Achyut",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Manoj Karkee",
+       "id": "https://openalex.org/A5013737840",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5337-4848"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5337-4848",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University, USA"
+      ],
+      "raw_author_name": "Karkee, Manoj",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2501.18648",
+    "id": "https://openalex.org/W4407092802",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2501.18648",
+     "id": "pmh:oai:arXiv.org:2501.18648",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2501.18648",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2501.18648",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Multimodal Large Language Models for Image, Text, and Speech Data Augmentation: A Survey"
+   }
+  ]
+ }
+}

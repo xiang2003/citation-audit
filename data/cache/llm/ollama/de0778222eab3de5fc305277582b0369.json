@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Retrieval-augmented generation (RAG) has become a mainstream solution to mitigate factual hallucinations and incorporate external knowledge into large language models for open-domain question answering [R7, R18].\"\"\"\n\nCited paper:\nTitle: TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction\nAbstract: When applied to open-domain question answering, large language models (LLMs) frequently generate incorrect responses based on made-up facts, which are called hallucinations. Retrieval augmented generation (RAG) is a promising strategy to avoid hallucinations, but it does not provide guarantees on its correctness. To address this challenge, we propose the Trustworthy Retrieval Augmented Question Answering, or *TRAQ*, which provides the first end-to-end statistical correctness guarantee for RAG. TRAQ uses conformal prediction, a statistical technique for constructing prediction sets that are guaranteed to contain the semantically correct response with high probability. Additionally, TRAQ leverages Bayesian optimization to minimize the size of the constructed sets. In an extensive experimental evaluation, we demonstrate that TRAQ provides the desired correctness guarantee while reducing prediction set size by 16.2% on average compared to an ablation. The implementation is available: [https://github.com/shuoli90/TRAQ](https://github.com/shuoli90/TRAQ).\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 52,
+   "model": "phi4:14b",
+   "prompt_eval_count": 463
+  },
+  "text": "{\"label\": \"topical_only\", \"rationale\": \"The abstract discusses RAG in the context of open-domain question answering and its role in mitigating hallucinations, but it does not specifically state that RAG has become a mainstream solution.\"}"
+ }
+}

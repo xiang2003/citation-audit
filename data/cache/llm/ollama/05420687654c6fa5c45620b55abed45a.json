@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Subsequent studies demonstrated that this technique significantly unlocks multi-step mathematical problem-solving skills across various model architectures [c4, c5].\"\"\"\n\nCited paper:\nTitle: PAL: Program-aided Language Models\nAbstract: Large language models (LLMs) have recently demonstrated an impressive ability to perform arithmetic and symbolic reasoning tasks, when provided with a few examples at test time (\"few-shot prompting\"). Much of this success can be attributed to prompting methods such as\"chain-of-thought'', which employ LLMs for both understanding the problem description by decomposing it into steps, as well as solving each step of the problem. While LLMs seem to be adept at this sort of step-by-step decomposition, LLMs often make logical and arithmetic mistakes in the solution part, even when the problem is decomposed correctly. In this paper, we present Program-Aided Language models (PAL): a novel approach that uses the LLM to read natural language problems and generate programs as the intermediate reasoning steps, but offloads the solution step to a runtime such as a Python interpreter. With PAL, decomposing the natural language problem into runnable steps remains the only learning task for the LLM, while solving is delegated to the interpreter. We demonstrate this synergy between a neural LLM and a symbolic interpreter across 13 mathematical, symbolic, and algorithmic reasoning tasks from BIG-Bench Hard and other benchmarks. In all these natural language reasoning tasks, generating code using an LLM and reasoning using a Python interpreter leads to more accurate results than much larger models. For example, PAL using Codex achieves state-of-the-art few-shot accuracy on the GSM8K benchmark of math word problems, surpassing PaLM-540B which uses chain-of-thought by absolute 15% top-1. Our code and data are publicly available at http://reasonwithpal.com/ .\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 38,
+   "model": "phi4:14b",
+   "prompt_eval_count": 564
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract describes how PAL significantly improves multi-step mathematical problem-solving skills across various tasks, aligning with the sentence's claim.\"}"
+ }
+}

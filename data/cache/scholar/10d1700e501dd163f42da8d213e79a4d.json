@@ -1,0 +1,61 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "BioCoder: a benchmark for bioinformatics code generation with large language models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Abstract Summary Pretrained large language models (LLMs) have significantly improved code generation. As these models scale up, there is an increasing need for the output to handle more intricate tasks and to be appropriately specialized to particular domains. Here, we target bioinformatics due to the amount of domain knowledge, algorithms, and data operations this discipline requires. We present BioCoder, a benchmark developed to evaluate LLMs in generating bioinformatics-specific code. BioCoder spans much of the field, covering cross-file dependencies, class declarations, and global variables. It incorporates 1026 Python functions and 1243 Java methods extracted from GitHub, along with 253 examples from the Rosalind Project, all pertaining to bioinformatics. Using topic modeling, we show that the overall coverage of the included code is representative of the full spectrum of bioinformatics calculations. BioCoder incorporates a fuzz-testing framework for evaluation. We have applied it to evaluate various models including InCoder, CodeGen, CodeGen2, SantaCoder, StarCoder, StarCoder+, InstructCodeT5+, GPT-3.5, and GPT-4. Furthermore, we fine-tuned one model (StarCoder), demonstrating that our training dataset can enhance the performance on our testing benchmark (by >15% in terms of Pass@K under certain prompt configurations and always >3%). The results highlight two key aspects of successful models: (i) Successful models accommodate a long prompt (>2600 tokens) with full context, including functional dependencies. (ii) They contain domain-specific knowledge of bioinformatics, beyond just general coding capability. This is evident from the performance gain of GPT-3.5/4 compared to the smaller models on our benchmark (50% versus up to 25%). Availability and implementation All datasets, benchmark, Docker images, and scripts required for testing are available at: https://github.com/gersteinlab/biocoder and https://biocoder-benchmark.github.io/.",
+    "authors": [
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2236707364",
+      "name": "Rick Gao"
+     },
+     {
+      "authorId": "2476039079",
+      "name": "Jiakang Chen"
+     },
+     {
+      "authorId": "2302520168",
+      "name": "Xinyun Chen"
+     },
+     {
+      "authorId": "1717018",
+      "name": "M. Gerstein"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2308.16458",
+     "CorpusId": 269929775,
+     "DBLP": "journals/bioinformatics/TangQGCCG24",
+     "DOI": "10.1093/bioinformatics/btae230",
+     "PubMed": "38940140",
+     "PubMedCentral": "11211839"
+    },
+    "matchScore": 251.34702,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.16458, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://doi.org/10.1093/bioinformatics/btae230"
+    },
+    "paperId": "ce7df509a0b5a9780ad818841f7d9b1c5294767a",
+    "title": "BioCoder: a benchmark for bioinformatics code generation with large language models",
+    "venue": "Bioinform.",
+    "year": 2023
+   }
+  ]
+ }
+}

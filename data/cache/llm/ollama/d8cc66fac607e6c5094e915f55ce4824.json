@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Because language models can struggle to accurately assess the relevance of retrieved documents, relevance-aware frameworks and estimators have been proposed to prevent misleading utilization of external knowledge [R13, R19].\"\"\"\n\nCited paper:\nTitle: RE-RAG: Improving Open-Domain QA Performance and Interpretability with Relevance Estimator in Retrieval-Augmented Generation\nAbstract: The Retrieval Augmented Generation (RAG) framework utilizes a combination of parametric knowledge and external knowledge to demonstrate state-of-the-art performance on open-domain question answering tasks. However, the RAG framework suffers from performance degradation when the query is accompanied by irrelevant contexts. In this work, we propose the RE-RAG framework, which introduces a relevance estimator (RE) that not only provides relative relevance between contexts as previous rerankers did, but also provide confidence, which can be used to classify whether given context is useful for answering the given question. We propose a weakly supervised method for training the RE simply utilizing question-answer data without any labels for correct contexts. We show that RE trained with a small generator (sLM) can not only improve the sLM fine-tuned together with RE but also improve previously unreferenced large language models (LLMs). Furthermore, we investigate new decoding strategies that utilize the proposed confidence measured by RE such as choosing to let the user know that it is “unanswerable” to answer the question given the retrieved contexts or choosing to rely on LLM’s parametric knowledge rather than unrelated contexts.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 55,
+   "model": "phi4:14b",
+   "prompt_eval_count": 491
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract discusses the introduction of a relevance estimator in the RE-RAG framework to assess the relevance of contexts, which aligns with the sentence's mention of relevance-aware frameworks to prevent misleading utilization of external knowledge.\"}"
+ }
+}

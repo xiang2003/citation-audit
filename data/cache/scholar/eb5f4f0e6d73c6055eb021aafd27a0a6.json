@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "x comet: Transparent Machine Translation Evaluation through Fine-grained Error Detection"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Abstract Widely used learned metrics for machine translation evaluation, such as Comet and Bleurt, estimate the quality of a translation hypothesis by providing a single sentence-level score. As such, they offer little insight into translation errors (e.g., what are the errors and what is their severity). On the other hand, generative large language models (LLMs) are amplifying the adoption of more granular strategies to evaluation, attempting to detail and categorize translation errors. In this work, we introduce xcomet, an open-source learned metric designed to bridge the gap between these approaches. xcomet integrates both sentence-level evaluation and error span detection capabilities, exhibiting state-of-the-art performance across all types of evaluation (sentence-level, system-level, and error span detection). Moreover, it does so while highlighting and categorizing error spans, thus enriching the quality assessment. We also provide a robustness analysis with stress tests, and show that xcomet is largely capable of identifying localized critical errors and hallucinations.",
+    "authors": [
+     {
+      "authorId": "144726818",
+      "name": "Nuno M. Guerreiro"
+     },
+     {
+      "authorId": "15631652",
+      "name": "Ricardo Rei"
+     },
+     {
+      "authorId": "2040870174",
+      "name": "Daan van Stigt"
+     },
+     {
+      "authorId": "147294938",
+      "name": "Luísa Coheur"
+     },
+     {
+      "authorId": "2258716059",
+      "name": "Pierre Colombo"
+     },
+     {
+      "authorId": "2069905347",
+      "name": "André F. T. Martins"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2310.10482",
+     "CorpusId": 264146484,
+     "DBLP": "journals/tacl/GuerreiroRSCCM24a",
+     "DOI": "10.1162/tacl_a_00683"
+    },
+    "matchScore": 248.58942,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.10482, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://doi.org/10.1162/tacl_a_00683"
+    },
+    "paperId": "871b196639337f5d5b7da2ae9d747583a1bc484e",
+    "title": "xcomet: Transparent Machine Translation Evaluation through Fine-grained Error Detection",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2023
+   }
+  ]
+ }
+}

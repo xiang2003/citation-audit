@@ -1,0 +1,2463 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Neural Text Summarization with Learned Metrics",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 198791,
+   "db_response_time_ms": 187,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Neural Text Summarization with Learned Metrics) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Neural Text Summarization with Learned Metrics"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Neural Text Summarization with Learned Metrics&per_page=5",
+    "x_new_oql": "get works with (Neural Text Summarization with Learned Metrics) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(1)": [
+      28
+     ],
+     "(2)": [
+      32
+     ],
+     "(3)": [
+      40
+     ],
+     "(NLG)": [
+      9
+     ],
+     "For": [
+      43
+     ],
+     "NLG": [
+      22,
+      69,
+      73,
+      82
+     ],
+     "The": [
+      0
+     ],
+     "We": [
+      20,
+      75
+     ],
+     "a": [
+      61
+     ],
+     "and": [
+      39,
+      54,
+      71,
+      88,
+      92
+     ],
+     "automatic": [
+      33,
+      85
+     ],
+     "been": [
+      13,
+      52
+     ],
+     "being": [
+      58
+     ],
+     "by": [
+      96
+     ],
+     "categories:": [
+      27
+     ],
+     "category,": [
+      45
+     ],
+     "challenges": [
+      56
+     ],
+     "conclude": [
+      93
+     ],
+     "developed": [
+      14
+     ],
+     "directions.": [
+      100
+     ],
+     "discuss": [
+      47
+     ],
+     "each": [
+      44
+     ],
+     "evaluation": [
+      3,
+      23,
+      30,
+      65
+     ],
+     "evaluations": [
+      83
+     ],
+     "examples": [
+      79
+     ],
+     "faced,": [
+      59
+     ],
+     "few": [
+      18
+     ],
+     "focus": [
+      62
+     ],
+     "for": [
+      80,
+      84
+     ],
+     "future": [
+      98
+     ],
+     "generation": [
+      8
+     ],
+     "generation,": [
+      91
+     ],
+     "group": [
+      21
+     ],
+     "has": [
+      51
+     ],
+     "have": [
+      12
+     ],
+     "human-centric": [
+      29
+     ],
+     "in": [
+      15
+     ],
+     "into": [
+      25
+     ],
+     "language": [
+      7
+     ],
+     "last": [
+      17
+     ],
+     "long": [
+      89
+     ],
+     "machine-learned": [
+      41
+     ],
+     "made": [
+      53
+     ],
+     "methods": [
+      4,
+      24
+     ],
+     "metrics": [
+      34
+     ],
+     "metrics,": [
+      31
+     ],
+     "metrics.": [
+      42
+     ],
+     "models.": [
+      74
+     ],
+     "natural": [
+      6
+     ],
+     "neural": [
+      72
+     ],
+     "no": [
+      37
+     ],
+     "of": [
+      5,
+      66
+     ],
+     "on": [
+      63
+     ],
+     "paper": [
+      1,
+      95
+     ],
+     "present": [
+      77
+     ],
+     "progress": [
+      49
+     ],
+     "proposed": [
+      68
+     ],
+     "proposing": [
+      97
+     ],
+     "recently": [
+      67
+     ],
+     "require": [
+      36
+     ],
+     "research": [
+      99
+     ],
+     "still": [
+      57
+     ],
+     "summarization": [
+      87
+     ],
+     "surveys": [
+      2
+     ],
+     "systems": [
+      10
+     ],
+     "task-specific": [
+      81
+     ],
+     "tasks": [
+      70
+     ],
+     "text": [
+      86,
+      90
+     ],
+     "that": [
+      11,
+      35,
+      50
+     ],
+     "the": [
+      16,
+      48,
+      55,
+      64,
+      94
+     ],
+     "then": [
+      76
+     ],
+     "three": [
+      26
+     ],
+     "training,": [
+      38
+     ],
+     "two": [
+      78
+     ],
+     "we": [
+      46
+     ],
+     "with": [
+      60
+     ],
+     "years.": [
+      19
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research"
+       }
+      ],
+      "author": {
+       "display_name": "Aslı Çelikyılmaz",
+       "id": "https://openalex.org/A5030468199",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research"
+      ],
+      "raw_author_name": "Celikyilmaz, Asli",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington"
+       }
+      ],
+      "author": {
+       "display_name": "Elizabeth Clark",
+       "id": "https://openalex.org/A5091060035",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6179-046X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6179-046X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington"
+      ],
+      "raw_author_name": "Clark, Elizabeth",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Jianfeng Gao",
+       "id": "https://openalex.org/A5114910293",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5702-6143"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5702-6143",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Gao, Jianfeng",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2006.14799",
+    "id": "https://openalex.org/W3037013468",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2006.14799",
+     "id": "pmh:oai:arXiv.org:2006.14799",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2006.14799",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2006.14799",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Evaluation of Text Generation: A Survey"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NATS)": [
+      158
+     ],
+     "(seq2seq)": [
+      11
+     ],
+     "Abstractive": [
+      155
+     ],
+     "An": [
+      165
+     ],
+     "As": [
+      141
+     ],
+     "Bytecup.": [
+      207
+     ],
+     "CNN/Daily": [
+      177
+     ],
+     "Finally,": [
+      190
+     ],
+     "Generally": [
+      47
+     ],
+     "Hence,": [
+      131
+     ],
+     "In": [
+      0,
+      80
+     ],
+     "Mail": [
+      178
+     ],
+     "Many": [
+      19
+     ],
+     "NATS": [
+      197
+     ],
+     "Neural": [
+      154
+     ],
+     "Newsroom": [
+      205
+     ],
+     "Several": [
+      109
+     ],
+     "Summarizer": [
+      157
+     ],
+     "Text": [
+      156
+     ],
+     "There": [
+      66
+     ],
+     "a": [
+      15,
+      78,
+      85,
+      135
+     ],
+     "abstractive": [
+      6,
+      94,
+      128,
+      162
+     ],
+     "algorithms.": [
+      108
+     ],
+     "also": [
+      68,
+      133,
+      147
+     ],
+     "an": [
+      149
+     ],
+     "and": [
+      40,
+      43,
+      64,
+      74,
+      105,
+      117,
+      124,
+      206
+     ],
+     "applied": [
+      126
+     ],
+     "are": [
+      67
+     ],
+     "article,": [
+      82
+     ],
+     "as": [
+      37,
+      72,
+      121
+     ],
+     "been": [
+      23,
+      171
+     ],
+     "benchmark": [
+      192
+     ],
+     "brief": [
+      136
+     ],
+     "capable": [
+      31
+     ],
+     "categories:": [
+      59
+     ],
+     "challenges,": [
+      35
+     ],
+     "components.": [
+      189
+     ],
+     "comprehensive": [
+      86
+     ],
+     "concerns,": [
+      70
+     ],
+     "conducted": [
+      172
+     ],
+     "dataset": [
+      179
+     ],
+     "datasets,": [
+      203
+     ],
+     "decoding/generation.": [
+      65
+     ],
+     "develop": [
+      148
+     ],
+     "differ": [
+      53
+     ],
+     "different": [
+      34,
+      90,
+      186
+     ],
+     "effectiveness": [
+      183
+     ],
+     "efficiency": [
+      73
+     ],
+     "examine": [
+      181
+     ],
+     "experiments": [
+      169
+     ],
+     "extensive": [
+      166
+     ],
+     "few": [
+      3
+     ],
+     "first": [
+      112
+     ],
+     "fluency": [
+      39
+     ],
+     "for": [
+      76,
+      93,
+      114,
+      160
+     ],
+     "from": [
+      97
+     ],
+     "gained": [
+      14
+     ],
+     "generate": [
+      44
+     ],
+     "generation": [
+      107,
+      118
+     ],
+     "handling": [
+      33
+     ],
+     "have": [
+      13,
+      22,
+      170
+     ],
+     "high-quality": [
+      45
+     ],
+     "human": [
+      41
+     ],
+     "implemented": [
+      195
+     ],
+     "improve": [
+      26
+     ],
+     "in": [
+      54,
+      196
+     ],
+     "inference,": [
+      63
+     ],
+     "interesting": [
+      20
+     ],
+     "language": [
+      115
+     ],
+     "later": [
+      125
+     ],
+     "library,": [
+      152
+     ],
+     "literature": [
+      87
+     ],
+     "lot": [
+      16
+     ],
+     "machine": [
+      122
+     ],
+     "making": [
+      29
+     ],
+     "model.": [
+      79
+     ],
+     "modeling": [
+      116
+     ],
+     "models": [
+      12,
+      92,
+      110,
+      194
+     ],
+     "models,": [
+      28
+     ],
+     "models.": [
+      140
+     ],
+     "most": [
+      49
+     ],
+     "namely,": [
+      153,
+      204
+     ],
+     "network": [
+      60,
+      101,
+      188
+     ],
+     "neural": [
+      5,
+      187
+     ],
+     "of": [
+      17,
+      32,
+      50,
+      56,
+      100,
+      138,
+      143,
+      168,
+      184
+     ],
+     "on": [
+      89,
+      173,
+      198
+     ],
+     "one": [
+      55
+     ],
+     "open": [
+      150
+     ],
+     "other": [
+      69
+     ],
+     "parallelism": [
+      75
+     ],
+     "parameter": [
+      62
+     ],
+     "part": [
+      142
+     ],
+     "past": [
+      2
+     ],
+     "popularity.": [
+      18
+     ],
+     "proposed": [
+      24,
+      113
+     ],
+     "provide": [
+      84,
+      134
+     ],
+     "readability,": [
+      42
+     ],
+     "recently": [
+      201
+     ],
+     "released": [
+      202
+     ],
+     "review": [
+      137
+     ],
+     "saliency,": [
+      38
+     ],
+     "seq2seq": [
+      27,
+      91
+     ],
+     "sequence-to-sequence": [
+      10
+     ],
+     "set": [
+      167
+     ],
+     "several": [
+      185
+     ],
+     "source": [
+      151
+     ],
+     "speaking,": [
+      48
+     ],
+     "strategies,": [
+      104
+     ],
+     "structure,": [
+      61
+     ],
+     "structures,": [
+      102
+     ],
+     "such": [
+      36,
+      71,
+      120
+     ],
+     "summaries.": [
+      46
+     ],
+     "summarization": [
+      8,
+      96
+     ],
+     "summarization.": [
+      130,
+      164
+     ],
+     "summary": [
+      106
+     ],
+     "survey": [
+      88
+     ],
+     "survey,": [
+      145
+     ],
+     "tasks,": [
+      119
+     ],
+     "techniques": [
+      21,
+      52
+     ],
+     "text": [
+      7,
+      95,
+      129,
+      163
+     ],
+     "the": [
+      1,
+      98,
+      161,
+      174,
+      182,
+      199
+     ],
+     "them": [
+      30
+     ],
+     "these": [
+      51,
+      57,
+      139
+     ],
+     "this": [
+      81,
+      144
+     ],
+     "three": [
+      58
+     ],
+     "to": [
+      25,
+      127,
+      180
+     ],
+     "toolkit,": [
+      159
+     ],
+     "training": [
+      77,
+      103
+     ],
+     "translation,": [
+      123
+     ],
+     "two": [
+      193,
+      200
+     ],
+     "used": [
+      176
+     ],
+     "viewpoint": [
+      99
+     ],
+     "we": [
+      83,
+      132,
+      146,
+      191
+     ],
+     "were": [
+      111
+     ],
+     "widely": [
+      175
+     ],
+     "with": [
+      9
+     ],
+     "years,": [
+      4
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Tian Shi",
+       "id": "https://openalex.org/A5019616632",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7604-5665"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7604-5665",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Tian Shi",
+      "raw_orcid": "https://orcid.org/0000-0002-7604-5665"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Yaser Keneshloo",
+       "id": "https://openalex.org/A5012282263",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1962-2542"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1962-2542",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Yaser Keneshloo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Naren Ramakrishnan",
+       "id": "https://openalex.org/A5035052603",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1821-9743"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1821-9743",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Naren Ramakrishnan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Chandan K. A. Reddy",
+       "id": "https://openalex.org/A5001022750",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2839-3662"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2839-3662",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Chandan K. Reddy",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3419106",
+    "id": "https://openalex.org/W3119920397",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3419106",
+     "id": "doi:10.1145/3419106",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3419106",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3419106",
+     "raw_source_name": "ACM/IMS Transactions on Data Science",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM/IMS Transactions on Data Science",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4210185969",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2577-3224",
+       "2691-1922"
+      ],
+      "issn_l": "2577-3224",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Neural Abstractive Text Summarization with Sequence-to-Sequence Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "Experiments": [
+      106
+     ],
+     "However,": [
+      19
+     ],
+     "Our": [
+      70
+     ],
+     "Pre-trained": [
+      0
+     ],
+     "ROUGE.": [
+      18
+     ],
+     "Span-Fact,": [
+      45
+     ],
+     "To": [
+      39
+     ],
+     "a": [
+      46
+     ],
+     "abstractive": [
+      2,
+      21,
+      103
+     ],
+     "address": [
+      40
+     ],
+     "and": [
+      129
+     ],
+     "answering": [
+      59
+     ],
+     "at": [
+      13
+     ],
+     "auto-regressively": [
+      81
+     ],
+     "automatic": [
+      127
+     ],
+     "boost": [
+      112
+     ],
+     "both": [
+      126
+     ],
+     "by": [
+      102
+     ],
+     "challenge,": [
+      42
+     ],
+     "consistency": [
+      89,
+      115
+     ],
+     "correction": [
+      51
+     ],
+     "corrections": [
+      63
+     ],
+     "dominated": [
+      6
+     ],
+     "either": [
+      78
+     ],
+     "employ": [
+      72
+     ],
+     "ensure": [
+      87
+     ],
+     "entities": [
+      83
+     ],
+     "evaluation.": [
+      131
+     ],
+     "extractive": [
+      7
+     ],
+     "face": [
+      24
+     ],
+     "facts": [
+      32
+     ],
+     "factual": [
+      28,
+      50,
+      114
+     ],
+     "from": [
+      57
+     ],
+     "generated": [
+      101
+     ],
+     "generating": [
+      30
+     ],
+     "have": [
+      5
+     ],
+     "human": [
+      130
+     ],
+     "in": [
+      15,
+      64,
+      84,
+      123
+     ],
+     "inconsistency:": [
+      29
+     ],
+     "incorrect": [
+      31
+     ],
+     "iteratively": [
+      79
+     ],
+     "knowledge": [
+      55
+     ],
+     "learned": [
+      56
+     ],
+     "least": [
+      14
+     ],
+     "leverages": [
+      54
+     ],
+     "make": [
+      62
+     ],
+     "metrics": [
+      128
+     ],
+     "models": [
+      52,
+      60,
+      71,
+      110
+     ],
+     "models.": [
+      105
+     ],
+     "multi-masking": [
+      75
+     ],
+     "neural": [
+      1
+     ],
+     "news": [
+      10
+     ],
+     "of": [
+      17,
+      27,
+      48,
+      99,
+      116,
+      125
+     ],
+     "often": [
+      23
+     ],
+     "on": [
+      9
+     ],
+     "or": [
+      74,
+      80
+     ],
+     "order": [
+      85
+     ],
+     "our": [
+      109
+     ],
+     "performance,": [
+      12
+     ],
+     "pitfall": [
+      26
+     ],
+     "propose": [
+      44
+     ],
+     "quality": [
+      122
+     ],
+     "question": [
+      58
+     ],
+     "replace": [
+      82
+     ],
+     "respect": [
+      34
+     ],
+     "retaining": [
+      95
+     ],
+     "sacrificing": [
+      120
+     ],
+     "selection.": [
+      69
+     ],
+     "semantic": [
+      88
+     ],
+     "show": [
+      107
+     ],
+     "significantly": [
+      111
+     ],
+     "single": [
+      73
+     ],
+     "source": [
+      37,
+      92
+     ],
+     "span": [
+      68
+     ],
+     "strategies": [
+      8,
+      76
+     ],
+     "structure": [
+      98
+     ],
+     "suite": [
+      47
+     ],
+     "summaries": [
+      22,
+      66,
+      100,
+      118
+     ],
+     "summarization": [
+      3,
+      11,
+      104
+     ],
+     "summary": [
+      121
+     ],
+     "syntactic": [
+      97
+     ],
+     "system-generated": [
+      20,
+      65,
+      117
+     ],
+     "systems": [
+      4
+     ],
+     "terms": [
+      16,
+      124
+     ],
+     "text,": [
+      93
+     ],
+     "text.": [
+      38
+     ],
+     "that": [
+      53,
+      108
+     ],
+     "the": [
+      25,
+      36,
+      91,
+      96,
+      113
+     ],
+     "this": [
+      41
+     ],
+     "to": [
+      35,
+      61,
+      77,
+      86
+     ],
+     "two": [
+      49
+     ],
+     "via": [
+      67
+     ],
+     "w.r.t.": [
+      90
+     ],
+     "we": [
+      43
+     ],
+     "while": [
+      94
+     ],
+     "with": [
+      33
+     ],
+     "without": [
+      119
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164802",
+         "https://openalex.org/I5023651"
+        ],
+        "raw_affiliation_string": "Mila / McGill University,"
+       }
+      ],
+      "author": {
+       "display_name": "Yue Dong",
+       "id": "https://openalex.org/A5063215270",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2161-8566"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2161-8566",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Mila - Quebec Artificial Intelligence Institute",
+        "id": "https://openalex.org/I4210164802",
+        "lineage": [
+         "https://openalex.org/I4210164802"
+        ],
+        "ror": "https://ror.org/05c22rx21",
+        "type": "facility"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "McGill University",
+        "id": "https://openalex.org/I5023651",
+        "lineage": [
+         "https://openalex.org/I5023651"
+        ],
+        "ror": "https://ror.org/01pxwe438",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Mila / McGill University,"
+      ],
+      "raw_author_name": "Yue Dong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Dynamics 365 AI Research"
+       }
+      ],
+      "author": {
+       "display_name": "Shuohang Wang",
+       "id": "https://openalex.org/A5034826937",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Dynamics 365 AI Research"
+      ],
+      "raw_author_name": "Shuohang Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Dynamics 365 AI Research"
+       }
+      ],
+      "author": {
+       "display_name": "Zhe Gan",
+       "id": "https://openalex.org/A5066666034",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Dynamics 365 AI Research"
+      ],
+      "raw_author_name": "Zhe Gan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Dynamics 365 AI Research"
+       }
+      ],
+      "author": {
+       "display_name": "Yu Cheng",
+       "id": "https://openalex.org/A5101580521",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2315-5641"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2315-5641",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Dynamics 365 AI Research"
+      ],
+      "raw_author_name": "Yu Cheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164802",
+         "https://openalex.org/I5023651"
+        ],
+        "raw_affiliation_string": "Mila / McGill University,"
+       }
+      ],
+      "author": {
+       "display_name": "Jackie Chi Kit Cheung",
+       "id": "https://openalex.org/A5050801868",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Mila - Quebec Artificial Intelligence Institute",
+        "id": "https://openalex.org/I4210164802",
+        "lineage": [
+         "https://openalex.org/I4210164802"
+        ],
+        "ror": "https://ror.org/05c22rx21",
+        "type": "facility"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "McGill University",
+        "id": "https://openalex.org/I5023651",
+        "lineage": [
+         "https://openalex.org/I5023651"
+        ],
+        "ror": "https://ror.org/01pxwe438",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Mila / McGill University,"
+      ],
+      "raw_author_name": "Jackie Chi Kit Cheung",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Dynamics 365 AI Research"
+       }
+      ],
+      "author": {
+       "display_name": "Jun Liu",
+       "id": "https://openalex.org/A5100627504",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3163-3420"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3163-3420",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Dynamics 365 AI Research"
+      ],
+      "raw_author_name": "Jingjing Liu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.749",
+    "id": "https://openalex.org/W3102489149",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.749",
+     "id": "doi:10.18653/v1/2020.emnlp-main.749",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.emnlp-main.749",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/2020.emnlp-main.749.pdf",
+     "raw_source_name": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Multi-Fact Correction in Abstractive Text Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "Based": [
+      22
+     ],
+     "In": [
+      61
+     ],
+     "Summarization": [
+      0
+     ],
+     "a": [
+      5,
+      9,
+      37,
+      45,
+      85
+     ],
+     "about": [
+      51
+     ],
+     "an": [
+      62
+     ],
+     "as": [
+      59,
+      78,
+      80
+     ],
+     "both": [
+      74
+     ],
+     "can": [
+      49
+     ],
+     "component": [
+      47
+     ],
+     "concise": [
+      6
+     ],
+     "core": [
+      10
+     ],
+     "data": [
+      57
+     ],
+     "data,": [
+      34
+     ],
+     "develop": [
+      36
+     ],
+     "encoders": [
+      43
+     ],
+     "evaluation,": [
+      64
+     ],
+     "existing": [
+      41
+     ],
+     "extend": [
+      40
+     ],
+     "extensive": [
+      63
+     ],
+     "framework": [
+      38
+     ],
+     "graph": [
+      28,
+      46,
+      82
+     ],
+     "highly": [
+      32
+     ],
+     "hybrid": [
+      70
+     ],
+     "in": [
+      12,
+      54
+     ],
+     "input.": [
+      21
+     ],
+     "into": [
+      4
+     ],
+     "is": [
+      8
+     ],
+     "language": [
+      14
+     ],
+     "long": [
+      2
+     ],
+     "long-distance": [
+      52
+     ],
+     "models": [
+      72,
+      77,
+      83
+     ],
+     "natural": [
+      13
+     ],
+     "networks": [
+      30
+     ],
+     "neural": [
+      29
+     ],
+     "non-trivial": [
+      17
+     ],
+     "of": [
+      1,
+      19,
+      27,
+      87
+     ],
+     "on": [
+      23,
+      31,
+      84
+     ],
+     "outperform": [
+      73
+     ],
+     "problem": [
+      11
+     ],
+     "processing,": [
+      15
+     ],
+     "promising": [
+      25
+     ],
+     "pure": [
+      75,
+      81
+     ],
+     "range": [
+      86
+     ],
+     "reason": [
+      50
+     ],
+     "relationships": [
+      53
+     ],
+     "requiring": [
+      16
+     ],
+     "resulting": [
+      69
+     ],
+     "results": [
+      26
+     ],
+     "sequence": [
+      42,
+      76
+     ],
+     "sequence-graph": [
+      71
+     ],
+     "sequences": [
+      3
+     ],
+     "show": [
+      66
+     ],
+     "statement": [
+      7
+     ],
+     "structured": [
+      33,
+      56
+     ],
+     "such": [
+      58
+     ],
+     "summarization": [
+      88
+     ],
+     "tasks.": [
+      89
+     ],
+     "text.": [
+      60
+     ],
+     "that": [
+      48,
+      67
+     ],
+     "the": [
+      20,
+      24,
+      68
+     ],
+     "to": [
+      39
+     ],
+     "understanding": [
+      18
+     ],
+     "we": [
+      35,
+      65
+     ],
+     "weakly": [
+      55
+     ],
+     "well": [
+      79
+     ],
+     "with": [
+      44
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University & IT Lisbon , Portugal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Patrick Fernandes",
+       "id": "https://openalex.org/A5061762931",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Carnegie Mellon University & IT Lisbon , Portugal",
+       "Carnegie Mellon University"
+      ],
+      "raw_author_name": "Fernandes, Patrick",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164937"
+        ],
+        "raw_affiliation_string": "Microsoft Research Cambridge"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164937"
+        ],
+        "raw_affiliation_string": "Microsoft Research Cambridge , United Kingdom"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Miltiadis Allamanis",
+       "id": "https://openalex.org/A5080221214",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5819-9900"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5819-9900",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "Microsoft Research (United Kingdom)",
+        "id": "https://openalex.org/I4210164937",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210164937"
+        ],
+        "ror": "https://ror.org/05k87vq12",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Cambridge",
+       "Microsoft Research Cambridge , United Kingdom",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Allamanis, Miltiadis",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164937"
+        ],
+        "raw_affiliation_string": "Microsoft Research Cambridge , United Kingdom"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Marc Brockschmidt",
+       "id": "https://openalex.org/A5040207663",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6277-2768"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6277-2768",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "Microsoft Research (United Kingdom)",
+        "id": "https://openalex.org/I4210164937",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210164937"
+        ],
+        "ror": "https://ror.org/05k87vq12",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Cambridge , United Kingdom",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Brockschmidt, Marc",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1811.01824",
+    "id": "https://openalex.org/W2898734514",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1811.01824",
+     "id": "pmh:oai:arXiv.org:1811.01824",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1811.01824",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1811.01824",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "Structured Neural Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(EMNLP-IJCNLP).": [
+      26
+     ],
+     "2019": [
+      7
+     ],
+     "2019.": [
+      27
+     ],
+     "9th": [
+      18
+     ],
+     "Conference": [
+      8,
+      21
+     ],
+     "Empirical": [
+      10
+     ],
+     "International": [
+      19
+     ],
+     "Joint": [
+      20
+     ],
+     "Language": [
+      14,
+      24
+     ],
+     "Lapata.": [
+      3
+     ],
+     "Liu,": [
+      1
+     ],
+     "Methods": [
+      11
+     ],
+     "Mirella": [
+      2
+     ],
+     "Natural": [
+      13,
+      23
+     ],
+     "Proceedings": [
+      4
+     ],
+     "Processing": [
+      15,
+      25
+     ],
+     "Yang": [
+      0
+     ],
+     "and": [
+      16
+     ],
+     "in": [
+      12
+     ],
+     "of": [
+      5
+     ],
+     "on": [
+      9,
+      22
+     ],
+     "the": [
+      6,
+      17
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "Institute for Language, Cognition and Computation School of Informatics, University of Edinburgh"
+       }
+      ],
+      "author": {
+       "display_name": "Yang Liu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Institute for Language, Cognition and Computation School of Informatics, University of Edinburgh"
+      ],
+      "raw_author_name": "Yang Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "Institute for Language, Cognition and Computation School of Informatics, University of Edinburgh"
+       }
+      ],
+      "author": {
+       "display_name": "Mirella Lapata",
+       "id": "https://openalex.org/A5041024491",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2107-1516"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2107-1516",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute for Language, Cognition and Computation School of Informatics, University of Edinburgh"
+      ],
+      "raw_author_name": "Mirella Lapata",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/d19-1387",
+    "id": "https://openalex.org/W2970419734",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/d19-1387",
+     "id": "doi:10.18653/v1/d19-1387",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/d19-1387",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/D19-1387.pdf",
+     "raw_source_name": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Text Summarization with Pretrained Encoders"
+   }
+  ]
+ }
+}

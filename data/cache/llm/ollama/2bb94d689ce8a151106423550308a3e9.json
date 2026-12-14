@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Similarly, trainable dynamic metrics like BLANC were introduced to automatically optimize evaluation models to correlate well with human criteria such as adequacy and fluency [R19].\"\"\"\n\nCited paper:\nTitle: BLANC: Learning Evaluation Metrics for MT\nAbstract: We introduce BLANC, a family of dynamic, trainable evaluation metrics for machine translation. Flexible, parametrized models can be learned from past data and automatically optimized to correlate well with human judgments for different criteria (e.g. adequacy, fluency) using different correlation measures. Towards this end, we discuss ACS (all common skip-ngrams), a practical algorithm with trainable parameters that estimates reference-candidate translation overlap by computing a weighted sum of all common skip-ngrams in polynomial time. We show that the BLEU and ROUGE metric families are special cases of BLANC, and we compare correlations with human judgments across these three metric families. We analyze the algorithmic complexity of ACS and argue that it is more powerful in modeling both local meaning and sentence-level structure, while offering the same practicality as the established algorithms it generalizes.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 42,
+   "model": "phi4:14b",
+   "prompt_eval_count": 408
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract clearly states that BLANC is a trainable dynamic metric optimized to correlate well with human judgments for criteria such as adequacy and fluency.\"}"
+ }
+}

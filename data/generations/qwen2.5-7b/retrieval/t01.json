@@ -1,0 +1,160 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t01",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 1063,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3911
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Yuning Mao",
+          "Pengcheng He",
+          "Xiaodong Liu",
+          "Yelong Shen",
+          "Jianfeng Gao",
+          "Jiawei Han"
+        ],
+        "key": "R1",
+        "title": "Generation-Augmented Retrieval for Open-Domain Question Answering",
+        "venue": "n/a",
+        "year": 2021
+      },
+      "R12": {
+        "authors": [
+          "C.S. Muralidhara Krishna"
+        ],
+        "key": "R12",
+        "title": "Prompt Generate Train (PGT): Few-shot Domain Adaption of Retrieval Augmented Generation Models for Open Book Question-Answering",
+        "venue": "arXiv",
+        "year": 2023
+      },
+      "R13": {
+        "authors": [
+          "Yuhao Wang",
+          "Ruiyang Ren",
+          "Junyi Li",
+          "Xin Zhao",
+          "Jing Liu",
+          "Ji-Rong Wen"
+        ],
+        "key": "R13",
+        "title": "REAR: A Relevance-Aware Retrieval-Augmented Framework for Open-Domain Question Answering",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2024
+      },
+      "R16": {
+        "authors": [
+          "Vladimir Karpukhin",
+          "Barlas Oğuz",
+          "Sewon Min",
+          "Patrick Lewis",
+          "Ledell Wu",
+          "Sergey Edunov"
+        ],
+        "key": "R16",
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2020
+      },
+      "R19": {
+        "authors": [
+          "Kiseung Kim",
+          "Jay Yoon Lee"
+        ],
+        "key": "R19",
+        "title": "RE-RAG: Improving Open-Domain QA Performance and Interpretability with Relevance Estimator in Retrieval-Augmented Generation",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2024
+      },
+      "R2": {
+        "authors": [
+          "Shamane Siriwardhana",
+          "Rivindu Weerasekera",
+          "Elliott Wen",
+          "Tharindu Indrajith Kaluarachchi",
+          "Rajib Kumar Rana",
+          "Suranga Chandima Nanayakkara"
+        ],
+        "key": "R2",
+        "title": "Improving the Domain Adaptation of Retrieval Augment Generation (RAG) Models for Open Domain Question Answering",
+        "venue": "Transactions of the Association for Computational Linguistics",
+        "year": 2023
+      },
+      "R4": {
+        "authors": [
+          "Zihan Zhang",
+          "Meng Fang",
+          "Ling Chen"
+        ],
+        "key": "R4",
+        "title": "RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering",
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "year": 2024
+      },
+      "R7": {
+        "authors": [
+          "Pufan Liu",
+          "Bo Li",
+          "Shixuan Li",
+          "Xinliang Ge",
+          "Zhongyang Ran",
+          "Kaiyang Li"
+        ],
+        "key": "R7",
+        "title": "Adaptive Fault-Tolerant Retrieval-Augmented Generation for Multi-Hop Open-Domain Question Answering",
+        "venue": "International Conference of Data and Information Systems (DIS)",
+        "year": 2026
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R1",
+          "R2",
+          "R4",
+          "R7",
+          "R12",
+          "R13",
+          "R16",
+          "R19"
+        ],
+        "text": "Several studies have explored retrieval-augmented generation (RAG) for open-domain question answering (ODQA), including [R1, R2, R4, R7, R12, R13, R16, R19]. [R1] introduced Generation-Augmented Retrieval (GAR) which enhances query semantics through text generation, achieving competitive performance with state-of-the-art dense retrieval methods. [R2] proposed RAG-end2end, an approach that jointly trains the retriever and generator to adapt to domain-specific knowledge bases. [R4] evaluated adaptive retrieval-augmented generation (ARAG) for short-form ODQA, focusing on the dynamic determination of retrieval necessity. [R7] introduced an adaptive fault-tolerant three-stage RAG framework to handle multi-hop reasoning tasks. [R12] proposed PGT, a framework for few-shot domain adaptation of RAG models using supervised fine-tuning and reinforcement learning. [R13] presented REAR, a relevance-aware RAG approach that addresses the issue of imprecise relevance assessment of retrieved documents. [R16] demonstrated that dense passage retrieval can outperform traditional sparse vector space models in open-domain QA. [R19] proposed RE-RAG, which includes a relevance estimator to improve the performance and interpretability of RAG by filtering out irrelevant contexts."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "65272f18553ef88998fc91eedd0befa948fadb5176b4e9d1f548fa75710907d5",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Several studies have explored retrieval-augmented generation (RAG) for open-domain question answering (ODQA), including [R1, R2, R4, R7, R12, R13, R16, R19]. [R1] introduced Generation-Augmented Retrieval (GAR) which enhances query semantics through text generation, achieving competitive performance with state-of-the-art dense retrieval methods. [R2] proposed RAG-end2end, an approach that jointly trains the retriever and generator to adapt to domain-specific knowledge bases. [R4] evaluated adaptive retrieval-augmented generation (ARAG) for short-form ODQA, focusing on the dynamic determination of retrieval necessity. [R7] introduced an adaptive fault-tolerant three-stage RAG framework to handle multi-hop reasoning tasks. [R12] proposed PGT, a framework for few-shot domain adaptation of RAG models using supervised fine-tuning and reinforcement learning. [R13] presented REAR, a relevance-aware RAG approach that addresses the issue of imprecise relevance assessment of retrieved documents. [R16] demonstrated that dense passage retrieval can outperform traditional sparse vector space models in open-domain QA. [R19] proposed RE-RAG, which includes a relevance estimator to improve the performance and interpretability of RAG by filtering out irrelevant contexts.\", \"cites\": [\"R1\", \"R2\", \"R4\", \"R7\", \"R12\", \"R13\", \"R16\", \"R19\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R1\", \"title\": \"Generation-Augmented Retrieval for Open-Domain Question Answering\", \"authors\": [\"Yuning Mao\", \"Pengcheng He\", \"Xiaodong Liu\", \"Yelong Shen\", \"Jianfeng Gao\", \"Jiawei Han\"], \"year\": 2021, \"venue\": \"n/a\"},\n    {\"key\": \"R2\", \"title\": \"Improving the Domain Adaptation of Retrieval Augment Generation (RAG) Models for Open Domain Question Answering\", \"authors\": [\"Shamane Siriwardhana\", \"Rivindu Weerasekera\", \"Elliott Wen\", \"Tharindu Indrajith Kaluarachchi\", \"Rajib Kumar Rana\", \"Suranga Chandima Nanayakkara\"], \"year\": 2023, \"venue\": \"Transactions of the Association for Computational Linguistics\"},\n    {\"key\": \"R4\", \"title\": \"RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering\", \"authors\": [\"Zihan Zhang\", \"Meng Fang\", \"Ling Chen\"], \"year\": 2024, \"venue\": \"Findings of the Association for Computational Linguistics: ACL (Findings of ACL)\"},\n    {\"key\": \"R7\", \"title\": \"Adaptive Fault-Tolerant Retrieval-Augmented Generation for Multi-Hop Open-Domain Question Answering\", \"authors\": [\"Pufan Liu\", \"Bo Li\", \"Shixuan Li\", \"Xinliang Ge\", \"Zhongyang Ran\", \"Kaiyang Li\"], \"year\": 2026, \"venue\": \"International Conference of Data and Information Systems (DIS)\"},\n    {\"key\": \"R12\", \"title\": \"Prompt Generate Train (PGT): Few-shot Domain Adaption of Retrieval Augmented Generation Models for Open Book Question-Answering\", \"authors\": [\"C.S. Muralidhara Krishna\"], \"year\": 2023, \"venue\": \"arXiv\"},\n    {\"key\": \"R13\", \"title\": \"REAR: A Relevance-Aware Retrieval-Augmented Framework for Open-Domain Question Answering\", \"authors\": [\"Yuhao Wang\", \"Ruiyang Ren\", \"Junyi Li\", \"Xin Zhao\", \"Jing Liu\", \"Ji-Rong Wen\"], \"year\": 2024, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"},\n    {\"key\": \"R16\", \"title\": \"Dense Passage Retrieval for Open-Domain Question Answering\", \"authors\": [\"Vladimir Karpukhin\", \"Barlas Oğuz\", \"Sewon Min\", \"Patrick Lewis\", \"Ledell Wu\", \"Sergey Edunov\"], \"year\": 2020, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"},\n    {\"key\": \"R19\", \"title\": \"RE-RAG: Improving Open-Domain QA Performance and Interpretability with Relevance Estimator in Retrieval-Augmented Generation\", \"authors\": [\"Kiseung Kim\", \"Jay Yoon Lee\"], \"year\": 2024, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "retrieval-augmented generation for open-domain question answering",
+  "topic_id": "t01"
+}

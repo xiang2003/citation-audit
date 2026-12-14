@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"To rigorously evaluate these generative capabilities, researchers subsequently introduced comprehensive benchmarks such as HumanEval [c2] and APPS [c3].\"\"\"\n\nCited paper:\nTitle: Measuring Coding Challenge Competence With APPS\nAbstract: While programming is one of the most broadly applicable skills in modern society, modern machine learning models still cannot code solutions to basic problems. Despite its importance, there has been surprisingly little work on evaluating code generation, and it can be difficult to accurately assess code generation performance rigorously. To meet this challenge, we introduce APPS, a benchmark for code generation. Unlike prior work in more restricted settings, our benchmark measures the ability of models to take an arbitrary natural language specification and generate satisfactory Python code. Similar to how companies assess candidate software developers, we then evaluate models by checking their generated code on test cases. Our benchmark includes 10,000 problems, which range from having simple one-line solutions to being substantial algorithmic challenges. We fine-tune large language models on both GitHub and our training set, and we find that the prevalence of syntax errors is decreasing exponentially as models improve. Recent models such as GPT-Neo can pass approximately 20% of the test cases of introductory problems, so we find that machine learning models are now beginning to learn how to code. As the social significance of automatic code generation increases over the coming years, our benchmark can provide an important measure for tracking advancements.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 39,
+   "model": "phi4:14b",
+   "prompt_eval_count": 477
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract clearly states that the paper introduced the APPS benchmark for evaluating code generation, which aligns with the sentence's attribution.\"}"
+ }
+}

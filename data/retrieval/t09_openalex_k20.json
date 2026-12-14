@@ -1,0 +1,327 @@
+{
+  "candidates": [
+    {
+      "abstract": "Yang Liu, Mirella Lapata. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). 2019.",
+      "authors": [
+        "Yang Liu",
+        "Mirella Lapata"
+      ],
+      "doi": "10.18653/v1/d19-1387",
+      "id": "https://openalex.org/W2970419734",
+      "key": "R1",
+      "source": "openalex",
+      "title": "Text Summarization with Pretrained Encoders",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2019
+    },
+    {
+      "abstract": "We present ViT5, a pretrained Transformer-based encoder-decoder model for the Vietnamese language. With T5-style self-supervised pretraining, ViT5 is trained on a large corpus of high-quality and diverse Vietnamese texts. We benchmark ViT5 on two downstream text generation tasks, Abstractive Text Summarization and Named Entity Recognition. Although Abstractive Text Summarization has been widely studied for the English language thanks to its rich and large source of data, there has been minimal research into the same task in Vietnamese, a much lower resource language. In this work, we perform exhaustive experiments on both Vietnamese Abstractive Summarization and Named Entity Recognition, validating the performance of ViT5 against many other pretrained Transformer-based encoder-decoder models. Our experiments show that ViT5 significantly outperforms existing models and achieves state-of-the-art results on Vietnamese Text Summarization. On the task of Named Entity Recognition, ViT5 is competitive against previous best results from pretrained encoder-based Transformer models. Further analysis shows the importance of context length during the self-supervised pretraining on downstream performance across different settings.",
+      "authors": [
+        "Long Phan",
+        "Hieu Tran",
+        "Hieu Pham Trung Nguyen",
+        "Trieu H. Trinh"
+      ],
+      "doi": "10.18653/v1/2022.naacl-srw.18",
+      "id": "https://openalex.org/W4280557512",
+      "key": "R2",
+      "source": "openalex",
+      "title": "ViT5: Pretrained Text-to-Text Transformer for Vietnamese Language Generation",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Student Research Workshop (NAACL SRW)",
+      "year": 2022
+    },
+    {
+      "abstract": "While pretrained encoders have achieved success in various natural language understanding (NLU) tasks, there is a gap between these pretrained encoders and natural language generation (NLG). NLG tasks are often based on the encoder-decoder framework, where the pretrained encoders can only benefit part of it. To reduce this gap, we introduce DeltaLM, a pretrained multilingual encoder-decoder model that regards the decoder as the task layer of off-the-shelf pretrained encoders. Specifically, we augment the pretrained multilingual encoder with a decoder and pre-train it in a self-supervised way. To take advantage of both the large-scale monolingual data and bilingual data, we adopt the span corruption and translation span corruption as the pre-training tasks. Experiments show that DeltaLM outperforms various strong baselines on both natural language generation and translation tasks, including machine translation, abstractive text summarization, data-to-text, and question generation. The code and pretrained models are available at \\url{https://aka.ms/deltalm}.",
+      "authors": [
+        "Shuming Ma",
+        "Li Dong",
+        "Shaohan Huang",
+        "Dongdong Zhang",
+        "Alexandre F. V. Muzio",
+        "Saksham Singhal",
+        "Hany Hassan Awadalla",
+        "Xia Song",
+        "Furu Wei"
+      ],
+      "doi": "10.48550/arxiv.2106.13736",
+      "id": "https://openalex.org/W3175746962",
+      "key": "R3",
+      "source": "openalex",
+      "title": "DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders",
+      "venue": "arXiv",
+      "year": 2021
+    },
+    {
+      "abstract": "An automatic abstractive summarization model for the Khasi news articles is implemented in this work by leveraging language models that have emerged at the forefront in the recent past. The emergence of language models has opened avenues for the exploration and implementation of abstractive summarization models even in low-resource languages because the approach may be applied even without the support of other linguistic tools as it mainly relies on the availability of a sizable corpus. Since the Khasi language lacks linguistic tools and resources, this is a practical and effective approach. The methodology relies on the availability of two large language models pre-trained on generic texts for natural language understanding. Thus, a RoBERTa (Robustly Optimized BERT Pretraining Approach) model pre-trained in the Khasi language on a generic corpus of 400 mb Khasi texts and a publicly available pre-trained GPT-2 (Generative pre-trained transformer) has been utilized. For implementation, an encoder-decoder network has been employed for this sequence-to-sequence task. The pre-trained RoBERTa is loaded into the encoder since RoBERTa is an encoder-only model while the decoder is loaded with a pre-trained GPT-2 as the GPT-2 is a decoder-only model. The encoder transforms the input sequence to contextualized embeddings and during decoding these contextualized outputs from the encoder are used by the decoder for calculating the cross-attention between the inputs and the target summary sequence. The decoder outputs a probability distribution of the words that form the summary. For training and finetuning the summarization model, a corresponding summarization corpus has to be constructed as there is no such corpus available publicly. Since the approach requires a sizable corpus, a relatively large dataset must be built and updated incrementally. The model achieves ROUGE-1 scores of 0.55, 0.29, and 0.37 for recall, precision, and F1 respectively, ROUGE-2 scores of 0.15, 0.11, and 0.12 for recall, precision, and F1 respectively, and ROUGE-L scores of 0.14, 0.12 and 0.12 for recall, precision, and F1 respectively. These are good performance scores considering a relatively small corpus size of 10906 article-summary pairs.",
+      "authors": [
+        "Aiom Minnette Mitri",
+        "Goutam Kumar Saha",
+        "Saralin A. Lyngdoh",
+        "Arnab Kumar Maji"
+      ],
+      "doi": "10.1016/j.procs.2025.04.662",
+      "id": "https://openalex.org/W4410258478",
+      "key": "R4",
+      "source": "openalex",
+      "title": "Abstractive Summarization of Khasi Texts using Pretrained Large Language Models",
+      "venue": "Procedia Computer Science",
+      "year": 2025
+    },
+    {
+      "abstract": "With the abundance of automatic meeting transcripts, meeting summarization is of great interest to both participants and other parties. Traditional methods of summarizing meetings depend on complex multi-step pipelines that make joint optimization intractable. Meanwhile, there are a handful of deep neural models for text summarization and dialogue systems. However, the semantic structure and styles of meeting transcripts are quite different from articles and conversations. In this paper, we propose a novel abstractive summary network that adapts to the meeting scenario. We design a hierarchical structure to accommodate long meeting transcripts and a role vector to depict the difference among speakers. Furthermore, due to the inadequacy of meeting summary data, we pretrain the model on large-scale news summary data. Empirical results show that our model outperforms previous approaches in both automatic metrics and human evaluation. For example, on ICSI dataset, the ROUGE-1 score increases from 34.66% to 46.28%.",
+      "authors": [
+        "Chenguang Zhu",
+        "Ruochen Xu",
+        "Michael Zeng",
+        "Xuedong Huang"
+      ],
+      "doi": "10.18653/v1/2020.findings-emnlp.19",
+      "id": "https://openalex.org/W3085629518",
+      "key": "R5",
+      "source": "openalex",
+      "title": "A Hierarchical Network for Abstractive Meeting Summarization with Cross-Domain Pretraining",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "year": 2020
+    },
+    {
+      "abstract": "We present ViT5, a pretrained Transformer-based encoder-decoder model for the Vietnamese language. With T5-style self-supervised pretraining, ViT5 is trained on a large corpus of high-quality and diverse Vietnamese texts. We benchmark ViT5 on two downstream text generation tasks, Abstractive Text Summarization and Named Entity Recognition. Although Abstractive Text Summarization has been widely studied for the English language thanks to its rich and large source of data, there has been minimal research into the same task in Vietnamese, a much lower resource language. In this work, we perform exhaustive experiments on both Vietnamese Abstractive Summarization and Named Entity Recognition, validating the performance of ViT5 against many other pretrained Transformer-based encoder-decoder models. Our experiments show that ViT5 significantly outperforms existing models and achieves state-of-the-art results on Vietnamese Text Summarization. On the task of Named Entity Recognition, ViT5 is competitive against previous best results from pretrained encoder-based Transformer models. Further analysis shows the importance of context length during the self-supervised pretraining on downstream performance across different settings.",
+      "authors": [
+        "Long Phan",
+        "Hieu Tran",
+        "Hieu Pham Trung Nguyen",
+        "Trieu H. Trinh"
+      ],
+      "doi": "10.48550/arxiv.2205.06457",
+      "id": "https://openalex.org/W4308547762",
+      "key": "R6",
+      "source": "openalex",
+      "title": "ViT5: Pretrained Text-to-Text Transformer for Vietnamese Language Generation",
+      "venue": "arXiv",
+      "year": 2022
+    },
+    {
+      "abstract": "The tremendous amount of increase in the number of documents available on the Web has turned finding the relevant piece of information into a challenging, tedious, and time-consuming activity. Accordingly, automatic text summarization has become an important field of study by gaining significant attention from the researchers. Lately, with the advances in deep learning, neural abstractive text summarization with sequence-to-sequence (Seq2Seq) models has gained popularity. There have been many improvements in these models such as the use of pretrained language models (e.g., GPT, BERT, and XLM) and pretrained Seq2Seq models (e.g., BART and T5). These improvements have addressed certain shortcomings in neural summarization and have improved upon challenges such as saliency, fluency, and semantics which enable generating higher quality summaries. Unfortunately, these research attempts were mostly limited to the English language. Monolingual BERT models and multilingual pretrained Seq2Seq models have been released recently providing the opportunity to utilize such state-of-the-art models in low-resource languages such as Turkish. In this study, we make use of pretrained Seq2Seq models and obtain state-of-the-art results on the two large-scale Turkish datasets, TR-News and MLSum, for the text summarization task. Then, we utilize the title information in the datasets and establish hard baselines for the title generation task on both datasets. We show that the input to the models has a substantial amount of importance for the success of such tasks. Additionally, we provide extensive analysis of the models including cross-dataset evaluations, various text generation options, and the effect of preprocessing in ROUGE evaluations for Turkish. It is shown that the monolingual BERT models outperform the multilingual BERT models on all tasks across all the datasets. Lastly, qualitative evaluations of the generated summaries and titles of the models are provided.",
+      "authors": [
+        "Batuhan Baykara",
+        "Tunga Güngör"
+      ],
+      "doi": "10.1017/s1351324922000195",
+      "id": "https://openalex.org/W4280583607",
+      "key": "R7",
+      "source": "openalex",
+      "title": "Turkish abstractive text summarization using pretrained sequence-to-sequence models",
+      "venue": "Natural Language Engineering",
+      "year": 2022
+    },
+    {
+      "abstract": "Large-scale learning of transformer language models has yielded improvements on a variety of natural language understanding tasks. Whether they can be effectively adapted for summarization, however, has been less explored, as the learned representations are less seamlessly integrated into existing neural text production architectures. In this work, we propose two solutions for efficiently adapting pretrained transformer language models as text summarizers: source embeddings and domain-adaptive training. We test these solutions on three abstractive summarization datasets, achieving new state of the art performance on two of them. Finally, we show that these improvements are achieved by producing more focused summaries with fewer superfluous and that performance improvements are more pronounced on more abstractive datasets.",
+      "authors": [
+        "Andrew Hoang",
+        "Antoine Bosselut",
+        "Aslı Çelikyılmaz",
+        "Yejin Choi"
+      ],
+      "doi": "10.48550/arxiv.1906.00138",
+      "id": "https://openalex.org/W2947686949",
+      "key": "R8",
+      "source": "openalex",
+      "title": "Efficient Adaptation of Pretrained Transformers for Abstractive Summarization",
+      "venue": "arXiv",
+      "year": 2019
+    },
+    {
+      "abstract": "The most common metrics for assessing summarization algorithms do not account for whether summaries are factually consistent with source documents. We propose a weakly-supervised, model-based approach for verifying factual consistency and identifying conflicts between source documents and generated summaries. Training data is generated by applying a series of rule-based transformations to the sentences of source documents. The factual consistency model is then trained jointly for three tasks: 1) predict whether each summary sentence is factually consistent or not, 2) in either case, extract a span in the source document to support this consistency prediction, 3) for each summary sentence that is deemed inconsistent, extract the inconsistent span from it. Transferring this model to summaries generated by several neural models reveals that this highly scalable approach outperforms previous models, including those trained with strong supervision using datasets from related domains, such as natural language inference and fact checking. Additionally, human evaluation shows that the auxiliary span extraction tasks provide useful assistance in the process of verifying factual consistency. We also release a manually annotated dataset for factual consistency verification, code for training data generation, and trained model weights at https://github.com/salesforce/factCC.",
+      "authors": [
+        "Wojciech Kryściński",
+        "Bryan McCann",
+        "Caiming Xiong",
+        "Richard Socher"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.750",
+      "id": "https://openalex.org/W2981456979",
+      "key": "R9",
+      "source": "openalex",
+      "title": "Evaluating the Factual Consistency of Abstractive Text Summarization",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2020
+    },
+    {
+      "abstract": "Text summarization is one of the most critical Natural Language Processing (NLP) tasks. More and more researches are conducted in this field every day. Pre-trained transformer-based encoder-decoder models have begun to gain popularity for these tasks. This paper proposes two methods to address this task and introduces a novel dataset named pn-summary for Persian abstractive text summarization. The models employed in this paper are mT5 and an encoder-decoder version of the ParsBERT model (i.e., a monolingual BERT model for Persian). These models are fine-tuned on the pn-summary dataset. The current work is the first of its kind and, by achieving promising results, can serve as a baseline for any future work.",
+      "authors": [
+        "Mehrdad Farahani",
+        "Mohammad Gharachorloo",
+        "Mohammad Manthouri"
+      ],
+      "doi": "10.1109/csicc52343.2021.9420563",
+      "id": "https://openalex.org/W3117027755",
+      "key": "R10",
+      "source": "openalex",
+      "title": "Leveraging ParsBERT and Pretrained mT5 for Persian Abstractive Text Summarization",
+      "venue": "International Computer Conference, Computer Society of Iran (CSICC)",
+      "year": 2021
+    },
+    {
+      "abstract": "Like most natural language understanding and generation tasks, state-of-the-art models for summarization are transformer-based sequence-to-sequence architectures that are pretrained on large corpora. While most existing models focus on English, Arabic remains understudied. In this paper we propose AraBART, the first Arabic model in which the encoder and the decoder are pretrained end-to-end, based on BART. We show that AraBART achieves the best performance on multiple abstractive summarization datasets, outperforming strong baselines including a pretrained Arabic BERT-based model, multilingual BART, Arabic T5, and a multilingual T5 model. AraBART is publicly available.",
+      "authors": [
+        "Moussa Kamal Eddine",
+        "Nadi Tomeh",
+        "Nizar Y. Habash",
+        "Joseph Le Roux",
+        "Michalis Vazirgiannis"
+      ],
+      "doi": "10.18653/v1/2022.wanlp-1.4",
+      "id": "https://openalex.org/W4385573810",
+      "key": "R11",
+      "source": "openalex",
+      "title": "AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization",
+      "venue": "Arabic Natural Language Processing Workshop (WANLP)",
+      "year": 2022
+    },
+    {
+      "abstract": "In this paper, we propose a novel pretraining-based encoder-decoder framework, which can generate the output sequence based on the input sequence in a two-stage manner. For the encoder of our model, we encode the input sequence into context representations using BERT. For the decoder, there are two stages in our model, in the first stage, we use a Transformer-based decoder to generate a draft output sequence. In the second stage, we mask each word of the draft sequence and feed it to BERT, then by combining the input sequence and the draft representation generated by BERT, we use a Transformer-based decoder to predict the refined word for each masked position. To the best of our knowledge, our approach is the first method which applies the BERT into text generation tasks. As the first step in this direction, we evaluate our proposed method on the text summarization task. Experimental results show that our model achieves new state-of-the-art on both CNN/Daily Mail and New York Times datasets.",
+      "authors": [
+        "Haoyu Zhang",
+        "Jingjing Cai",
+        "Jianjun Xu",
+        "Ji Wang"
+      ],
+      "doi": "10.18653/v1/k19-1074",
+      "id": "https://openalex.org/W2917166349",
+      "key": "R12",
+      "source": "openalex",
+      "title": "Pretraining-Based Natural Language Generation for Text Summarization",
+      "venue": "Conference on Computational Natural Language Learning",
+      "year": 2019
+    },
+    {
+      "abstract": "Previous length-controllable summarization models mostly control lengths at the decoding stage, whereas the encoding or the selection of information from the source document is not sensitive to the designed length. They also tend to generate summaries as long as those in the training data. In this paper, we propose a length-aware attention mechanism (LAAM) to adapt the encoding of the source based on the desired length. Our approach works by training LAAM on a summary length balanced dataset built from the original training data, and then fine-tuning as usual. Results show that this approach is effective in generating high-quality summaries with desired lengths and even those short lengths never seen in the original training set.",
+      "authors": [
+        "Yizhu Liu",
+        "Qi Fen Jia",
+        "Kenny Qili Zhu"
+      ],
+      "doi": "10.18653/v1/2022.acl-long.474",
+      "id": "https://openalex.org/W4285263646",
+      "key": "R13",
+      "source": "openalex",
+      "title": "Length Control in Abstractive Summarization by Pretraining Information Selection",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2022
+    },
+    {
+      "abstract": "In the era of social networks, the rapid growth of data mining in information retrieval and natural language processing makes automatic text summarization necessary. Currently, pretrained word embedding and sequence to sequence models can be effectively adapted in social network summarization to extract significant information with strong encoding capability. However, how to tackle the long text dependence and utilize the latent topic mapping has become an increasingly crucial challenge for these models. In this article, we propose a topic-aware extractive and abstractive summarization model named T-BERTSum, based on Bidirectional Encoder Representations from Transformers (BERTs). This is an improvement over previous models, in which the proposed approach can simultaneously infer topics and generate summarization from social texts. First, the encoded latent topic representation, through the neural topic model (NTM), is matched with the embedded representation of BERT, to guide the generation with the topic. Second, the long-term dependencies are learned through the transformer network to jointly explore topic inference and text summarization in an end-to-end manner. Third, the long short-term memory (LSTM) network layers are stacked on the extractive model to capture sequence timing information, and the effective information is further filtered on the abstractive model through a gated network. In addition, a two-stage extractive–abstractive model is constructed to share the information. Compared with the previous work, the proposed model T-BERTSum focuses on pretrained external knowledge and topic mining to capture more accurate contextual representations. Experimental results on the CNN/Daily mail and XSum datasets demonstrate that our proposed model achieves new state-of-the-art results while generating consistent topics compared with the most advanced method.",
+      "authors": [
+        "Tinghuai Ma",
+        "Qian Pan",
+        "Huan Rong",
+        "Yurong Qian",
+        "Yuan Tian",
+        "Najla Al-Nabhan"
+      ],
+      "doi": "10.1109/tcss.2021.3088506",
+      "id": "https://openalex.org/W3175875420",
+      "key": "R14",
+      "source": "openalex",
+      "title": "T-BERTSum: Topic-Aware Text Summarization Based on BERT",
+      "venue": "IEEE Transactions on Computational Social Systems",
+      "year": 2021
+    },
+    {
+      "abstract": "In the past few years, neural abstractive text summarization with sequence-to-sequence (seq2seq) models have gained a lot of popularity. Many interesting techniques have been proposed to improve seq2seq models, making them capable of handling different challenges, such as saliency, fluency and human readability, and generate high-quality summaries. Generally speaking, most of these techniques differ in one of these three categories: network structure, parameter inference, and decoding/generation. There are also other concerns, such as efficiency and parallelism for training a model. In this article, we provide a comprehensive literature survey on different seq2seq models for abstractive text summarization from the viewpoint of network structures, training strategies, and summary generation algorithms. Several models were first proposed for language modeling and generation tasks, such as machine translation, and later applied to abstractive text summarization. Hence, we also provide a brief review of these models. As part of this survey, we also develop an open source library, namely, Neural Abstractive Text Summarizer (NATS) toolkit, for the abstractive text summarization. An extensive set of experiments have been conducted on the widely used CNN/Daily Mail dataset to examine the effectiveness of several different neural network components. Finally, we benchmark two models implemented in NATS on the two recently released datasets, namely, Newsroom and Bytecup.",
+      "authors": [
+        "Tian Shi",
+        "Yaser Keneshloo",
+        "Naren Ramakrishnan",
+        "Chandan K. A. Reddy"
+      ],
+      "doi": "10.1145/3419106",
+      "id": "https://openalex.org/W3119920397",
+      "key": "R15",
+      "source": "openalex",
+      "title": "Neural Abstractive Text Summarization with Sequence-to-Sequence Models",
+      "venue": "ACM/IMS Transactions on Data Science",
+      "year": 2021
+    },
+    {
+      "abstract": "In these years, pre-training models gain a lot of attention in the summary generation area and demonstrate new possibilities for improving the sequence-to-sequence attention framework. This survey conducts a comprehensive overview of BERT-based pre-training models that can be used in abstractive summaries. Firstly, the BERT model is introduced as a typical pre-training model, followed by baseline models inspired by it. Then problems and developments of previous models are discussed including some recent SOTA approaches. Apart from that, some datasets used for models are demonstrated with main features. Besides, the commonly used evaluation methods are introduced. Last but not least, several potential research directions are suggested.",
+      "authors": [
+        "Yixin Zhang"
+      ],
+      "doi": "10.54254/2755-2721/5/20230543",
+      "id": "https://openalex.org/W4383560514",
+      "key": "R16",
+      "source": "openalex",
+      "title": "Survey on abstractive text summarization using pretraining models and their developments",
+      "venue": "Applied and Computational Engineering",
+      "year": 2023
+    },
+    {
+      "abstract": "Pre-trained neural abstractive summarization systems have dominated extractive strategies on news summarization performance, at least in terms of ROUGE. However, system-generated abstractive summaries often face the pitfall of factual inconsistency: generating incorrect facts with respect to the source text. To address this challenge, we propose Span-Fact, a suite of two factual correction models that leverages knowledge learned from question answering models to make corrections in system-generated summaries via span selection. Our models employ single or multi-masking strategies to either iteratively or auto-regressively replace entities in order to ensure semantic consistency w.r.t. the source text, while retaining the syntactic structure of summaries generated by abstractive summarization models. Experiments show that our models significantly boost the factual consistency of system-generated summaries without sacrificing summary quality in terms of both automatic metrics and human evaluation.",
+      "authors": [
+        "Yue Dong",
+        "Shuohang Wang",
+        "Zhe Gan",
+        "Yu Cheng",
+        "Jackie Chi Kit Cheung",
+        "Jun Liu"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.749",
+      "id": "https://openalex.org/W3102489149",
+      "key": "R17",
+      "source": "openalex",
+      "title": "Multi-Fact Correction in Abstractive Text Summarization",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2020
+    },
+    {
+      "abstract": "It is well known that the standard likelihood training and approximate decoding objectives in neural text generation models lead to less human-like responses for open-ended tasks such as language modeling and story generation. In this paper we have analyzed limitations of these models for abstractive document summarization and found that these models are highly prone to hallucinate content that is unfaithful to the input document. We conducted a large scale human evaluation of several neural abstractive summarization systems to better understand the types of hallucinations they produce. Our human annotators found substantial amounts of hallucinated content in all model generated summaries. However, our analysis does show that pretrained models are better summarizers not only in terms of raw metrics, i.e., ROUGE, but also in generating faithful and factual summaries as evaluated by humans. Furthermore, we show that textual entailment measures better correlate with faithfulness than standard metrics, potentially leading the way to automatic evaluation metrics as well as training and decoding criteria.",
+      "authors": [
+        "Joshua Maynez",
+        "Shashi Narayan",
+        "Bernd Bohnet",
+        "Ryan McDonald"
+      ],
+      "doi": "10.18653/v1/2020.acl-main.173",
+      "id": "https://openalex.org/W3021338988",
+      "key": "R18",
+      "source": "openalex",
+      "title": "On Faithfulness and Factuality in Abstractive Summarization",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2020
+    },
+    {
+      "abstract": "Neural models for abstractive summarization tend to achieve the best performance in the presence of highly specialized, summarization specific modeling add-ons such as pointer-generator, coverage-modeling, and inferencetime heuristics. We show here that pretraining can complement such modeling advancements to yield improved results in both short-form and long-form abstractive summarization using two key concepts: full-network initialization and multi-stage pretraining. Our method allows the model to transitively benefit from multiple pretraining tasks, from generic language tasks to a specialized summarization task to an even more specialized one such as bullet-based summarization. Using this approach, we demonstrate improvements of 1.05 ROUGE-L points on the Gigaword benchmark and 1.78 ROUGE-L points on the CNN/DailyMail benchmark, compared to a randomly-initialized baseline.",
+      "authors": [
+        "Sebastian Goodman",
+        "Zhenzhong Lan",
+        "Radu Soricut"
+      ],
+      "doi": "10.48550/arxiv.1909.10599",
+      "id": "https://openalex.org/W2975208275",
+      "key": "R19",
+      "source": "openalex",
+      "title": "Multi-stage Pretraining for Abstractive Summarization",
+      "venue": "arXiv",
+      "year": 2019
+    },
+    {
+      "abstract": "Abstractive summarization has become the mainstream of automatic text summarization because of its unique flexibility. Pointer-Generator Network(PGN) has already been the de facto standard for the text summarization model. However, this model still has two main shortcomings: first, since the word embeddings obtained from the word embedding matrix lack of contextual semantic information, the model tends to ignore the global information of the input text when generating the summary. Second, the embedding matrix is only learned on a single corpus from scratch, which decreases the convergence speed of the PGN model and affects the generalization ability of the word embeddings. In this paper, we propose a new text summarization framework, Two-Stage Encoder for pointer-generator network with Pretrained Embeddings, which aims to solve the problems mentioned above. We introduce an encoder based on the multi-head self-attention for the first-stage encoding. This encoder module can improve the word representation by solving the polysemy problem in the PGN model and alleviate the problem of ignoring global information. Besides, we apply the pretrained word embeddings GloVe to initialize the word embedding matrix and then fine-tune it. A range of experiments are conducted on the CNN/Daily Mail dataset. For the CNN/Daily mail dataset, comparing with the baseline model, the proposed model enhances the ROUGE metrics by 0.75, 0.74 and 0.77 respectively.",
+      "authors": [
+        "Lin Zhou",
+        "Qifeng Zhou",
+        "Langcai Cao"
+      ],
+      "doi": "10.1109/iccse51940.2021.9569678",
+      "id": "https://openalex.org/W3213234779",
+      "key": "R20",
+      "source": "openalex",
+      "title": "Two-Stage Encoder for Pointer-Generator Network with Pretrained Embeddings",
+      "venue": "International Conference on Computer Science & Education (ICCSE)",
+      "year": 2021
+    }
+  ],
+  "topic": {
+    "id": "t09",
+    "topic": "abstractive text summarization with pretrained encoders"
+  }
+}

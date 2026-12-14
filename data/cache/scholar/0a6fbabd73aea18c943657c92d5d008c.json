@@ -1,0 +1,56 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "BERTScore: Evaluating Text Generation with BERT"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "We propose BERTScore, an automatic evaluation metric for text generation. Analogously to common metrics, BERTScore computes a similarity score for each token in the candidate sentence with each token in the reference sentence. However, instead of exact matches, we compute token similarity using contextual embeddings. We evaluate using the outputs of 363 machine translation and image captioning systems. BERTScore correlates better with human judgments and provides stronger model selection performance than existing metrics. Finally, we use an adversarial paraphrase detection task to show that BERTScore is more robust to challenging examples when compared to existing metrics.",
+    "authors": [
+     {
+      "authorId": "123437034",
+      "name": "Tianyi Zhang"
+     },
+     {
+      "authorId": "145461044",
+      "name": "Varsha Kishore"
+     },
+     {
+      "authorId": "24277779",
+      "name": "Felix Wu"
+     },
+     {
+      "authorId": "7446832",
+      "name": "Kilian Q. Weinberger"
+     },
+     {
+      "authorId": "3167681",
+      "name": "Yoav Artzi"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1904.09675",
+     "CorpusId": 127986044,
+     "DBLP": "journals/corr/abs-1904-09675",
+     "DOI": "10.48550/arXiv.1904.09675",
+     "MAG": "2996403597"
+    },
+    "matchScore": 188.46803,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1904.09675, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/1904.09675"
+    },
+    "paperId": "295065d942abca0711300b2b4c39829551060578",
+    "title": "BERTScore: Evaluating Text Generation with BERT",
+    "venue": "International Conference on Learning Representations",
+    "year": 2019
+   }
+  ]
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "The Impact of Bias in Word Embeddings on Downstream Applications J. Liu",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.5220/0012577200003654",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Machine Learning Group, Bielefeld University, Bielefeld, Germany, --- Select a Country ---"
+        }
+       ],
+       "family": "Schröder",
+       "given": "Sarah",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Machine Learning Group, Bielefeld University, Bielefeld, Germany, --- Select a Country ---"
+        }
+       ],
+       "family": "Schulz",
+       "given": "Alexander",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Machine Learning Group, Bielefeld University, Bielefeld, Germany, --- Select a Country ---"
+        }
+       ],
+       "family": "Hinder",
+       "given": "Fabian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Machine Learning Group, Bielefeld University, Bielefeld, Germany, --- Select a Country ---"
+        }
+       ],
+       "family": "Hammer",
+       "given": "Barbara",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 13th International Conference on Pattern Recognition Applications and Methods"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Semantic Properties of Cosine Based Bias Scores for Word Embeddings"
+     ]
+    },
+    {
+     "DOI": "10.1109/siu53274.2021.9477774",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Elektrik Elektronik M&#x00FC;hendisli&#x00FC;i B&#x00F6;l&#x00FC;m&#x00FC;, .Ihsan Do.gramac. Bilkent Universitesi,Ankara,T&#x00FC;rkiye"
+        }
+       ],
+       "family": "Sevim",
+       "given": "Nurullah",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Elektrik Elektronik M&#x00FC;hendisli&#x00FC;i B&#x00F6;l&#x00FC;m&#x00FC;, .Ihsan Do.gramac. Bilkent Universitesi,Ulusal Manyetik Rezonans Ara&#x015F;t&#x0130;rma Merkezi,Ankara,T&#x00FC;rkiye"
+        }
+       ],
+       "family": "Koç",
+       "given": "Aykut",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2021 29th Signal Processing and Communications Applications Conference (SIU)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        6,
+        9
+       ]
+      ]
+     },
+     "title": [
+      "Investigation of Gender Bias in Turkish Word Embeddings"
+     ]
+    },
+    {
+     "DOI": "10.2196/preprints.49546",
+     "abstract": "<sec>\n                    <title>BACKGROUND</title>\n                        <p>Women have been underrepresented in clinical trials for many years. Machine-learning models trained on clinical trial abstracts may capture and amplify biases in the data. Specifically, word embeddings are models that enable representing words as vectors and are the building block of most natural language processing systems. If word embeddings are trained on clinical trial abstracts, predictive models that use the embeddings will exhibit gender performance gaps.</p>\n                </sec>\n                                <sec>\n                    <title>OBJECTIVE</title>\n                        <p>We aim to capture temporal trends in clinical trials through temporal distribution matching on contextual word embeddings (specifically, BERT) and explore its effect on the bias manifested in downstream tasks.</p>\n                </sec>\n                                <sec>\n                    <title>METHODS</title>\n                        <p>We present TeDi-BERT, a method to harness the temporal trend of increasing women’s inclusion in clinical trials to train contextual word embeddings. We implement temporal distribution matching through an adversarial classifier, trying to distinguish old from new clinical trial abstracts based on their embeddings. The temporal distribution matching acts as a form of domain adaptation from older to more recent clinical trials. We evaluate our model on 2 clinical tasks: prediction of unplanned readmission to the intensive care unit and hospital length of stay prediction. We also conduct an algorithmic analysis of the proposed method.</p>\n                </sec>\n                                <sec>\n                    <title>RESULTS</title>\n                        <p>In readmission prediction, TeDi-BERT achieved area under the receiver operating characteristic curve of 0.64 for female patients versus the baseline of 0.62 (&lt;i&gt;P&lt;/i&gt;&amp;lt;.001), and 0.66 for male patients versus the baseline of 0.64 (&lt;i&gt;P&lt;/i&gt;&amp;lt;.001). In the length of stay regression, TeDi-BERT achieved a mean absolute error of 4.56 (95% CI 4.44-4.68) for female patients versus 4.62 (95% CI 4.50-4.74, &lt;i&gt;P&lt;/i&gt;&amp;lt;.001) and 4.54 (95% CI 4.44-4.65) for male patients versus 4.6 (95% CI 4.50-4.71, &lt;i&gt;P&lt;/i&gt;&amp;lt;.001).</p>\n                </sec>\n                                <sec>\n                    <title>CONCLUSIONS</title>\n                        <p>In both clinical tasks, TeDi-BERT improved performance for female patients, as expected; but it also improved performance for male patients. Our results show that accuracy for one gender does not need to be exchanged for bias reduction, but rather that good science improves clinical results for all. Contextual word embedding models trained to capture temporal trends can help mitigate the effects of bias that changes over time in the training data.</p>\n                </sec>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-9605-4131",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Agmon",
+       "given": "Shunit",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8451-8533",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Singer",
+       "given": "Uriel",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-7918-2204",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Radinsky",
+       "given": "Kira",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        6,
+        2
+       ]
+      ]
+     },
+     "title": [
+      "Leveraging Temporal Trends for Training Contextual Word Embeddings to Address Bias in Biomedical Applications: Development Study (Preprint)"
+     ]
+    },
+    {
+     "DOI": "10.18653/v1/2022.gebnlp-1.2",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Jiali",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhu",
+       "given": "Shucheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Liu",
+       "given": "Ying",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Liu",
+       "given": "Pengyuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 4th Workshop on Gender Bias in Natural Language Processing (GeBNLP)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "title": [
+      "Analysis of Gender Bias in Social Perception and Judgement Using Chinese Word Embeddings"
+     ]
+    },
+    {
+     "DOI": "10.18653/v1/w19-3804",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Chaloner",
+       "given": "Kaytlin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Maldonado",
+       "given": "Alfredo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the First Workshop on Gender Bias in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "title": [
+      "Measuring Gender Bias in Word Embeddings across Domains and Discovering New Gender Bias Word Categories"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 8721601
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

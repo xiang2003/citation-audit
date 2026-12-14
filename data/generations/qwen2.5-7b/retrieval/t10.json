@@ -1,0 +1,81 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t10",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 256,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3684
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R11": {
+        "authors": [
+          "Xueyu Hu",
+          "Kun Kuang",
+          "Jiankai Sun",
+          "Hongxia Yang",
+          "Fei Qing Wu"
+        ],
+        "key": "R11",
+        "title": "Leveraging Print Debugging to Improve Code Generation in Large Language Models",
+        "venue": "arXiv",
+        "year": 2024
+      },
+      "R3": {
+        "authors": [
+          "Yuqi Zhu",
+          "Jia Li",
+          "Ge Li",
+          "YunFei Zhao",
+          "Jia Li",
+          "Zhi Gang Jin"
+        ],
+        "key": "R3",
+        "title": "Hot or Cold? Adaptive Temperature Sampling for Code Generation with Large Language Models",
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "year": 2024
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R3",
+          "R11"
+        ],
+        "text": "Previous work [R3, R11] has highlighted the limitations of current large language models (LLMs) in handling complex code generation tasks, with [R3] proposing a specialized decoding strategy and [R11] introducing an in-context learning approach to improve performance."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "e3ba8edf47f9c4a6ea104ac51d789b0a357e1faad4e470be25f94bfe0e874934",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Previous work [R3, R11] has highlighted the limitations of current large language models (LLMs) in handling complex code generation tasks, with [R3] proposing a specialized decoding strategy and [R11] introducing an in-context learning approach to improve performance.\", \"cites\": [\"R3\", \"R11\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R3\", \"title\": \"Hot or Cold? Adaptive Temperature Sampling for Code Generation with Large Language Models\", \"authors\": [\"Yuqi Zhu\", \"Jia Li\", \"Ge Li\", \"YunFei Zhao\", \"Jia Li\", \"Zhi Gang Jin\"], \"year\": 2024, \"venue\": \"Proceedings of the AAAI Conference on Artificial Intelligence\"},\n    {\"key\": \"R11\", \"title\": \"Leveraging Print Debugging to Improve Code Generation in Large Language Models\", \"authors\": [\"Xueyu Hu\", \"Kun Kuang\", \"Jiankai Sun\", \"Hongxia Yang\", \"Fei Qing Wu\"], \"year\": 2024, \"venue\": \"arXiv\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "code generation with large language models",
+  "topic_id": "t10"
+}

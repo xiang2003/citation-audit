@@ -1,0 +1,62 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Code Completion with Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Modern computing architectures (e.g., multi-core CPUs, GPUs, distributed systems) rely on parallel code implemented via frameworks such as OpenMP, MPI, and CUDA. While large language models (LLMs) have shown strong performance in general code generation, they struggle with the structured reasoning required for parallel programming, such as handling concurrency, synchronization, and framework-specific semantics. In practical parallel code development, a common workflow begins with sequential code and incrementally introduces parallel directive codes. We formalize this process as the task of framework-based parallel code completion (FPCC), which involves three subtasks: identifying insertion points, selecting parallel frameworks, and completing parallel directive codes.To support this task, we construct a high-quality dataset of 16,638 framework-based parallel code pairs across six widely used frameworks, labeled with directive points, parallel frameworks, and the code of parallel directives. However, our empirical results show that six popular LLMs perform poorly on FPCC, particularly struggling with identifying insertion points and completing correct directive codes.To address these limitations, we propose HPCL, a curriculum-based fine-tuning framework that progressively improves model capabilities in insertion point identification, parallel framework selection, and parallel directive code completion. Our approach achieves substantial improvements, yielding an 17.82% increase in EM and a 5.43% improvement in DIR scores over LLM-based baselines. Finally, expert-guided error analysis reveals common failure patterns and suggests future directions, such as in retrieval-augmented completion and consistency-aware training.",
+    "authors": [
+     {
+      "authorId": "2366560786",
+      "name": "Ke Liu"
+     },
+     {
+      "authorId": "2244636973",
+      "name": "Qinglin Wang"
+     },
+     {
+      "authorId": "2143738759",
+      "name": "Xiang Chen"
+     },
+     {
+      "authorId": "2363738108",
+      "name": "Guang Yang"
+     },
+     {
+      "authorId": "2366124609",
+      "name": "Yi-Gui Feng"
+     },
+     {
+      "authorId": "2372418648",
+      "name": "Gen-Cheng Liu"
+     },
+     {
+      "authorId": "2291026837",
+      "name": "Jie Liu"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 285111240,
+     "DBLP": "conf/kbse/LiuWCYFLL25",
+     "DOI": "10.1109/ASE63991.2025.00204"
+    },
+    "matchScore": 124.93886,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ASE63991.2025.00204?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ASE63991.2025.00204, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "5e3014baba5eb764ecace1958bc485216f88990a",
+    "title": "Evaluating and Improving Framework-based Parallel Code Completion with Large Language Models",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2025
+   }
+  ]
+ }
+}

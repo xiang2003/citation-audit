@@ -1,0 +1,43 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Retrieval-Augmented Generation for Question Answering"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large Language Models (LLMs) and Knowledge Graphs (KGs) offer a promising approach to robust and explainable Question Answering (QA). While LLMs excel at natural language understanding, they suffer from knowledge gaps and hallucinations. KGs provide structured knowledge but lack natural language interaction. Ideally, an AI system should be both robust to missing facts as well as easy to communicate with. This paper proposes such a system that integrates LLMs and KGs without requiring training, ensuring adaptability across different KGs with minimal human effort. The resulting approach can be classified as a specific form of a Retrieval Augmented Generation (RAG) with a KG, thus, it is dubbed Knowledge Graph-extended Retrieval Augmented Generation (KG-RAG). It includes a question decomposition module to enhance multi-hop information retrieval and answer explainability. Using In-Context Learning (ICL) and Chain-of-Thought (CoT) prompting, it generates explicit reasoning chains processed separately to improve truthfulness. Experiments on the MetaQA benchmark show increased accuracy for multi-hop questions, though with a slight trade-off in single-hop performance compared to LLM with KG baselines. These findings demonstrate KG-RAG’s potential to improve transparency in QA by bridging unstructured language understanding with structured knowledge retrieval.",
+    "authors": [
+     {
+      "authorId": "2355353096",
+      "name": "Jasper Linders"
+     },
+     {
+      "authorId": "1849327",
+      "name": "J. Tomczak"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2504.08893",
+     "CorpusId": 277781294,
+     "DBLP": "journals/corr/abs-2504-08893",
+     "DOI": "10.1007/s10489-025-06885-5"
+    },
+    "matchScore": 144.47578,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.08893, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "HYBRID",
+     "url": "https://link.springer.com/content/pdf/10.1007/s10489-025-06885-5.pdf"
+    },
+    "paperId": "8f7e771974661218f585019100754e1cd5f26004",
+    "title": "Knowledge graph-extended retrieval augmented generation for question answering",
+    "venue": "Applied intelligence (Boston)",
+    "year": 2025
+   }
+  ]
+ }
+}

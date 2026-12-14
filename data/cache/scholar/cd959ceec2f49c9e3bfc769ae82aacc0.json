@@ -1,0 +1,3311 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Teaching Models to Express Uncertainty in Words",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 294155,
+   "db_response_time_ms": 328,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Teaching Models to Express Uncertainty in Words) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Teaching Models to Express Uncertainty in Words"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Teaching Models to Express Uncertainty in Words&per_page=5",
+    "x_new_oql": "get works with (Teaching Models to Express Uncertainty in Words) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "\"90%": [
+      40
+     ],
+     "\"high": [
+      43
+     ],
+     "(\"verbalized": [
+      120
+     ],
+     "(e.g.": [
+      39
+     ],
+     "--": [
+      18
+     ],
+     "Both": [
+      128
+     ],
+     "CalibratedMath": [
+      107
+     ],
+     "For": [
+      101
+     ],
+     "GPT-3": [
+      4
+     ],
+     "GPT-3's": [
+      145
+     ],
+     "The": [
+      54
+     ],
+     "These": [
+      45
+     ],
+     "To": [
+      77
+     ],
+     "We": [
+      0,
+      111,
+      140
+     ],
+     "When": [
+      24
+     ],
+     "a": [
+      3,
+      26,
+      35,
+      85
+     ],
+     "ability": [
+      146
+     ],
+     "about": [
+      11,
+      94
+     ],
+     "also": [
+      56,
+      141
+     ],
+     "an": [
+      32
+     ],
+     "and": [
+      34,
+      63
+     ],
+     "answer": [
+      33
+     ],
+     "answers": [
+      14,
+      97
+     ],
+     "answers,": [
+      71
+     ],
+     "answers.": [
+      162
+     ],
+     "are": [
+      51,
+      132
+     ],
+     "been": [
+      88
+     ],
+     "both": [
+      31
+     ],
+     "calibrated": [
+      59,
+      92
+     ],
+     "calibrated.": [
+      53
+     ],
+     "calibration": [
+      114,
+      136,
+      149
+     ],
+     "calibration,": [
+      103
+     ],
+     "can": [
+      6
+     ],
+     "capable": [
+      133
+     ],
+     "compare": [
+      112
+     ],
+     "confidence": [
+      38
+     ],
+     "confidence\"": [
+      41
+     ],
+     "confidence\").": [
+      44
+     ],
+     "correlate": [
+      156
+     ],
+     "depends": [
+      150
+     ],
+     "distribution": [
+      61,
+      138
+     ],
+     "epistemic": [
+      158
+     ],
+     "evidence": [
+      143
+     ],
+     "examples.": [
+      76
+     ],
+     "express": [
+      9,
+      91
+     ],
+     "expressed": [
+      117
+     ],
+     "extracted": [
+      124
+     ],
+     "first": [
+      83
+     ],
+     "from": [
+      125
+     ],
+     "generalize": [
+      148
+     ],
+     "generalizing": [
+      135
+     ],
+     "generates": [
+      30
+     ],
+     "given": [
+      25
+     ],
+     "has": [
+      87
+     ],
+     "human": [
+      75
+     ],
+     "imitating": [
+      74
+     ],
+     "in": [
+      15,
+      68,
+      98,
+      118
+     ],
+     "introduce": [
+      105
+     ],
+     "is": [
+      64,
+      81
+     ],
+     "its": [
+      12,
+      69,
+      95,
+      161
+     ],
+     "kinds": [
+      129
+     ],
+     "knowledge,": [
+      79
+     ],
+     "language": [
+      17
+     ],
+     "language.": [
+      100
+     ],
+     "latent": [
+      153
+     ],
+     "learn": [
+      7
+     ],
+     "level": [
+      36
+     ],
+     "levels": [
+      46
+     ],
+     "logits.": [
+      23,
+      127
+     ],
+     "map": [
+      47
+     ],
+     "model": [
+      5,
+      22,
+      29,
+      55,
+      86,
+      126
+     ],
+     "moderately": [
+      58
+     ],
+     "natural": [
+      16,
+      99
+     ],
+     "of": [
+      21,
+      37,
+      109,
+      115,
+      130,
+      134
+     ],
+     "on": [
+      151
+     ],
+     "or": [
+      42
+     ],
+     "our": [
+      78
+     ],
+     "over": [
+      160
+     ],
+     "own": [
+      13,
+      70,
+      96
+     ],
+     "pre-trained": [
+      152
+     ],
+     "probabilities": [
+      49
+     ],
+     "probability\")": [
+      121
+     ],
+     "provide": [
+      142
+     ],
+     "question,": [
+      27
+     ],
+     "rather": [
+      72
+     ],
+     "remains": [
+      57
+     ],
+     "representations": [
+      154
+     ],
+     "sensitive": [
+      65
+     ],
+     "shift,": [
+      62
+     ],
+     "shift.": [
+      139
+     ],
+     "show": [
+      1
+     ],
+     "shown": [
+      89
+     ],
+     "suite": [
+      108
+     ],
+     "tasks.": [
+      110
+     ],
+     "testing": [
+      102
+     ],
+     "than": [
+      73
+     ],
+     "that": [
+      2,
+      50,
+      144,
+      155
+     ],
+     "the": [
+      28,
+      82,
+      106,
+      113
+     ],
+     "this": [
+      80
+     ],
+     "time": [
+      84
+     ],
+     "to": [
+      8,
+      48,
+      66,
+      90,
+      122,
+      147
+     ],
+     "uncertainty": [
+      10,
+      67,
+      93,
+      116,
+      123,
+      131,
+      159
+     ],
+     "under": [
+      60,
+      137
+     ],
+     "use": [
+      20
+     ],
+     "we": [
+      104
+     ],
+     "well": [
+      52
+     ],
+     "with": [
+      157
+     ],
+     "without": [
+      19
+     ],
+     "words": [
+      119
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "University of Oxford"
+       }
+      ],
+      "author": {
+       "display_name": "Stephanie Lin",
+       "id": "https://openalex.org/A5007914769",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0334-6595"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0334-6595",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Oxford"
+      ],
+      "raw_author_name": "Lin, Stephanie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210161460"
+        ],
+        "raw_affiliation_string": "OpenAI"
+       }
+      ],
+      "author": {
+       "display_name": "Jacob K. Hilton",
+       "id": "https://openalex.org/A5007861777",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1931-9516"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1931-9516",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "OpenAI (United States)",
+        "id": "https://openalex.org/I4210161460",
+        "lineage": [
+         "https://openalex.org/I4210161460"
+        ],
+        "ror": "https://ror.org/05wx9n238",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "OpenAI"
+      ],
+      "raw_author_name": "Hilton, Jacob",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "University of Oxford"
+       }
+      ],
+      "author": {
+       "display_name": "Owain Evans",
+       "id": "https://openalex.org/A5089789418",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Oxford"
+      ],
+      "raw_author_name": "Evans, Owain",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2205.14334",
+    "id": "https://openalex.org/W4281748205",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:jmlr.org:tmlr/8s8K2UZGTZ",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=8s8K2UZGTZ",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Transactions on Machine Learning Research",
+     "raw_type": "info:eu-repo/semantics/article",
+     "source": {
+      "display_name": "Transactions on machine learning research",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4393919742",
+      "is_core": false,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2835-8856"
+      ],
+      "issn_l": "2835-8856",
+      "listed_in": [
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Teaching Models to Express Their Uncertainty in Words"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      6
+     ],
+     "(e.g.,": [
+      47
+     ],
+     "For": [
+      18
+     ],
+     "I": [
+      52
+     ],
+     "LLM": [
+      22
+     ],
+     "LLMs": [
+      106,
+      124
+     ],
+     "Our": [
+      117
+     ],
+     "This": [
+      81
+     ],
+     "We": [
+      0,
+      54,
+      100
+     ],
+     "a": [
+      102
+     ],
+     "aligned": [
+      105
+     ],
+     "alignment": [
+      135
+     ],
+     "and": [
+      73,
+      97,
+      132
+     ],
+     "answer": [
+      46
+     ],
+     "answering": [
+      115
+     ],
+     "answers": [
+      30
+     ],
+     "are": [
+      79,
+      125
+     ],
+     "as": [
+      92
+     ],
+     "assertions": [
+      70
+     ],
+     "at": [
+      107,
+      127
+     ],
+     "based": [
+      59
+     ],
+     "be": [
+      8
+     ],
+     "better": [
+      134
+     ],
+     "between": [
+      63
+     ],
+     "both": [
+      95
+     ],
+     "but": [
+      51
+     ],
+     "by": [
+      43,
+      76
+     ],
+     "capable": [
+      9
+     ],
+     "confidence": [
+      67
+     ],
+     "contradicting": [
+      29
+     ],
+     "conveyed.": [
+      80
+     ],
+     "conveying": [
+      109,
+      129
+     ],
+     "decisiveness": [
+      75
+     ],
+     "equally": [
+      24
+     ],
+     "evaluate": [
+      101
+     ],
+     "evidence": [
+      121
+     ],
+     "example,": [
+      19
+     ],
+     "example-level": [
+      82
+     ],
+     "excessive": [
+      96
+     ],
+     "expressing": [
+      11
+     ],
+     "faithful": [
+      56
+     ],
+     "faithfully": [
+      108,
+      128
+     ],
+     "formalize": [
+      55
+     ],
+     "gap": [
+      62
+     ],
+     "generated": [
+      37
+     ],
+     "hedging": [
+      44
+     ],
+     "hedging.": [
+      99
+     ],
+     "if": [
+      20
+     ],
+     "improve": [
+      139
+     ],
+     "in": [
+      15,
+      68
+     ],
+     "indicates": [
+      85
+     ],
+     "insufficient": [
+      98
+     ],
+     "intrinsic": [
+      13,
+      66
+     ],
+     "is": [
+      23,
+      136
+     ],
+     "it": [
+      71,
+      93
+     ],
+     "its": [
+      36,
+      45,
+      90
+     ],
+     "knowledge-intensive": [
+      113
+     ],
+     "language": [
+      4
+     ],
+     "language.": [
+      17
+     ],
+     "large": [
+      3
+     ],
+     "likely": [
+      25
+     ],
+     "makes": [
+      72
+     ],
+     "metric": [
+      83
+     ],
+     "model": [
+      88
+     ],
+     "models": [
+      5
+     ],
+     "model’s": [
+      65
+     ],
+     "modern": [
+      123
+     ],
+     "natural": [
+      16
+     ],
+     "necessary": [
+      137
+     ],
+     "not": [
+      49
+     ],
+     "of": [
+      10,
+      104
+     ],
+     "on": [
+      60,
+      111
+     ],
+     "output": [
+      27
+     ],
+     "penalizes": [
+      94
+     ],
+     "poor": [
+      126
+     ],
+     "posit": [
+      1
+     ],
+     "provide": [
+      119
+     ],
+     "question": [
+      114
+     ],
+     "question,": [
+      34
+     ],
+     "reflect": [
+      40
+     ],
+     "reflects": [
+      89
+     ],
+     "reliably": [
+      84
+     ],
+     "response": [
+      38,
+      57
+     ],
+     "results": [
+      118
+     ],
+     "same": [
+      33
+     ],
+     "several": [
+      112
+     ],
+     "should": [
+      7,
+      39
+     ],
+     "strong": [
+      120
+     ],
+     "sure,": [
+      50
+     ],
+     "tasks.": [
+      116
+     ],
+     "that": [
+      2,
+      122,
+      133
+     ],
+     "the": [
+      21,
+      32,
+      61,
+      64,
+      69,
+      74,
+      87
+     ],
+     "their": [
+      12,
+      130,
+      140
+     ],
+     "then": [
+      35
+     ],
+     "they": [
+      78
+     ],
+     "think...”).": [
+      53
+     ],
+     "this": [
+      41
+     ],
+     "to": [
+      26,
+      31,
+      138
+     ],
+     "trustworthiness.": [
+      141
+     ],
+     "two": [
+      28
+     ],
+     "uncertainty": [
+      14,
+      42,
+      58,
+      110
+     ],
+     "uncertainty,": [
+      91,
+      131
+     ],
+     "variety": [
+      103
+     ],
+     "whether": [
+      86
+     ],
+     "which": [
+      77
+     ],
+     "“I’m": [
+      48
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       }
+      ],
+      "author": {
+       "display_name": "Gal Yona",
+       "id": "https://openalex.org/A5037714222",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-8519-8230"
+       ],
+       "orcid": "https://orcid.org/0009-0002-8519-8230",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research"
+      ],
+      "raw_author_name": "Gal Yona",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       }
+      ],
+      "author": {
+       "display_name": "Roee Aharoni",
+       "id": "https://openalex.org/A5027223654",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research"
+      ],
+      "raw_author_name": "Roee Aharoni",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I16391192"
+        ],
+        "raw_affiliation_string": "Tel Aviv University ,"
+       }
+      ],
+      "author": {
+       "display_name": "Mor Geva",
+       "id": "https://openalex.org/A5065717258",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9529-6315"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9529-6315",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IL",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       },
+       {
+        "country_code": "IL",
+        "display_name": "Tel Aviv University",
+        "id": "https://openalex.org/I16391192",
+        "lineage": [
+         "https://openalex.org/I16391192"
+        ],
+        "ror": "https://ror.org/04mhzgx49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research",
+       "Tel Aviv University ,"
+      ],
+      "raw_author_name": "Mor Geva",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.443",
+    "id": "https://openalex.org/W4404782622",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.443",
+     "id": "doi:10.18653/v1/2024.emnlp-main.443",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2024.emnlp-main.443",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.emnlp-main.443.pdf",
+     "raw_source_name": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Can Large Language Models Faithfully Express Their Intrinsic Uncertainty in Words?"
+   },
+   {
+    "abstract_inverted_index": {
+     "'likely')": [
+      92
+     ],
+     "'possibly'": [
+      90
+     ],
+     "(FUT):": [
+      56
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "(QA)": [
+      115
+     ],
+     "(i.e.": [
+      85,
+      157
+     ],
+     "FUT": [
+      110,
+      125,
+      162
+     ],
+     "Faithful": [
+      53
+     ],
+     "Further": [
+      141
+     ],
+     "LLMs": [
+      63,
+      171
+     ],
+     "LLMs'": [
+      40
+     ],
+     "LLMs.": [
+      50
+     ],
+     "Large": [
+      0
+     ],
+     "Our": [
+      121
+     ],
+     "QA": [
+      133
+     ],
+     "These": [
+      159
+     ],
+     "This": [
+      30
+     ],
+     "Tuning": [
+      55
+     ],
+     "Uncertainty": [
+      54
+     ],
+     "We": [
+      51,
+      74,
+      108
+     ],
+     "a": [
+      43,
+      57,
+      104,
+      164
+     ],
+     "about": [
+      34
+     ],
+     "accuracy": [
+      134
+     ],
+     "across": [
+      116,
+      145
+     ],
+     "affects": [
+      47
+     ],
+     "aligned": [
+      93
+     ],
+     "altering": [
+      69
+     ],
+     "analyses": [
+      142
+     ],
+     "and": [
+      103,
+      119,
+      135,
+      151,
+      166
+     ],
+     "answer": [
+      72
+     ],
+     "answering": [
+      114
+     ],
+     "answers,": [
+      13
+     ],
+     "approach": [
+      59
+     ],
+     "are": [
+      17
+     ],
+     "as": [
+      89,
+      163
+     ],
+     "augmenting": [
+      79
+     ],
+     "beyond": [
+      100
+     ],
+     "by": [
+      78
+     ],
+     "can": [
+      10
+     ],
+     "choice": [
+      148
+     ],
+     "communicate": [
+      173
+     ],
+     "consistency,": [
+      96
+     ],
+     "construct": [
+      75
+     ],
+     "conveys": [
+      31
+     ],
+     "creating": [
+      42
+     ],
+     "cues": [
+      87
+     ],
+     "data": [
+      77
+     ],
+     "datasets.": [
+      120
+     ],
+     "decoding": [
+      146
+     ],
+     "demonstrate": [
+      143
+     ],
+     "distribution": [
+      139
+     ],
+     "distribution.": [
+      73
+     ],
+     "divergent": [
+      12
+     ],
+     "do": [
+      25
+     ],
+     "effective": [
+      167
+     ],
+     "establish": [
+      161
+     ],
+     "evaluate": [
+      109
+     ],
+     "even": [
+      48
+     ],
+     "express": [
+      65
+     ],
+     "expression": [
+      156
+     ],
+     "faithfully": [
+      67
+     ],
+     "faithfully.": [
+      175
+     ],
+     "faithfulness": [
+      44,
+      129
+     ],
+     "findings": [
+      160
+     ],
+     "fine-tuning": [
+      58
+     ],
+     "forms": [
+      153
+     ],
+     "gap": [
+      45
+     ],
+     "gap,": [
+      130
+     ],
+     "generated": [
+      15
+     ],
+     "hedged": [
+      21
+     ],
+     "hedgers,": [
+      150
+     ],
+     "hedges": [
+      84
+     ],
+     "in": [
+      22
+     ],
+     "information": [
+      33
+     ],
+     "instruction-tuned": [
+      62
+     ],
+     "introduce": [
+      52
+     ],
+     "introducing": [
+      136
+     ],
+     "knowledge,": [
+      41
+     ],
+     "language": [
+      1
+     ],
+     "minimal": [
+      137
+     ],
+     "miscommunicate": [
+      5
+     ],
+     "model": [
+      80,
+      102
+     ],
+     "models": [
+      2,
+      118
+     ],
+     "multiple": [
+      117
+     ],
+     "no": [
+      98
+     ],
+     "not": [
+      26
+     ],
+     "numerical).": [
+      158
+     ],
+     "of": [
+      38,
+      106,
+      149,
+      154
+     ],
+     "often": [
+      4
+     ],
+     "on": [
+      111
+     ],
+     "open-domain": [
+      112
+     ],
+     "or": [
+      20,
+      91
+     ],
+     "other": [
+      152
+     ],
+     "preserving": [
+      132
+     ],
+     "produce": [
+      11
+     ],
+     "prompts.": [
+      107
+     ],
+     "queries": [
+      9
+     ],
+     "question": [
+      113
+     ],
+     "reduces": [
+      127
+     ],
+     "reflect": [
+      27
+     ],
+     "repeated": [
+      8
+     ],
+     "requiring": [
+      97
+     ],
+     "responses": [
+      16
+     ],
+     "results": [
+      122
+     ],
+     "robustness": [
+      144
+     ],
+     "sample": [
+      95
+     ],
+     "samples": [
+      81
+     ],
+     "semantic": [
+      138
+     ],
+     "set": [
+      105
+     ],
+     "shift.": [
+      140
+     ],
+     "show": [
+      123
+     ],
+     "simple": [
+      165
+     ],
+     "state": [
+      37
+     ],
+     "strategies,": [
+      147
+     ],
+     "strong": [
+      49
+     ],
+     "substantially": [
+      126
+     ],
+     "such": [
+      88
+     ],
+     "supervision": [
+      99
+     ],
+     "teach": [
+      170
+     ],
+     "teaches": [
+      61
+     ],
+     "that": [
+      24,
+      46,
+      60,
+      124
+     ],
+     "the": [
+      35,
+      39,
+      101,
+      128
+     ],
+     "their": [
+      6,
+      70
+     ],
+     "this": [
+      28
+     ],
+     "to": [
+      64,
+      169,
+      172
+     ],
+     "training": [
+      76
+     ],
+     "typically": [
+      18
+     ],
+     "uncertain": [
+      36
+     ],
+     "uncertainty": [
+      66,
+      83,
+      155,
+      174
+     ],
+     "uncertainty:": [
+      7
+     ],
+     "underlying": [
+      71
+     ],
+     "unfaithful": [
+      32
+     ],
+     "unhedged": [
+      19
+     ],
+     "variability.": [
+      29
+     ],
+     "verbal": [
+      86
+     ],
+     "way": [
+      168
+     ],
+     "ways": [
+      23
+     ],
+     "while": [
+      131
+     ],
+     "with": [
+      82,
+      94
+     ],
+     "without": [
+      68
+     ],
+     "yet": [
+      14
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210120471",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+       }
+      ],
+      "author": {
+       "display_name": "Bryan Eikema",
+       "id": "https://openalex.org/A5059243935",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "NL",
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "PT",
+        "display_name": "Instituto de Telecomunicações",
+        "id": "https://openalex.org/I4210120471",
+        "lineage": [
+         "https://openalex.org/I4210120471"
+        ],
+        "ror": "https://ror.org/02ht4fk33",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+      ],
+      "raw_author_name": "Eikema, Bryan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210120471",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+       }
+      ],
+      "author": {
+       "display_name": "Evgenia Ilia",
+       "id": "https://openalex.org/A5092574996",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL",
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "PT",
+        "display_name": "Instituto de Telecomunicações",
+        "id": "https://openalex.org/I4210120471",
+        "lineage": [
+         "https://openalex.org/I4210120471"
+        ],
+        "ror": "https://ror.org/02ht4fk33",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+      ],
+      "raw_author_name": "Ilia, Evgenia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210120471",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+       }
+      ],
+      "author": {
+       "display_name": "José G. C. de Souza",
+       "id": "https://openalex.org/A5103075338",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6344-7633"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6344-7633",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL",
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "PT",
+        "display_name": "Instituto de Telecomunicações",
+        "id": "https://openalex.org/I4210120471",
+        "lineage": [
+         "https://openalex.org/I4210120471"
+        ],
+        "ror": "https://ror.org/02ht4fk33",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+      ],
+      "raw_author_name": "de Souza, José G. C.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210120471",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+       }
+      ],
+      "author": {
+       "display_name": "Chrysoula Zerva",
+       "id": "https://openalex.org/A5004372721",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4031-9492"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4031-9492",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL",
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "PT",
+        "display_name": "Instituto de Telecomunicações",
+        "id": "https://openalex.org/I4210120471",
+        "lineage": [
+         "https://openalex.org/I4210120471"
+        ],
+        "ror": "https://ror.org/02ht4fk33",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+      ],
+      "raw_author_name": "Zerva, Chrysoula",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210120471",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+       }
+      ],
+      "author": {
+       "display_name": "Wilker Ferreira Aziz",
+       "id": "https://openalex.org/A5074142241",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2093-3866"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2093-3866",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "NL",
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "PT",
+        "display_name": "Instituto de Telecomunicações",
+        "id": "https://openalex.org/I4210120471",
+        "lineage": [
+         "https://openalex.org/I4210120471"
+        ],
+        "ror": "https://ror.org/02ht4fk33",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Amsterdam △ Outsystems ⋉ Instituto de Telecomunicações"
+      ],
+      "raw_author_name": "Aziz, Wilker",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2510.12587",
+    "id": "https://openalex.org/W4415270619",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2510.12587",
+     "id": "pmh:oai:arXiv.org:2510.12587",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2510.12587",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2510.12587",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Teaching Language Models to Faithfully Express their Uncertainty"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      4
+     ],
+     "API-based": [
+      202
+     ],
+     "Additionally,": [
+      188
+     ],
+     "As": [
+      0
+     ],
+     "For": [
+      30
+     ],
+     "However,": [
+      51
+     ],
+     "In": [
+      92
+     ],
+     "LLM": [
+      128
+     ],
+     "LLMs": [
+      16,
+      62
+     ],
+     "Many": [
+      76
+     ],
+     "Using": [
+      134
+     ],
+     "We": [
+      118,
+      155
+     ],
+     "a": [
+      83,
+      120
+     ],
+     "allow": [
+      201
+     ],
+     "an": [
+      127
+     ],
+     "and": [
+      214
+     ],
+     "annotated": [
+      148
+     ],
+     "answer": [
+      27,
+      111
+     ],
+     "any": [
+      218
+     ],
+     "applied": [
+      196
+     ],
+     "are": [
+      5,
+      63,
+      179,
+      210
+     ],
+     "at": [
+      45,
+      185
+     ],
+     "baselines,": [
+      175
+     ],
+     "baselines.": [
+      221
+     ],
+     "be": [
+      37,
+      98,
+      195
+     ],
+     "becomes": [
+      12
+     ],
+     "black-box": [
+      198
+     ],
+     "both": [
+      211
+     ],
+     "calculate": [
+      79
+     ],
+     "calibrated": [
+      131
+     ],
+     "can": [
+      194
+     ],
+     "capability": [
+      20
+     ],
+     "cases,": [
+      94
+     ],
+     "communicate": [
+      22
+     ],
+     "communicated": [
+      67
+     ],
+     "compared": [
+      172
+     ],
+     "confidence": [
+      85,
+      108
+     ],
+     "confidence,": [
+      56
+     ],
+     "confidence.": [
+      50
+     ],
+     "confidences": [
+      162
+     ],
+     "confidences,": [
+      68
+     ],
+     "confidences.": [
+      133
+     ],
+     "correct.": [
+      29
+     ],
+     "correlate": [
+      164
+     ],
+     "create": [
+      146
+     ],
+     "current": [
+      61
+     ],
+     "data": [
+      136
+     ],
+     "demonstrate": [
+      190
+     ],
+     "distillation,": [
+      124
+     ],
+     "effective": [
+      213
+     ],
+     "efficient": [
+      216
+     ],
+     "error": [
+      43,
+      58,
+      168
+     ],
+     "estimate": [
+      102
+     ],
+     "estimates": [
+      141,
+      206
+     ],
+     "estimating": [
+      82
+     ],
+     "even": [
+      170
+     ],
+     "examples": [
+      147
+     ],
+     "express": [
+      55
+     ],
+     "expressed": [
+      47
+     ],
+     "expressions": [
+      33
+     ],
+     "factual": [
+      9
+     ],
+     "find": [
+      156
+     ],
+     "fine-tuning,": [
+      203
+     ],
+     "fine-tuning.": [
+      154
+     ],
+     "for": [
+      8,
+      15,
+      72,
+      152
+     ],
+     "generated.": [
+      91
+     ],
+     "have": [
+      18
+     ],
+     "held-out": [
+      135
+     ],
+     "highlighting": [
+      69
+     ],
+     "how": [
+      114
+     ],
+     "however,": [
+      95
+     ],
+     "important": [
+      14
+     ],
+     "in": [
+      86,
+      109,
+      205
+     ],
+     "inconsistent": [
+      64
+     ],
+     "increasingly": [
+      6
+     ],
+     "inference": [
+      186
+     ],
+     "initial": [
+      139
+     ],
+     "is": [
+      28,
+      116
+     ],
+     "it": [
+      11,
+      90,
+      96,
+      115
+     ],
+     "language": [
+      2
+     ],
+     "large": [
+      1
+     ],
+     "level": [
+      48
+     ],
+     "lexical": [
+      80
+     ],
+     "likelihood": [
+      24
+     ],
+     "map": [
+      138
+     ],
+     "may": [
+      97
+     ],
+     "meaningful": [
+      143
+     ],
+     "meaningful,": [
+      38
+     ],
+     "method": [
+      159,
+      193
+     ],
+     "methods": [
+      78
+     ],
+     "methods.": [
+      75
+     ],
+     "model's": [
+      84,
+      107
+     ],
+     "models": [
+      3,
+      199
+     ],
+     "more": [
+      13,
+      99,
+      180,
+      212,
+      215
+     ],
+     "need": [
+      71
+     ],
+     "observed": [
+      167
+     ],
+     "of": [
+      34,
+      49,
+      60,
+      113,
+      177,
+      207,
+      219
+     ],
+     "or": [
+      105
+     ],
+     "our": [
+      158,
+      192,
+      220
+     ],
+     "prior": [
+      77
+     ],
+     "probabilities": [
+      151
+     ],
+     "probabilities,": [
+      144
+     ],
+     "procedure,": [
+      122
+     ],
+     "prompted": [
+      53
+     ],
+     "propose": [
+      119
+     ],
+     "quantification": [
+      74
+     ],
+     "question-answering,": [
+      10
+     ],
+     "rates": [
+      44,
+      59
+     ],
+     "rates,": [
+      169
+     ],
+     "reflect": [
+      41
+     ],
+     "regardless": [
+      112
+     ],
+     "resulting": [
+      204
+     ],
+     "semantic": [
+      103,
+      132
+     ],
+     "should": [
+      40
+     ],
+     "simple": [
+      121
+     ],
+     "slower": [
+      184
+     ],
+     "some": [
+      93,
+      176
+     ],
+     "specific": [
+      88
+     ],
+     "string": [
+      89
+     ],
+     "strong": [
+      174
+     ],
+     "supervised": [
+      153
+     ],
+     "teach": [
+      126
+     ],
+     "than": [
+      181,
+      217
+     ],
+     "that": [
+      25,
+      157,
+      163,
+      191,
+      200,
+      209
+     ],
+     "the": [
+      19,
+      23,
+      42,
+      46,
+      57,
+      70,
+      87,
+      106,
+      110
+     ],
+     "their": [
+      26,
+      66
+     ],
+     "these": [
+      31
+     ],
+     "they": [
+      39
+     ],
+     "time.": [
+      187
+     ],
+     "times": [
+      183
+     ],
+     "to": [
+      17,
+      21,
+      36,
+      54,
+      101,
+      125,
+      129,
+      137,
+      142,
+      173,
+      197
+     ],
+     "twenty": [
+      182
+     ],
+     "uncertainty": [
+      35,
+      73,
+      123,
+      140,
+      208
+     ],
+     "uncertainty,": [
+      81,
+      104
+     ],
+     "used": [
+      7
+     ],
+     "useful": [
+      100
+     ],
+     "verbalize": [
+      130
+     ],
+     "verbalized": [
+      32,
+      150,
+      161
+     ],
+     "verbalized.": [
+      117
+     ],
+     "we": [
+      145,
+      189
+     ],
+     "well": [
+      165
+     ],
+     "when": [
+      52,
+      171
+     ],
+     "which": [
+      178
+     ],
+     "with": [
+      65,
+      149,
+      166
+     ],
+     "yields": [
+      160
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Department of Computer Science Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Sophia Hager",
+       "id": "https://openalex.org/A5113264755",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science Johns Hopkins University"
+      ],
+      "raw_author_name": "Hager, Sophia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Department of Computer Science Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "David M. Mueller",
+       "id": "https://openalex.org/A5020643247",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3851-2672"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3851-2672",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science Johns Hopkins University"
+      ],
+      "raw_author_name": "Mueller, David",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Department of Computer Science Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Kevin Duh",
+       "id": "https://openalex.org/A5070418792",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8107-4383"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8107-4383",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science Johns Hopkins University"
+      ],
+      "raw_author_name": "Duh, Kevin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Department of Computer Science Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Nicholas Andrews",
+       "id": "https://openalex.org/A5111560316",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science Johns Hopkins University"
+      ],
+      "raw_author_name": "Andrews, Nicholas",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2503.14749",
+    "id": "https://openalex.org/W4414902044",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2503.14749",
+     "id": "pmh:oai:arXiv.org:2503.14749",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2503.14749",
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "pdf_url": "https://arxiv.org/pdf/2503.14749",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Uncertainty Distillation: Teaching Language Models to Express Semantic Confidence"
+   },
+   {
+    "abstract_inverted_index": {
+     "(an": [
+      88
+     ],
+     "47%)": [
+      91
+     ],
+     "As": [
+      0
+     ],
+     "In": [
+      23
+     ],
+     "LM": [
+      100,
+      113
+     ],
+     "LM-articulated": [
+      45
+     ],
+     "LMs": [
+      15,
+      29,
+      55,
+      70
+     ],
+     "Lastly,": [
+      123
+     ],
+     "Our": [
+      144
+     ],
+     "We": [
+      47,
+      95
+     ],
+     "a": [
+      12
+     ],
+     "against": [
+      140
+     ],
+     "alignment": [
+      133
+     ],
+     "among": [
+      92
+     ],
+     "and": [
+      37,
+      52,
+      106,
+      134,
+      153,
+      157
+     ],
+     "answering": [
+      62
+     ],
+     "applications.": [
+      22
+     ],
+     "appropriately": [
+      17
+     ],
+     "are": [
+      56,
+      119,
+      138
+     ],
+     "average": [
+      89
+     ],
+     "be": [
+      72,
+      81
+     ],
+     "becomes": [
+      3
+     ],
+     "behave": [
+      41
+     ],
+     "biased": [
+      139
+     ],
+     "but": [
+      78
+     ],
+     "by": [
+      102,
+      121
+     ],
+     "can": [
+      71
+     ],
+     "certainty.": [
+      122
+     ],
+     "communicate": [
+      18
+     ],
+     "conducting": [
+      103
+     ],
+     "confidence": [
+      31
+     ],
+     "confidences,": [
+      77
+     ],
+     "confident": [
+      93
+     ],
+     "datasets": [
+      128
+     ],
+     "default": [
+      5
+     ],
+     "deployed": [
+      50
+     ],
+     "design": [
+      155
+     ],
+     "downstream": [
+      21,
+      39
+     ],
+     "error": [
+      86
+     ],
+     "even": [
+      64
+     ],
+     "examine": [
+      48
+     ],
+     "experiments": [
+      105
+     ],
+     "explicitly": [
+      73
+     ],
+     "express": [
+      59,
+      76
+     ],
+     "facing": [
+      150
+     ],
+     "find": [
+      53,
+      135
+     ],
+     "for": [
+      7,
+      14
+     ],
+     "forward.": [
+      161
+     ],
+     "generations,": [
+      114
+     ],
+     "harms": [
+      149
+     ],
+     "heavily": [
+      111
+     ],
+     "high": [
+      85
+     ],
+     "highlights": [
+      146
+     ],
+     "how": [
+      28,
+      38
+     ],
+     "human": [
+      104
+     ],
+     "human-AI": [
+      8
+     ],
+     "human-LM": [
+      151
+     ],
+     "humans": [
+      137
+     ],
+     "in": [
+      20,
+      32,
+      42,
+      84,
+      130
+     ],
+     "incorporate": [
+      30
+     ],
+     "incorrect": [
+      68
+     ],
+     "interaction,": [
+      9
+     ],
+     "interactions": [
+      152
+     ],
+     "interface": [
+      6
+     ],
+     "investigate": [
+      27,
+      125
+     ],
+     "is": [
+      11
+     ],
+     "language": [
+      2,
+      36
+     ],
+     "marked": [
+      120
+     ],
+     "mitigating": [
+      158
+     ],
+     "models": [
+      51
+     ],
+     "moving": [
+      160
+     ],
+     "natural": [
+      1,
+      35
+     ],
+     "need": [
+      13
+     ],
+     "new": [
+      147
+     ],
+     "not": [
+      117
+     ],
+     "of": [
+      90,
+      99
+     ],
+     "on": [
+      112
+     ],
+     "or": [
+      116
+     ],
+     "overconfidence": [
+      101
+     ],
+     "overconfident,": [
+      82
+     ],
+     "post": [
+      131
+     ],
+     "preference-annotated": [
+      127
+     ],
+     "produce": [
+      67
+     ],
+     "prompted": [
+      74
+     ],
+     "proposes": [
+      154
+     ],
+     "publicly": [
+      49
+     ],
+     "questions": [
+      63
+     ],
+     "rates": [
+      87
+     ],
+     "recommendations": [
+      156
+     ],
+     "reluctant": [
+      57
+     ],
+     "rely": [
+      110
+     ],
+     "response": [
+      43
+     ],
+     "responses": [
+      33
+     ],
+     "responses.": [
+      69,
+      94
+     ],
+     "resulting": [
+      83
+     ],
+     "risks": [
+      98
+     ],
+     "safety": [
+      148
+     ],
+     "show": [
+      107
+     ],
+     "strategies": [
+      159
+     ],
+     "tend": [
+      79
+     ],
+     "test": [
+      96
+     ],
+     "texts": [
+      141
+     ],
+     "that": [
+      54,
+      108,
+      136
+     ],
+     "the": [
+      4,
+      97,
+      126
+     ],
+     "there": [
+      10
+     ],
+     "they": [
+      66,
+      118
+     ],
+     "this": [
+      24
+     ],
+     "to": [
+      16,
+      44,
+      58,
+      75,
+      80
+     ],
+     "training": [
+      132
+     ],
+     "uncertainties": [
+      19,
+      60
+     ],
+     "uncertainties.": [
+      46
+     ],
+     "uncertainty.": [
+      143
+     ],
+     "used": [
+      129
+     ],
+     "users": [
+      40,
+      109
+     ],
+     "via": [
+      34
+     ],
+     "we": [
+      26,
+      124
+     ],
+     "when": [
+      61,
+      65
+     ],
+     "whether": [
+      115
+     ],
+     "with": [
+      142
+     ],
+     "work": [
+      145
+     ],
+     "work,": [
+      25
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University ,"
+       }
+      ],
+      "author": {
+       "display_name": "Kaitlyn Zhou",
+       "id": "https://openalex.org/A5031278789",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8804-8161"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8804-8161",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Allen Institute for AI",
+       "Stanford University ,"
+      ],
+      "raw_author_name": "Kaitlyn Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       }
+      ],
+      "author": {
+       "display_name": "Jena Hwang",
+       "id": "https://openalex.org/A5107489273",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for AI"
+      ],
+      "raw_author_name": "Jena Hwang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1174212"
+        ],
+        "raw_affiliation_string": "University of Southern California ,"
+       }
+      ],
+      "author": {
+       "display_name": "Xiang Ren",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Southern California",
+        "id": "https://openalex.org/I1174212",
+        "lineage": [
+         "https://openalex.org/I1174212"
+        ],
+        "ror": "https://ror.org/03taz7m60",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for AI",
+       "University of Southern California ,"
+      ],
+      "raw_author_name": "Xiang Ren",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University ,"
+       }
+      ],
+      "author": {
+       "display_name": "Maarten Sap",
+       "id": "https://openalex.org/A5015128745",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0701-4654"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0701-4654",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for AI",
+       "Carnegie Mellon University ,"
+      ],
+      "raw_author_name": "Maarten Sap",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.198",
+    "id": "https://openalex.org/W4402671787",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.acl-long.198",
+     "id": "doi:10.18653/v1/2024.acl-long.198",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2024.acl-long.198",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.acl-long.198.pdf",
+     "raw_source_name": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Relying on the Unreliable: The Impact of Language Models’ Reluctance to Express Uncertainty"
+   }
+  ]
+ }
+}

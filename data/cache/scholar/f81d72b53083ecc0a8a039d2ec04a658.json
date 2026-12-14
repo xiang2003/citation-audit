@@ -1,0 +1,240 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Retrieval-Augmented Generation for Question Answering J. Yin",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.6530458",
+     "abstract": "<jats:p>This study examines the use of Retrieval-Augmented Generation (RAG) for question answering (QA) in the construction domain. The purpose of the study is to analyze a RAG architecture and compare its retrieval quality with previously reported results for earlier retrieval-based QA approaches. Methodologically, the study first reviews earlier retrieval-based QA approaches used in the construction field. A RAG-based prototype was then implemented and evaluated on 86 construction-related questions. Retrieval quality was measured with Mean Reciprocal Rank (MRR), while answer correctness was evaluated manually using answer accuracy. The system combines vector-based passage retrieval with answer generation by a GPT model. The findings show that the prototype achieved an MRR of 0.65 for passage retrieval, which is slightly higher than previously reported values of about 0.55 for earlier retrieval-based QA in the same domain. The answer accuracy was 0.79. These results indicate that even a simple RAG architecture can provide useful answers in a specialized domain. The originality of the study lies in a methodological comparison between RAG-based and earlier retrieval-based QA results in the construction domain. In practical terms, the results highlight the value of RAG for professional information systems and digital libraries by enabling users to obtain direct answers instead of full documents. At the same time, expert verification remains important because generated answers may include unsupported details.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Busch",
+       "given": "Dimitri",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Question Answering in the Construction Domain Using Retrieval-Augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.22541/au.177499050.00368942/v1",
+     "abstract": "<jats:p>Multi-hop question answering in high-stakes professional domains presents significant challenges, as Large Language Models (LLMs) often suffer from hallucinations and lack specific domain knowledge. Existing Retrieval-Augmented Generation (RAG) frameworks, while grounding LLM responses, often struggle with multi-hop reasoning due to static retrieval, inadequate contextual fusion, and lack of self-correction. To address these limitations, we propose Dynamic Multi-Hop RAG (DMH-RAG), built upon the LLaMA model. DMH-RAG integrates iterative query refinement with dynamic retrieval, a Contextual Belief Graph (CBG) for knowledge structuring, and a belief-driven self-correction for factual consistency. Experiments on financial QA benchmarks demonstrate DMH-RAG's superior performance in retrieval and answer generation, surpassing state-of-the-art baselines. Ablation studies and human evaluations further validate the critical contribution of each component to enhanced factuality, coherence, and completeness. While incurring increased computational overhead, DMH-RAG offers a significant step towards reliable and precise multi-hop QA in critically sensitive professional applications.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-8106-3675",
+       "affiliation": [
+        {
+         "name": "Xihua University"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhu",
+       "given": "Jingxuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Xihua University"
+        }
+       ],
+       "family": "Tong",
+       "given": "Yunxi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        31
+       ]
+      ]
+     },
+     "title": [
+      "Dynamic Multi-Hop Retrieval-Augmented Generation Framework for Professional Domain Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5390467",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Tura",
+       "given": "Zinawork  Assefa",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "title": [
+      "Improving Amharic Legal Question Answering with Retrieval-Augmented Generation and Locally-Sourced Data"
+     ]
+    },
+    {
+     "DOI": "10.70609/g-tech.v10i3.10019",
+     "abstract": "<jats:p>Academic service units need question-answering systems that respond quickly while remaining aligned with institutional regulations. This study provides a controlled, deployment-oriented comparison of a lightweight FAQ chatbot and a Retrieval-Augmented Generation (RAG) chatbot for academic-service question answering. The novelty lies in evaluating both prototypes against the same version-controlled official-document scope, the same 60-question dataset, category-level service cases, paired statistical tests, inter-rater reliability, and RAGAS retrieval-quality metrics. The questions covered registration, KRS/KHS, schedules, tuition payment, thesis or final project, and administrative letters. Three validators assessed accuracy, relevance, response effectiveness, and response time using official documents as the reference standard. RAG achieved 88.33% accuracy, a mean relevance score of 4.48/5, and 86.67% response effectiveness; FAQ achieved 68.33%, 3.46/5, and 65.00%, respectively. Paired tests confirmed significant advantages for RAG in accuracy, relevance, and effectiveness, while FAQ was significantly faster (0.62 s vs 2.41 s). RAGAS evaluation showed context precision of 0.86, context recall of 0.82, faithfulness of 0.89, and answer relevancy of 0.91. The findings support a cautious hybrid strategy: FAQ for stable repetitive requests and RAG for contextual, document-dependent questions, subject to broader testing with live queries and stronger retrieval baselines.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Suherwin",
+       "given": "Suherwin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Zainuddin",
+       "given": "Moh.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Rachmat",
+       "given": "Rachmat",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "G-Tech: Jurnal Teknologi Terapan"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        4
+       ]
+      ]
+     },
+     "title": [
+      "Comparing FAQ-Based and Retrieval-Augmented Generation Chatbots for Academic Service Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-10186581/v1",
+     "abstract": "<title>Abstract</title>\n                <p>Large Language Models (LLMs) deployed in pharmaceutical question-answering applications frequently generate clinically dangerous hallucinations — factually incorrect outputs that pose serious patient-safety risks. We propose and evaluate a Retrieval-Augmented Generation (RAG) pipeline that grounds LLM responses in a curated, citation-verified pharmaceutical knowledge base. The system combines dense passage retrieval using Sentence-BERT embeddings, FAISS vector indexing, cross-encoder re-ranking, and Llama 3.2 generation. Evaluated on a purpose-built dataset of 150 drug-related question–answer pairs spanning ten commonly used medications and multiple information categories, our RAG system reduces the hallucination rate from 47.8% to 12.3% — a 74.3% relative reduction — while improving Faithfulness from 0.52 to 0.87 and Factual Accuracy from 0.54 to 0.89. A clinical case study on warfarin–ibuprofen interaction demonstrates that RAG responses provide verifiable, citation-grounded information where the baseline produces potentially life-threatening misinformation. These results establish retrieval-augmented architectures as the preferred approach for safety-critical pharmaceutical AI and provide an open, reproducible evaluation framework.</p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Dronacharya Group of Institutions"
+        }
+       ],
+       "family": "Kumar",
+       "given": "Pratik",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Dronacharya Group of Institutions"
+        }
+       ],
+       "family": "Verma",
+       "given": "Rajat",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        5
+       ]
+      ]
+     },
+     "title": [
+      "Retrieval-Augmented Generation for Reducing Hallucinations in Drug-Related Question Answering Systems"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 1538107
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

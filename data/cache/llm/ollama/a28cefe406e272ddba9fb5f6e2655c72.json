@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"To address the challenges of handling heterogeneous query streams, researchers have proposed frameworks such as Uncertainty-Guided Graph-Enhanced Retrieval-Augmented Generation [R10] and Trustworthy Retrieval Augmented Question Answering [R18].\"\"\"\n\nCited paper:\nTitle: Uncertainty‑Guided Graph‑Enhanced Retrieval‑ Augmented Generation for Adaptive Open‑Domain Question Answering\nAbstract: Retrieval‑Augmented Generation (RAG) systems encounter persistent challenges when processing heterogeneous query streams that span factual recall, single‑step evidence lookup, and multi‑hop cross‑document reasoning. Ex‑isting adaptive frameworks rely on hard routing thresholds derived from post‑hoc confidence calibration, mak‑ing them brittle under distribution shifts at complexity boundaries. This paper proposes the Uncertainty‑Guided Graph‑Enhanced Retrieval‑Augmented Generation framework (UG‑GRAG), which replaces threshold‑based rout‑ing with a continuous Bayesian uncertainty encoder that produces distributional complexity scores. These scores drive a dynamic graph expansion mechanism that grows entity‑relation subgraphs proportionally to predicted un‑ certainty, collapsing multi‑hop evidence chains through message‑passing aggregation in a single differentiable pass. A Graph‑Conditioned Confidence‑Aware Reciprocal Rank Fusion module (GCA‑RRF) then re‑weights evi‑dence passages jointly by source reliability, subgraph relevance, and uncertainty magnitude. Experiments on MS MARCO and HotpotQA demonstrate that UG‑GRAG achieves a classifier accuracy of 87.3% and a Macro‑F1 of 86.8%, with an Expected Calibration Error of 1.4%. End‑to‑end evaluation yields Exact Match of 53.1%, token‑level F1 of 65.7%, and nDCG@5 of 0.861 at a retrieval latency of 538 ms. These results represent consistent gains over fixed‑pipeline RAG and state‑of‑the‑art adaptive baselines, confirming that continuous uncertainty quantification cou‑pled with graph‑structured retrieval improves both answer quality and evidence coverage across heterogeneous\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 51,
+   "model": "phi4:14b",
+   "prompt_eval_count": 616
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract clearly describes the Uncertainty-Guided Graph-Enhanced Retrieval-Augmented Generation framework, which aligns with the sentence's attribution of addressing challenges in handling heterogeneous query streams.\"}"
+ }
+}

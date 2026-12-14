@@ -1,0 +1,185 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t06",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1280,
+    "prompt_tokens": 3712
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Daniel Deutsch",
+          "Juraj Juraska",
+          "Mara Finkelstein",
+          "Markus Freitag"
+        ],
+        "key": "R1",
+        "title": "Training and Meta-Evaluating Machine Translation Evaluation Metrics at the Paragraph Level",
+        "venue": "Conference on Machine Translation (WMT)",
+        "year": 2023
+      },
+      "R10": {
+        "authors": [
+          "Stefano Perrella",
+          "Lorenzo Proietti",
+          "Alessandro Scirè",
+          "Edoardo Barba",
+          "Roberto Navigli"
+        ],
+        "key": "R10",
+        "title": "Guardians of the Machine Translation Meta-Evaluation: Sentinel Metrics Fall In!",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2024
+      },
+      "R14": {
+        "authors": [
+          "Kristen Parton",
+          "Joel Tetreault",
+          "Nitin Madnani",
+          "Martin S. Chodorow"
+        ],
+        "key": "R14",
+        "title": "E-rating Machine Translation",
+        "venue": "Columbia Academic Commons (Columbia University)",
+        "year": 2011
+      },
+      "R19": {
+        "authors": [
+          "Lucian Vlad Lita",
+          "Monica Rogati",
+          "Alon Lavie"
+        ],
+        "key": "R19",
+        "title": "BLANC: learning evaluation metrics for MT",
+        "venue": "n/a",
+        "year": 2005
+      },
+      "R2": {
+        "authors": [
+          "Nuno M. Guerreiro",
+          "Ricardo Rei",
+          "Daan van Stigt",
+          "Luísa Coheur",
+          "Pierre Colombo",
+          "André F. T. Martins"
+        ],
+        "key": "R2",
+        "title": "x comet: Transparent Machine Translation Evaluation through Fine-grained Error Detection",
+        "venue": "Transactions of the Association for Computational Linguistics",
+        "year": 2024
+      },
+      "R4": {
+        "authors": [
+          "Marzena Karpinska",
+          "Nishant Raj",
+          "Katherine Thai",
+          "Yixiao Song",
+          "Ankita Gupta",
+          "Mohit Iyyer"
+        ],
+        "key": "R4",
+        "title": "DEMETR: Diagnosing Evaluation Metrics for Translation",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2022
+      },
+      "R8": {
+        "authors": [
+          "Christoph Leiter",
+          "Piyawat Lertvittayakumjorn",
+          "Marina Fomicheva",
+          "Zhao, Wei",
+          "Yang Gao",
+          "Steffen Eger"
+        ],
+        "key": "R8",
+        "title": "Towards Explainable Evaluation Metrics for Machine Translation",
+        "venue": "arXiv",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R4"
+        ],
+        "text": "While traditional automatic evaluation metrics like BLEU rely on surface-level string overlap and lack transparency regarding complex errors, newer learned metrics leverage pretrained language models to better correlate with human quality judgments [R4]."
+      },
+      {
+        "cites": [
+          "R14"
+        ],
+        "text": "Early machine learning approaches such as MTeRater utilized automated essay scoring features to assess translation fluency without direct comparisons to reference translations [R14]."
+      },
+      {
+        "cites": [
+          "R19"
+        ],
+        "text": "Similarly, trainable dynamic metrics like BLANC were introduced to automatically optimize evaluation models to correlate well with human criteria such as adequacy and fluency [R19]."
+      },
+      {
+        "cites": [
+          "R8"
+        ],
+        "text": "To address the opacity of black-box large language models used in current neural metrics like COMET and BERTScore, recent research emphasizes the critical need for explainability to foster wider community acceptance [R8]."
+      },
+      {
+        "cites": [
+          "R2"
+        ],
+        "text": "Furthermore, advanced fine-grained error detection models such as xcomet aim to bridge the gap between single-score neural evaluations and granular, error-categorizing strategies [R2]."
+      },
+      {
+        "cites": [
+          "R4"
+        ],
+        "text": "In parallel, diagnostic datasets like DEMETR have been developed to shed light on the internal behavior of these opaque learned metrics [R4]."
+      },
+      {
+        "cites": [
+          "R10"
+        ],
+        "text": "At the same time, the Conference on Machine Translation (WMT) metrics shared tasks continuously conduct meta-evaluations to rank metrics based on human judgment correlation, though their frameworks face ongoing challenges due to neural metric opacity [R10]."
+      },
+      {
+        "cites": [
+          "R1"
+        ],
+        "text": "To extend these evaluation techniques beyond sentences, recent methods have successfully benchmarked existing metrics and trained new learned evaluation models at the paragraph level [R1]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "cf5f4c9935b1d66636b25f3e14c993db40ad0db530cc1b7e2c014ff128d8f5cd",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"While traditional automatic evaluation metrics like BLEU rely on surface-level string overlap and lack transparency regarding complex errors, newer learned metrics leverage pretrained language models to better correlate with human quality judgments [R4].\",\n      \"cites\": [\n        \"R4\"\n      ]\n    },\n    {\n      \"text\": \"Early machine learning approaches such as MTeRater utilized automated essay scoring features to assess translation fluency without direct comparisons to reference translations [R14].\",\n      \"cites\": [\n        \"R14\"\n      ]\n    },\n    {\n      \"text\": \"Similarly, trainable dynamic metrics like BLANC were introduced to automatically optimize evaluation models to correlate well with human criteria such as adequacy and fluency [R19].\",\n      \"cites\": [\n        \"R19\"\n      ]\n    },\n    {\n      \"text\": \"To address the opacity of black-box large language models used in current neural metrics like COMET and BERTScore, recent research emphasizes the critical need for explainability to foster wider community acceptance [R8].\",\n      \"cites\": [\n        \"R8\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, advanced fine-grained error detection models such as xcomet aim to bridge the gap between single-score neural evaluations and granular, error-categorizing strategies [R2].\",\n      \"cites\": [\n        \"R2\"\n      ]\n    },\n    {\n      \"text\": \"In parallel, diagnostic datasets like DEMETR have been developed to shed light on the internal behavior of these opaque learned metrics [R4].\",\n      \"cites\": [\n        \"R4\"\n      ]\n    },\n    {\n      \"text\": \"At the same time, the Conference on Machine Translation (WMT) metrics shared tasks continuously conduct meta-evaluations to rank metrics based on human judgment correlation, though their frameworks face ongoing challenges due to neural metric opacity [R10].\",\n      \"cites\": [\n        \"R10\"\n      ]\n    },\n    {\n      \"text\": \"To extend these evaluation techniques beyond sentences, recent methods have successfully benchmarked existing metrics and trained new learned evaluation models at the paragraph level [R1].\",\n      \"cites\": [\n        \"R1\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R1\",\n      \"title\": \"Training and Meta-Evaluating Machine Translation Evaluation Metrics at the Paragraph Level\",\n      \"authors\": [\n        \"Daniel Deutsch\",\n        \"Juraj Juraska\",\n        \"Mara Finkelstein\",\n        \"Markus Freitag\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"Conference on Machine Translation (WMT)\"\n    },\n    {\n      \"key\": \"R2\",\n      \"title\": \"x comet: Transparent Machine Translation Evaluation through Fine-grained Error Detection\",\n      \"authors\": [\n        \"Nuno M. Guerreiro\",\n        \"Ricardo Rei\",\n        \"Daan van Stigt\",\n        \"Luísa Coheur\",\n        \"Pierre Colombo\",\n        \"André F. T. Martins\"\n      ],\n      \"year\": 2024,\n      \"venue\": \"Transactions of the Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"R4\",\n      \"title\": \"DEMETR: Diagnosing Evaluation Metrics for Translation\",\n      \"authors\": [\n        \"Marzena Karpinska\",\n        \"Nishant Raj\",\n        \"Katherine Thai\",\n        \"Yixiao Song\",\n        \"Ankita Gupta\",\n        \"Mohit Iyyer\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R8\",\n      \"title\": \"Towards Explainable Evaluation Metrics for Machine Translation\",\n      \"authors\": [\n        \"Christoph Leiter\",\n        \"Piyawat Lertvittayakumjorn\",\n        \"Marina Fomicheva\",\n        \"Zhao, Wei\",\n        \"Yang Gao\",\n        \"Steffen Eger\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"arXiv\"\n    },\n    {\n      \"key\": \"R10\",\n      \"title\": \"Guardians of the Machine Translation Meta-Evaluation: Sentinel Metrics Fall In!\",\n      \"authors\": [\n        \"Stefano Perrella\",\n        \"Lorenzo Proietti\",\n        \"Alessandro Scirè\",\n        \"Edoardo Barba\",\n        \"Roberto Navigli\"\n      ],\n      \"year\": 2024,\n      \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"\n    },\n    {\n      \"key\": \"R14\",\n      \"title\": \"E-rating Machine Translation\",\n      \"authors\": [\n        \"Kristen Parton\",\n        \"Joel Tetreault\",\n        \"Nitin Madnani\",\n        \"Martin S. Chodorow\"\n      ],\n      \"year\": 2011,\n      \"venue\": \"Columbia Academic Commons (Columbia University)\"\n    },\n    {\n      \"key\": \"R19\",\n      \"title\": \"BLANC: learning evaluation metrics for MT\",\n      \"authors\": [\n        \"Lucian Vlad Lita\",\n        \"Monica Rogati\",\n        \"Alon Lavie\"\n      ],\n      \"year\": 2005,\n      \"venue\": \"n/a\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "evaluation of machine translation with learned metrics",
+  "topic_id": "t06"
+}

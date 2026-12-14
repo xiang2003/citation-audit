@@ -1,0 +1,52 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Bias in word embeddings"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "The power of machine learning systems not only promises great technical progress, but risks societal harm. As a recent example, researchers have shown that popular word embedding algorithms exhibit stereotypical biases, such as gender bias. The widespread use of these algorithms in machine learning systems, from automated translation services to curriculum vitae scanners, can amplify stereotypes in important contexts. Although methods have been developed to measure these biases and alter word embeddings to mitigate their biased representations, there is a lack of understanding in how word embedding bias depends on the training data. In this work, we develop a technique for understanding the origins of bias in word embeddings. Given a word embedding trained on a corpus, our method identifies how perturbing the corpus will affect the bias of the resulting embedding. This can be used to trace the origins of word embedding bias back to the original training documents. Using our method, one can investigate trends in the bias of the underlying corpus and identify subsets of documents whose removal would most reduce bias. We demonstrate our techniques on both a New York Times and Wikipedia corpus and find that our influence function-based approximations are very accurate.",
+    "authors": [
+     {
+      "authorId": "16233775",
+      "name": "Marc-Etienne Brunet"
+     },
+     {
+      "authorId": "2580176987",
+      "name": "Colleen Alkalay-Houlihan"
+     },
+     {
+      "authorId": "32071555",
+      "name": "Ashton Anderson"
+     },
+     {
+      "authorId": "1804104",
+      "name": "R. Zemel"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1810.03611",
+     "CorpusId": 52946942,
+     "DBLP": "conf/icml/BrunetAAZ19",
+     "DOI": "10.48550/arXiv.1810.03611",
+     "MAG": "2952186844"
+    },
+    "matchScore": 100.68169,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1810.03611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "de338882ca81b4ecf486f10b12ca71d4131d09f4",
+    "title": "Understanding the Origins of Bias in Word Embeddings",
+    "venue": "International Conference on Machine Learning",
+    "year": 2018
+   }
+  ]
+ }
+}

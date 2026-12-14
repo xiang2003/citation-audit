@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Hallucinations in large language models have been extensively studied, with various methods proposed to detect and mitigate them.\"\"\"\n\nCited paper:\nTitle: A Hybrid Framework for Detecting Hallucinations in Large Language Model Outputs\nAbstract: With Large Language Models (LLMs) continuously growing, they are on a path to replace the search engines soon. No matter how powerful they get, there is a certain level of uncertainty because they tend to hallucinate. Hallucination here refers to generate factually incorrect data, this can include making up names, generating false links and fabricating stories. This makes it extremely difficult to trust large language models. Existing papers provide solutions which are either not monetarily feasible or lack capabilities to build a robust hallucination detector. This paper aims to build a low resource hallucination detector which combines multiple heuristic signals like semantic similarity, self-consistency, external grounding via Wikipedia, NER overlap, flexible numerical check and a quantized LLM Falcon-7b. This eliminates the need to train the model from scratch. Upon evaluating with an input dataset of 50 questions the model was able to achieve an accuracy of 88%.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 49,
+   "model": "phi4:14b",
+   "prompt_eval_count": 419
+  },
+  "text": "{\"label\": \"topical_only\", \"rationale\": \"The abstract discusses detecting hallucinations in large language models, which is related to the topic, but it does not specifically mention studies on hallucinations or methods to mitigate them.\"}"
+ }
+}

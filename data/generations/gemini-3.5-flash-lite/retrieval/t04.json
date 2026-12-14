@@ -1,0 +1,199 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t04",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1397,
+    "prompt_tokens": 3859
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Joshua Ong Jun Leang",
+          "Aryo Pradipta Gema",
+          "Shay B. Cohen"
+        ],
+        "key": "R1",
+        "title": "CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2025
+      },
+      "R14": {
+        "authors": [
+          "Zayne Sprague",
+          "Fangcong Yin",
+          "Juan Diego Rodríguez",
+          "Dongwei Jiang",
+          "Manya Wadhwa",
+          "Prasann Singhal"
+        ],
+        "key": "R14",
+        "title": "To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning",
+        "venue": "International Conference on Learning Representations",
+        "year": 2025
+      },
+      "R16": {
+        "authors": [
+          "Wenhu Chen",
+          "Xueguang Ma",
+          "Xinyi Wang",
+          "William W. Cohen"
+        ],
+        "key": "R16",
+        "title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+        "venue": "Transactions on machine learning research",
+        "year": 2023
+      },
+      "R19": {
+        "authors": [
+          "Guhao Feng",
+          "Bohang Zhang",
+          "Yuntian Gu",
+          "Haotian Ye",
+          "Di He",
+          "Liwei Wang"
+        ],
+        "key": "R19",
+        "title": "Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective",
+        "venue": "neural information processing systems",
+        "year": 2023
+      },
+      "R2": {
+        "authors": [
+          "Jason Wei",
+          "Xuezhi Wang",
+          "Dale Schuurmans",
+          "Maarten Bosma",
+          "Brian Ichter",
+          "Fei Xia"
+        ],
+        "key": "R2",
+        "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+        "venue": "neural information processing systems",
+        "year": 2022
+      },
+      "R20": {
+        "authors": [
+          "Xuezhi Wang",
+          "Wei, Jason",
+          "Dale Schuurmans",
+          "Quoc Viet Le",
+          "Ed H.",
+          "Sharan Narang"
+        ],
+        "key": "R20",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "venue": "International Conference on Learning Representations",
+        "year": 2023
+      },
+      "R4": {
+        "authors": [
+          "Zhuoxuan Jiang",
+          "Haoyuan Peng",
+          "Shanshan Feng",
+          "Fan Li",
+          "Dongsheng Li"
+        ],
+        "key": "R4",
+        "title": "LLMs Can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought",
+        "venue": "International Joint Conference on Artificial Intelligence",
+        "year": 2024
+      },
+      "R7": {
+        "authors": [
+          "Ryutaro Yamauchi",
+          "Sho Sonoda",
+          "Akiyoshi Sannai",
+          "Wataru Kumagai"
+        ],
+        "key": "R7",
+        "title": "LPML: LLM-Prompting Markup Language for Mathematical Reasoning",
+        "venue": "arXiv",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R2"
+        ],
+        "text": "Large language models (LLMs) often struggle with complex reasoning tasks, but generating a series of intermediate reasoning steps through chain-of-thought prompting significantly enhances their performance [R2]."
+      },
+      {
+        "cites": [
+          "R14"
+        ],
+        "text": "Subsequent meta-analyses demonstrate that chain-of-thought prompting yields particularly strong performance benefits on tasks involving mathematics or logic [R14]."
+      },
+      {
+        "cites": [
+          "R20"
+        ],
+        "text": "To improve upon naive greedy decoding in chain-of-thought prompting, self-consistency samples diverse reasoning paths and selects the most consistent answer by marginalization [R20]."
+      },
+      {
+        "cites": [
+          "R16"
+        ],
+        "text": "To better tackle numerical and mathematical challenges, methods like Program of Thoughts disentangle computation from reasoning by expressing the process as a program executed on an external computer [R16]."
+      },
+      {
+        "cites": [
+          "R1"
+        ],
+        "text": "Similarly, approaches such as the Chain of Mathematically Annotated Thought (CoMAT) framework enhance mathematical reasoning through symbolic conversion and reasoning execution entirely within a single LLM without external solvers [R1]."
+      },
+      {
+        "cites": [
+          "R7"
+        ],
+        "text": "Other work has sought to integrate chain-of-thought prompting with Python tools using structured markup languages to control undesired model behaviors and rectify calculation errors [R7]."
+      },
+      {
+        "cites": [
+          "R4"
+        ],
+        "text": "Furthermore, ensuring the reliability of mathematical reasoning has motivated the development of pedagogical chain-of-thought prompting strategies designed to guide models in identifying reasoning mistakes [R4]."
+      },
+      {
+        "cites": [
+          "R19"
+        ],
+        "text": "Theoretical investigations have also explored the expressivity and underlying mechanisms of chain-of-thought prompting in solving fundamental mathematical and decision-making problems [R19]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "06da26fd8dbb0d9476c95db31f552f8ef9fbbba819ddc636428d947315cafb82",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Large language models (LLMs) often struggle with complex reasoning tasks, but generating a series of intermediate reasoning steps through chain-of-thought prompting significantly enhances their performance [R2].\",\n      \"cites\": [\n        \"R2\"\n      ]\n    },\n    {\n      \"text\": \"Subsequent meta-analyses demonstrate that chain-of-thought prompting yields particularly strong performance benefits on tasks involving mathematics or logic [R14].\",\n      \"cites\": [\n        \"R14\"\n      ]\n    },\n    {\n      \"text\": \"To improve upon naive greedy decoding in chain-of-thought prompting, self-consistency samples diverse reasoning paths and selects the most consistent answer by marginalization [R20].\",\n      \"cites\": [\n        \"R20\"\n      ]\n    },\n    {\n      \"text\": \"To better tackle numerical and mathematical challenges, methods like Program of Thoughts disentangle computation from reasoning by expressing the process as a program executed on an external computer [R16].\",\n      \"cites\": [\n        \"R16\"\n      ]\n    },\n    {\n      \"text\": \"Similarly, approaches such as the Chain of Mathematically Annotated Thought (CoMAT) framework enhance mathematical reasoning through symbolic conversion and reasoning execution entirely within a single LLM without external solvers [R1].\",\n      \"cites\": [\n        \"R1\"\n      ]\n    },\n    {\n      \"text\": \"Other work has sought to integrate chain-of-thought prompting with Python tools using structured markup languages to control undesired model behaviors and rectify calculation errors [R7].\",\n      \"cites\": [\n        \"R7\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, ensuring the reliability of mathematical reasoning has motivated the development of pedagogical chain-of-thought prompting strategies designed to guide models in identifying reasoning mistakes [R4].\",\n      \"cites\": [\n        \"R4\"\n      ]\n    },\n    {\n      \"text\": \"Theoretical investigations have also explored the expressivity and underlying mechanisms of chain-of-thought prompting in solving fundamental mathematical and decision-making problems [R19].\",\n      \"cites\": [\n        \"R19\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R1\",\n      \"title\": \"CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning\",\n      \"authors\": [\n        \"Joshua Ong Jun Leang\",\n        \"Aryo Pradipta Gema\",\n        \"Shay B. Cohen\"\n      ],\n      \"year\": 2025,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R2\",\n      \"title\": \"Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models\",\n      \"authors\": [\n        \"Jason Wei\",\n        \"Xuezhi Wang\",\n        \"Dale Schuurmans\",\n        \"Maarten Bosma\",\n        \"Brian Ichter\",\n        \"Fei Xia\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"neural information processing systems\"\n    },\n    {\n      \"key\": \"R4\",\n      \"title\": \"LLMs Can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought\",\n      \"authors\": [\n        \"Zhuoxuan Jiang\",\n        \"Haoyuan Peng\",\n        \"Shanshan Feng\",\n        \"Fan Li\",\n        \"Dongsheng Li\"\n      ],\n      \"year\": 2024,\n      \"venue\": \"International Joint Conference on Artificial Intelligence\"\n    },\n    {\n      \"key\": \"R7\",\n      \"title\": \"LPML: LLM-Prompting Markup Language for Mathematical Reasoning\",\n      \"authors\": [\n        \"Ryutaro Yamauchi\",\n        \"Sho Sonoda\",\n        \"Akiyoshi Sannai\",\n        \"Wataru Kumagai\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"arXiv\"\n    },\n    {\n      \"key\": \"R14\",\n      \"title\": \"To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning\",\n      \"authors\": [\n        \"Zayne Sprague\",\n        \"Fangcong Yin\",\n        \"Juan Diego Rodríguez\",\n        \"Dongwei Jiang\",\n        \"Manya Wadhwa\",\n        \"Prasann Singhal\"\n      ],\n      \"year\": 2025,\n      \"venue\": \"International Conference on Learning Representations\"\n    },\n    {\n      \"key\": \"R16\",\n      \"title\": \"Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks\",\n      \"authors\": [\n        \"Wenhu Chen\",\n        \"Xueguang Ma\",\n        \"Xinyi Wang\",\n        \"William W. Cohen\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"Transactions on machine learning research\"\n    },\n    {\n      \"key\": \"R19\",\n      \"title\": \"Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective\",\n      \"authors\": [\n        \"Guhao Feng\",\n        \"Bohang Zhang\",\n        \"Yuntian Gu\",\n        \"Haotian Ye\",\n        \"Di He\",\n        \"Liwei Wang\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"neural information processing systems\"\n    },\n    {\n      \"key\": \"R20\",\n      \"title\": \"Self-Consistency Improves Chain of Thought Reasoning in Language Models\",\n      \"authors\": [\n        \"Xuezhi Wang\",\n        \"Wei, Jason\",\n        \"Dale Schuurmans\",\n        \"Quoc Viet Le\",\n        \"Ed H.\",\n        \"Sharan Narang\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"International Conference on Learning Representations\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "chain-of-thought prompting for mathematical reasoning",
+  "topic_id": "t04"
+}

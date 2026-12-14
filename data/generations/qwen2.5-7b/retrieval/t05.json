@@ -1,0 +1,92 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t05",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 330,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3740
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R18": {
+        "authors": [
+          "Yuan Chen",
+          "Pan, Rong"
+        ],
+        "key": "R18",
+        "title": "Compressed-Transformer: Distilling Knowledge from Transformer for Neural Machine Translation",
+        "venue": "International Conference on Natural Language Processing and Information Retrieval (NLPIR)",
+        "year": 2020
+      },
+      "R2": {
+        "authors": [
+          "Wenhui Wang",
+          "Hangbo Bao",
+          "Shaohan Huang",
+          "Li Dong",
+          "Furu Wei"
+        ],
+        "key": "R2",
+        "title": "MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers",
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "year": 2021
+      },
+      "R6": {
+        "authors": [
+          "Wenhui Wang",
+          "Furu Wei",
+          "Li Dong",
+          "Hangbo Bao",
+          "Nan Yang",
+          "Ming Zhou"
+        ],
+        "key": "R6",
+        "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+        "venue": "neural information processing systems",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R2",
+          "R6",
+          "R18"
+        ],
+        "text": "Prior work has explored various methods for compressing transformer models, such as [R2, R6, R18] which propose distillation techniques to reduce the model size while maintaining performance."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "72d5140d98799c7b01c8daea1d998e43a2a0e353d9e3d5ae2ede53257dbc72d3",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Prior work has explored various methods for compressing transformer models, such as [R2, R6, R18] which propose distillation techniques to reduce the model size while maintaining performance.\", \"cites\": [\"R2\", \"R6\", \"R18\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R2\", \"title\": \"MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers\", \"authors\": [\"Wenhui Wang\", \"Hangbo Bao\", \"Shaohan Huang\", \"Li Dong\", \"Furu Wei\"], \"year\": 2021, \"venue\": \"Findings of the Association for Computational Linguistics: ACL (Findings of ACL)\"},\n    {\"key\": \"R6\", \"title\": \"MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers\", \"authors\": [\"Wenhui Wang\", \"Furu Wei\", \"Li Dong\", \"Hangbo Bao\", \"Nan Yang\", \"Ming Zhou\"], \"year\": 2020, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R18\", \"title\": \"Compressed-Transformer: Distilling Knowledge from Transformer for Neural Machine Translation\", \"authors\": [\"Yuan Chen\", \"Pan, Rong\"], \"year\": 2020, \"venue\": \"International Conference on Natural Language Processing and Information Retrieval (NLPIR)\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "knowledge distillation for compressing transformer models",
+  "topic_id": "t05"
+}

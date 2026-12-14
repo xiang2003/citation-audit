@@ -1,0 +1,56 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Hurtful words: quantifying biases in clinical contextual word embeddings"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "In this work, we examine the extent to which embeddings may encode marginalized populations differently, and how this may lead to a perpetuation of biases and worsened performance on clinical tasks. We pretrain deep embedding models (BERT) on medical notes from the MIMIC-III hospital dataset, and quantify potential disparities using two approaches. First, we identify dangerous latent relationships that are captured by the contextual word embeddings using a fill-in-the-blank method with text from real clinical notes and a log probability bias score quantification. Second, we evaluate performance gaps across different definitions of fairness on over 50 downstream clinical prediction tasks that include detection of acute and chronic conditions. We find that classifiers trained from BERT representations exhibit statistically significant differences in performance, often favoring the majority group with regards to gender, language, ethnicity, and insurance status. Finally, we explore shortcomings of using adversarial debiasing to obfuscate subgroup information in contextual word embeddings, and recommend best practices for such deep embedding models in clinical settings.",
+    "authors": [
+     {
+      "authorId": "46702624",
+      "name": "H. Zhang"
+     },
+     {
+      "authorId": "13460225",
+      "name": "Amy X. Lu"
+     },
+     {
+      "authorId": "2006490389",
+      "name": "Mohamed A. Y. Abdalla"
+     },
+     {
+      "authorId": "41153596",
+      "name": "Matthew B. A. McDermott"
+     },
+     {
+      "authorId": "2804918",
+      "name": "M. Ghassemi"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2003.11515",
+     "CorpusId": 214590570,
+     "DBLP": "journals/corr/abs-2003-11515",
+     "DOI": "10.1145/3368555.3384448",
+     "MAG": "3011762034"
+    },
+    "matchScore": 256.56244,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2003.11515, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "d505eb794676927e919bcfeafdd1680a4bf10229",
+    "title": "Hurtful words: quantifying biases in clinical contextual word embeddings",
+    "venue": "ACM Conference on Health, Inference, and Learning",
+    "year": 2020
+   }
+  ]
+ }
+}

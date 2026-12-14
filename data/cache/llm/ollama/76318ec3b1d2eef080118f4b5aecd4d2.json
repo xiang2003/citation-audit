@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Prior work has explored enhancing the reasoning capabilities of large language models (LLMs) through various prompting techniques, such as chain-of-thought (CoT) [R2, R14, R16, R17, R18, R19, R20], which has shown significant improvements in complex reasoning tasks, particularly in mathematics and symbolic reasoning [R14, R16, R19]. However, CoT prompting can be computationally intensive [R12], and recent studies have proposed methods to mitigate this issue, such as the Render-of-Thought (RoT) framework [R12], which reifies the reasoning chain by rendering textual steps into images, and the Duty-Distinct Chain-of-Thought (DDCoT) prompting [R18], which addresses challenges in multimodal reasoning contexts.\"\"\"\n\nCited paper:\nTitle: Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning\nAbstract: Chain-of-Thought (CoT) prompting has achieved remarkable success in unlocking the reasoning capabilities of Large Language Models (LLMs). Although CoT prompting enhances reasoning, its verbosity imposes substantial computational overhead. Recent works often focus exclusively on outcome alignment and lack supervision on the intermediate reasoning process. These deficiencies obscure the analyzability of the latent reasoning chain. To address these challenges, we introduce Render-of-Thought (RoT), the first framework to reify the reasoning chain by rendering textual steps into images, making the latent rationale explicit and traceable. Specifically, we leverage the vision encoders of existing Vision Language Models (VLMs) as semantic anchors to align the vision embeddings with the textual space. This design ensures plug-and-play implementation without incurring additional pre-training overhead. Extensive experiments on mathematical and logical reasoning benchmarks demonstrate that our method achieves 3-4x token compression and substantial inference acceleration compared to explicit CoT. Furthermore, it maintains competitive performance against other methods, validating the feasibility of this paradigm. Our code is available at https://github.com/TencentBAC/RoT\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 60,
+   "model": "phi4:14b",
+   "prompt_eval_count": 602
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract clearly states that the Render-of-Thought (RoT) framework reifies the reasoning chain by rendering textual steps into images, which aligns with the sentence's claim about RoT mitigating computational intensity of CoT prompting.\"}"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "What does BERT learn about the structure of language?"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "BERT is a recent language representation model that has surprisingly performed well in diverse language understanding benchmarks. This result indicates the possibility that BERT networks capture structural information about language. In this work, we provide novel support for this claim by performing a series of experiments to unpack the elements of English language structure learned by BERT. Our findings are fourfold. BERT’s phrasal representation captures the phrase-level information in the lower layers. The intermediate layers of BERT compose a rich hierarchy of linguistic information, starting with surface features at the bottom, syntactic features in the middle followed by semantic features at the top. BERT requires deeper layers while tracking subject-verb agreement to handle long-term dependency problem. Finally, the compositional scheme underlying BERT mimics classical, tree-like structures.",
+    "authors": [
+     {
+      "authorId": "145123979",
+      "name": "Ganesh Jawahar"
+     },
+     {
+      "authorId": "68990982",
+      "name": "Benoît Sagot"
+     },
+     {
+      "authorId": "1679170",
+      "name": "Djamé Seddah"
+     }
+    ],
+    "externalIds": {
+     "ACL": "P19-1356",
+     "CorpusId": 195477534,
+     "DBLP": "conf/acl/JawaharSS19",
+     "DOI": "10.18653/v1/P19-1356",
+     "MAG": "2948947170"
+    },
+    "matchScore": 200.33578,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/P19-1356, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://www.aclweb.org/anthology/P19-1356.pdf"
+    },
+    "paperId": "335613303ebc5eac98de757ed02a56377d99e03a",
+    "title": "What Does BERT Learn about the Structure of Language?",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2019
+   }
+  ]
+ }
+}

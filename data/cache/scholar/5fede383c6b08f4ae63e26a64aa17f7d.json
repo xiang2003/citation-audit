@@ -1,0 +1,282 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Sparse Fine-Tuning of Pre-Trained Language Models Yun Wang",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.4702919",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Pouramini",
+       "given": "Ahmad",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Faili",
+       "given": "Hesham",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Matching Pre-Trained Language Models with Specific Tasks: Fine-Tuning and Prompt-Tuning Strategies"
+     ]
+    },
+    {
+     "DOI": "10.1101/2024.05.13.593807",
+     "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>Antibodies play a crucial role in adaptive immune responses by determining B cell specificity to antigens and focusing immune function on target pathogens. Accurate prediction of antibody-antigen specificity directly from antibody sequencing data would be a great aid in understanding immune responses, guiding vaccine design, and developing antibody-based therapeutics. In this study, we present a method of supervised fine-tuning for antibody language models, which improves on previous results in binding specificity prediction to SARS-CoV-2 spike protein and influenza hemagglutinin. We perform supervised fine-tuning on four pre-trained antibody language models to predict specificity to these antigens and demonstrate that fine-tuned language model classifiers exhibit enhanced predictive accuracy compared to classifiers trained on pretrained model embeddings. The change of model attention activations after supervised fine-tuning suggested that this performance was driven by an increased model focus on the complementarity determining regions (CDRs). Application of the supervised fine-tuned models to BCR repertoire data demonstrated that these models could recognize the specific responses elicited by influenza and SARS-CoV-2 vaccination. Overall, our study highlights the benefits of supervised fine-tuning on pre-trained antibody language models as a mechanism to improve antigen specificity prediction.</jats:p>\n                <jats:sec>\n                  <jats:title>Author Summary</jats:title>\n                  <jats:p>Antibodies are vigilant sentinels of our adaptive immune system that recognize and bind to targets on foreign pathogens, known as antigens. This interaction between antibody and antigen is highly specific, akin to a fitting lock and key mechanism, to ensure each antibody precisely targets its intended antigen. Recent advancements in language modeling have led to the development of antibody language model to decode specificity information in the sequences of antibodies. We introduce a method based on supervised fine-tuning, which enhances the accuracy of antibody language models in predicting antibody-antigen interactions. By training these models on large datasets of antibody sequences, we can better predict which antibodies will bind to important antigens such as those found on the surface of viruses like SARS-CoV-2 and influenza. Moreover, our study demonstrates the potential of the models to “read” B cell repertoire data and predict ongoing responses, offering new insights into how our bodies respond to vaccination. These findings have significant implications for vaccine design, as accurate prediction of antibody specificity can guide the development of more effective vaccines.</jats:p>\n                </jats:sec>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3453-7805",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Wang",
+       "given": "Meng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Patsenker",
+       "given": "Jonathan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Henry",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3035-071X",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Kluger",
+       "given": "Yuval",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4957-1544",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Kleinstein",
+       "given": "Steven H.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        5,
+        13
+       ]
+      ]
+     },
+     "title": [
+      "Supervised fine-tuning of pre-trained antibody language models improves antigen specificity prediction"
+     ]
+    },
+    {
+     "DOI": "10.20944/preprints202502.0762.v1",
+     "abstract": "<jats:p>Low-Rank Adaptation (LoRA) is a computationally efficient approach for fine-tuning large pre-trained language models, designed to reduce memory and computational overhead by introducing low-rank matrices into the model&amp;rsquo;s weight updates. This survey provides a comprehensive overview of LoRA, including its theoretical foundations, applications, and the advantages it offers over traditional fine-tuning methods. We explore how LoRA enables efficient task adaptation in scenarios such as domain adaptation, few-shot learning, transfer learning, and zero-shot learning. Additionally, we examine its challenges, such as rank selection, generalization to complex tasks, and risks of overfitting, while identifying key areas for future research, including adaptive rank selection, integration with other fine-tuning techniques, and multi-modal and cross-domain adaptation. LoRA's potential to make large-scale models more adaptable and efficient is significant for advancing natural language processing (NLP) and machine learning applications, especially when computational resources are limited. This survey aims to highlight the current state of LoRA, its practical applications, and the ongoing research opportunities to further enhance its capabilities.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Dong",
+       "given": "Haoyu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Shun",
+       "given": "Jianhong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        2,
+        11
+       ]
+      ]
+     },
+     "title": [
+      "Low-Rank Adaptation for Scalable Fine-Tuning of Pre-Trained Language Models"
+     ]
+    },
+    {
+     "DOI": "10.7717/peerj-cs.715/fig-1",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Figure 1: The workflow of the pre-trained models, including the fine-tuning process."
+     ]
+    },
+    {
+     "DOI": "10.18653/v1/2023.emnlp-main.748",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Liu",
+       "given": "Guangliang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Xue",
+       "given": "Zhiyu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhang",
+       "given": "Xitong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Johnson",
+       "given": "Kristen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wang",
+       "given": "Rongrong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "title": [
+      "PAC-tuning: Fine-tuning Pre-trained Language Models with PAC-driven Perturbed Gradient Descent"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 8913282
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

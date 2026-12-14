@@ -1,0 +1,40 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "A. B. Boulis, et al. Debiasing Word Embeddings via Proportional Resampling.",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 0,
+   "db_response_time_ms": 92,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (A. B. Boulis et al. Debiasing Word Embeddings via Proportional Resampling.) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "A. B. Boulis et al. Debiasing Word Embeddings via Proportional Resampling."
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:A. B. Boulis et al. Debiasing Word Embeddings via Proportional Resampling.&per_page=5",
+    "x_new_oql": "get works with (A. B. Boulis et al. Debiasing Word Embeddings via Proportional Resampling.) in the title, abstract, or full text"
+   }
+  },
+  "results": []
+ }
+}

@@ -1,0 +1,3269 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Chain-of-Thought Prompting for Question Answering",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 292181,
+   "db_response_time_ms": 209,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Chain-of-Thought Prompting for Question Answering) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Chain-of-Thought Prompting for Question Answering"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Chain-of-Thought Prompting for Question Answering&per_page=5",
+    "x_new_oql": "get works with (Chain-of-Thought Prompting for Question Answering) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(CoT)": [
+      40
+     ],
+     "(Liévin": [
+      69
+     ],
+     "2022).": [
+      72
+     ],
+     "5-shot": [
+      66
+     ],
+     "Additionally,": [
+      30
+     ],
+     "CLINICR": [
+      62
+     ],
+     "CLINICR,": [
+      42
+     ],
+     "Chain": [
+      37
+     ],
+     "CoT-based": [
+      67
+     ],
+     "Finally,": [
+      101
+     ],
+     "In": [
+      0
+     ],
+     "MCQ-CLINICR": [
+      90
+     ],
+     "MCQ-ELIMINATIVE.": [
+      100,
+      123
+     ],
+     "MEDQA-OPEN,": [
+      13
+     ],
+     "MedQA-USMLE": [
+      10
+     ],
+     "Thought": [
+      39
+     ],
+     "We": [
+      58,
+      73
+     ],
+     "a": [
+      5,
+      33,
+      52,
+      96,
+      113
+     ],
+     "al.,": [
+      71
+     ],
+     "along": [
+      25
+     ],
+     "also": [
+      74
+     ],
+     "an": [
+      76
+     ],
+     "and": [
+      91
+     ],
+     "answers.": [
+      29
+     ],
+     "approach": [
+      77
+     ],
+     "by": [
+      36,
+      83,
+      122
+     ],
+     "clinical": [
+      23,
+      81
+     ],
+     "clinician-approved": [
+      27
+     ],
+     "contains": [
+      15
+     ],
+     "correct": [
+      53
+     ],
+     "dataset,": [
+      11
+     ],
+     "demonstrate": [
+      60
+     ],
+     "diagnoses": [
+      88
+     ],
+     "diagnosis": [
+      98
+     ],
+     "differential": [
+      87
+     ],
+     "down": [
+      94
+     ],
+     "driven": [
+      35
+     ],
+     "elimination": [
+      119
+     ],
+     "emphasizing": [
+      102
+     ],
+     "empirically": [
+      59
+     ],
+     "et": [
+      70
+     ],
+     "exploring": [
+      85
+     ],
+     "final": [
+      97
+     ],
+     "first": [
+      84
+     ],
+     "how": [
+      61
+     ],
+     "implement": [
+      32
+     ],
+     "importance": [
+      104
+     ],
+     "in": [
+      108
+     ],
+     "incremental": [
+      49
+     ],
+     "mechanism,": [
+      116
+     ],
+     "medical": [
+      17,
+      56,
+      109
+     ],
+     "mimic": [
+      22
+     ],
+     "mirror": [
+      44
+     ],
+     "mirrors": [
+      79
+     ],
+     "model": [
+      115
+     ],
+     "modified": [
+      6
+     ],
+     "multiple": [
+      86
+     ],
+     "named": [
+      12
+     ],
+     "narrowing": [
+      93
+     ],
+     "of": [
+      8,
+      38,
+      48,
+      105
+     ],
+     "open-ended": [
+      16
+     ],
+     "options": [
+      20
+     ],
+     "outperforms": [
+      63
+     ],
+     "paper,": [
+      2
+     ],
+     "performed": [
+      121
+     ],
+     "practice": [
+      82
+     ],
+     "present": [
+      75
+     ],
+     "process": [
+      47,
+      120
+     ],
+     "prompt": [
+      34,
+      68
+     ],
+     "propose": [
+      4
+     ],
+     "prospective": [
+      46
+     ],
+     "questions": [
+      18
+     ],
+     "questions.": [
+      57
+     ],
+     "reaching": [
+      51
+     ],
+     "real-life": [
+      80
+     ],
+     "reasoned": [
+      28
+     ],
+     "reasoning,": [
+      41,
+      50
+     ],
+     "replacing": [
+      117
+     ],
+     "response": [
+      54,
+      106
+     ],
+     "reward": [
+      114
+     ],
+     "scenarios,": [
+      24
+     ],
+     "settings,": [
+      110
+     ],
+     "state-of-the-art": [
+      65
+     ],
+     "subsequently": [
+      92
+     ],
+     "that": [
+      78
+     ],
+     "the": [
+      9,
+      45,
+      64,
+      103,
+      118
+     ],
+     "this": [
+      1
+     ],
+     "through": [
+      89
+     ],
+     "to": [
+      21,
+      43,
+      55,
+      95
+     ],
+     "using": [
+      99
+     ],
+     "utilize": [
+      112
+     ],
+     "verification": [
+      107
+     ],
+     "version": [
+      7
+     ],
+     "we": [
+      3,
+      31,
+      111
+     ],
+     "which": [
+      14
+     ],
+     "with": [
+      26
+     ],
+     "without": [
+      19
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Saeel Sandeep Nachane",
+       "id": "https://openalex.org/A5094123527",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Nachane, Saeel Sandeep",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ojas Gramopadhye",
+       "id": "https://openalex.org/A5094123526",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Gramopadhye, Ojas",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Prateek Chanda",
+       "id": "https://openalex.org/A5058837705",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7068-2866"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7068-2866",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Chanda, Prateek",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Ganesh Ramakrishnan",
+       "id": "https://openalex.org/A5089606464",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4533-2490"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4533-2490",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Ramakrishnan, Ganesh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Kshitij Sharad Jadhav",
+       "id": "https://openalex.org/A5105724922",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Jadhav, Kshitij Sharad",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Yatin Nandwani",
+       "id": "https://openalex.org/A5048071359",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Nandwani, Yatin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Dinesh Raghu",
+       "id": "https://openalex.org/A5072149704",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8960-6222"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8960-6222",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Raghu, Dinesh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Sachindra Joshi",
+       "id": "https://openalex.org/A5102334232",
+       "observed_orcids": [
+        "https://orcid.org/0009-0009-8089-9493"
+       ],
+       "orcid": "https://orcid.org/0009-0009-8089-9493",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Joshi, Sachindra",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2403.04890",
+    "id": "https://openalex.org/W4392678080",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2403.04890",
+     "id": "pmh:oai:arXiv.org:2403.04890",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://arxiv.org/abs/2403.04890",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2403.04890",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Few shot chain-of-thought driven reasoning to prompt LLMs for open ended medical question answering"
+   },
+   {
+    "abstract_inverted_index": {
+     "%": [
+      87,
+      127
+     ],
+     "%)": [
+      119
+     ],
+     "(61.7": [
+      118
+     ],
+     "(83.5": [
+      126
+     ],
+     "(CoT)": [
+      27
+     ],
+     "(GPT-4o-mini,": [
+      42
+     ],
+     "(LLMs)": [
+      6
+     ],
+     "(p": [
+      141
+     ],
+     "-": [
+      109
+     ],
+     ".05),": [
+      143
+     ],
+     "88.4": [
+      86
+     ],
+     ">": [
+      142
+     ],
+     "AI": [
+      19
+     ],
+     "AND": [
+      1
+     ],
+     "API": [
+      50
+     ],
+     "An": [
+      67
+     ],
+     "BACKGROUND": [
+      0
+     ],
+     "CONCLUSION:": [
+      154
+     ],
+     "Chain-of-Thought": [
+      26
+     ],
+     "CoT": [
+      53,
+      96,
+      106,
+      177
+     ],
+     "Complex": [
+      155
+     ],
+     "Dataset": [
+      167
+     ],
+     "EHRNoteQA": [
+      90
+     ],
+     "EHRNoteQA).": [
+      129
+     ],
+     "Evaluations": [
+      60
+     ],
+     "Five": [
+      40
+     ],
+     "GPT-3.5-turbo,": [
+      43
+     ],
+     "Gemini-1.0-pro)": [
+      46
+     ],
+     "Gemini-1.5-Flash,": [
+      45
+     ],
+     "Interactive": [
+      105
+     ],
+     "LLMs": [
+      41
+     ],
+     "Large": [
+      3
+     ],
+     "METHODS:": [
+      39
+     ],
+     "MIMIC-IV": [
+      92
+     ],
+     "MedMCQA": [
+      117
+     ],
+     "OBJECTIVE:": [
+      2
+     ],
+     "QA": [
+      69
+     ],
+     "RESULTS:": [
+      79
+     ],
+     "Statistical": [
+      130
+     ],
+     "This": [
+      22
+     ],
+     "Traditional": [
+      95
+     ],
+     "access": [
+      51
+     ],
+     "accuracy": [
+      88
+     ],
+     "achieved": [
+      81
+     ],
+     "across": [
+      101,
+      139
+     ],
+     "advancing": [
+      16
+     ],
+     "affect": [
+      30
+     ],
+     "analysis": [
+      131,
+      147
+     ],
+     "and": [
+      64,
+      76,
+      169
+     ],
+     "applicability.": [
+      38
+     ],
+     "applications.": [
+      185
+     ],
+     "approaches.": [
+      166
+     ],
+     "architecture": [
+      171
+     ],
+     "assessed": [
+      48
+     ],
+     "be": [
+      180
+     ],
+     "between": [
+      136
+     ],
+     "but": [
+      120
+     ],
+     "characteristics": [
+      168
+     ],
+     "characteristics.": [
+      59
+     ],
+     "clinical": [
+      11,
+      37,
+      62,
+      102,
+      124,
+      184
+     ],
+     "cognitive": [
+      58
+     ],
+     "compared": [
+      163
+     ],
+     "complex": [
+      112
+     ],
+     "consideration": [
+      35
+     ],
+     "consistent": [
+      75
+     ],
+     "consistently": [
+      97
+     ],
+     "constructed": [
+      72
+     ],
+     "datasets": [
+      63,
+      140
+     ],
+     "datasets,": [
+      103
+     ],
+     "datasets.": [
+      66
+     ],
+     "decision-making": [
+      12
+     ],
+     "differences": [
+      135
+     ],
+     "discharge": [
+      93
+     ],
+     "distinct": [
+      57
+     ],
+     "do": [
+      158
+     ],
+     "effect": [
+      145
+     ],
+     "effective": [
+      182
+     ],
+     "effectiveness.": [
+      153
+     ],
+     "enhance": [
+      161
+     ],
+     "ensure": [
+      74
+     ],
+     "evaluates": [
+      24
+     ],
+     "exhibiting": [
+      56
+     ],
+     "field": [
+      17
+     ],
+     "for": [
+      10,
+      36,
+      183
+     ],
+     "greater": [
+      173
+     ],
+     "have": [
+      172
+     ],
+     "highest": [
+      83
+     ],
+     "hold": [
+      7
+     ],
+     "how": [
+      25
+     ],
+     "impact,": [
+      174
+     ],
+     "in": [
+      13,
+      20,
+      89,
+      111,
+      123,
+      128,
+      151
+     ],
+     "included": [
+      61
+     ],
+     "iterative": [
+      68
+     ],
+     "language": [
+      4
+     ],
+     "like": [
+      116
+     ],
+     "may": [
+      179
+     ],
+     "medical": [
+      31,
+      113
+     ],
+     "medicine.": [
+      21
+     ],
+     "method": [
+      152
+     ],
+     "methods": [
+      55,
+      138,
+      178
+     ],
+     "model": [
+      170
+     ],
+     "models": [
+      5
+     ],
+     "more": [
+      181
+     ],
+     "no": [
+      133
+     ],
+     "non-clinical": [
+      65
+     ],
+     "not": [
+      159
+     ],
+     "notable": [
+      149
+     ],
+     "notes": [
+      125
+     ],
+     "o1-mini": [
+      80
+     ],
+     "o1-mini,": [
+      44
+     ],
+     "of": [
+      18
+     ],
+     "performance": [
+      33,
+      84,
+      162
+     ],
+     "performing": [
+      121
+     ],
+     "potential": [
+      9
+     ],
+     "prompting": [
+      28,
+      54,
+      137,
+      156
+     ],
+     "provided": [
+      98
+     ],
+     "rapidly": [
+      15
+     ],
+     "reasoning": [
+      32,
+      114
+     ],
+     "reproducible": [
+      77
+     ],
+     "results": [
+      100
+     ],
+     "results.": [
+      78
+     ],
+     "revealed": [
+      132
+     ],
+     "showed": [
+      107,
+      148
+     ],
+     "significant": [
+      134
+     ],
+     "significantly": [
+      160
+     ],
+     "simpler": [
+      165,
+      176
+     ],
+     "size": [
+      146
+     ],
+     "stable": [
+      99
+     ],
+     "study": [
+      23
+     ],
+     "suggesting": [
+      175
+     ],
+     "summaries.": [
+      94
+     ],
+     "system": [
+      70
+     ],
+     "tasks": [
+      115
+     ],
+     "techniques": [
+      29,
+      157
+     ],
+     "the": [
+      14,
+      82
+     ],
+     "though": [
+      144
+     ],
+     "to": [
+      73,
+      164
+     ],
+     "transformative": [
+      8
+     ],
+     "underperforming": [
+      110
+     ],
+     "using": [
+      52,
+      91
+     ],
+     "variability": [
+      108
+     ],
+     "variations": [
+      150
+     ],
+     "via": [
+      49
+     ],
+     "was": [
+      71
+     ],
+     "well": [
+      122
+     ],
+     "were": [
+      47
+     ],
+     "while": [
+      104
+     ],
+     "with": [
+      34,
+      85
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139264467"
+        ],
+        "raw_affiliation_string": "Interdisciplinary Program of Medical Informatics, College of Medicine, Seoul National University, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Sohyeon Jeon",
+       "id": "https://openalex.org/A5088454611",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-3357-7060"
+       ],
+       "orcid": "https://orcid.org/0009-0002-3357-7060",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       },
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Funding acquisition",
+        "id": "https://openalex.org/contributor-roles/funding-acquisition"
+       },
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Resources",
+        "id": "https://openalex.org/contributor-roles/resources"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Seoul National University",
+        "id": "https://openalex.org/I139264467",
+        "lineage": [
+         "https://openalex.org/I139264467"
+        ],
+        "ror": "https://ror.org/04h9pn542",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Interdisciplinary Program of Medical Informatics, College of Medicine, Seoul National University, Republic of Korea"
+      ],
+      "raw_author_name": "Sohyeon Jeon",
+      "raw_orcid": "https://orcid.org/0009-0002-3357-7060"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139264467"
+        ],
+        "raw_affiliation_string": "School of Dentistry and Dental Research Institute, Seoul National University, Republic of Korea. Electronic address: hgkim@snu.ac.kr"
+       }
+      ],
+      "author": {
+       "display_name": "Hong‐Gee Kim",
+       "id": "https://openalex.org/A5058110900",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2610-4321"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2610-4321",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Seoul National University",
+        "id": "https://openalex.org/I139264467",
+        "lineage": [
+         "https://openalex.org/I139264467"
+        ],
+        "ror": "https://ror.org/04h9pn542",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Dentistry and Dental Research Institute, Seoul National University, Republic of Korea. Electronic address: hgkim@snu.ac.kr"
+      ],
+      "raw_author_name": "Hong-Gee Kim",
+      "raw_orcid": "https://orcid.org/0000-0002-2610-4321"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.compbiomed.2025.110614",
+    "id": "https://openalex.org/W4411874092",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.compbiomed.2025.110614",
+     "id": "doi:10.1016/j.compbiomed.2025.110614",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.compbiomed.2025.110614",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0010482525009655/pdf",
+     "raw_source_name": "Computers in Biology and Medicine",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Computers in Biology and Medicine",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S44278595",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0010-4825",
+       "1879-0534"
+      ],
+      "issn_l": "0010-4825",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doyens",
+       "jufo-2",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "A comparative evaluation of chain-of-thought-based prompt engineering techniques for medical question answering"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CoT)": [
+      40
+     ],
+     "(Liévin": [
+      69
+     ],
+     "2022).": [
+      72
+     ],
+     "5-shot": [
+      66
+     ],
+     "Additionally,": [
+      30
+     ],
+     "CLINICR": [
+      62
+     ],
+     "CLINICR,": [
+      42
+     ],
+     "Chain": [
+      37
+     ],
+     "CoT-based": [
+      67
+     ],
+     "Finally,": [
+      101
+     ],
+     "In": [
+      0
+     ],
+     "MCQ-CLINICR": [
+      90
+     ],
+     "MCQ-ELIMINATIVE.": [
+      100,
+      123
+     ],
+     "MEDQA-OPEN,": [
+      13
+     ],
+     "MedQA-USMLE": [
+      10
+     ],
+     "Thought": [
+      39
+     ],
+     "We": [
+      58,
+      73
+     ],
+     "a": [
+      5,
+      33,
+      52,
+      96,
+      113
+     ],
+     "al.,": [
+      71
+     ],
+     "along": [
+      25
+     ],
+     "also": [
+      74
+     ],
+     "an": [
+      76
+     ],
+     "and": [
+      91
+     ],
+     "answers.": [
+      29
+     ],
+     "approach": [
+      77
+     ],
+     "by": [
+      36,
+      83,
+      122
+     ],
+     "clinical": [
+      23,
+      81
+     ],
+     "clinician-approved": [
+      27
+     ],
+     "contains": [
+      15
+     ],
+     "correct": [
+      53
+     ],
+     "dataset,": [
+      11
+     ],
+     "demonstrate": [
+      60
+     ],
+     "diagnoses": [
+      88
+     ],
+     "diagnosis": [
+      98
+     ],
+     "differential": [
+      87
+     ],
+     "down": [
+      94
+     ],
+     "driven": [
+      35
+     ],
+     "elimination": [
+      119
+     ],
+     "emphasizing": [
+      102
+     ],
+     "empirically": [
+      59
+     ],
+     "et": [
+      70
+     ],
+     "exploring": [
+      85
+     ],
+     "final": [
+      97
+     ],
+     "first": [
+      84
+     ],
+     "how": [
+      61
+     ],
+     "implement": [
+      32
+     ],
+     "importance": [
+      104
+     ],
+     "in": [
+      108
+     ],
+     "incremental": [
+      49
+     ],
+     "mechanism,": [
+      116
+     ],
+     "medical": [
+      17,
+      56,
+      109
+     ],
+     "mimic": [
+      22
+     ],
+     "mirror": [
+      44
+     ],
+     "mirrors": [
+      79
+     ],
+     "model": [
+      115
+     ],
+     "modified": [
+      6
+     ],
+     "multiple": [
+      86
+     ],
+     "named": [
+      12
+     ],
+     "narrowing": [
+      93
+     ],
+     "of": [
+      8,
+      38,
+      48,
+      105
+     ],
+     "open-ended": [
+      16
+     ],
+     "options": [
+      20
+     ],
+     "outperforms": [
+      63
+     ],
+     "paper,": [
+      2
+     ],
+     "performed": [
+      121
+     ],
+     "practice": [
+      82
+     ],
+     "present": [
+      75
+     ],
+     "process": [
+      47,
+      120
+     ],
+     "prompt": [
+      34,
+      68
+     ],
+     "propose": [
+      4
+     ],
+     "prospective": [
+      46
+     ],
+     "questions": [
+      18
+     ],
+     "questions.": [
+      57
+     ],
+     "reaching": [
+      51
+     ],
+     "real-life": [
+      80
+     ],
+     "reasoned": [
+      28
+     ],
+     "reasoning,": [
+      41,
+      50
+     ],
+     "replacing": [
+      117
+     ],
+     "response": [
+      54,
+      106
+     ],
+     "reward": [
+      114
+     ],
+     "scenarios,": [
+      24
+     ],
+     "settings,": [
+      110
+     ],
+     "state-of-the-art": [
+      65
+     ],
+     "subsequently": [
+      92
+     ],
+     "that": [
+      78
+     ],
+     "the": [
+      9,
+      45,
+      64,
+      103,
+      118
+     ],
+     "this": [
+      1
+     ],
+     "through": [
+      89
+     ],
+     "to": [
+      21,
+      43,
+      55,
+      95
+     ],
+     "using": [
+      99
+     ],
+     "utilize": [
+      112
+     ],
+     "verification": [
+      107
+     ],
+     "version": [
+      7
+     ],
+     "we": [
+      3,
+      31,
+      111
+     ],
+     "which": [
+      14
+     ],
+     "with": [
+      26
+     ],
+     "without": [
+      19
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Saeel Sandeep Nachane",
+       "id": "https://openalex.org/A5094123527",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Saeel Sandeep Nachane",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ojas Gramopadhye",
+       "id": "https://openalex.org/A5094123526",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Ojas Gramopadhye",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Prateek Chanda",
+       "id": "https://openalex.org/A5058837705",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7068-2866"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7068-2866",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Prateek Chanda",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Ganesh Ramakrishnan",
+       "id": "https://openalex.org/A5089606464",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4533-2490"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4533-2490",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Ganesh Ramakrishnan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162827531"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology Bombay"
+       }
+      ],
+      "author": {
+       "display_name": "Kshitij Sharad Jadhav",
+       "id": "https://openalex.org/A5105724922",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Bombay",
+        "id": "https://openalex.org/I162827531",
+        "lineage": [
+         "https://openalex.org/I162827531"
+        ],
+        "ror": "https://ror.org/02qyf5152",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology Bombay"
+      ],
+      "raw_author_name": "Kshitij Sharad Jadhav",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Yatin Nandwani",
+       "id": "https://openalex.org/A5048071359",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Yatin Nandwani",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Dinesh Raghu",
+       "id": "https://openalex.org/A5072149704",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8960-6222"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8960-6222",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Dinesh Raghu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Sachindra Joshi",
+       "id": "https://openalex.org/A5102334232",
+       "observed_orcids": [
+        "https://orcid.org/0009-0009-8089-9493"
+       ],
+       "orcid": "https://orcid.org/0009-0009-8089-9493",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Sachindra Joshi",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.31",
+    "id": "https://openalex.org/W4404781857",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.31",
+     "id": "doi:10.18653/v1/2024.findings-emnlp.31",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2024.findings-emnlp.31",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.findings-emnlp.31.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407096085",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Few shot chain-of-thought driven reasoning to prompt LLMs for open-ended medical question answering"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PN-CoT)": [
+      25
+     ],
+     "+": [
+      54
+     ],
+     "-CoT": [
+      97
+     ],
+     "Chain-of-Thought": [
+      24
+     ],
+     "Compared": [
+      81
+     ],
+     "FinQA": [
+      114
+     ],
+     "It": [
+      58
+     ],
+     "LLMs,": [
+      38
+     ],
+     "PN": [
+      96
+     ],
+     "PositiveNegative": [
+      23
+     ],
+     "TAT-QA": [
+      116
+     ],
+     "This": [
+      27
+     ],
+     "To": [
+      0
+     ],
+     "a": [
+      30
+     ],
+     "accuracy,": [
+      109
+     ],
+     "achieving": [
+      107
+     ],
+     "address": [
+      1
+     ],
+     "and": [
+      8,
+      34,
+      39,
+      79,
+      101,
+      111,
+      115
+     ],
+     "answering,": [
+      18
+     ],
+     "are": [
+      90
+     ],
+     "based": [
+      46
+     ],
+     "benchmarks.": [
+      117
+     ],
+     "calculation": [
+      6,
+      72
+     ],
+     "code": [
+      10
+     ],
+     "combining": [
+      50
+     ],
+     "computations,": [
+      68
+     ],
+     "constructs": [
+      29
+     ],
+     "counterexamples.”": [
+      57
+     ],
+     "decoupling": [
+      69
+     ],
+     "demonstrations": [
+      53
+     ],
+     "dynamically": [
+      40
+     ],
+     "each": [
+      44
+     ],
+     "enable": [
+      74
+     ],
+     "error-prone": [
+      9
+     ],
+     "example": [
+      52,
+      56
+     ],
+     "examples": [
+      36,
+      100
+     ],
+     "examples,": [
+      95
+     ],
+     "execution": [
+      102
+     ],
+     "external": [
+      64
+     ],
+     "fine-tuning": [
+      88
+     ],
+     "for": [
+      15,
+      43
+     ],
+     "framework": [
+      28
+     ],
+     "framework.": [
+      26
+     ],
+     "from": [
+      71
+     ],
+     "further": [
+      59
+     ],
+     "generation": [
+      11
+     ],
+     "handle": [
+      67
+     ],
+     "higher": [
+      108
+     ],
+     "highly": [
+      91
+     ],
+     "in": [
+      12
+     ],
+     "instability": [
+      7
+     ],
+     "integrates": [
+      60
+     ],
+     "interpretability": [
+      112
+     ],
+     "interpreters": [
+      65
+     ],
+     "issues": [
+      3
+     ],
+     "large": [
+      13
+     ],
+     "large-scale": [
+      87
+     ],
+     "matches": [
+      98
+     ],
+     "methods": [
+      83
+     ],
+     "models": [
+      14
+     ],
+     "negative": [
+      35,
+      55
+     ],
+     "numerical": [
+      5,
+      75
+     ],
+     "of": [
+      4,
+      32
+     ],
+     "on": [
+      47,
+      86,
+      113
+     ],
+     "or": [
+      89
+     ],
+     "over": [
+      77
+     ],
+     "paper": [
+      20
+     ],
+     "paths": [
+      103
+     ],
+     "pool": [
+      31
+     ],
+     "positive": [
+      33
+     ],
+     "prompt": [
+      94
+     ],
+     "prompts": [
+      42
+     ],
+     "proposes": [
+      21
+     ],
+     "question": [
+      17,
+      45
+     ],
+     "reasoning": [
+      62,
+      70,
+      76
+     ],
+     "rely": [
+      85
+     ],
+     "selects": [
+      41
+     ],
+     "semantic": [
+      48
+     ],
+     "sensitive": [
+      92
+     ],
+     "similarity,": [
+      49
+     ],
+     "specific": [
+      105
+     ],
+     "stability,": [
+      110
+     ],
+     "suitable": [
+      99
+     ],
+     "symbolic": [
+      61
+     ],
+     "tables.": [
+      80
+     ],
+     "tasks,": [
+      106
+     ],
+     "text": [
+      78
+     ],
+     "text-to-table": [
+      16
+     ],
+     "that": [
+      84
+     ],
+     "the": [
+      2,
+      22
+     ],
+     "this": [
+      19
+     ],
+     "to": [
+      66,
+      73,
+      82,
+      93,
+      104
+     ],
+     "using": [
+      37
+     ],
+     "with": [
+      63
+     ],
+     "“positive": [
+      51
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63371133"
+        ],
+        "raw_affiliation_string": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+       }
+      ],
+      "author": {
+       "display_name": "Xingyi Huang",
+       "id": "https://openalex.org/A5123398380",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Chongqing Jiaotong University",
+        "id": "https://openalex.org/I63371133",
+        "lineage": [
+         "https://openalex.org/I63371133"
+        ],
+        "ror": "https://ror.org/01t001k65",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+      ],
+      "raw_author_name": "Xingyi Huang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63371133"
+        ],
+        "raw_affiliation_string": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+       }
+      ],
+      "author": {
+       "display_name": "Ren Li",
+       "id": "https://openalex.org/A5123390403",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Chongqing Jiaotong University",
+        "id": "https://openalex.org/I63371133",
+        "lineage": [
+         "https://openalex.org/I63371133"
+        ],
+        "ror": "https://ror.org/01t001k65",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+      ],
+      "raw_author_name": "Ren Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63371133"
+        ],
+        "raw_affiliation_string": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+       }
+      ],
+      "author": {
+       "display_name": "Jianxi Yang",
+       "id": "https://openalex.org/A5101398562",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2801-583X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2801-583X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Chongqing Jiaotong University",
+        "id": "https://openalex.org/I63371133",
+        "lineage": [
+         "https://openalex.org/I63371133"
+        ],
+        "ror": "https://ror.org/01t001k65",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+      ],
+      "raw_author_name": "Jianxi Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63371133"
+        ],
+        "raw_affiliation_string": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+       }
+      ],
+      "author": {
+       "display_name": "Qiao Xiao",
+       "id": "https://openalex.org/A5045514358",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9554-7954"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9554-7954",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Chongqing Jiaotong University",
+        "id": "https://openalex.org/I63371133",
+        "lineage": [
+         "https://openalex.org/I63371133"
+        ],
+        "ror": "https://ror.org/01t001k65",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+      ],
+      "raw_author_name": "Qiao Xiao",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/cbase67452.2025.11335438",
+    "id": "https://openalex.org/W7124912983",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/cbase67452.2025.11335438",
+     "id": "doi:10.1109/cbase67452.2025.11335438",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/cbase67452.2025.11335438",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2025 4th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S7407089083",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Positive-Negative Chain-of-Thought Prompting for Table and Text Financial Question Answering"
+   },
+   {
+    "abstract_inverted_index": {
+     "$π$-CoT": [
+      67,
+      98
+     ],
+     "($π$-CoT),": [
+      52
+     ],
+     "(CoT)": [
+      1
+     ],
+     "(LLMs)": [
+      8
+     ],
+     "(RAG)": [
+      39
+     ],
+     "Chain-of-Thought": [
+      0,
+      51
+     ],
+     "CoT": [
+      91,
+      106
+     ],
+     "Extensive": [
+      94
+     ],
+     "Prolog": [
+      72
+     ],
+     "Prolog-Initialized": [
+      50
+     ],
+     "RAG": [
+      103
+     ],
+     "These": [
+      78
+     ],
+     "This": [
+      31
+     ],
+     "We": [
+      48
+     ],
+     "a": [
+      53
+     ],
+     "acute": [
+      35
+     ],
+     "and": [
+      104
+     ],
+     "are": [
+      79
+     ],
+     "artifacts,": [
+      84
+     ],
+     "as": [
+      75
+     ],
+     "benchmarks,": [
+      110
+     ],
+     "but": [
+      11
+     ],
+     "capabilities,": [
+      10
+     ],
+     "circular": [
+      21
+     ],
+     "combines": [
+      58
+     ],
+     "complex": [
+      15
+     ],
+     "context": [
+      45
+     ],
+     "critical.": [
+      47
+     ],
+     "decomposed": [
+      74
+     ],
+     "demonstrate": [
+      96
+     ],
+     "deviating": [
+      25
+     ],
+     "enhances": [
+      4
+     ],
+     "entirely.": [
+      30
+     ],
+     "evidence.": [
+      123
+     ],
+     "experiments": [
+      95
+     ],
+     "falling": [
+      19
+     ],
+     "flexibility.": [
+      66
+     ],
+     "for": [
+      117
+     ],
+     "from": [
+      26
+     ],
+     "gains": [
+      114
+     ],
+     "generation": [
+      38
+     ],
+     "in": [
+      36
+     ],
+     "in-context": [
+      105
+     ],
+     "initialize": [
+      88
+     ],
+     "intermediate": [
+      83
+     ],
+     "into": [
+      20,
+      71
+     ],
+     "introduce": [
+      49
+     ],
+     "is": [
+      33,
+      46
+     ],
+     "language": [
+      6,
+      64
+     ],
+     "large": [
+      5
+     ],
+     "largest": [
+      113
+     ],
+     "limitation": [
+      32
+     ],
+     "logic": [
+      59
+     ],
+     "logical": [
+      28
+     ],
+     "matches": [
+      99
+     ],
+     "models'": [
+      7,
+      65
+     ],
+     "multi-hop": [
+      16,
+      69,
+      108
+     ],
+     "necessary": [
+      122
+     ],
+     "novel": [
+      54
+     ],
+     "obtaining": [
+      42
+     ],
+     "often": [
+      18
+     ],
+     "on": [
+      107,
+      115
+     ],
+     "or": [
+      24,
+      100
+     ],
+     "outperforms": [
+      101
+     ],
+     "particularly": [
+      34
+     ],
+     "path": [
+      29
+     ],
+     "patterns": [
+      23
+     ],
+     "problem-solving": [
+      9
+     ],
+     "procedure.": [
+      93
+     ],
+     "producing": [
+      82
+     ],
+     "programming's": [
+      60
+     ],
+     "prompting": [
+      2,
+      55
+     ],
+     "queries": [
+      73
+     ],
+     "question-answering": [
+      109
+     ],
+     "questions": [
+      70,
+      116
+     ],
+     "questions,": [
+      17
+     ],
+     "reasoning": [
+      22,
+      92
+     ],
+     "reformulates": [
+      68
+     ],
+     "resolved": [
+      80
+     ],
+     "retrieval": [
+      119
+     ],
+     "retrieval-augmented": [
+      37
+     ],
+     "right": [
+      44
+     ],
+     "rigor": [
+      62
+     ],
+     "sequentially,": [
+      81
+     ],
+     "settings,": [
+      40
+     ],
+     "significantly": [
+      3
+     ],
+     "single-hop": [
+      76
+     ],
+     "standard": [
+      102
+     ],
+     "still": [
+      12
+     ],
+     "strategy": [
+      56
+     ],
+     "structural": [
+      61
+     ],
+     "struggles": [
+      13
+     ],
+     "sub-queries.": [
+      77
+     ],
+     "subsequent": [
+      90
+     ],
+     "surfaces": [
+      120
+     ],
+     "that": [
+      57,
+      97
+     ],
+     "the": [
+      27,
+      43,
+      89,
+      112,
+      121
+     ],
+     "we": [
+      87
+     ],
+     "where": [
+      41
+     ],
+     "which": [
+      86,
+      118
+     ],
+     "with": [
+      14,
+      63,
+      85,
+      111
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Chao Wan",
+       "id": "https://openalex.org/A5014449030",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-9562-6328"
+       ],
+       "orcid": "https://orcid.org/0009-0004-9562-6328",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Wan, Chao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Gong, Albert",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Gong, Albert",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Mihir Mishra",
+       "id": "https://openalex.org/A5119918705",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Mishra, Mihir",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Carl-Leander Henneking",
+       "id": "https://openalex.org/A5116078394",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Henneking, Carl-Leander",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Claas Beger",
+       "id": "https://openalex.org/A5116074066",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Beger, Claas",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Kilian Q. Weinberger",
+       "id": "https://openalex.org/A5006380227",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-9313-7239"
+       ],
+       "orcid": "https://orcid.org/0009-0008-9313-7239",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Weinberger, Kilian Q.",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2506.20642",
+    "id": "https://openalex.org/W4414990007",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:jmlr.org:tmlr/gykgXffnE8",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/pdf?id=gykgXffnE8",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://openreview.net/pdf?id=gykgXffnE8",
+     "raw_source_name": "Transactions on Machine Learning Research",
+     "raw_type": "info:eu-repo/semantics/article",
+     "source": {
+      "display_name": "Transactions on machine learning research",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4393919742",
+      "is_core": false,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2835-8856"
+      ],
+      "issn_l": "2835-8856",
+      "listed_in": [
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "$π$-CoT: Prolog-Initialized Chain-of-Thought Prompting for Multi-Hop Question-Answering"
+   }
+  ]
+ }
+}

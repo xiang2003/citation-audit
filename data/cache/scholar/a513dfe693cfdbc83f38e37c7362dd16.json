@@ -1,0 +1,63 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Hot or Cold? Adaptive Temperature Sampling for Code Generation with Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Recently, Large Language Models (LLMs) have shown impressive abilities in code generation. However, existing LLMs' decoding strategies are designed for Natural Language (NL) generation, overlooking the differences between NL and programming languages (PL). Due to this oversight, a better decoding strategy for code generation remains an open question. In this paper, we conduct the first systematic study to explore a decoding strategy specialized in code generation. With an analysis of loss distributions of code tokens, we find that code tokens can be divided into two categories: challenging tokens that are difficult to predict and confident tokens that can be easily inferred. Among them, the challenging tokens mainly appear at the beginning of a code block. Inspired by the above findings, we propose a simple yet effective method: Adaptive Temperature (AdapT) sampling, which dynamically adjusts the temperature coefficient when decoding different tokens. We apply a larger temperature when sampling for challenging tokens, allowing LLMs to explore diverse choices. We employ a smaller temperature for confident tokens avoiding the influence of tail randomness noises. We apply AdapT sampling to LLMs with different sizes and conduct evaluations on two popular datasets. Results show that AdapT sampling significantly outperforms state-of-the-art decoding strategy.",
+    "authors": [
+     {
+      "authorId": "2283182145",
+      "name": "Yu-Qi Zhu"
+     },
+     {
+      "authorId": "2271401571",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "2154591375",
+      "name": "Ge Li"
+     },
+     {
+      "authorId": "2155133281",
+      "name": "Yunfei Zhao"
+     },
+     {
+      "authorId": "2271401571",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "2152843753",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "2072391113",
+      "name": "Hong Mei"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2309.02772",
+     "CorpusId": 261557691,
+     "DBLP": "journals/corr/abs-2309-02772",
+     "DOI": "10.48550/arXiv.2309.02772"
+    },
+    "matchScore": 242.20703,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.02772, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": "https://arxiv.org/pdf/2309.02772"
+    },
+    "paperId": "4a12c3e9dc9dfab3173f357615e0a5320ce2bf48",
+    "title": "Hot or Cold? Adaptive Temperature Sampling for Code Generation with Large Language Models",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2023
+   }
+  ]
+ }
+}

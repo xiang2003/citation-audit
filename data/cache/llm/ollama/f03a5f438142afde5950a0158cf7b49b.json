@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Theoretical studies further demonstrate that hallucination is an inherent limitation of computable language models and can even be inadvertently encouraged by accuracy-based training evaluations [R14, R15].\"\"\"\n\nCited paper:\nTitle: Evaluating large language models for accuracy incentivizes hallucinations\nAbstract: Large language models sometimes produce confident, plausible falsehoods (‘hallucinations’), limiting their reliability1,2. Previous work has offered numerous explanations and effective mitigations such as retrieval and tool use3, consistency-based self-verification4 and reinforcement learning from human feedback5. Nonetheless, the problem persists even in state-of-the-art language models6,7. Here we show how next-word prediction and accuracy-based evaluations inadvertently reward unwarranted guessing. Initially, next-word pretraining creates statistical pressure towards hallucination even with idealized error-free data: using learning theory8,9, we show that facts lacking repeated support in training data (such as one-off details) yield unavoidable errors, whereas recurring regularities (such as grammar) do not. Subsequent training stages aim to correct such errors. However, dominant headline metrics such as accuracy systematically reward guessing over admitting uncertainty. To align incentives, we suggest two additions to the classic approach of adding error penalties to evaluations to control abstention10,11. First, we propose ‘open rubric’ evaluations that explicitly state how errors are penalized (if at all), which test whether a model modulates its abstentions to stated stakes while optimizing accuracy. Second, as hallucination-specific benchmarks rarely make leaderboards12, we suggest using open-rubric variants of existing evaluations, to reverse their guessing incentives. Reframing hallucination as an incentive problem opens a practical path towards more reliable language models. Metrics such as accuracy systematically reward guessing over admitting uncertainty in large language models; reframing hallucination as an incentive problem opens a practical path towards more reliable language models.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 53,
+   "model": "phi4:14b",
+   "prompt_eval_count": 571
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly states that accuracy-based evaluations inadvertently reward unwarranted guessing, which aligns with the sentence's claim that hallucination is an inherent limitation and can be encouraged by accuracy-based training evaluations.\"}"
+ }
+}

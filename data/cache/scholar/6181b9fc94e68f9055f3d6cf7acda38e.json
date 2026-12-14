@@ -1,0 +1,3148 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "The Challenges of Code Generation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 3056772,
+   "db_response_time_ms": 407,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (The Challenges of Code Generation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "The Challenges of Code Generation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:The Challenges of Code Generation&per_page=5",
+    "x_new_oql": "get works with (The Challenges of Code Generation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University, Princeton, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Guido Costa Souza De Araujo",
+       "id": "https://openalex.org/A5067675731",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4869-5190"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4869-5190",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University, Princeton, USA"
+      ],
+      "raw_author_name": "Guido Araujo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "MIT, Cambridge, Massachusetts, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Srinivas Devadas",
+       "id": "https://openalex.org/A5000525449",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8253-7714"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8253-7714",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MIT, Cambridge, Massachusetts, USA"
+      ],
+      "raw_author_name": "Srinivas Devadas",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210088951"
+        ],
+        "raw_affiliation_string": "Synopsys Inc., Mountain View, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Kurt Keutzer",
+       "id": "https://openalex.org/A5047285420",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3868-8501"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3868-8501",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Synopsys (United States)",
+        "id": "https://openalex.org/I4210088951",
+        "lineage": [
+         "https://openalex.org/I4210088951"
+        ],
+        "ror": "https://ror.org/013by2m91",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Synopsys Inc., Mountain View, USA"
+      ],
+      "raw_author_name": "Kurt Keutzer",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "MIT, Cambridge, Massachusetts, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Stan Liao",
+       "id": "https://openalex.org/A5110239566",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MIT, Cambridge, Massachusetts, USA"
+      ],
+      "raw_author_name": "Stan Liao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University, Princeton, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Sharad Malik",
+       "id": "https://openalex.org/A5085975362",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0837-5443"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0837-5443",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University, Princeton, USA"
+      ],
+      "raw_author_name": "Sharad Malik",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University, Princeton, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Ashok Sudarsanam",
+       "id": "https://openalex.org/A5000195732",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University, Princeton, USA"
+      ],
+      "raw_author_name": "Ashok Sudarsanam",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210088951"
+        ],
+        "raw_affiliation_string": "Synopsys Inc., Mountain View, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Steve Tjiang",
+       "id": "https://openalex.org/A5110071380",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Synopsys (United States)",
+        "id": "https://openalex.org/I4210088951",
+        "lineage": [
+         "https://openalex.org/I4210088951"
+        ],
+        "ror": "https://ror.org/013by2m91",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Synopsys Inc., Mountain View, USA"
+      ],
+      "raw_author_name": "Steve Tjiang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210088951"
+        ],
+        "raw_affiliation_string": "Synopsys Inc., Mountain View, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Albert Z. Wang",
+       "id": "https://openalex.org/A5034208427",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0581-5765"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0581-5765",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Synopsys (United States)",
+        "id": "https://openalex.org/I4210088951",
+        "lineage": [
+         "https://openalex.org/I4210088951"
+        ],
+        "ror": "https://ror.org/013by2m91",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Synopsys Inc., Mountain View, USA"
+      ],
+      "raw_author_name": "Albert Wang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/978-1-4615-2323-9_3",
+    "id": "https://openalex.org/W1601622917",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/978-1-4615-2323-9_3",
+     "id": "doi:10.1007/978-1-4615-2323-9_3",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/978-1-4615-2323-9_3",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Code Generation for Embedded Processors",
+     "raw_type": "book-chapter",
+     "source": {
+      "display_name": "Springer eBooks",
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Nature",
+      "id": "https://openalex.org/S4306463937",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "ebook platform"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2002,
+    "title": "Challenges in Code Generation for Embedded Processors"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "15.8.": [
+      154
+     ],
+     "2.0": [
+      152
+     ],
+     "CodAgentBench.": [
+      131
+     ],
+     "CodeAgent": [
+      66,
+      100,
+      172
+     ],
+     "CodeAgent,": [
+      51
+     ],
+     "CodeAgent’s": [
+      162,
+      187
+     ],
+     "Copilot,": [
+      178
+     ],
+     "Further": [
+      155
+     ],
+     "Github": [
+      177
+     ],
+     "However,": [
+      24
+     ],
+     "HumanEval": [
+      159
+     ],
+     "In": [
+      112
+     ],
+     "LLM-based": [
+      54
+     ],
+     "LLMs": [
+      41
+     ],
+     "Language": [
+      1
+     ],
+     "Large": [
+      0
+     ],
+     "Models": [
+      2
+     ],
+     "Notably,": [
+      171
+     ],
+     "The": [
+      132
+     ],
+     "These": [
+      184
+     ],
+     "To": [
+      39,
+      94
+     ],
+     "We": [
+      84
+     ],
+     "a": [
+      52,
+      128,
+      138
+     ],
+     "accuracy": [
+      181
+     ],
+     "across": [
+      166
+     ],
+     "adaptability": [
+      163
+     ],
+     "agent": [
+      55,
+      87,
+      104
+     ],
+     "and": [
+      36,
+      81,
+      164,
+      182
+     ],
+     "artifacts": [
+      75
+     ],
+     "as": [
+      19
+     ],
+     "at": [
+      121
+     ],
+     "automated": [
+      8
+     ],
+     "benchmark": [
+      129,
+      160
+     ],
+     "best": [
+      96
+     ],
+     "brought": [
+      141
+     ],
+     "but": [
+      11
+     ],
+     "by": [
+      142
+     ],
+     "capabilities": [
+      189
+     ],
+     "challenges.": [
+      200
+     ],
+     "code": [
+      9,
+      22,
+      31,
+      47,
+      64,
+      79,
+      82,
+      110,
+      168,
+      191
+     ],
+     "coding": [
+      199
+     ],
+     "commercial": [
+      174
+     ],
+     "complex": [
+      30,
+      34
+     ],
+     "confirm": [
+      161
+     ],
+     "dataset": [
+      130,
+      136
+     ],
+     "demonstrate": [
+      186
+     ],
+     "dependencies": [
+      35
+     ],
+     "development": [
+      27
+     ],
+     "documentation.": [
+      38
+     ],
+     "effective": [
+      62
+     ],
+     "effectiveness": [
+      117
+     ],
+     "efficacy": [
+      165
+     ],
+     "efficiency.": [
+      183
+     ],
+     "employs": [
+      58
+     ],
+     "enable": [
+      40
+     ],
+     "enabling": [
+      71
+     ],
+     "excel": [
+      13
+     ],
+     "extensive": [
+      37
+     ],
+     "external": [
+      59
+     ],
+     "first": [
+      103
+     ],
+     "five": [
+      68
+     ],
+     "for": [
+      61,
+      76,
+      108,
+      196
+     ],
+     "four": [
+      86
+     ],
+     "framework": [
+      56,
+      106
+     ],
+     "from": [
+      151
+     ],
+     "generating": [
+      20
+     ],
+     "generation": [
+      10,
+      169
+     ],
+     "generation,": [
+      48,
+      192
+     ],
+     "generation.": [
+      65,
+      111
+     ],
+     "handle": [
+      43
+     ],
+     "have": [
+      4,
+      126
+     ],
+     "highlighting": [
+      193
+     ],
+     "implement": [
+      85
+     ],
+     "implementation,": [
+      80
+     ],
+     "improvement": [
+      140
+     ],
+     "improvements": [
+      146
+     ],
+     "in": [
+      7,
+      15,
+      190
+     ],
+     "information": [
+      77
+     ],
+     "integrates": [
+      67
+     ],
+     "interaction": [
+      72
+     ],
+     "introduced": [
+      127
+     ],
+     "involves": [
+      29
+     ],
+     "is": [
+      101
+     ],
+     "its": [
+      194
+     ],
+     "knowledge,": [
+      99
+     ],
+     "level,": [
+      124
+     ],
+     "like": [
+      176
+     ],
+     "measure": [
+      115
+     ],
+     "method": [
+      120
+     ],
+     "method,": [
+      144
+     ],
+     "novel": [
+      53
+     ],
+     "of": [
+      97,
+      118,
+      147
+     ],
+     "often": [
+      28
+     ],
+     "on": [
+      134,
+      157
+     ],
+     "only": [
+      14
+     ],
+     "optimize": [
+      90
+     ],
+     "order": [
+      113
+     ],
+     "our": [
+      98,
+      119,
+      143
+     ],
+     "outperforms": [
+      173
+     ],
+     "pass": [
+      148
+     ],
+     "performance": [
+      133
+     ],
+     "potential": [
+      195
+     ],
+     "present": [
+      50
+     ],
+     "products": [
+      175
+     ],
+     "programming": [
+      69
+     ],
+     "promise": [
+      6
+     ],
+     "ranging": [
+      150
+     ],
+     "rate": [
+      149
+     ],
+     "real-world": [
+      25,
+      197
+     ],
+     "realworld": [
+      45
+     ],
+     "repo-level": [
+      46,
+      63,
+      109,
+      198
+     ],
+     "repositories": [
+      32
+     ],
+     "repository": [
+      123
+     ],
+     "results": [
+      185
+     ],
+     "retrieval,": [
+      78
+     ],
+     "robust": [
+      188
+     ],
+     "showcasing": [
+      179
+     ],
+     "shown": [
+      5
+     ],
+     "shows": [
+      137
+     ],
+     "significant": [
+      139
+     ],
+     "simpler": [
+      16
+     ],
+     "software": [
+      26,
+      74
+     ],
+     "specifically": [
+      107
+     ],
+     "standalone": [
+      21
+     ],
+     "strategies": [
+      88
+     ],
+     "such": [
+      18
+     ],
+     "superior": [
+      180
+     ],
+     "tasks": [
+      17
+     ],
+     "tasks.": [
+      170
+     ],
+     "testing.": [
+      83
+     ],
+     "tests": [
+      156
+     ],
+     "that": [
+      57
+     ],
+     "the": [
+      95,
+      102,
+      116,
+      122,
+      158
+     ],
+     "these": [
+      44,
+      91
+     ],
+     "this": [
+      135
+     ],
+     "to": [
+      42,
+      89,
+      114,
+      153
+     ],
+     "tool": [
+      105
+     ],
+     "tools": [
+      60
+     ],
+     "tools,": [
+      70
+     ],
+     "tools’": [
+      92
+     ],
+     "typically": [
+      12
+     ],
+     "units.": [
+      23
+     ],
+     "usage.": [
+      93
+     ],
+     "various": [
+      167
+     ],
+     "we": [
+      49,
+      125
+     ],
+     "with": [
+      33,
+      73,
+      145
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Kechi Zhang",
+       "id": "https://openalex.org/A5069561378",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3290-0244"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3290-0244",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+      ],
+      "raw_author_name": "Kechi Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Jia Li",
+       "id": "https://openalex.org/A5100405681",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3108-8645"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3108-8645",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+      ],
+      "raw_author_name": "Jia Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Ge Li",
+       "id": "https://openalex.org/A5100447682",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5828-0186"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5828-0186",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+      ],
+      "raw_author_name": "Ge Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Shi Xianjie",
+       "id": "https://openalex.org/A5101019346",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+      ],
+      "raw_author_name": "Xianjie Shi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhi Juan Jin",
+       "id": "https://openalex.org/A5039127802",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9670-7366"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9670-7366",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Key Lab of High Confidence Software Technology (PKU) , Ministry of Education School of Computer Science , Peking University , China"
+      ],
+      "raw_author_name": "Zhi Jin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.737",
+    "id": "https://openalex.org/W4402671013",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.acl-long.737",
+     "id": "doi:10.18653/v1/2024.acl-long.737",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2024.acl-long.737",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.acl-long.737.pdf",
+     "raw_source_name": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges"
+   },
+   {
+    "abstract_inverted_index": {
+     "(DL)": [
+      2
+     ],
+     "After": [
+      95
+     ],
+     "DL": [
+      15,
+      32,
+      53,
+      67,
+      100
+     ],
+     "Deep": [
+      0
+     ],
+     "Engineering": [
+      35
+     ],
+     "Language": [
+      6
+     ],
+     "Learning": [
+      1
+     ],
+     "Natural": [
+      5
+     ],
+     "Processing": [
+      7
+     ],
+     "Recently,": [
+      13
+     ],
+     "Software": [
+      34
+     ],
+     "Then,": [
+      107
+     ],
+     "To": [
+      46,
+      75
+     ],
+     "a": [
+      59
+     ],
+     "address": [
+      76
+     ],
+     "advances": [
+      16
+     ],
+     "an": [
+      92
+     ],
+     "and": [
+      22,
+      50,
+      64,
+      73,
+      113,
+      122
+     ],
+     "applications": [
+      51
+     ],
+     "are": [
+      25
+     ],
+     "as": [
+      124
+     ],
+     "be": [
+      37
+     ],
+     "been": [
+      9
+     ],
+     "cannot": [
+      36
+     ],
+     "categorize": [
+      63
+     ],
+     "challenges": [
+      116
+     ],
+     "code": [
+      71,
+      83
+     ],
+     "common": [
+      87
+     ],
+     "comprehensive": [
+      60
+     ],
+     "discuss": [
+      114
+     ],
+     "encoder-decoder": [
+      93
+     ],
+     "especially": [
+      39
+     ],
+     "evolving": [
+      10
+     ],
+     "existing": [
+      66
+     ],
+     "facilitate": [
+      47
+     ],
+     "fast.": [
+      12
+     ],
+     "field": [
+      42
+     ],
+     "field,": [
+      56
+     ],
+     "for": [
+      4,
+      69,
+      120
+     ],
+     "formulate": [
+      86
+     ],
+     "framework.": [
+      94
+     ],
+     "further": [
+      48
+     ],
+     "generation.": [
+      74
+     ],
+     "have": [
+      8
+     ],
+     "in": [
+      17,
+      33,
+      40,
+      54
+     ],
+     "introduce": [
+      98
+     ],
+     "investigate": [
+      65
+     ],
+     "language": [
+      18
+     ],
+     "learning": [
+      89
+     ],
+     "learning.": [
+      45
+     ],
+     "limitations": [
+      78
+     ],
+     "machine": [
+      20
+     ],
+     "mechanisms": [
+      101
+     ],
+     "methods": [
+      68
+     ],
+     "modeling": [
+      72
+     ],
+     "modeling,": [
+      19
+     ],
+     "models,": [
+      84
+     ],
+     "of": [
+      31,
+      43,
+      52,
+      79
+     ],
+     "overlooked,": [
+      38
+     ],
+     "paragraph": [
+      23
+     ],
+     "potential": [
+      30
+     ],
+     "practices": [
+      112
+     ],
+     "practitioners": [
+      121
+     ],
+     "present": [
+      109
+     ],
+     "problems.": [
+      106
+     ],
+     "program": [
+      44,
+      88
+     ],
+     "prominent": [
+      27
+     ],
+     "provide": [
+      58
+     ],
+     "recent": [
+      99
+     ],
+     "recommendations": [
+      119
+     ],
+     "remarkably": [
+      11
+     ],
+     "research": [
+      49
+     ],
+     "researchers": [
+      123
+     ],
+     "review": [
+      61
+     ],
+     "so": [
+      26
+     ],
+     "solve": [
+      104
+     ],
+     "some": [
+      118
+     ],
+     "source": [
+      70,
+      82
+     ],
+     "state-of-the-art": [
+      111
+     ],
+     "such": [
+      105
+     ],
+     "suitable": [
+      102
+     ],
+     "tasks": [
+      90
+     ],
+     "techniques": [
+      3
+     ],
+     "that": [
+      28
+     ],
+     "that,": [
+      96
+     ],
+     "the": [
+      14,
+      29,
+      41,
+      77,
+      80,
+      110
+     ],
+     "their": [
+      115
+     ],
+     "this": [
+      55
+     ],
+     "to": [
+      62,
+      103
+     ],
+     "traditional": [
+      81
+     ],
+     "translation,": [
+      21
+     ],
+     "under": [
+      91
+     ],
+     "understanding": [
+      24
+     ],
+     "we": [
+      57,
+      85,
+      97,
+      108
+     ],
+     "well.": [
+      125
+     ],
+     "with": [
+      117
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5681781"
+        ],
+        "raw_affiliation_string": "The University of Adelaide, Adelaide, SA, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Triet Huynh Minh Le",
+       "id": "https://openalex.org/A5017801401",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1935-037X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1935-037X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "The University of Adelaide",
+        "id": "https://openalex.org/I5681781",
+        "lineage": [
+         "https://openalex.org/I4405259444",
+         "https://openalex.org/I5681781"
+        ],
+        "ror": "https://ror.org/00892tw58",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Adelaide, Adelaide, SA, Australia"
+      ],
+      "raw_author_name": "Triet H. M. Le",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5681781"
+        ],
+        "raw_affiliation_string": "The University of Adelaide, Adelaide, SA, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Hao Chen",
+       "id": "https://openalex.org/A5100353550",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4072-0710"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4072-0710",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "The University of Adelaide",
+        "id": "https://openalex.org/I5681781",
+        "lineage": [
+         "https://openalex.org/I4405259444",
+         "https://openalex.org/I5681781"
+        ],
+        "ror": "https://ror.org/00892tw58",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Adelaide, Adelaide, SA, Australia"
+      ],
+      "raw_author_name": "Hao Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5681781"
+        ],
+        "raw_affiliation_string": "The University of Adelaide, Adelaide, SA, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Muhammad Ali Babar",
+       "id": "https://openalex.org/A5058693284",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6653-6076",
+        "https://orcid.org/0000-0002-3736-5076"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6653-6076",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "The University of Adelaide",
+        "id": "https://openalex.org/I5681781",
+        "lineage": [
+         "https://openalex.org/I4405259444",
+         "https://openalex.org/I5681781"
+        ],
+        "ror": "https://ror.org/00892tw58",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Adelaide, Adelaide, SA, Australia"
+      ],
+      "raw_author_name": "Muhammad Ali Babar",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3383458",
+    "id": "https://openalex.org/W3126095862",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3383458",
+     "id": "doi:10.1145/3383458",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3383458",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "ACM Computing Surveys",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM Computing Surveys",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S157921468",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0360-0300",
+       "1557-7341"
+      ],
+      "issn_l": "0360-0300",
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "jufo-3",
+       "ki-jl-2",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Deep Learning for Source Code Modeling and Generation: Models, Applications, and Challenges"
+   },
+   {
+    "abstract_inverted_index": {
+     "(e.g.,": [
+      180
+     ],
+     "14": [
+      198
+     ],
+     "7": [
+      195
+     ],
+     "A": [
+      0
+     ],
+     "APIs": [
+      37
+     ],
+     "Further": [
+      244
+     ],
+     "IDE": [
+      156
+     ],
+     "IDE,": [
+      114
+     ],
+     "In": [
+      93
+     ],
+     "One": [
+      22
+     ],
+     "PyCharm": [
+      113,
+      155
+     ],
+     "Python": [
+      199
+     ],
+     "Recently,": [
+      41
+     ],
+     "To": [
+      144
+     ],
+     "We": [
+      187,
+      276
+     ],
+     "While": [
+      221
+     ],
+     "a": [
+      45,
+      151,
+      159
+     ],
+     "accuracy": [
+      70
+     ],
+     "accuracy,": [
+      128
+     ],
+     "actual": [
+      81
+     ],
+     "affect": [
+      132
+     ],
+     "all": [
+      278
+     ],
+     "analysis": [
+      245
+     ],
+     "and": [
+      13,
+      54,
+      79,
+      105,
+      136,
+      142,
+      164,
+      168,
+      263,
+      273,
+      280
+     ],
+     "are": [
+      138,
+      227,
+      242
+     ],
+     "article,": [
+      95
+     ],
+     "as": [
+      293,
+      295
+     ],
+     "ask": [
+      188
+     ],
+     "asking,": [
+      115
+     ],
+     "assistants": [
+      262
+     ],
+     "backgrounds": [
+      192
+     ],
+     "based": [
+      67
+     ],
+     "basic": [
+      204
+     ],
+     "be": [
+      18
+     ],
+     "been": [
+      44,
+      64
+     ],
+     "better": [
+      298
+     ],
+     "browsing,": [
+      182
+     ],
+     "but": [
+      60
+     ],
+     "challenges": [
+      106
+     ],
+     "challenges?”": [
+      143
+     ],
+     "code": [
+      52,
+      75,
+      162,
+      165,
+      185,
+      237,
+      259,
+      268,
+      271,
+      299
+     ],
+     "code,": [
+      31,
+      78
+     ],
+     "collection": [
+      175
+     ],
+     "communicating": [
+      9
+     ],
+     "complete": [
+      194
+     ],
+     "comprehensive": [
+      100
+     ],
+     "concept": [
+      29
+     ],
+     "conceptualizing": [
+      7
+     ],
+     "correctness": [
+      241
+     ],
+     "could": [
+      251
+     ],
+     "current": [
+      118
+     ],
+     "data": [
+      211,
+      279
+     ],
+     "dealing": [
+      34
+     ],
+     "demonstrates": [
+      264
+     ],
+     "develop": [
+      150
+     ],
+     "developer": [
+      88,
+      125,
+      134,
+      225,
+      261
+     ],
+     "developer-written": [
+      77
+     ],
+     "developers": [
+      189,
+      266
+     ],
+     "development": [
+      5,
+      296
+     ],
+     "difficulty": [
+      24
+     ],
+     "does": [
+      122,
+      130
+     ],
+     "edits).": [
+      186
+     ],
+     "effect": [
+      82
+     ],
+     "effectiveness": [
+      254
+     ],
+     "empirical": [
+      288
+     ],
+     "enable": [
+      174
+     ],
+     "environments": [
+      172
+     ],
+     "especially": [
+      32
+     ],
+     "evaluated": [
+      65
+     ],
+     "events": [
+      179
+     ],
+     "experience": [
+      226
+     ],
+     "experience,": [
+      135
+     ],
+     "expressed": [
+      19
+     ],
+     "facilitate": [
+      145
+     ],
+     "file": [
+      205
+     ],
+     "fine-grained": [
+      184
+     ],
+     "first": [
+      99,
+      149
+     ],
+     "for": [
+      51,
+      153,
+      286
+     ],
+     "from": [
+      56,
+      203
+     ],
+     "functionality,": [
+      167
+     ],
+     "future": [
+      256,
+      287
+     ],
+     "gaps": [
+      141
+     ],
+     "generated": [
+      74
+     ],
+     "generation": [
+      53,
+      163,
+      269,
+      300
+     ],
+     "generation/retrieval": [
+      260
+     ],
+     "great": [
+      1
+     ],
+     "has": [
+      43
+     ],
+     "have": [
+      62
+     ],
+     "help": [
+      217
+     ],
+     "how": [
+      129
+     ],
+     "hybrid": [
+      160
+     ],
+     "identifies": [
+      246
+     ],
+     "implements": [
+      158
+     ],
+     "improve": [
+      124,
+      252
+     ],
+     "in": [
+      20
+     ],
+     "inconclusive.": [
+      243
+     ],
+     "increased": [
+      235
+     ],
+     "inside": [
+      111
+     ],
+     "into": [
+      30
+     ],
+     "investigation": [
+      101
+     ],
+     "involves": [
+      6
+     ],
+     "is": [
+      27,
+      90
+     ],
+     "it": [
+      123,
+      131
+     ],
+     "keystrokes,": [
+      183
+     ],
+     "language": [
+      58
+     ],
+     "largely": [
+      228
+     ],
+     "learning": [
+      49,
+      209
+     ],
+     "learning-based": [
+      258
+     ],
+     "libraries.": [
+      40
+     ],
+     "logic": [
+      14
+     ],
+     "machine": [
+      48,
+      208,
+      257
+     ],
+     "major": [
+      23
+     ],
+     "manipulation": [
+      206
+     ],
+     "many": [
+      177
+     ],
+     "methods": [
+      50,
+      85
+     ],
+     "models.": [
+      301
+     ],
+     "natural": [
+      57
+     ],
+     "needs": [
+      16
+     ],
+     "of": [
+      3,
+      25,
+      38,
+      47,
+      73,
+      83,
+      102,
+      107,
+      120,
+      161,
+      176,
+      197,
+      218,
+      224,
+      255,
+      297
+     ],
+     "on": [
+      68,
+      86,
+      290
+     ],
+     "or": [
+      8,
+      71,
+      127,
+      210,
+      214,
+      239
+     ],
+     "orchestrate": [
+      170
+     ],
+     "over": [
+      270
+     ],
+     "overlap": [
+      72
+     ],
+     "pain": [
+      248
+     ],
+     "part": [
+      2
+     ],
+     "pave": [
+      283
+     ],
+     "perform": [
+      97
+     ],
+     "plugin": [
+      152
+     ],
+     "plugin.": [
+      220
+     ],
+     "points": [
+      249
+     ],
+     "positive,": [
+      229
+     ],
+     "prefer": [
+      267
+     ],
+     "primarily": [
+      63
+     ],
+     "procedures": [
+      12
+     ],
+     "productivity": [
+      126
+     ],
+     "productivity,": [
+      236
+     ],
+     "program": [
+      240
+     ],
+     "programming": [
+      26,
+      200
+     ],
+     "programs.": [
+      21
+     ],
+     "proliferation": [
+      46
+     ],
+     "promise": [
+      104
+     ],
+     "purely": [
+      66
+     ],
+     "qualitative": [
+      222
+     ],
+     "quality,": [
+      238
+     ],
+     "quantitative": [
+      230
+     ],
+     "queries,": [
+      59
+     ],
+     "ranging": [
+      202
+     ],
+     "regards": [
+      233
+     ],
+     "release": [
+      277
+     ],
+     "remaining": [
+      140
+     ],
+     "results": [
+      231
+     ],
+     "retrieval": [
+      55,
+      69,
+      166,
+      272
+     ],
+     "road": [
+      285
+     ],
+     "several": [
+      247
+     ],
+     "software": [
+      4,
+      281
+     ],
+     "state": [
+      119
+     ],
+     "studies": [
+      289
+     ],
+     "study,": [
+      147
+     ],
+     "such": [
+      109
+     ],
+     "surprisingly": [
+      91
+     ],
+     "surveys": [
+      223
+     ],
+     "tasks": [
+      201
+     ],
+     "technology": [
+      110,
+      121
+     ],
+     "that": [
+      15,
+      157,
+      250
+     ],
+     "the": [
+      10,
+      36,
+      80,
+      87,
+      98,
+      103,
+      112,
+      117,
+      133,
+      139,
+      146,
+      154,
+      216,
+      219,
+      253,
+      284
+     ],
+     "there": [
+      42
+     ],
+     "these": [
+      61,
+      84
+     ],
+     "this": [
+      94,
+      291
+     ],
+     "to": [
+      17,
+      173,
+      193,
+      207,
+      234,
+      282
+     ],
+     "topic,": [
+      292
+     ],
+     "turning": [
+      28
+     ],
+     "unattested.": [
+      92
+     ],
+     "underlying": [
+      11
+     ],
+     "unfamiliar": [
+      39
+     ],
+     "user": [
+      178
+     ],
+     "using": [
+      108
+     ],
+     "varieties": [
+      196
+     ],
+     "various": [
+      191
+     ],
+     "versa.": [
+      275
+     ],
+     "vice": [
+      274
+     ],
+     "virtual": [
+      171
+     ],
+     "visualization,": [
+      212
+     ],
+     "we": [
+      96,
+      148,
+      169
+     ],
+     "web": [
+      181
+     ],
+     "well": [
+      294
+     ],
+     "what": [
+      137
+     ],
+     "when": [
+      33,
+      265
+     ],
+     "with": [
+      35,
+      76,
+      190,
+      213,
+      232
+     ],
+     "without": [
+      215
+     ],
+     "workflow": [
+      89
+     ],
+     "“At": [
+      116
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University, Pittsburgh, PA"
+       }
+      ],
+      "author": {
+       "display_name": "Frank F. Xu",
+       "id": "https://openalex.org/A5038743835",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9662-7582"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9662-7582",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Carnegie Mellon University, Pittsburgh, PA"
+      ],
+      "raw_author_name": "Frank F. Xu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University, Pittsburgh, PA"
+       }
+      ],
+      "author": {
+       "display_name": "Bogdan Vasilescu",
+       "id": "https://openalex.org/A5050821883",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4418-5783"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4418-5783",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Carnegie Mellon University, Pittsburgh, PA"
+      ],
+      "raw_author_name": "Bogdan Vasilescu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University, Pittsburgh, PA"
+       }
+      ],
+      "author": {
+       "display_name": "Graham Neubig",
+       "id": "https://openalex.org/A5068811427",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2072-3789"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2072-3789",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Carnegie Mellon University, Pittsburgh, PA"
+      ],
+      "raw_author_name": "Graham Neubig",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3487569",
+    "id": "https://openalex.org/W3123221944",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3487569",
+     "id": "doi:10.1145/3487569",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3487569",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3487569",
+     "raw_source_name": "ACM Transactions on Software Engineering and Methodology",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM Transactions on Software Engineering and Methodology",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S142627899",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-331X",
+       "1557-7392"
+      ],
+      "issn_l": "1049-331X",
+      "listed_in": [
+       "ccf-a",
+       "cwts-core",
+       "dongbi-a",
+       "jufo-3",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "In-IDE Code Generation from Natural Language: Promise and Challenges"
+   },
+   {
+    "abstract_inverted_index": {
+     "AI-driven": [
+      22
+     ],
+     "Assuming": [
+      70
+     ],
+     "In": [
+      35
+     ],
+     "The": [
+      0,
+      14
+     ],
+     "With": [
+      107
+     ],
+     "act": [
+      46
+     ],
+     "advantage": [
+      93
+     ],
+     "advent": [
+      16
+     ],
+     "aim": [
+      111
+     ],
+     "also": [
+      61
+     ],
+     "and": [
+      20,
+      30,
+      54,
+      58,
+      74,
+      87,
+      102
+     ],
+     "argue": [
+      40
+     ],
+     "be": [
+      56
+     ],
+     "be,": [
+      101
+     ],
+     "been": [
+      5
+     ],
+     "can": [
+      53
+     ],
+     "challenges": [
+      31,
+      104
+     ],
+     "challenges.": [
+      69
+     ],
+     "code": [
+      23
+     ],
+     "come": [
+      99
+     ],
+     "community": [
+      43
+     ],
+     "community.": [
+      120
+     ],
+     "computing": [
+      12,
+      118
+     ],
+     "concerted": [
+      88
+     ],
+     "continue": [
+      80
+     ],
+     "deciding": [
+      49
+     ],
+     "deliberate,": [
+      86
+     ],
+     "discussion": [
+      115
+     ],
+     "domain.": [
+      34
+     ],
+     "education": [
+      119
+     ],
+     "education.": [
+      13
+     ],
+     "educators": [
+      90
+     ],
+     "effectiveness": [
+      73
+     ],
+     "efforts,": [
+      89
+     ],
+     "endure.": [
+      106
+     ],
+     "focus": [
+      7
+     ],
+     "freely-available": [
+      21
+     ],
+     "generation": [
+      24
+     ],
+     "has": [
+      4
+     ],
+     "helping": [
+      95
+     ],
+     "how,": [
+      59
+     ],
+     "immediate": [
+      28
+     ],
+     "in": [
+      11,
+      32,
+      48,
+      94
+     ],
+     "introductory": [
+      1
+     ],
+     "leveraged": [
+      57
+     ],
+     "lose": [
+      92
+     ],
+     "mitigating": [
+      66
+     ],
+     "much": [
+      9
+     ],
+     "needs": [
+      44
+     ],
+     "of": [
+      8,
+      17,
+      76
+     ],
+     "on": [
+      63
+     ],
+     "opportunities": [
+      29,
+      52,
+      98
+     ],
+     "otherwise": [
+      65
+     ],
+     "overcoming": [
+      64
+     ],
+     "paper": [
+      38,
+      109
+     ],
+     "position": [
+      37
+     ],
+     "possible": [
+      51,
+      68
+     ],
+     "present": [
+      26
+     ],
+     "programming": [
+      2
+     ],
+     "progress": [
+      82
+     ],
+     "proliferation": [
+      75
+     ],
+     "quick,": [
+      85
+     ],
+     "quickly": [
+      47
+     ],
+     "rapidly,": [
+      83
+     ],
+     "recent": [
+      15
+     ],
+     "research": [
+      10
+     ],
+     "seed": [
+      113
+     ],
+     "sequence": [
+      3
+     ],
+     "several": [
+      18,
+      27
+     ],
+     "shape": [
+      96
+     ],
+     "should": [
+      55
+     ],
+     "that": [
+      41,
+      71
+     ],
+     "the": [
+      6,
+      42,
+      67,
+      72,
+      117
+     ],
+     "these": [
+      77
+     ],
+     "this": [
+      33,
+      36,
+      108,
+      114
+     ],
+     "to": [
+      45,
+      81,
+      100,
+      112
+     ],
+     "tools": [
+      25,
+      78
+     ],
+     "viable": [
+      19
+     ],
+     "we": [
+      39,
+      110
+     ],
+     "what": [
+      50,
+      97,
+      103
+     ],
+     "while": [
+      60
+     ],
+     "will": [
+      79,
+      91,
+      105
+     ],
+     "within": [
+      116
+     ],
+     "without": [
+      84
+     ],
+     "working": [
+      62
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I100930933"
+        ],
+        "raw_affiliation_string": "University College Dublin, Dublin, Ireland"
+       }
+      ],
+      "author": {
+       "display_name": "Brett A. Becker",
+       "id": "https://openalex.org/A5054692443",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1446-647X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1446-647X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IE"
+      ],
+      "institutions": [
+       {
+        "country_code": "IE",
+        "display_name": "University College Dublin",
+        "id": "https://openalex.org/I100930933",
+        "lineage": [
+         "https://openalex.org/I100930933"
+        ],
+        "ror": "https://ror.org/05m7pjf47",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University College Dublin, Dublin, Ireland"
+      ],
+      "raw_author_name": "Brett A. Becker",
+      "raw_orcid": "https://orcid.org/0000-0003-1446-647X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154130895"
+        ],
+        "raw_affiliation_string": "The University of Auckland, Auckland, New Zealand"
+       }
+      ],
+      "author": {
+       "display_name": "Paul C. Denny",
+       "id": "https://openalex.org/A5032890999",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5150-9806"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5150-9806",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "NZ",
+        "display_name": "University of Auckland",
+        "id": "https://openalex.org/I154130895",
+        "lineage": [
+         "https://openalex.org/I154130895"
+        ],
+        "ror": "https://ror.org/03b94tp07",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Auckland, Auckland, New Zealand"
+      ],
+      "raw_author_name": "Paul Denny",
+      "raw_orcid": "https://orcid.org/0000-0002-5150-9806"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154130895"
+        ],
+        "raw_affiliation_string": "The University of Auckland, Auckland, New Zealand"
+       }
+      ],
+      "author": {
+       "display_name": "James Finnie-Ansley",
+       "id": "https://openalex.org/A5077537139",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4279-6284"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4279-6284",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "NZ",
+        "display_name": "University of Auckland",
+        "id": "https://openalex.org/I154130895",
+        "lineage": [
+         "https://openalex.org/I154130895"
+        ],
+        "ror": "https://ror.org/03b94tp07",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Auckland, Auckland, New Zealand"
+      ],
+      "raw_author_name": "James Finnie-Ansley",
+      "raw_orcid": "https://orcid.org/0000-0002-4279-6284"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154130895"
+        ],
+        "raw_affiliation_string": "The University of Auckland, Auckland, New Zealand"
+       }
+      ],
+      "author": {
+       "display_name": "Andrew Luxton-Reilly",
+       "id": "https://openalex.org/A5061895558",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8269-2909"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8269-2909",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "NZ",
+        "display_name": "University of Auckland",
+        "id": "https://openalex.org/I154130895",
+        "lineage": [
+         "https://openalex.org/I154130895"
+        ],
+        "ror": "https://ror.org/03b94tp07",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Auckland, Auckland, New Zealand"
+      ],
+      "raw_author_name": "Andrew Luxton-Reilly",
+      "raw_orcid": "https://orcid.org/0000-0001-8269-2909"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I60205797"
+        ],
+        "raw_affiliation_string": "Abilene Christian University, Abilene, TX, USA"
+       }
+      ],
+      "author": {
+       "display_name": "James E. Prather",
+       "id": "https://openalex.org/A5065053503",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2807-6042"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2807-6042",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Abilene Christian University",
+        "id": "https://openalex.org/I60205797",
+        "lineage": [
+         "https://openalex.org/I60205797"
+        ],
+        "ror": "https://ror.org/004srrf86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Abilene Christian University, Abilene, TX, USA"
+      ],
+      "raw_author_name": "James Prather",
+      "raw_orcid": "https://orcid.org/0000-0003-2807-6042"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I100930933"
+        ],
+        "raw_affiliation_string": "University College Dublin, Dublin, Ireland"
+       }
+      ],
+      "author": {
+       "display_name": "Eddie Antonio Santos",
+       "id": "https://openalex.org/A5048601698",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5337-715X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5337-715X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IE"
+      ],
+      "institutions": [
+       {
+        "country_code": "IE",
+        "display_name": "University College Dublin",
+        "id": "https://openalex.org/I100930933",
+        "lineage": [
+         "https://openalex.org/I100930933"
+        ],
+        "ror": "https://ror.org/05m7pjf47",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University College Dublin, Dublin, Ireland"
+      ],
+      "raw_author_name": "Eddie Antonio Santos",
+      "raw_orcid": "https://orcid.org/0000-0001-5337-715X"
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3545945.3569759",
+    "id": "https://openalex.org/W4323033785",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3545945.3569759",
+     "id": "doi:10.1145/3545945.3569759",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3545945.3569759",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3545945.3569759",
+     "raw_source_name": "Proceedings of the 54th ACM Technical Symposium on Computer Science Education V. 1",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608709",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Programming Is Hard - Or at Least It Used to Be: Educational Opportunities and Challenges of AI Code Generation"
+   }
+  ]
+ }
+}

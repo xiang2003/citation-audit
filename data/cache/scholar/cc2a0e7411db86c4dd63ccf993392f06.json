@@ -1,0 +1,52 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Detecting hallucinations in large language models using semantic entropy"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language model (LLM) systems, such as ChatGPT1 or Gemini2, can show impressive reasoning and question-answering capabilities but often ‘hallucinate’ false outputs and unsubstantiated answers3,4. Answering unreliably or without the necessary information prevents adoption in diverse fields, with problems including fabrication of legal precedents5 or untrue facts in news articles6 and even posing a risk to human life in medical domains such as radiology7. Encouraging truthfulness through supervision or reinforcement has been only partially successful8. Researchers need a general method for detecting hallucinations in LLMs that works even with new and unseen questions to which humans might not know the answer. Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations. Our method addresses the fact that one idea can be expressed in many ways by computing uncertainty at the level of meaning rather than specific sequences of words. Our method works across datasets and tasks without a priori knowledge of the task, requires no task-specific data and robustly generalizes to new tasks not seen before. By detecting when a prompt is likely to produce a confabulation, our method helps users understand when they must take extra care with LLMs and opens up new possibilities for using LLMs that are otherwise prevented by their unreliability. Hallucinations (confabulations) in large language model systems can be tackled by measuring uncertainty about the meanings of generated responses rather than the text itself to improve question-answering accuracy.",
+    "authors": [
+     {
+      "authorId": "33859827",
+      "name": "Sebastian Farquhar"
+     },
+     {
+      "authorId": "2064853201",
+      "name": "Jannik Kossen"
+     },
+     {
+      "authorId": "39879848",
+      "name": "Lorenz Kuhn"
+     },
+     {
+      "authorId": "2681954",
+      "name": "Yarin Gal"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 270615909,
+     "DBLP": "journals/nature/FarquharKKG24",
+     "DOI": "10.1038/s41586-024-07421-0",
+     "PubMed": "38898292",
+     "PubMedCentral": "11186750"
+    },
+    "matchScore": 209.15363,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11186750, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "HYBRID",
+     "url": "https://doi.org/10.1038/s41586-024-07421-0"
+    },
+    "paperId": "f82f49c20c6acc69f884f05e3a9f1ceea91061ce",
+    "title": "Detecting hallucinations in large language models using semantic entropy",
+    "venue": "Nature",
+    "year": 2024
+   }
+  ]
+ }
+}

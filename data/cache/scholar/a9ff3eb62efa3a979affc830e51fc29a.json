@@ -1,0 +1,248 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Heuristics for Chain-of-Thought Prompting Kaitlyn Zhou",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.52202/079017-2123",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Wang",
+       "given": "Xuezhi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhou",
+       "given": "Denny",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Advances in Neural Information Processing Systems 37"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Chain-of-Thought Reasoning Without Prompting"
+     ]
+    },
+    {
+     "DOI": "10.5626/jok.2025.52.1.29",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "diti",
+       "given": "A",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Ko",
+       "given": "Sang-Ki",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Journal of KIISE"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        31
+       ]
+      ]
+     },
+     "title": [
+      "Chain-of-Thought and Chain-of-Verification Prompting for Grammar-based Test Case Generation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5285532",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Meincke",
+       "given": "Lennart",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Mollick",
+       "given": "Ethan R.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Mollick",
+       "given": "Lilach",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Shapiro",
+       "given": "Dan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "title": [
+      "Prompting Science Report 2: The Decreasing Value of Chain of Thought in Prompting"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.6856159",
+     "abstract": "<jats:p>&lt;div&gt;\n We study a specific but important failure mode in financial LLMs: numerical&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n errors in task-specifically fine-tuned small models are statistically&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n structured rather than random (chi-squared = 41.97, p &amp;lt; 0.001), and this&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n structure makes deterministic post-hoc correction more effective than&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n reasoning augmentation in our controlled experiments. Scaling reasoning via&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n chain-of-thought (CoT) prompting and retrieval-augmented generation (RAG) —&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n the dominant paradigms for improving LLM numerical accuracy — both degrade&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n performance in this setting (CoT: -9.0pp; RAG: -7.5pp; p &amp;lt; 0.001,&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n McNemar's test).\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n We propose a Deterministic Verification Layer (DVL) — a parameter-free,&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n inference-time module that exploits this structured error distribution to&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n improve execution accuracy from 1.0% to 42.61% (95% CI: 39.5–45.7%) on&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n FinQA through document context and QLoRA fine-tuning. DVL logs 63&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n corrections across three rule types with 100% correction precision on the&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n audited subset (44/44 verified correct, zero false positives). All three&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n rules fire on prediction magnitude, question keywords, and document-context&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n unit headers — no ground-truth access at inference. DVL generalizes across&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n architectures (Llama-3-8B: +10.31pp without retraining), across financial&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n benchmarks (TAT-QA zero-shot: +9.47pp and +19.92pp; p &amp;lt; 0.001, McNemar&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n c = 0), and captures 45.8% of gains achievable by full symbolic&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n recomputation (93.13% oracle accuracy) without gold program annotations.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n A cross-domain evaluation on DROP establishes that the structured bias is&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n specific to financial training distributions, not a universal LLM property.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n A mechanistic analysis identifies computational drift as the CoT failure&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n mode: output length increases 17x with zero extraction failures, and a&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n token-level trace shows arithmetic precision degrading at step boundaries.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n Our system narrows the gap to GPT-3.5 (no CoT) to 5.4pp using a model 25x&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n smaller, on a single consumer GPU, with deterministic auditable outputs.\n&lt;/div&gt;</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-4112-3626",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Thokal",
+       "given": "Aaditya",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Structured Numerical Hallucinations in Financial LLMs: Deterministic Verification Outperforms Chain-of-Thought Prompting"
+     ]
+    },
+    {
+     "DOI": "10.59350/hqv3w-d3q61",
+     "abstract": "<jats:p>&lt;strong&gt; Introduction &lt;/strong&gt; Large language models (LLMs) like ChatGPT have transformed how we use artificial intelligence, excelling at tasks like writing essays, answering questions, and even holding conversations. But when it comes to complex reasoning—think solving math problems, tackling commonsense puzzles, or working with symbols—these models often hit a wall.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-3354-7794",
+       "affiliation": [
+        {
+         "id": [
+          {
+           "asserted-by": "publisher",
+           "id": "https://ror.org/019wvm592",
+           "id-type": "ROR"
+          }
+         ],
+         "name": "Australian National University"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Bhirawa",
+       "given": "Immanuel Alvaro",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        4
+       ]
+      ]
+     },
+     "title": [
+      "Active Prompting with Chain-of-Thought: Revolutionising Reasoning in Large Language Models"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 2131930
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

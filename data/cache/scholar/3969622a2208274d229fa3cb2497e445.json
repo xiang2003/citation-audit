@@ -1,0 +1,328 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture Zhilin Yang",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.20944/preprints202501.0279.v1",
+     "abstract": "<jats:p>Smoke detection using Deep Neural Networks (DNNs) is an effective approach for early wildfire detection. However, because smoke is temporally and spatially anomalous, there are limitations in collecting sufficient training data. This raises overfitting and bias concerns in existing DNN-based wildfire detection models. Thus, we introduce WARP (Wildfire Adversarial Robustness Procedure), the first model-agnostic framework for evaluating the adversarial robustness of DNN-based wildfire detection models. WARP addresses limitations in smoke image diversity using global and local adversarial attack methods. The global attack method uses image-contextualized Gaussian noise, while the local attack method uses patch noise injection, tailored to address critical aspects of wildfire detection. Leveraging WARP’s model-agnostic capabilities, we assess the adversarial robustness of real-time Convolutional Neural Networks (CNNs) and Transformers. The analysis revealed valuable insights into the models’ limitations. Specifically, the global attack method demonstrates that the Transformer model has more than 70% precision degradation than the CNN against global noise. In contrast, the local attack method shows that both models are susceptible to cloud image injections when detecting smoke-positive instances, suggesting a need for model improvements through data augmentation. WARP’s comprehensive robustness analysis contributed to the development of wildfire-specific data augmentation strategies, marking a step toward practicality.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Ide",
+       "given": "Ryo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5176-003X",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Yang",
+       "given": "Lei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        8
+       ]
+      ]
+     },
+     "title": [
+      "Adversarial Robustness for Deep Learning-based Wildfire Prediction Models"
+     ]
+    },
+    {
+     "DOI": "10.3390/sym16101363",
+     "abstract": "<jats:p>Deep neural network models are vulnerable to attacks from adversarial methods, such as gradient attacks. Evening small perturbations can cause significant differences in their predictions. Adversarial training (AT) aims to improve the model’s adversarial robustness against gradient attacks by generating adversarial samples and optimizing the adversarial training objective function of the model. Existing methods mainly focus on improving robust accuracy, balancing natural and robust accuracy and suppressing robust overfitting. They rarely consider the AT problem from the characteristics of deep neural networks themselves, such as the stability properties under certain conditions. From a mathematical perspective, deep neural networks with stable training processes may have a better ability to suppress overfitting, as their training process is smoother and avoids sudden drops in performance. We provide a proof of the existence of Ulam stability for deep neural networks. Ulam stability not only determines the existence of the solution for an operator inequality, but it also provides an error bound between the exact and approximate solutions. The feature subspace of a deep neural network with Ulam stability can be accurately characterized and constrained by a function with special properties and a controlled error boundary constant. This restricted feature subspace leads to a more stable training process. Based on these properties, we propose an adversarial training framework called Ulam stability adversarial training (US-AT). This framework can incorporate different Ulam stability conditions and benchmark AT models, optimize the construction of the optimal feature subspace, and consistently improve the model’s robustness and training stability. US-AT is simple and easy to use, and it can be easily integrated with existing multi-class AT models, such as GradAlign and TRADES. Experimental results show that US-AT methods can consistently improve the robust accuracy and training stability of benchmark models.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Beijing Institute of Technology, Beijing 100081, China"
+        }
+       ],
+       "family": "Yan",
+       "given": "Kun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Foreign Language Department, Information and Engineering University, Zhengzhou 450000, China"
+        }
+       ],
+       "family": "Yang",
+       "given": "Luyi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "The Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100190, China"
+        }
+       ],
+       "family": "Yang",
+       "given": "Zhanpeng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "The Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100190, China"
+        }
+       ],
+       "family": "Ren",
+       "given": "Wenjuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Symmetry"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        14
+       ]
+      ]
+     },
+     "title": [
+      "Enhancing Adversarial Robustness through Stable Adversarial Training"
+     ]
+    },
+    {
+     "DOI": "10.3390/fire8020050",
+     "abstract": "<jats:p>Rapidly growing wildfires have recently devastated societal assets, exposing a critical need for early warning systems to expedite relief efforts. Smoke detection using camera-based Deep Neural Networks (DNNs) offers a promising solution for wildfire prediction. However, the rarity of smoke across time and space limits training data, raising model overfitting and bias concerns. Current DNNs, primarily Convolutional Neural Networks (CNNs) and transformers, complicate robustness evaluation due to architectural differences. To address these challenges, we introduce WARP (Wildfire Adversarial Robustness Procedure), the first model-agnostic framework for evaluating wildfire detection models’ adversarial robustness. WARP addresses inherent limitations in data diversity by generating adversarial examples through image-global and -local perturbations. Global and local attacks superimpose Gaussian noise and PNG patches onto image inputs, respectively; this suits both CNNs and transformers while generating realistic adversarial scenarios. Using WARP, we assessed real-time CNNs and Transformers, uncovering key vulnerabilities. At times, transformers exhibited over 70% precision degradation under global attacks, while both models generally struggled to differentiate cloud-like PNG patches from real smoke during local attacks. To enhance model robustness, we proposed four wildfire-oriented data augmentation techniques based on WARP’s methodology and results, which diversify smoke image data and improve model precision and robustness. These advancements represent a substantial step toward developing a reliable early wildfire warning system, which may be our first safeguard against wildfire destruction.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-3387-9078",
+       "affiliation": [
+        {
+         "name": "Harrison High School, Harrison, NY 10528, USA"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Ide",
+       "given": "Ryo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5176-003X",
+       "affiliation": [
+        {
+         "name": "Department of Computer Science and Engineering, University of Nevada, Reno, NV 89557, USA"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Yang",
+       "given": "Lei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Fire"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        26
+       ]
+      ]
+     },
+     "title": [
+      "Adversarial Robustness for Deep Learning-Based Wildfire Prediction Models"
+     ]
+    },
+    {
+     "DOI": "10.1016/j.knosys.2026.115689",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6306-2589",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Wang",
+       "given": "Min",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8013-9023",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Yang",
+       "given": "Hao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Knowledge-Based Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5
+       ]
+      ]
+     },
+     "title": [
+      "WPL: Learning to perturb network weights for adversarial robustness"
+     ]
+    },
+    {
+     "DOI": "10.3390/app16052597",
+     "abstract": "<jats:p>Neural network models are highly susceptible to adversarial sample attacks, causing significant differences in model predictions with even minor perturbations to the samples. Adversarial training is a kind of effective technique for resisting sample adversarial attacks. Traditional adversarial training methods are all single-stage training, and in the middle and later stages of training, there is a serious issue of robust overfitting. The accuracy of the adversarial training model does not increase and may even experience severe degradation. For this issue, we propose a multi-stage stability contrastive adversarial training method based on Ulam stability, which performs adversarial training in an optimized space with stability constraints to improve the robustness accuracy and training stability of the model. In the first stage, a stability adversarial training strategy is adopted to enable the model to rapidly improve robust accuracy before overfitting. In the second stage, a stability contrastive learning strategy is employed, focusing on suppressing overfitting of the model and further enhancing robust accuracy. This two-stage adversarial training method can not only improve the robustness accuracy of the model, but also effectively suppress overfitting phenomena. This method has plug and play pendant coupling capability, which can be combined with existing multi-class models to further improve the robustness accuracy of the benchmark model. In addition, this method has the characteristic of stable convergence, which can reduce the dependence on early stopping conditions and make the model training more flexible. Comparative experiments on multiple datasets have also validated the effectiveness of the proposed method.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Research Department of Cyber-Electromagnetic Space Information Technology, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100190, China"
+        }
+       ],
+       "family": "Ren",
+       "given": "Wenjuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Research Department of Cyber-Electromagnetic Space Information Technology, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100190, China"
+        }
+       ],
+       "family": "Yang",
+       "given": "Zhanpeng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Research Department of Cyber-Electromagnetic Space Information Technology, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100190, China"
+        }
+       ],
+       "family": "Li",
+       "given": "Guangzuo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Applied Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        9
+       ]
+      ]
+     },
+     "title": [
+      "A Two-Stage Adversarial Training Method Based on Stability Contrastive Learning to Enhance Adversarial Robustness"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 742928
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,3497 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Findings of the 2023 Conference on Machine Translation (WMT23)",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 642,
+   "db_response_time_ms": 121,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Findings of the 2023 Conference on Machine Translation WMT23) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Findings of the 2023 Conference on Machine Translation (WMT23)"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Findings of the 2023 Conference on Machine Translation %28WMT23%29&per_page=5",
+    "x_new_oql": "get works with (Findings of the 2023 Conference on Machine Translation WMT23) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "2023.": [
+      50
+     ],
+     "Anton": [
+      8
+     ],
+     "Avramidis,": [
+      3
+     ],
+     "Barry": [
+      20
+     ],
+     "Bawden,": [
+      5
+     ],
+     "Benjamin": [
+      24
+     ],
+     "Bojar,": [
+      7
+     ],
+     "Christian": [
+      10
+     ],
+     "Christof": [
+      26
+     ],
+     "Conference": [
+      46
+     ],
+     "Dvorkovich,": [
+      9
+     ],
+     "Eighth": [
+      45
+     ],
+     "Eleftherios": [
+      2
+     ],
+     "Federmann,": [
+      11
+     ],
+     "Fishel,": [
+      13
+     ],
+     "Freitag,": [
+      15
+     ],
+     "Gowda,": [
+      17
+     ],
+     "Grundkiewicz,": [
+      19
+     ],
+     "Haddow,": [
+      21
+     ],
+     "Kenton": [
+      30
+     ],
+     "Kocmi,": [
+      1
+     ],
+     "Koehn,": [
+      23
+     ],
+     "Machine": [
+      48
+     ],
+     "Maja": [
+      38
+     ],
+     "Makoto": [
+      28,
+      32
+     ],
+     "Marie,": [
+      25
+     ],
+     "Mariya": [
+      40
+     ],
+     "Mark": [
+      12
+     ],
+     "Markus": [
+      14
+     ],
+     "Martin": [
+      36
+     ],
+     "Monz,": [
+      27
+     ],
+     "Morishita,": [
+      29
+     ],
+     "Murray,": [
+      31
+     ],
+     "Nagata,": [
+      33
+     ],
+     "Nakazawa,": [
+      35
+     ],
+     "Ondřej": [
+      6
+     ],
+     "Philipp": [
+      22
+     ],
+     "Popel,": [
+      37
+     ],
+     "Popović,": [
+      39
+     ],
+     "Proceedings": [
+      42
+     ],
+     "Rachel": [
+      4
+     ],
+     "Roman": [
+      18
+     ],
+     "Shmatova.": [
+      41
+     ],
+     "Thamme": [
+      16
+     ],
+     "Tom": [
+      0
+     ],
+     "Toshiaki": [
+      34
+     ],
+     "Translation.": [
+      49
+     ],
+     "of": [
+      43
+     ],
+     "on": [
+      47
+     ],
+     "the": [
+      44
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210087053"
+        ],
+        "raw_affiliation_string": "Microsoft [Munich] (Germany)"
+       }
+      ],
+      "author": {
+       "display_name": "Tom Kocmi",
+       "id": "https://openalex.org/A5103828259",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Microsoft (Germany)",
+        "id": "https://openalex.org/I4210087053",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210087053"
+        ],
+        "ror": "https://ror.org/001dd4s60",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft",
+       "Microsoft [Munich] (Germany)"
+      ],
+      "raw_author_name": "Tom Kocmi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I33256026"
+        ],
+        "raw_affiliation_string": "DFKI"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I33256026"
+        ],
+        "raw_affiliation_string": "DFKI - Deutsches Forschungszentrum für Künstliche Intelligenz GmbH = German Research Center for Artificial Intelligence (Stuhlsatzenhausweg 3Campus D3_2D-66123 Saarbruecken - Germany)"
+       }
+      ],
+      "author": {
+       "display_name": "Eleftherios Avramidis",
+       "id": "https://openalex.org/A5074144827",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5671-573X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5671-573X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "German Research Centre for Artificial Intelligence",
+        "id": "https://openalex.org/I33256026",
+        "lineage": [
+         "https://openalex.org/I33256026"
+        ],
+        "ror": "https://ror.org/01ayc5b57",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "DFKI",
+       "DFKI - Deutsches Forschungszentrum für Künstliche Intelligenz GmbH = German Research Center for Artificial Intelligence (Stuhlsatzenhausweg 3Campus D3_2D-66123 Saarbruecken - Germany)"
+      ],
+      "raw_author_name": "Eleftherios Avramidis",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605"
+        ],
+        "raw_affiliation_string": "Inria , Paris"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405261730"
+        ],
+        "raw_affiliation_string": "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (48 Rue Barrault, 75013 Paris - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Rachel Bawden",
+       "id": "https://openalex.org/A5046431394",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9553-1768"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9553-1768",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Institut national de recherche en sciences et technologies du numérique",
+        "id": "https://openalex.org/I1326498283",
+        "lineage": [
+         "https://openalex.org/I1326498283"
+        ],
+        "ror": "https://ror.org/02kvxyf05",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Centre Inria de Paris",
+        "id": "https://openalex.org/I4405257605",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605"
+        ],
+        "ror": "https://ror.org/05eyd5d35",
+        "type": "facility"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "ALMANACH: Modélisation et analyse linguistique automatique et humanités computationnelles",
+        "id": "https://openalex.org/I4405261730",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405261730"
+        ],
+        "ror": "https://ror.org/05rnwy495",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Inria , Paris",
+       "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (48 Rue Barrault, 75013 Paris - France)"
+      ],
+      "raw_author_name": "Rachel Bawden",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "UK - Univerzita Karlova [Praha, Česká republika] = Charles University [Prague, Czech Republic] (Ovocný trh 5\r\nPrague 1\r\n116 36\r\nCzech Republic - Czech Republic)"
+       }
+      ],
+      "author": {
+       "display_name": "Ondřej Bojar",
+       "id": "https://openalex.org/A5077746237",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0606-0050"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0606-0050",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University",
+       "UK - Univerzita Karlova [Praha, Česká republika] = Charles University [Prague, Czech Republic] (Ovocný trh 5\r\nPrague 1\r\n116 36\r\nCzech Republic - Czech Republic)"
+      ],
+      "raw_author_name": "Ondřej Bojar",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Dubformer (Netherlands)"
+       }
+      ],
+      "author": {
+       "display_name": "Anton Dvorkovich",
+       "id": "https://openalex.org/A5112324684",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Dubformer (Netherlands)"
+      ],
+      "raw_author_name": "Anton Dvorkovich",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Corporation [Redmond] (Redmond, WA 98052 - United States)"
+       }
+      ],
+      "author": {
+       "display_name": "Christian Federmann",
+       "id": "https://openalex.org/A5108075835",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft",
+       "Microsoft Corporation [Redmond] (Redmond, WA 98052 - United States)"
+      ],
+      "raw_author_name": "Christian Federmann",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56085075"
+        ],
+        "raw_affiliation_string": "University of Tartu"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I56085075"
+        ],
+        "raw_affiliation_string": "University of Tartu (University of Tartu, Ülikooli 18, 50090 TARTU - Estonia)"
+       }
+      ],
+      "author": {
+       "display_name": "Mark Fishel",
+       "id": "https://openalex.org/A5113712910",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1932-2600"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1932-2600",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "EE"
+      ],
+      "institutions": [
+       {
+        "country_code": "EE",
+        "display_name": "University of Tartu",
+        "id": "https://openalex.org/I56085075",
+        "lineage": [
+         "https://openalex.org/I56085075"
+        ],
+        "ror": "https://ror.org/03z77qz90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Tartu",
+       "University of Tartu (University of Tartu, Ülikooli 18, 50090 TARTU - Estonia)"
+      ],
+      "raw_author_name": "Mark Fishel",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Inc [Mountain View] (2400 Bayshore Pkwy, Mountain View, CA 94043-1103 - United States)"
+       }
+      ],
+      "author": {
+       "display_name": "Markus Freitag",
+       "id": "https://openalex.org/A5068438716",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CZ",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       },
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University",
+       "Google Inc [Mountain View] (2400 Bayshore Pkwy, Mountain View, CA 94043-1103 - United States)"
+      ],
+      "raw_author_name": "Markus Freitag",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Corporation [Redmond] (Redmond, WA 98052 - United States)"
+       }
+      ],
+      "author": {
+       "display_name": "Thamme Gowda",
+       "id": "https://openalex.org/A5065990625",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Corporation [Redmond] (Redmond, WA 98052 - United States)"
+      ],
+      "raw_author_name": "Thamme Gowda",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210108625"
+        ],
+        "raw_affiliation_string": "Microsoft [Edinburg] (United Kingdom)"
+       }
+      ],
+      "author": {
+       "display_name": "Roman Grundkiewicz",
+       "id": "https://openalex.org/A5023392498",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "Microsoft (United Kingdom)",
+        "id": "https://openalex.org/I4210108625",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210108625"
+        ],
+        "ror": "https://ror.org/01rw27z95",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft",
+       "Microsoft [Edinburg] (United Kingdom)"
+      ],
+      "raw_author_name": "Roman Grundkiewicz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "University of Edinburgh"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "Edin. - University of Edinburgh (Old College South Bridge Edinburgh EH8 9YL - United Kingdom)"
+       }
+      ],
+      "author": {
+       "display_name": "Barry Haddow",
+       "id": "https://openalex.org/A5110781707",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Edinburgh",
+       "Edin. - University of Edinburgh (Old College South Bridge Edinburgh EH8 9YL - United Kingdom)"
+      ],
+      "raw_author_name": "Barry Haddow",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "JHU - Johns Hopkins University (Baltimore, Maryland 410-516-8000 - United States)"
+       }
+      ],
+      "author": {
+       "display_name": "Philipp Koehn",
+       "id": "https://openalex.org/A5112315093",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University",
+       "JHU - Johns Hopkins University (Baltimore, Maryland 410-516-8000 - United States)"
+      ],
+      "raw_author_name": "Philipp Koehn",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "4i.ai (Spain)"
+       }
+      ],
+      "author": {
+       "display_name": "Benjamin Marie",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft",
+       "4i.ai (Spain)"
+      ],
+      "raw_author_name": "Benjamin Marie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "UvA - University of Amsterdam [Amsterdam] = Universiteit van Amsterdam (Spui 21 1012 WX Amsterdam - Netherlands)"
+       }
+      ],
+      "author": {
+       "display_name": "Christof Monz",
+       "id": "https://openalex.org/A5109059955",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "UvA - University of Amsterdam [Amsterdam] = Universiteit van Amsterdam (Spui 21 1012 WX Amsterdam - Netherlands)"
+      ],
+      "raw_author_name": "Christof Monz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Communication Science Laboratories (2-4 Hikaridai Seika-cho Soraku-gun, Kyoto, 619-0237, Japan - Japan)"
+       }
+      ],
+      "author": {
+       "display_name": "Makoto Morishita",
+       "id": "https://openalex.org/A5056547537",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT",
+       "NTT Communication Science Laboratories (2-4 Hikaridai Seika-cho Soraku-gun, Kyoto, 619-0237, Japan - Japan)"
+      ],
+      "raw_author_name": "Makoto Morishita",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "JHU - Johns Hopkins University (Baltimore, Maryland 410-516-8000 - United States)"
+       }
+      ],
+      "author": {
+       "display_name": "Kenton Murray",
+       "id": "https://openalex.org/A5005840801",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5628-1003"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5628-1003",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University",
+       "JHU - Johns Hopkins University (Baltimore, Maryland 410-516-8000 - United States)"
+      ],
+      "raw_author_name": "Kenton Murray",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Communication Science Laboratories (2-4 Hikaridai Seika-cho Soraku-gun, Kyoto, 619-0237, Japan - Japan)"
+       }
+      ],
+      "author": {
+       "display_name": "Makoto Nagata",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT",
+       "NTT Communication Science Laboratories (2-4 Hikaridai Seika-cho Soraku-gun, Kyoto, 619-0237, Japan - Japan)"
+      ],
+      "raw_author_name": "Makoto Nagata",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74801974"
+        ],
+        "raw_affiliation_string": "University of Tokyo"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I161296585"
+        ],
+        "raw_affiliation_string": "Tokyo University of Science [Tokyo] (6-3-1 Niijuku Katsushika-Ku, Tokyo  125-8585 Japan - Japan)"
+       }
+      ],
+      "author": {
+       "display_name": "Toshiaki Nakazawa",
+       "id": "https://openalex.org/A5070222190",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "Tokyo University of Science",
+        "id": "https://openalex.org/I161296585",
+        "lineage": [
+         "https://openalex.org/I161296585"
+        ],
+        "ror": "https://ror.org/05sj3n476",
+        "type": "education"
+       },
+       {
+        "country_code": "JP",
+        "display_name": "The University of Tokyo",
+        "id": "https://openalex.org/I74801974",
+        "lineage": [
+         "https://openalex.org/I74801974"
+        ],
+        "ror": "https://ror.org/057zh3y96",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Tokyo",
+       "Tokyo University of Science [Tokyo] (6-3-1 Niijuku Katsushika-Ku, Tokyo  125-8585 Japan - Japan)"
+      ],
+      "raw_author_name": "Toshiaki Nakazawa",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "UK - Univerzita Karlova [Praha, Česká republika] = Charles University [Prague, Czech Republic] (Ovocný trh 5\r\nPrague 1\r\n116 36\r\nCzech Republic - Czech Republic)"
+       }
+      ],
+      "author": {
+       "display_name": "Martin Popel",
+       "id": "https://openalex.org/A5083887502",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3628-8419"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3628-8419",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University",
+       "UK - Univerzita Karlova [Praha, Česká republika] = Charles University [Prague, Czech Republic] (Ovocný trh 5\r\nPrague 1\r\n116 36\r\nCzech Republic - Czech Republic)"
+      ],
+      "raw_author_name": "Martin Popel",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I42934936"
+        ],
+        "raw_affiliation_string": "Dublin City University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I42934936"
+        ],
+        "raw_affiliation_string": "DCU - Dublin City University [Dublin] (Glanevin, Dublin 9 - Ireland)"
+       }
+      ],
+      "author": {
+       "display_name": "Maja Popović",
+       "id": "https://openalex.org/A5045306408",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8234-8745"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8234-8745",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IE"
+      ],
+      "institutions": [
+       {
+        "country_code": "IE",
+        "display_name": "Dublin City University",
+        "id": "https://openalex.org/I42934936",
+        "lineage": [
+         "https://openalex.org/I42934936"
+        ],
+        "ror": "https://ror.org/04a1a1e81",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Dublin City University",
+       "DCU - Dublin City University [Dublin] (Glanevin, Dublin 9 - Ireland)"
+      ],
+      "raw_author_name": "Maja Popović",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Dubformer"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Dubformer (Netherlands)"
+       }
+      ],
+      "author": {
+       "display_name": "Mariya Shmatova",
+       "id": "https://openalex.org/A5008482067",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Dubformer",
+       "Dubformer (Netherlands)"
+      ],
+      "raw_author_name": "Mariya Shmatova",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.wmt-1.1",
+    "id": "https://openalex.org/W4389519188",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.wmt-1.1",
+     "id": "doi:10.18653/v1/2023.wmt-1.1",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.wmt-1.1",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.wmt-1.1.pdf",
+     "raw_source_name": "Proceedings of the Eighth Conference on Machine Translation",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Machine Translation (WMT)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087242",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Findings of the 2023 Conference on Machine Translation (WMT23): LLMs Are Here but Not Quite There Yet"
+   },
+   {
+    "abstract_inverted_index": {
+     "2023.": [
+      36
+     ],
+     "Alon": [
+      24
+     ],
+     "Avramidis,": [
+      7
+     ],
+     "Blain,": [
+      15
+     ],
+     "Brian": [
+      10
+     ],
+     "Castilho,": [
+      23
+     ],
+     "Chi-kiu": [
+      4
+     ],
+     "Chrysoula": [
+      20
+     ],
+     "Conference": [
+      32
+     ],
+     "Craig": [
+      18
+     ],
+     "Daniel": [
+      16
+     ],
+     "Deutsch,": [
+      17
+     ],
+     "Eighth": [
+      31
+     ],
+     "Eleftherios": [
+      6
+     ],
+     "Foster.": [
+      27
+     ],
+     "Frederic": [
+      14
+     ],
+     "Freitag,": [
+      1
+     ],
+     "George": [
+      26
+     ],
+     "Kocmi,": [
+      13
+     ],
+     "Lavie,": [
+      25
+     ],
+     "Lo,": [
+      5
+     ],
+     "Machine": [
+      34
+     ],
+     "Markus": [
+      0
+     ],
+     "Mathur,": [
+      3
+     ],
+     "Nitika": [
+      2
+     ],
+     "Proceedings": [
+      28
+     ],
+     "Rei,": [
+      9
+     ],
+     "Ricardo": [
+      8
+     ],
+     "Sheila": [
+      22
+     ],
+     "Stewart,": [
+      19
+     ],
+     "Thompson,": [
+      11
+     ],
+     "Tom": [
+      12
+     ],
+     "Translation.": [
+      35
+     ],
+     "Zerva,": [
+      21
+     ],
+     "of": [
+      29
+     ],
+     "on": [
+      33
+     ],
+     "the": [
+      30
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "( ) Google Research ("
+       }
+      ],
+      "author": {
+       "display_name": "Markus Freitag",
+       "id": "https://openalex.org/A5068438716",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "( ) Google Research ("
+      ],
+      "raw_author_name": "Markus Freitag",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1342911587"
+        ],
+        "raw_affiliation_string": ") Oracle Digital Assistant ("
+       }
+      ],
+      "author": {
+       "display_name": "Nitika Mathur",
+       "id": "https://openalex.org/A5007765266",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Oracle (United States)",
+        "id": "https://openalex.org/I1342911587",
+        "lineage": [
+         "https://openalex.org/I1342911587"
+        ],
+        "ror": "https://ror.org/006c77m33",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") Oracle Digital Assistant ("
+      ],
+      "raw_author_name": "Nitika Mathur",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210159778"
+        ],
+        "raw_affiliation_string": ") National Research Council Canada ("
+       }
+      ],
+      "author": {
+       "display_name": "Chi-kiu Lo",
+       "id": "https://openalex.org/A5049492975",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8714-7846"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8714-7846",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "National Research Council Canada",
+        "id": "https://openalex.org/I4210159778",
+        "lineage": [
+         "https://openalex.org/I4210159778"
+        ],
+        "ror": "https://ror.org/04mte1k06",
+        "type": "government"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") National Research Council Canada ("
+      ],
+      "raw_author_name": "Chi-kiu Lo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I33256026"
+        ],
+        "raw_affiliation_string": ") German Research Center for Artificial Intelligence (DFKI) ("
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I33256026"
+        ],
+        "raw_affiliation_string": ") German Research Center for Artificial Intelligence"
+       }
+      ],
+      "author": {
+       "display_name": "Eleftherios Avramidis",
+       "id": "https://openalex.org/A5074144827",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5671-573X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5671-573X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "German Research Centre for Artificial Intelligence",
+        "id": "https://openalex.org/I33256026",
+        "lineage": [
+         "https://openalex.org/I33256026"
+        ],
+        "ror": "https://ror.org/01ayc5b57",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") German Research Center for Artificial Intelligence (DFKI) (",
+       ") German Research Center for Artificial Intelligence"
+      ],
+      "raw_author_name": "Eleftherios Avramidis",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4387152517"
+        ],
+        "raw_affiliation_string": ") Instituto Superior Técnico ("
+       }
+      ],
+      "author": {
+       "display_name": "Ricardo Rei",
+       "id": "https://openalex.org/A5039347839",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8265-1939"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8265-1939",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "PT",
+        "display_name": "Instituto Superior Técnico",
+        "id": "https://openalex.org/I4387152517",
+        "lineage": [
+         "https://openalex.org/I141596103",
+         "https://openalex.org/I4387152517"
+        ],
+        "ror": "https://ror.org/03db2by73",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") Instituto Superior Técnico ("
+      ],
+      "raw_author_name": "Ricardo Rei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": ") AWS AI Labs ("
+       }
+      ],
+      "author": {
+       "display_name": "Brian J. Thompson",
+       "id": "https://openalex.org/A5124522892",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") AWS AI Labs ("
+      ],
+      "raw_author_name": "Brian Thompson",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I193700539"
+        ],
+        "raw_affiliation_string": ") Microsoft (10 ) Tilburg University ("
+       }
+      ],
+      "author": {
+       "display_name": "Tom Kocmi",
+       "id": "https://openalex.org/A5035898384",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7993-9859"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7993-9859",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Tilburg University",
+        "id": "https://openalex.org/I193700539",
+        "lineage": [
+         "https://openalex.org/I193700539"
+        ],
+        "ror": "https://ror.org/04b8v1s79",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") Microsoft (10 ) Tilburg University ("
+      ],
+      "raw_author_name": "Tom Kocmi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Frédéric Blain",
+       "id": "https://openalex.org/A5050327492",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3017-3722"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3017-3722",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Frederic Blain",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "( ) Google Research ("
+       }
+      ],
+      "author": {
+       "display_name": "Daniel Deutsch",
+       "id": "https://openalex.org/A5007708364",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "( ) Google Research ("
+      ],
+      "raw_author_name": "Daniel Deutsch",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": ") Phrase ("
+       }
+      ],
+      "author": {
+       "display_name": "Craig Stewart",
+       "id": "https://openalex.org/A5127113979",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2649-8874"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2649-8874",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") Phrase ("
+      ],
+      "raw_author_name": "Craig Stewart",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4387152517"
+        ],
+        "raw_affiliation_string": ") Instituto Superior Técnico ("
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I42934936"
+        ],
+        "raw_affiliation_string": ") Instituto de Telecomunicações (13 ) Dublin City University"
+       }
+      ],
+      "author": {
+       "display_name": "Chrysoula Zerva",
+       "id": "https://openalex.org/A5004372721",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4031-9492"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4031-9492",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IE",
+       "PT"
+      ],
+      "institutions": [
+       {
+        "country_code": "IE",
+        "display_name": "Dublin City University",
+        "id": "https://openalex.org/I42934936",
+        "lineage": [
+         "https://openalex.org/I42934936"
+        ],
+        "ror": "https://ror.org/04a1a1e81",
+        "type": "education"
+       },
+       {
+        "country_code": "PT",
+        "display_name": "Instituto Superior Técnico",
+        "id": "https://openalex.org/I4387152517",
+        "lineage": [
+         "https://openalex.org/I141596103",
+         "https://openalex.org/I4387152517"
+        ],
+        "ror": "https://ror.org/03db2by73",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") Instituto Superior Técnico (",
+       ") Instituto de Telecomunicações (13 ) Dublin City University"
+      ],
+      "raw_author_name": "Chrysoula Zerva",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Sheila Castilho",
+       "id": "https://openalex.org/A5086647222",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8416-6555"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8416-6555",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Sheila Castilho",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": ") Phrase ("
+       }
+      ],
+      "author": {
+       "display_name": "Alon Lavie",
+       "id": "https://openalex.org/A5103284923",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9934-6519"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9934-6519",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       ") Phrase ("
+      ],
+      "raw_author_name": "Alon Lavie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "( ) Google Research ("
+       }
+      ],
+      "author": {
+       "display_name": "George F. Foster",
+       "id": "https://openalex.org/A5090694771",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "( ) Google Research ("
+      ],
+      "raw_author_name": "George Foster",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.wmt-1.51",
+    "id": "https://openalex.org/W4389519548",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.wmt-1.51",
+     "id": "doi:10.18653/v1/2023.wmt-1.51",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.wmt-1.51",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.wmt-1.51.pdf",
+     "raw_source_name": "Proceedings of the Eighth Conference on Machine Translation",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Machine Translation (WMT)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087242",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Results of WMT23 Metrics Shared Task: Metrics Might Be Guilty but References Are Not Innocent"
+   },
+   {
+    "abstract_inverted_index": {
+     "(English": [
+      15
+     ],
+     "(document-level": [
+      54
+     ],
+     "(in": [
+      82
+     ],
+     "BLEU,": [
+      90
+     ],
+     "COMET22-DA,": [
+      91
+     ],
+     "COMET22-QE-DA).": [
+      93
+     ],
+     "CUNI-DocTransformer": [
+      53
+     ],
+     "CUNI-GA,": [
+      27
+     ],
+     "CUNI-Transformer": [
+      51
+     ],
+     "Charles": [
+      6
+     ],
+     "ChrF,": [
+      89
+     ],
+     "Czech": [
+      17,
+      19
+     ],
+     "General": [
+      12
+     ],
+     "MBR": [
+      71
+     ],
+     "Our": [
+      24,
+      64,
+      94
+     ],
+     "This": [
+      0
+     ],
+     "Ukrainian": [
+      21
+     ],
+     "University": [
+      7
+     ],
+     "WMT23": [
+      11
+     ],
+     "a": [
+      29,
+      33,
+      67,
+      79,
+      85
+     ],
+     "across": [
+      110
+     ],
+     "against": [
+      106
+     ],
+     "algorithm": [
+      69
+     ],
+     "and": [
+      18,
+      38,
+      52,
+      70,
+      92,
+      102
+     ],
+     "applying": [
+      32
+     ],
+     "are": [
+      96
+     ],
+     "automatic": [
+      112
+     ],
+     "by": [
+      45
+     ],
+     "candidates": [
+      43
+     ],
+     "case,": [
+      84
+     ],
+     "combination": [
+      87
+     ],
+     "competitive": [
+      104
+     ],
+     "constrained": [
+      100
+     ],
+     "contributions": [
+      4
+     ],
+     "cs": [
+      62
+     ],
+     "decoding": [
+      72
+     ],
+     "direction).": [
+      63
+     ],
+     "directions).": [
+      23
+     ],
+     "en": [
+      60
+     ],
+     "first": [
+      97
+     ],
+     "for": [
+      58,
+      75
+     ],
+     "genetic": [
+      68
+     ],
+     "given": [
+      80
+     ],
+     "in": [
+      98
+     ],
+     "is": [
+      28
+     ],
+     "list": [
+      36
+     ],
+     "main": [
+      25
+     ],
+     "method": [
+      40,
+      65
+     ],
+     "metric": [
+      81
+     ],
+     "metrics.": [
+      113
+     ],
+     "modification": [
+      39
+     ],
+     "n-best": [
+      35
+     ],
+     "novel": [
+      34
+     ],
+     "of": [
+      5,
+      31,
+      88
+     ],
+     "on": [
+      41
+     ],
+     "only": [
+      56
+     ],
+     "optimal": [
+      76
+     ],
+     "other": [
+      48
+     ],
+     "our": [
+      83
+     ],
+     "paper": [
+      1
+     ],
+     "performance": [
+      105
+     ],
+     "presents": [
+      2
+     ],
+     "produced": [
+      44
+     ],
+     "reranking": [
+      37
+     ],
+     "result": [
+      30
+     ],
+     "search": [
+      74
+     ],
+     "show": [
+      103
+     ],
+     "submission,": [
+      26
+     ],
+     "submissions": [
+      95
+     ],
+     "submitted": [
+      49
+     ],
+     "systems": [
+      109
+     ],
+     "systems,": [
+      50
+     ],
+     "task": [
+      14
+     ],
+     "teams": [
+      8
+     ],
+     "the": [
+      3,
+      10,
+      46,
+      59,
+      99
+     ],
+     "to": [
+      9,
+      16,
+      20,
+      73
+     ],
+     "top-tier": [
+      107
+     ],
+     "track": [
+      101
+     ],
+     "translation": [
+      13,
+      22,
+      42,
+      55,
+      77
+     ],
+     "two": [
+      47
+     ],
+     "unconstrained": [
+      108
+     ],
+     "under": [
+      78
+     ],
+     "used": [
+      57
+     ],
+     "uses": [
+      66
+     ],
+     "various": [
+      111
+     ],
+     "weighted": [
+      86
+     ],
+     "→": [
+      61
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University, Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics"
+       }
+      ],
+      "author": {
+       "display_name": "Josef Jon",
+       "id": "https://openalex.org/A5040208577",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6163-4889"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6163-4889",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University, Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics"
+      ],
+      "raw_author_name": "Josef Jon",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University, Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics"
+       }
+      ],
+      "author": {
+       "display_name": "Martin Popel",
+       "id": "https://openalex.org/A5083887502",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3628-8419"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3628-8419",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University, Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics"
+      ],
+      "raw_author_name": "Martin Popel",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University, Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics"
+       }
+      ],
+      "author": {
+       "display_name": "Ondřej Bojar",
+       "id": "https://openalex.org/A5077746237",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0606-0050"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0606-0050",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University, Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics"
+      ],
+      "raw_author_name": "Ondřej Bojar",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.wmt-1.8",
+    "id": "https://openalex.org/W4389519129",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.wmt-1.8",
+     "id": "doi:10.18653/v1/2023.wmt-1.8",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "http://dx.doi.org/10.18653/v1/2023.wmt-1.8",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.wmt-1.8.pdf",
+     "raw_source_name": "Proceedings of the Eighth Conference on Machine Translation",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Machine Translation (WMT)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087242",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "CUNI at WMT23 General Translation Task: MT and a Genetic Algorithm"
+   },
+   {
+    "abstract_inverted_index": {
+     "2023": [
+      2
+     ],
+     "21": [
+      37
+     ],
+     "7": [
+      40
+     ],
+     "Chinese→English,": [
+      31
+     ],
+     "English→Czech,": [
+      32
+     ],
+     "German→English.": [
+      34
+     ],
+     "Shared": [
+      4
+     ],
+     "Systems": [
+      56
+     ],
+     "Task": [
+      5
+     ],
+     "Terminology": [
+      3
+     ],
+     "The": [
+      0,
+      16
+     ],
+     "This": [
+      98
+     ],
+     "WMT": [
+      1
+     ],
+     "We": [
+      35
+     ],
+     "While": [
+      74
+     ],
+     "access.": [
+      73
+     ],
+     "also": [
+      113
+     ],
+     "amount": [
+      88
+     ],
+     "an": [
+      86
+     ],
+     "and": [
+      23,
+      33,
+      49
+     ],
+     "approaches": [
+      59
+     ],
+     "are": [
+      120
+     ],
+     "at": [
+      63
+     ],
+     "be": [
+      114
+     ],
+     "being": [
+      104
+     ],
+     "by": [
+      116
+     ],
+     "can": [
+      112
+     ],
+     "challenges": [
+      99
+     ],
+     "criteria:": [
+      45
+     ],
+     "crux": [
+      106
+     ],
+     "dictionaries": [
+      26,
+      77
+     ],
+     "effectiveness": [
+      51
+     ],
+     "equal": [
+      87
+     ],
+     "evaluate": [
+      36
+     ],
+     "explained": [
+      115
+     ],
+     "for": [
+      27
+     ],
+     "from": [
+      39,
+      91
+     ],
+     "general": [
+      46
+     ],
+     "given": [
+      19
+     ],
+     "improvement": [
+      80
+     ],
+     "in": [
+      8,
+      81,
+      109
+     ],
+     "inadequate": [
+      117
+     ],
+     "incorporating": [
+      61,
+      75,
+      85
+     ],
+     "inference": [
+      64
+     ],
+     "information": [
+      90
+     ],
+     "investigates": [
+      6
+     ],
+     "it": [
+      111
+     ],
+     "language": [
+      29
+     ],
+     "leads": [
+      78,
+      94
+     ],
+     "machine": [
+      9
+     ],
+     "main": [
+      44
+     ],
+     "meaning": [
+      108
+     ],
+     "metrics": [
+      118
+     ],
+     "not": [
+      121
+     ],
+     "of": [
+      11,
+      52,
+      89,
+      102,
+      107
+     ],
+     "on": [
+      42
+     ],
+     "or": [
+      66
+     ],
+     "pairs:": [
+      30
+     ],
+     "participants": [
+      17
+     ],
+     "position": [
+      101
+     ],
+     "progress": [
+      7
+     ],
+     "quality": [
+      48
+     ],
+     "quality,": [
+      84
+     ],
+     "reference": [
+      93
+     ],
+     "results.": [
+      97
+     ],
+     "segment-level": [
+      24
+     ],
+     "similar": [
+      96
+     ],
+     "source": [
+      21
+     ],
+     "specialized": [
+      14,
+      54
+     ],
+     "submissions": [
+      38
+     ],
+     "supervised": [
+      68
+     ],
+     "teams": [
+      41
+     ],
+     "terminologies": [
+      103
+     ],
+     "terminology": [
+      25,
+      62,
+      72,
+      76
+     ],
+     "terminology-centric.": [
+      122
+     ],
+     "terminology.": [
+      55
+     ],
+     "text": [
+      22
+     ],
+     "texts": [
+      12
+     ],
+     "that": [
+      70
+     ],
+     "the": [
+      20,
+      50,
+      82,
+      92,
+      100,
+      105
+     ],
+     "three": [
+      28
+     ],
+     "time": [
+      65
+     ],
+     "to": [
+      79,
+      95
+     ],
+     "took": [
+      57
+     ],
+     "training": [
+      69
+     ],
+     "translating": [
+      53
+     ],
+     "translation": [
+      10,
+      47,
+      83
+     ],
+     "translation,": [
+      110
+     ],
+     "two": [
+      43
+     ],
+     "uses": [
+      71
+     ],
+     "varied": [
+      58
+     ],
+     "vocabulary.": [
+      15
+     ],
+     "weakly": [
+      67
+     ],
+     "were": [
+      18
+     ],
+     "which": [
+      119
+     ],
+     "with": [
+      13
+     ],
+     "—": [
+      60
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087",
+         "https://openalex.org/I35440088",
+         "https://openalex.org/I4210139986"
+        ],
+        "raw_affiliation_string": "C Charles University E ETH Zürich M Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "University E ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Kirill Semenov",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CH",
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "Microsoft (Switzerland)",
+        "id": "https://openalex.org/I4210139986",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210139986"
+        ],
+        "ror": "https://ror.org/03zryq964",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "C Charles University E ETH Zürich M Microsoft",
+       "University E ETH Zürich"
+      ],
+      "raw_author_name": "Kirill Semenov",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087",
+         "https://openalex.org/I35440088",
+         "https://openalex.org/I4210139986"
+        ],
+        "raw_affiliation_string": "C Charles University E ETH Zürich M Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "University E ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Vilém Zouhar",
+       "id": "https://openalex.org/A5074912324",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9874-2069"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9874-2069",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CH",
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "Microsoft (Switzerland)",
+        "id": "https://openalex.org/I4210139986",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210139986"
+        ],
+        "ror": "https://ror.org/03zryq964",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "C Charles University E ETH Zürich M Microsoft",
+       "University E ETH Zürich"
+      ],
+      "raw_author_name": "Vilém Zouhar",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "University E ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Tom Kocmi",
+       "id": "https://openalex.org/A5035898384",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7993-9859"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7993-9859",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CH"
+      ],
+      "institutions": [
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University E ETH Zürich"
+      ],
+      "raw_author_name": "Tom Kocmi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087",
+         "https://openalex.org/I35440088",
+         "https://openalex.org/I4210139986"
+        ],
+        "raw_affiliation_string": "C Charles University E ETH Zürich M Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "University E ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Dongdong Zhang",
+       "id": "https://openalex.org/A5091986042",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CH",
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "Microsoft (Switzerland)",
+        "id": "https://openalex.org/I4210139986",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210139986"
+        ],
+        "ror": "https://ror.org/03zryq964",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "C Charles University E ETH Zürich M Microsoft",
+       "University E ETH Zürich"
+      ],
+      "raw_author_name": "Dongdong Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087",
+         "https://openalex.org/I35440088",
+         "https://openalex.org/I4210139986"
+        ],
+        "raw_affiliation_string": "C Charles University E ETH Zürich M Microsoft"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "University E ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Wangchunshu Zhou",
+       "id": "https://openalex.org/A5074508950",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4668-3348"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4668-3348",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CH",
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "Microsoft (Switzerland)",
+        "id": "https://openalex.org/I4210139986",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210139986"
+        ],
+        "ror": "https://ror.org/03zryq964",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "C Charles University E ETH Zürich M Microsoft",
+       "University E ETH Zürich"
+      ],
+      "raw_author_name": "Wangchunshu Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "University E ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Yuchen Eleanor Jiang",
+       "id": "https://openalex.org/A5021488526",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CH"
+      ],
+      "institutions": [
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University E ETH Zürich"
+      ],
+      "raw_author_name": "Yuchen Eleanor Jiang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.wmt-1.54",
+    "id": "https://openalex.org/W4389524354",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.wmt-1.54",
+     "id": "doi:10.18653/v1/2023.wmt-1.54",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.wmt-1.54",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.wmt-1.54.pdf",
+     "raw_source_name": "Proceedings of the Eighth Conference on Machine Translation",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Machine Translation (WMT)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087242",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Findings of the WMT 2023 Shared Task on Machine Translation with Terminologies"
+   },
+   {
+    "abstract_inverted_index": {
+     "(WMT23)": [
+      27
+     ],
+     "(descriptive,": [
+      51
+     ],
+     "(en-de)": [
+      30
+     ],
+     "(entertainment,": [
+      40
+     ],
+     "12": [
+      11
+     ],
+     "8th": [
+      22
+     ],
+     "Conference": [
+      23
+     ],
+     "English-German": [
+      29
+     ],
+     "Machine": [
+      25
+     ],
+     "Our": [
+      33
+     ],
+     "Shared": [
+      18
+     ],
+     "Task": [
+      19
+     ],
+     "This": [
+      0
+     ],
+     "Translation": [
+      26
+     ],
+     "We": [
+      56
+     ],
+     "a": [
+      66
+     ],
+     "analysis": [
+      59
+     ],
+     "and": [
+      45,
+      70
+     ],
+     "at": [
+      16
+     ],
+     "automatic": [
+      61
+     ],
+     "conducted": [
+      64
+     ],
+     "covers": [
+      36
+     ],
+     "distinct": [
+      48
+     ],
+     "domain-specific": [
+      69
+     ],
+     "domains": [
+      39
+     ],
+     "environment,": [
+      41
+     ],
+     "evaluation": [
+      9,
+      62
+     ],
+     "evaluations.": [
+      73
+     ],
+     "five": [
+      37,
+      47
+     ],
+     "focus": [
+      67
+     ],
+     "for": [
+      28
+     ],
+     "health,": [
+      42
+     ],
+     "judgments,": [
+      52
+     ],
+     "language": [
+      31
+     ],
+     "legal)": [
+      44
+     ],
+     "machine": [
+      12
+     ],
+     "methods,": [
+      63
+     ],
+     "narrative,": [
+      53
+     ],
+     "of": [
+      5,
+      20,
+      24
+     ],
+     "on": [
+      10,
+      68
+     ],
+     "our": [
+      6,
+      58
+     ],
+     "pair.": [
+      32
+     ],
+     "paper": [
+      1
+     ],
+     "present": [
+      57
+     ],
+     "reporting,": [
+      54
+     ],
+     "results": [
+      4
+     ],
+     "science,": [
+      43
+     ],
+     "spans": [
+      46
+     ],
+     "specific": [
+      38
+     ],
+     "style-specific": [
+      72
+     ],
+     "styles": [
+      50
+     ],
+     "submitted": [
+      15
+     ],
+     "suite": [
+      8,
+      35
+     ],
+     "summarizes": [
+      2
+     ],
+     "systems": [
+      14
+     ],
+     "technical-writing).": [
+      55
+     ],
+     "test": [
+      7,
+      34
+     ],
+     "the": [
+      3,
+      17,
+      21
+     ],
+     "through": [
+      60
+     ],
+     "translation": [
+      13
+     ],
+     "with": [
+      65
+     ],
+     "writing": [
+      49,
+      71
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I64189192"
+        ],
+        "raw_affiliation_string": "Machine Translation -Natural Language Processing Lab Language Technologies Research Centre International Institute of Information Technology - Hyderabad"
+       }
+      ],
+      "author": {
+       "display_name": "Ananya Mukherjee",
+       "id": "https://openalex.org/A5101614763",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9375-8384"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9375-8384",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "International Institute of Information Technology, Hyderabad",
+        "id": "https://openalex.org/I64189192",
+        "lineage": [
+         "https://openalex.org/I64189192"
+        ],
+        "ror": "https://ror.org/05f11g639",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Machine Translation -Natural Language Processing Lab Language Technologies Research Centre International Institute of Information Technology - Hyderabad"
+      ],
+      "raw_author_name": "Ananya Mukherjee",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I64189192"
+        ],
+        "raw_affiliation_string": "Machine Translation -Natural Language Processing Lab Language Technologies Research Centre International Institute of Information Technology - Hyderabad"
+       }
+      ],
+      "author": {
+       "display_name": "Manish Shrivastava",
+       "id": "https://openalex.org/A5013675579",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8705-6637"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8705-6637",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "International Institute of Information Technology, Hyderabad",
+        "id": "https://openalex.org/I64189192",
+        "lineage": [
+         "https://openalex.org/I64189192"
+        ],
+        "ror": "https://ror.org/05f11g639",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Machine Translation -Natural Language Processing Lab Language Technologies Research Centre International Institute of Information Technology - Hyderabad"
+      ],
+      "raw_author_name": "Manish Shrivastava",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.wmt-1.24",
+    "id": "https://openalex.org/W4389519324",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.wmt-1.24",
+     "id": "doi:10.18653/v1/2023.wmt-1.24",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "http://dx.doi.org/10.18653/v1/2023.wmt-1.24",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.wmt-1.24.pdf",
+     "raw_source_name": "Proceedings of the Eighth Conference on Machine Translation",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Machine Translation (WMT)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087242",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "IIIT HYD’s Submission for WMT23 Test-suite Task"
+   }
+  ]
+ }
+}

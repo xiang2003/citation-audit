@@ -1,0 +1,442 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.1016/j.asoc.2025.113685",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 10,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.1016/j.asoc.2025.113685",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.1016/j.asoc.2025.113685"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.1016%2Fj.asoc.2025.113685",
+    "x_new_oql": "get works where DOI is https://doi.org/10.1016/j.asoc.2025.113685"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wenxiao Liu",
+       "id": "https://openalex.org/A5058259429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4909-512X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4909-512X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Wenxiao Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zihong Yang",
+       "id": "https://openalex.org/A5006118234",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-7941-2410"
+       ],
+       "orcid": "https://orcid.org/0009-0003-7941-2410",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Zihong Yang",
+      "raw_orcid": "https://orcid.org/0009-0003-7941-2410"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Chaozhuo Li",
+       "id": "https://openalex.org/A5037831162",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9867-1712",
+        "https://orcid.org/0009-0009-1958-4644"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9867-1712",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Chaozhuo Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ],
+        "raw_affiliation_string": "The Hong Kong Polytechnic University, Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Zijin Hong",
+       "id": "https://openalex.org/A5101383081",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-2283-255X"
+       ],
+       "orcid": "https://orcid.org/0009-0008-2283-255X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Polytechnic University",
+        "id": "https://openalex.org/I14243506",
+        "lineage": [
+         "https://openalex.org/I14243506"
+        ],
+        "ror": "https://ror.org/0030zas98",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Hong Kong Polytechnic University, Hong Kong"
+      ],
+      "raw_author_name": "Zijin Hong",
+      "raw_orcid": "https://orcid.org/0009-0008-2283-255X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I149594827"
+        ],
+        "raw_affiliation_string": "Xidian University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jianfeng Ma",
+       "id": "https://openalex.org/A5012016098",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4251-1143"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4251-1143",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Xidian University",
+        "id": "https://openalex.org/I149594827",
+        "lineage": [
+         "https://openalex.org/I149594827"
+        ],
+        "ror": "https://ror.org/05s92vm98",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Xidian University, China"
+      ],
+      "raw_author_name": "Jianfeng Ma",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhiquan Liu",
+       "id": "https://openalex.org/A5062494507",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3934-2177"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3934-2177",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Zhiquan Liu",
+      "raw_orcid": "https://orcid.org/0000-0002-3934-2177"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Litian Zhang",
+       "id": "https://openalex.org/A5101599254",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6981-3873",
+        "https://orcid.org/0009-0000-1834-1143"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6981-3873",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Litian Zhang",
+      "raw_orcid": "https://orcid.org/0000-0002-6981-3873"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Feiran Huang",
+       "id": "https://openalex.org/A5033233243",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4294-0212"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4294-0212",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Feiran Huang",
+      "raw_orcid": "https://orcid.org/0000-0003-4294-0212"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.asoc.2025.113685",
+    "id": "https://openalex.org/W4413324454",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.asoc.2025.113685",
+     "id": "doi:10.1016/j.asoc.2025.113685",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.asoc.2025.113685",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Applied Soft Computing",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Applied Soft Computing",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S140556538",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1568-4946",
+       "1872-9681"
+      ],
+      "issn_l": "1568-4946",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Contrastive learning with hard negatives for sentence embeddings"
+   }
+  ]
+ }
+}

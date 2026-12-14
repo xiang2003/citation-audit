@@ -1,0 +1,2544 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "The Limitations of Debiasing Word Embeddings",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 9486,
+   "db_response_time_ms": 186,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (The Limitations of Debiasing Word Embeddings) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "The Limitations of Debiasing Word Embeddings"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:The Limitations of Debiasing Word Embeddings&per_page=5",
+    "x_new_oql": "get works with (The Limitations of Debiasing Word Embeddings) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(1)": [
+      91,
+      134
+     ],
+     "(2)": [
+      94
+     ],
+     "(a)": [
+      164
+     ],
+     "(b)": [
+      168
+     ],
+     "(c)": [
+      172
+     ],
+     "(d)": [
+      177
+     ],
+     "(i)": [
+      102
+     ],
+     "(ii)": [
+      117
+     ],
+     "(mutually": [
+      151
+     ],
+     "(users": [
+      105,
+      121
+     ],
+     "API,": [
+      175
+     ],
+     "DebIE": [
+      132,
+      182
+     ],
+     "DebIE,": [
+      85
+     ],
+     "DebIE’s": [
+      155
+     ],
+     "Given": [
+      100
+     ],
+     "In": [
+      80
+     ],
+     "NLP": [
+      4,
+      28
+     ],
+     "REST-ful": [
+      174
+     ],
+     "Recent": [
+      0
+     ],
+     "While": [
+      43
+     ],
+     "With": [
+      22
+     ],
+     "a": [
+      46,
+      118,
+      165,
+      169,
+      173,
+      179
+     ],
+     "accessed": [
+      159
+     ],
+     "accessible.": [
+      79
+     ],
+     "an": [
+      101
+     ],
+     "and": [
+      20,
+      30,
+      36,
+      54,
+      69,
+      73,
+      93,
+      116,
+      140,
+      143,
+      176
+     ],
+     "application,": [
+      167,
+      171
+     ],
+     "application.": [
+      181
+     ],
+     "as": [
+      18,
+      178
+     ],
+     "at:": [
+      185
+     ],
+     "available": [
+      184
+     ],
+     "be": [
+      158
+     ],
+     "between": [
+      108,
+      124
+     ],
+     "bias": [
+      52,
+      71,
+      96,
+      119,
+      126,
+      142
+     ],
+     "biases,": [
+      16
+     ],
+     "body": [
+      48
+     ],
+     "by": [
+      148
+     ],
+     "can": [
+      106,
+      122,
+      133,
+      157
+     ],
+     "choose": [
+      107,
+      123
+     ],
+     "command-line": [
+      180
+     ],
+     "composable)": [
+      152
+     ],
+     "compute": [
+      135
+     ],
+     "create": [
+      129
+     ],
+     "date,": [
+      58
+     ],
+     "debiasing": [
+      55,
+      74,
+      153
+     ],
+     "debie.informatik.uni-mannheim.de.": [
+      186
+     ],
+     "demonstrated": [
+      6
+     ],
+     "desktop": [
+      170
+     ],
+     "different": [
+      162
+     ],
+     "distributional": [
+      8
+     ],
+     "efforts": [
+      2,
+      68
+     ],
+     "embedding": [
+      103,
+      146
+     ],
+     "embeddings.": [
+      99
+     ],
+     "encode": [
+      13
+     ],
+     "ethical": [
+      34
+     ],
+     "executing": [
+      149
+     ],
+     "existing": [
+      125
+     ],
+     "exists": [
+      45
+     ],
+     "explicit": [
+      141
+     ],
+     "fairness": [
+      39
+     ],
+     "first": [
+      87
+     ],
+     "for": [
+      90
+     ],
+     "four": [
+      161
+     ],
+     "functionality": [
+      156
+     ],
+     "have": [
+      5
+     ],
+     "human": [
+      15
+     ],
+     "implicit": [
+      139
+     ],
+     "in": [
+      3,
+      27,
+      97
+     ],
+     "integrated": [
+      88
+     ],
+     "interfaces:": [
+      163
+     ],
+     "is": [
+      60,
+      183
+     ],
+     "issues": [
+      35
+     ],
+     "jeopardizes": [
+      37
+     ],
+     "language": [
+      41
+     ],
+     "large": [
+      47
+     ],
+     "make": [
+      70
+     ],
+     "measures": [
+      53,
+      137
+     ],
+     "measuring": [
+      72,
+      92
+     ],
+     "methods,": [
+      56
+     ],
+     "mitigating": [
+      95
+     ],
+     "models": [
+      29
+     ],
+     "models.": [
+      154
+     ],
+     "modify": [
+      144
+     ],
+     "no": [
+      61
+     ],
+     "of": [
+      40,
+      49,
+      75,
+      138
+     ],
+     "often": [
+      12
+     ],
+     "on": [
+      51
+     ],
+     "or": [
+      112,
+      128
+     ],
+     "own)": [
+      115
+     ],
+     "own),": [
+      131
+     ],
+     "pipelines,": [
+      31
+     ],
+     "platform": [
+      62,
+      89
+     ],
+     "predefined": [
+      110
+     ],
+     "present": [
+      84
+     ],
+     "racism": [
+      19
+     ],
+     "raises": [
+      33
+     ],
+     "representation": [
+      76
+     ],
+     "representations": [
+      24
+     ],
+     "research": [
+      1,
+      67
+     ],
+     "several": [
+      136
+     ],
+     "sexism.": [
+      21
+     ],
+     "space": [
+      104,
+      147
+     ],
+     "spaces": [
+      11,
+      77,
+      111
+     ],
+     "specification": [
+      120
+     ],
+     "specifications": [
+      127
+     ],
+     "stereotypical": [
+      14
+     ],
+     "such": [
+      17
+     ],
+     "technologies.": [
+      42
+     ],
+     "that": [
+      7,
+      63
+     ],
+     "the": [
+      38,
+      86,
+      109,
+      145
+     ],
+     "their": [
+      114,
+      130
+     ],
+     "there": [
+      44,
+      59
+     ],
+     "these": [
+      66
+     ],
+     "this": [
+      32,
+      81
+     ],
+     "through": [
+      160
+     ],
+     "to": [
+      57
+     ],
+     "two": [
+      150
+     ],
+     "ubiquitously": [
+      25
+     ],
+     "unify": [
+      65
+     ],
+     "upload": [
+      113
+     ],
+     "used": [
+      26
+     ],
+     "vector": [
+      10
+     ],
+     "we": [
+      83
+     ],
+     "web": [
+      166
+     ],
+     "widely": [
+      78
+     ],
+     "word": [
+      9,
+      23,
+      98
+     ],
+     "work": [
+      50
+     ],
+     "work,": [
+      82
+     ],
+     "would": [
+      64
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "University of Mannheim*"
+       }
+      ],
+      "author": {
+       "display_name": "Niklas Friedrich",
+       "id": "https://openalex.org/A5030861170",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Mannheim",
+        "id": "https://openalex.org/I177802217",
+        "lineage": [
+         "https://openalex.org/I177802217"
+        ],
+        "ror": "https://ror.org/031bsb921",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim",
+       "University of Mannheim*"
+      ],
+      "raw_author_name": "Niklas Friedrich",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "University of Mannheim*"
+       }
+      ],
+      "author": {
+       "display_name": "Anne Lauscher",
+       "id": "https://openalex.org/A5022688200",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8590-9827"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8590-9827",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Mannheim",
+        "id": "https://openalex.org/I177802217",
+        "lineage": [
+         "https://openalex.org/I177802217"
+        ],
+        "ror": "https://ror.org/031bsb921",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim",
+       "University of Mannheim*"
+      ],
+      "raw_author_name": "Anne Lauscher",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "University of Mannheim*"
+       }
+      ],
+      "author": {
+       "display_name": "Simone Paolo Ponzetto",
+       "id": "https://openalex.org/A5017409996",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7484-2049"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7484-2049",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Mannheim",
+        "id": "https://openalex.org/I177802217",
+        "lineage": [
+         "https://openalex.org/I177802217"
+        ],
+        "ror": "https://ror.org/031bsb921",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim",
+       "University of Mannheim*"
+      ],
+      "raw_author_name": "Simone Paolo Ponzetto",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I177802217"
+        ],
+        "raw_affiliation_string": "University of Mannheim*"
+       }
+      ],
+      "author": {
+       "display_name": "Goran Glavaš",
+       "id": "https://openalex.org/A5079336821",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1301-6314"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1301-6314",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Mannheim",
+        "id": "https://openalex.org/I177802217",
+        "lineage": [
+         "https://openalex.org/I177802217"
+        ],
+        "ror": "https://ror.org/031bsb921",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data and Web Science Group School of Business Informatics and Mathematics University of Mannheim",
+       "University of Mannheim*"
+      ],
+      "raw_author_name": "Goran Glavaš",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.eacl-demos.11",
+    "id": "https://openalex.org/W3134660793",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.eacl-demos.11",
+     "id": "doi:10.18653/v1/2021.eacl-demos.11",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.eacl-demos.11",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2021.eacl-demos.11.pdf",
+     "raw_source_name": "Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4306418011",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "DebIE: A Platform for Implicit and Explicit Debiasing of Word Embedding Spaces"
+   },
+   {
+    "abstract_inverted_index": {
+     "As": [
+      32
+     ],
+     "It": [
+      0
+     ],
+     "NLP": [
+      42
+     ],
+     "Previous": [
+      56
+     ],
+     "Training": [
+      118
+     ],
+     "We": [
+      82,
+      108
+     ],
+     "a": [
+      46,
+      68,
+      84,
+      124
+     ],
+     "accuracy": [
+      77
+     ],
+     "accurately": [
+      134
+     ],
+     "add": [
+      110
+     ],
+     "adversarial": [
+      106
+     ],
+     "all": [
+      89
+     ],
+     "almost": [
+      132
+     ],
+     "an": [
+      105
+     ],
+     "and": [
+      25,
+      74,
+      127
+     ],
+     "approach,": [
+      86
+     ],
+     "approaches": [
+      57
+     ],
+     "are": [
+      19,
+      91
+     ],
+     "as": [
+      14,
+      100,
+      133,
+      140
+     ],
+     "attributes": [
+      98,
+      112
+     ],
+     "back": [
+      113
+     ],
+     "bankers.": [
+      31
+     ],
+     "baseline": [
+      125
+     ],
+     "be": [
+      23,
+      30,
+      37,
+      94
+     ],
+     "been": [
+      2
+     ],
+     "begin": [
+      35
+     ],
+     "biases,": [
+      12
+     ],
+     "biases.": [
+      55
+     ],
+     "both": [
+      61
+     ],
+     "by": [
+      67,
+      102
+     ],
+     "cases.": [
+      117
+     ],
+     "counterparts.": [
+      143
+     ],
+     "debiased": [
+      129
+     ],
+     "decrease": [
+      75
+     ],
+     "default": [
+      103
+     ],
+     "develop": [
+      49
+     ],
+     "eight": [
+      71
+     ],
+     "embeddings": [
+      7,
+      34,
+      90,
+      130
+     ],
+     "encode": [
+      8
+     ],
+     "factor": [
+      69
+     ],
+     "gender": [
+      101
+     ],
+     "graph": [
+      6,
+      33
+     ],
+     "harmful": [
+      10
+     ],
+     "has": [
+      1
+     ],
+     "in": [
+      41,
+      87,
+      115,
+      135
+     ],
+     "increase": [
+      63
+     ],
+     "increases": [
+      122
+     ],
+     "information": [
+      16
+     ],
+     "is": [
+      45
+     ],
+     "knowledge": [
+      5
+     ],
+     "likely": [
+      21,
+      28
+     ],
+     "loss.": [
+      107
+     ],
+     "marginally": [
+      121
+     ],
+     "men": [
+      26
+     ],
+     "methods": [
+      51
+     ],
+     "model": [
+      80
+     ],
+     "model,": [
+      126
+     ],
+     "more": [
+      20,
+      27,
+      39
+     ],
+     "more,": [
+      73
+     ],
+     "need": [
+      47
+     ],
+     "neutral": [
+      95
+     ],
+     "non-debiased": [
+      142
+     ],
+     "novel": [
+      85
+     ],
+     "nurses,": [
+      24
+     ],
+     "of": [
+      70,
+      78
+     ],
+     "on": [
+      114
+     ],
+     "only": [
+      120
+     ],
+     "or": [
+      72
+     ],
+     "over": [
+      123
+     ],
+     "perform": [
+      131
+     ],
+     "pipelines,": [
+      43
+     ],
+     "potentially": [
+      9
+     ],
+     "prediction": [
+      138
+     ],
+     "present": [
+      83
+     ],
+     "problem": [
+      60
+     ],
+     "remove": [
+      53
+     ],
+     "sensitive": [
+      97,
+      111
+     ],
+     "shown": [
+      3
+     ],
+     "significantly": [
+      62
+     ],
+     "social": [
+      11
+     ],
+     "substantially.": [
+      81
+     ],
+     "such": [
+      13,
+      54,
+      99
+     ],
+     "task": [
+      139
+     ],
+     "that": [
+      4,
+      17
+     ],
+     "the": [
+      15,
+      64,
+      76,
+      79,
+      128,
+      136
+     ],
+     "their": [
+      141
+     ],
+     "then": [
+      109
+     ],
+     "there": [
+      44
+     ],
+     "this": [
+      59
+     ],
+     "time": [
+      119
+     ],
+     "time,": [
+      66
+     ],
+     "to": [
+      22,
+      29,
+      36,
+      48,
+      58,
+      93,
+      96
+     ],
+     "trained": [
+      92
+     ],
+     "training": [
+      50,
+      65
+     ],
+     "triple": [
+      137
+     ],
+     "used": [
+      38
+     ],
+     "using": [
+      104
+     ],
+     "which": [
+      52,
+      88
+     ],
+     "whitelisted": [
+      116
+     ],
+     "widely": [
+      40
+     ],
+     "women": [
+      18
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Joseph Fisher",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Joseph Fisher",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Arpit Mittal",
+       "id": "https://openalex.org/A5017772135",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Arpit Mittal",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Dave Palfrey",
+       "id": "https://openalex.org/A5037520895",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Dave Palfrey",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Christos Christodoulopoulos",
+       "id": "https://openalex.org/A5026253371",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7708-0051"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7708-0051",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Christos Christodoulopoulos",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.595",
+    "id": "https://openalex.org/W3098101986",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.595",
+     "id": "doi:10.18653/v1/2020.emnlp-main.595",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.emnlp-main.595",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/2020.emnlp-main.595.pdf",
+     "raw_source_name": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Debiasing knowledge graph embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"hair": [
+      31
+     ],
+     "(i.e.,": [
+      89
+     ],
+     "African": [
+      37,
+      42
+     ],
+     "American": [
+      38,
+      43
+     ],
+     "Data": [
+      133
+     ],
+     "Debiasing": [
+      0
+     ],
+     "Drawing": [
+      94
+     ],
+     "Empirical": [
+      125
+     ],
+     "For": [
+      29
+     ],
+     "However,": [
+      13
+     ],
+     "Therefore,": [
+      47
+     ],
+     "We": [
+      80
+     ],
+     "a": [
+      91
+     ],
+     "alone.": [
+      46
+     ],
+     "an": [
+      109
+     ],
+     "and": [
+      9,
+      66,
+      102,
+      134
+     ],
+     "approach.": [
+      132
+     ],
+     "associated": [
+      35,
+      52
+     ],
+     "at": [
+      140
+     ],
+     "be": [
+      138
+     ],
+     "been": [
+      4
+     ],
+     "biases": [
+      51,
+      58,
+      68,
+      75,
+      86
+     ],
+     "biases.": [
+      124
+     ],
+     "but": [
+      40
+     ],
+     "by": [
+      60
+     ],
+     "can": [
+      137
+     ],
+     "categories": [
+      20,
+      65,
+      117
+     ],
+     "categories.": [
+      12,
+      79
+     ],
+     "categories:": [
+      56
+     ],
+     "code": [
+      136
+     ],
+     "constituent": [
+      78
+     ],
+     "construct": [
+      108
+     ],
+     "corpora": [
+      15
+     ],
+     "correlate": [
+      23
+     ],
+     "corroborate": [
+      127
+     ],
+     "debias": [
+      113
+     ],
+     "different": [
+      64
+     ],
+     "do": [
+      70
+     ],
+     "downloaded": [
+      139
+     ],
+     "each": [
+      27
+     ],
+     "efficacy": [
+      129
+     ],
+     "embeddings": [
+      2
+     ],
+     "empirically": [
+      82
+     ],
+     "evaluations": [
+      126
+     ],
+     "females": [
+      45
+     ],
+     "females,": [
+      39
+     ],
+     "first": [
+      81
+     ],
+     "for": [
+      114
+     ],
+     "from": [
+      95
+     ],
+     "geometry": [
+      121
+     ],
+     "has": [
+      3
+     ],
+     "https://github.com/GitHubLuCheng/Implementation-of-JoSEC-COLING-22.": [
+      141
+     ],
+     "implementation": [
+      135
+     ],
+     "in": [
+      99
+     ],
+     "independent": [
+      10
+     ],
+     "individual": [
+      8,
+      85,
+      123
+     ],
+     "induced": [
+      59
+     ],
+     "instance,": [
+      30
+     ],
+     "intersect": [
+      25,
+      87
+     ],
+     "intersectional": [
+      67,
+      97,
+      110
+     ],
+     "is": [
+      33
+     ],
+     "joint": [
+      57
+     ],
+     "largely": [
+      5
+     ],
+     "limited": [
+      6
+     ],
+     "linguistic": [
+      104
+     ],
+     "multiple": [
+      18,
+      54,
+      115
+     ],
+     "neither": [
+      41
+     ],
+     "non-trivially": [
+      88
+     ],
+     "nonlinear": [
+      120
+     ],
+     "nor": [
+      44
+     ],
+     "not": [
+      71
+     ],
+     "observe": [
+      83
+     ],
+     "of": [
+      63,
+      76,
+      122,
+      130
+     ],
+     "one-dimensional": [
+      92
+     ],
+     "or": [
+      24
+     ],
+     "other.": [
+      28
+     ],
+     "our": [
+      131
+     ],
+     "over": [
+      90
+     ],
+     "overlap": [
+      72
+     ],
+     "possibly": [
+      22
+     ],
+     "present": [
+      17
+     ],
+     "real-world": [
+      14
+     ],
+     "science": [
+      101
+     ],
+     "social": [
+      11,
+      19,
+      55,
+      100,
+      116
+     ],
+     "stereotypically": [
+      34
+     ],
+     "studies": [
+      50
+     ],
+     "subspace": [
+      111
+     ],
+     "subspace).": [
+      93
+     ],
+     "that": [
+      21,
+      69,
+      84
+     ],
+     "the": [
+      61,
+      74,
+      77,
+      96,
+      103,
+      119,
+      128
+     ],
+     "then": [
+      107
+     ],
+     "theory": [
+      98
+     ],
+     "theory,": [
+      105
+     ],
+     "this": [
+      48
+     ],
+     "to": [
+      7,
+      112
+     ],
+     "typically": [
+      16
+     ],
+     "union": [
+      62
+     ],
+     "using": [
+      118
+     ],
+     "we": [
+      106
+     ],
+     "weaves\"": [
+      32
+     ],
+     "with": [
+      26,
+      36,
+      53,
+      73
+     ],
+     "word": [
+      1
+     ],
+     "work": [
+      49
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I39422238"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , University of Illinois Chicago"
+       }
+      ],
+      "author": {
+       "display_name": "Cheng Youn Lu",
+       "id": "https://openalex.org/A5024288211",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7651-3924"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7651-3924",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Chicago",
+        "id": "https://openalex.org/I39422238",
+        "lineage": [
+         "https://openalex.org/I39422238"
+        ],
+        "ror": "https://ror.org/02mpq6x41",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , University of Illinois Chicago"
+      ],
+      "raw_author_name": "Cheng, Lu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I55732556"
+        ],
+        "raw_affiliation_string": "School of Computing and Augmented Intelligence Arizona State University"
+       }
+      ],
+      "author": {
+       "display_name": "Nayoung Kim",
+       "id": "https://openalex.org/A5100348067",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9886-6421"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9886-6421",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Arizona State University",
+        "id": "https://openalex.org/I55732556",
+        "lineage": [
+         "https://openalex.org/I55732556"
+        ],
+        "ror": "https://ror.org/03efmqc40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computing and Augmented Intelligence Arizona State University"
+      ],
+      "raw_author_name": "Kim, Nayoung",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I55732556"
+        ],
+        "raw_affiliation_string": "School of Computing and Augmented Intelligence Arizona State University"
+       }
+      ],
+      "author": {
+       "display_name": "Huan Liu",
+       "id": "https://openalex.org/A5100338946",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3264-7904"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3264-7904",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Arizona State University",
+        "id": "https://openalex.org/I55732556",
+        "lineage": [
+         "https://openalex.org/I55732556"
+        ],
+        "ror": "https://ror.org/03efmqc40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computing and Augmented Intelligence Arizona State University"
+      ],
+      "raw_author_name": "Liu, Huan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2208.13899",
+    "id": "https://openalex.org/W4294007265",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2208.13899",
+     "id": "pmh:oai:arXiv.org:2208.13899",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2208.13899",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2208.13899",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Debiasing Word Embeddings with Nonlinear Geometry"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Aitana Morote Martínez",
+       "id": "https://openalex.org/A5136760647",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Aitana Morote Martínez",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Juan Pablo Consuegra‐Ayala",
+       "id": "https://openalex.org/A5022929745",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2009-393X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2009-393X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Juan Pablo Consuegra-Ayala",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Elena Lloret",
+       "id": "https://openalex.org/A5158895531",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Elena Lloret",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.26342/2025-75-16",
+    "id": "https://openalex.org/W7249676513",
+    "primary_location": {
+     "doi": "https://doi.org/10.26342/2025-75-16",
+     "id": "doi:10.26342/2025-75-16",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.26342/2025-75-16",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/download/6750/4122",
+     "raw_source_name": "Procesamiento del Lenguaje Natural",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Procesamiento del lenguaje natural",
+      "host_organization": "https://openalex.org/P4310321228",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310321228"
+      ],
+      "host_organization_lineage_names": [
+       "Technical University of Valencia"
+      ],
+      "host_organization_name": "Technical University of Valencia",
+      "id": "https://openalex.org/S158189712",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1135-5948"
+      ],
+      "issn_l": "1135-5948",
+      "listed_in": [
+       "dongbi-c",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Preserving Grammatical Gender when Debiasing Word Embeddings in Spanish"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PCA)": [
+      7
+     ],
+     "Debiasing": [
+      0
+     ],
+     "Furthermore,": [
+      134
+     ],
+     "However,": [
+      113
+     ],
+     "In": [
+      67
+     ],
+     "LLMs,": [
+      20
+     ],
+     "Moreover,": [
+      191
+     ],
+     "Our": [
+      90
+     ],
+     "Overall,": [
+      216
+     ],
+     "PCA-based": [
+      77,
+      166
+     ],
+     "These": [
+      38,
+      162
+     ],
+     "WEAT": [
+      118
+     ],
+     "a": [
+      49,
+      63,
+      72,
+      149,
+      170
+     ],
+     "across": [
+      92,
+      130
+     ],
+     "actually": [
+      30,
+      84
+     ],
+     "affecting": [
+      156
+     ],
+     "align": [
+      121
+     ],
+     "an": [
+      141
+     ],
+     "analysis": [
+      6,
+      75
+     ],
+     "and": [
+      32,
+      80,
+      126,
+      159,
+      187,
+      206,
+      214,
+      229
+     ],
+     "are": [
+      8,
+      40
+     ],
+     "as": [
+      135,
+      169,
+      200
+     ],
+     "aspects": [
+      26
+     ],
+     "associations": [
+      186
+     ],
+     "associative": [
+      114
+     ],
+     "assumption": [
+      54
+     ],
+     "balance": [
+      202
+     ],
+     "based": [
+      2,
+      41
+     ],
+     "be": [
+      60,
+      236
+     ],
+     "between": [
+      203
+     ],
+     "bias": [
+      14,
+      28,
+      46,
+      99,
+      111,
+      115,
+      204,
+      221
+     ],
+     "bias,": [
+      180
+     ],
+     "broadly": [
+      9
+     ],
+     "by": [
+      62,
+      117
+     ],
+     "can": [
+      59
+     ],
+     "captured": [
+      61
+     ],
+     "certain": [
+      176
+     ],
+     "chosen": [
+      212
+     ],
+     "component": [
+      5
+     ],
+     "component,": [
+      107
+     ],
+     "components": [
+      146
+     ],
+     "components.": [
+      66
+     ],
+     "comprehensive": [
+      239
+     ],
+     "concentrated": [
+      102
+     ],
+     "conduct": [
+      71
+     ],
+     "consistent": [
+      150
+     ],
+     "debiasing": [
+      79,
+      167
+     ],
+     "debiasing,": [
+      199
+     ],
+     "debiasing.": [
+      240
+     ],
+     "degradation": [
+      151
+     ],
+     "demonstrate": [
+      138
+     ],
+     "depends": [
+      209
+     ],
+     "destructive": [
+      34
+     ],
+     "dimensions.": [
+      133
+     ],
+     "direct": [
+      97,
+      179
+     ],
+     "directions": [
+      125
+     ],
+     "distortion.": [
+      190
+     ],
+     "distributed": [
+      185
+     ],
+     "does": [
+      119
+     ],
+     "effectively": [
+      174
+     ],
+     "eliminate": [
+      184
+     ],
+     "embedding": [
+      88,
+      132,
+      154
+     ],
+     "embedding.": [
+      215
+     ],
+     "embeddings": [
+      17,
+      94,
+      224
+     ],
+     "expected,": [
+      136
+     ],
+     "experiments": [
+      91
+     ],
+     "fails": [
+      182
+     ],
+     "few": [
+      64
+     ],
+     "findings": [
+      218
+     ],
+     "first": [
+      105
+     ],
+     "for": [
+      238
+     ],
+     "forms": [
+      177
+     ],
+     "from": [
+      86
+     ],
+     "gender": [
+      13,
+      78,
+      98
+     ],
+     "geometric": [
+      74,
+      189
+     ],
+     "geometry,": [
+      155
+     ],
+     "how": [
+      33
+     ],
+     "hypothesis.": [
+      112
+     ],
+     "in": [
+      15,
+      19,
+      48,
+      103,
+      222
+     ],
+     "increasing": [
+      142
+     ],
+     "instead": [
+      128
+     ],
+     "insufficient": [
+      237
+     ],
+     "introduces": [
+      188
+     ],
+     "investigate": [
+      81
+     ],
+     "is": [
+      83,
+      100,
+      127,
+      193,
+      225
+     ],
+     "is.": [
+      37
+     ],
+     "it": [
+      22,
+      58,
+      173,
+      181
+     ],
+     "leads": [
+      147
+     ],
+     "level": [
+      197
+     ],
+     "low-dimensional": [
+      50
+     ],
+     "low-rank": [
+      110,
+      228
+     ],
+     "may": [
+      235
+     ],
+     "measured": [
+      116
+     ],
+     "methods": [
+      1,
+      39,
+      234
+     ],
+     "metric": [
+      213
+     ],
+     "most": [
+      56
+     ],
+     "multiple": [
+      93,
+      131
+     ],
+     "no": [
+      194
+     ],
+     "not": [
+      120,
+      226
+     ],
+     "number": [
+      143
+     ],
+     "of": [
+      27,
+      57,
+      76,
+      144,
+      152,
+      178,
+      198
+     ],
+     "on": [
+      3,
+      42,
+      210
+     ],
+     "operates": [
+      168
+     ],
+     "optimal": [
+      196
+     ],
+     "our": [
+      217
+     ],
+     "preservation": [
+      208
+     ],
+     "primarily": [
+      101
+     ],
+     "principal": [
+      4,
+      65,
+      106,
+      124,
+      145
+     ],
+     "process": [
+      36
+     ],
+     "purely": [
+      227
+     ],
+     "reduce": [
+      12
+     ],
+     "reduces": [
+      175
+     ],
+     "reduction": [
+      205
+     ],
+     "relationships.": [
+      161
+     ],
+     "remains": [
+      23
+     ],
+     "removal": [
+      233
+     ],
+     "remove": [
+      31
+     ],
+     "removed": [
+      85
+     ],
+     "removing": [
+      140
+     ],
+     "resides": [
+      47
+     ],
+     "results": [
+      163
+     ],
+     "reveal": [
+      164
+     ],
+     "semantic": [
+      157,
+      207
+     ],
+     "show": [
+      95
+     ],
+     "simple": [
+      231
+     ],
+     "space.": [
+      89
+     ],
+     "spread": [
+      129
+     ],
+     "structure": [
+      158
+     ],
+     "subspace": [
+      232
+     ],
+     "subspace,": [
+      51
+     ],
+     "suggest": [
+      219
+     ],
+     "supporting": [
+      108
+     ],
+     "systematic": [
+      73
+     ],
+     "that": [
+      45,
+      55,
+      96,
+      139,
+      165,
+      220,
+      230
+     ],
+     "the": [
+      43,
+      53,
+      87,
+      104,
+      109,
+      153,
+      201,
+      211
+     ],
+     "there": [
+      192
+     ],
+     "these": [
+      123
+     ],
+     "they": [
+      29
+     ],
+     "this": [
+      35,
+      68
+     ],
+     "to": [
+      11,
+      148,
+      183
+     ],
+     "trade-off:": [
+      171
+     ],
+     "unclear": [
+      24
+     ],
+     "understanding": [
+      44
+     ],
+     "universal": [
+      195
+     ],
+     "used": [
+      10,
+      18
+     ],
+     "vector": [
+      160
+     ],
+     "we": [
+      70,
+      137
+     ],
+     "what": [
+      25,
+      82
+     ],
+     "while": [
+      172
+     ],
+     "with": [
+      52,
+      122
+     ],
+     "word": [
+      16,
+      223
+     ],
+     "work,": [
+      69
+     ],
+     "yet": [
+      21
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I87552059"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , Hood College , Frederick , MD , United States"
+       }
+      ],
+      "author": {
+       "display_name": "Alexey Kresin",
+       "id": "https://openalex.org/A5141203647",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Hood College",
+        "id": "https://openalex.org/I87552059",
+        "lineage": [
+         "https://openalex.org/I87552059"
+        ],
+        "ror": "https://ror.org/04e6ngf61",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , Hood College , Frederick , MD , United States"
+      ],
+      "raw_author_name": "Kresin, Alexey",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I87552059"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , Hood College , Frederick , MD , United States"
+       }
+      ],
+      "author": {
+       "display_name": "Tchifou M. Dieffi",
+       "id": "https://openalex.org/A5138243311",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Hood College",
+        "id": "https://openalex.org/I87552059",
+        "lineage": [
+         "https://openalex.org/I87552059"
+        ],
+        "ror": "https://ror.org/04e6ngf61",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , Hood College , Frederick , MD , United States"
+      ],
+      "raw_author_name": "Dieffi, Tchifou M.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I124227911"
+        ],
+        "raw_affiliation_string": "Department of Mathematics , Ben-Gurion University of the Negev , Be'er Sheva , Israel"
+       }
+      ],
+      "author": {
+       "display_name": "Tomer Caspi",
+       "id": "https://openalex.org/A5138388203",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-4800-7610"
+       ],
+       "orcid": "https://orcid.org/0009-0001-4800-7610",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Ben-Gurion University of the Negev",
+        "id": "https://openalex.org/I124227911",
+        "lineage": [
+         "https://openalex.org/I124227911"
+        ],
+        "ror": "https://ror.org/05tkyf982",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Mathematics , Ben-Gurion University of the Negev , Be'er Sheva , Israel"
+      ],
+      "raw_author_name": "Caspi, Tomer",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2606.07964",
+    "id": "https://openalex.org/W7164059892",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2606.07964",
+     "id": "pmh:oai:arXiv.org:2606.07964",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://arxiv.org/abs/2606.07964",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2606.07964",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2026,
+    "title": "What Does Debiasing Really Remove? A Geometric Study of PCA-Based Gender Debiasing in Word Embeddings"
+   }
+  ]
+ }
+}

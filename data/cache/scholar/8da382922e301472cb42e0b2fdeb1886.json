@@ -1,0 +1,666 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.18653/v1/d19-1053",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 31,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.18653/v1/d19-1053",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.18653/v1/d19-1053"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd19-1053",
+    "x_new_oql": "get works where DOI is https://doi.org/10.18653/v1/d19-1053"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "A": [
+      0,
+      15
+     ],
+     "For": [
+      118
+     ],
+     "In": [
+      31
+     ],
+     "MoverScore,": [
+      64
+     ],
+     "Our": [
+      94
+     ],
+     "Such": [
+      109
+     ],
+     "We": [
+      58
+     ],
+     "a": [
+      5,
+      45,
+      49,
+      66,
+      87,
+      103
+     ],
+     "across": [
+      116
+     ],
+     "against": [
+      21
+     ],
+     "also": [
+      111
+     ],
+     "and": [
+      40,
+      78,
+      91
+     ],
+     "are": [
+      84
+     ],
+     "as": [
+      125
+     ],
+     "available": [
+      124
+     ],
+     "based": [
+      23
+     ],
+     "best.": [
+      108
+     ],
+     "by": [
+      86
+     ],
+     "capability": [
+      115
+     ],
+     "captioning,": [
+      77
+     ],
+     "combining": [
+      99
+     ],
+     "compares": [
+      18
+     ],
+     "contextualized": [
+      100
+     ],
+     "correlation": [
+      51
+     ],
+     "data-to-text": [
+      79
+     ],
+     "demonstrate": [
+      112
+     ],
+     "desirable": [
+      16
+     ],
+     "development": [
+      10
+     ],
+     "devise": [
+      44
+     ],
+     "distance": [
+      104
+     ],
+     "ease-of-use": [
+      119
+     ],
+     "encode": [
+      38
+     ],
+     "evaluation": [
+      2
+     ],
+     "findings": [
+      95
+     ],
+     "forms.": [
+      30
+     ],
+     "generalization": [
+      114
+     ],
+     "generation": [
+      13,
+      70
+     ],
+     "generation,": [
+      80
+     ],
+     "has": [
+      4
+     ],
+     "high": [
+      50
+     ],
+     "human": [
+      53
+     ],
+     "image": [
+      76
+     ],
+     "impact": [
+      7
+     ],
+     "including": [
+      72
+     ],
+     "investigate": [
+      35
+     ],
+     "judgment": [
+      54
+     ],
+     "machine": [
+      74
+     ],
+     "make": [
+      121
+     ],
+     "measure": [
+      105
+     ],
+     "metric": [
+      3,
+      17,
+      46
+     ],
+     "metric,": [
+      62
+     ],
+     "metrics": [
+      98,
+      110,
+      123
+     ],
+     "namely": [
+      63
+     ],
+     "neural": [
+      90
+     ],
+     "new": [
+      61
+     ],
+     "non-neural": [
+      92
+     ],
+     "number": [
+      67
+     ],
+     "of": [
+      11,
+      55,
+      68,
+      89
+     ],
+     "on": [
+      8,
+      24,
+      65
+     ],
+     "our": [
+      60,
+      122
+     ],
+     "output": [
+      20
+     ],
+     "outputs": [
+      83
+     ],
+     "paper": [
+      33
+     ],
+     "perform": [
+      106
+     ],
+     "produced": [
+      85
+     ],
+     "profound": [
+      6
+     ],
+     "quality.": [
+      57
+     ],
+     "rather": [
+      27
+     ],
+     "reference": [
+      41
+     ],
+     "references": [
+      22
+     ],
+     "representations": [
+      101
+     ],
+     "robust": [
+      1
+     ],
+     "semantics": [
+      26
+     ],
+     "service.": [
+      127
+     ],
+     "shows": [
+      48
+     ],
+     "strategies": [
+      36
+     ],
+     "strong": [
+      113
+     ],
+     "suggest": [
+      96
+     ],
+     "summarization,": [
+      73
+     ],
+     "surface": [
+      29
+     ],
+     "system": [
+      19,
+      39
+     ],
+     "systems.": [
+      14,
+      93
+     ],
+     "tasks": [
+      71
+     ],
+     "tasks.": [
+      117
+     ],
+     "text": [
+      12,
+      56,
+      69
+     ],
+     "texts": [
+      42
+     ],
+     "than": [
+      28
+     ],
+     "that": [
+      47,
+      97
+     ],
+     "the": [
+      9,
+      82,
+      107
+     ],
+     "their": [
+      25
+     ],
+     "this": [
+      32
+     ],
+     "to": [
+      37,
+      43
+     ],
+     "translation,": [
+      75
+     ],
+     "validate": [
+      59
+     ],
+     "variety": [
+      88
+     ],
+     "we": [
+      34,
+      120
+     ],
+     "web": [
+      126
+     ],
+     "where": [
+      81
+     ],
+     "with": [
+      52,
+      102
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Technische Universität Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Zhao",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Technische Universität Darmstadt, Germany"
+      ],
+      "raw_author_name": "Wei Zhao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Technische Universität Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Maxime Peyrard",
+       "id": "https://openalex.org/A5078829915",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4782-6603"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4782-6603",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Technische Universität Darmstadt, Germany"
+      ],
+      "raw_author_name": "Maxime Peyrard",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I106165777"
+        ],
+        "raw_affiliation_string": "Computer Science Department, University of Central Florida, US"
+       }
+      ],
+      "author": {
+       "display_name": "Fei Liu",
+       "id": "https://openalex.org/A5100394562",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7141-5105",
+        "https://orcid.org/0009-0007-5322-236X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7141-5105",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Central Florida",
+        "id": "https://openalex.org/I106165777",
+        "lineage": [
+         "https://openalex.org/I106165777"
+        ],
+        "ror": "https://ror.org/036nfer12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, University of Central Florida, US"
+      ],
+      "raw_author_name": "Fei Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Technische Universität Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Yang Gao",
+       "id": "https://openalex.org/A5101518879",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5429-6236"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5429-6236",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Technische Universität Darmstadt, Germany"
+      ],
+      "raw_author_name": "Yang Gao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Technische Universität Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Christian M. Meyer",
+       "id": "https://openalex.org/A5032750097",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8673-7665"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8673-7665",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Technische Universität Darmstadt, Germany"
+      ],
+      "raw_author_name": "Christian M. Meyer",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Technische Universität Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Steffen Eger",
+       "id": "https://openalex.org/A5053947568",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4663-8336"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4663-8336",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Technische Universität Darmstadt, Germany"
+      ],
+      "raw_author_name": "Steffen Eger",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/d19-1053",
+    "id": "https://openalex.org/W2970785793",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/d19-1053",
+     "id": "doi:10.18653/v1/d19-1053",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/d19-1053",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/D19-1053.pdf",
+     "raw_source_name": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "MoverScore: Text Generation Evaluating with Contextualized Embeddings and Earth Mover Distance"
+   }
+  ]
+ }
+}

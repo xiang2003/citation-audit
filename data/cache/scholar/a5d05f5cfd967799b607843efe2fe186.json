@@ -1,0 +1,258 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Scaling Down to Compete: A Survey of the State-of-the-Art in Parameter-Efficient Fine-Tuning Junjie Hou",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.21203/rs.3.rs-3487308/v1",
+     "abstract": "<title>Abstract</title>\n                <p>Transformers have revolutionized the fields of natural language processing and computer vision - a result of their ability to capture long-range dependencies with their key innovation: the attention mechanism. Despite the success of these models, their growing complexity has led to an ever-increasing need for processing power, making their practical applications less feasible. In recent years, tensor decomposition based parameter-efficient fine-tuning techniques have emerged as a promising solution to the computational bottleneck. In this research, we investigate the use of a specialized version of Factor Tuning that focuses exclusively on tensor decomposition for attention layers, which we refer to as Self-Attention Factor-Tuning. This selective decomposition not only allows for more inter-layer weight redundancy reduction, but also improves the model's efficiency and scalability. To evaluate the effectiveness of our approach, we conduct experiments with Vision Transformers using several benchmark datasets for image classification. The results demonstrate that the proposed framework effectively reduces the number of parameters required to train a transformer, outperforming the original Factor-Tuning paradigm as well as various other state-of-the-art techniques such as Low-Rank Adaptation whilst using significantly less parameters.</p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Abohwo",
+       "given": "Jason",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        26
+       ]
+      ]
+     },
+     "title": [
+      "Self-Attention Factor-Tuning for Parameter Efficient Fine-Tuning"
+     ]
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-3487308/v2",
+     "abstract": "<title>Abstract</title>\n                <p>Transformers have revolutionized the fields of Natural Language Processing and Computer Vision - a result of their ability to capture long-range dependencies with their key innovation: the attention mechanism. Despite the success of these models, their growing complexity has led to an ever-increasing need for processing power, making their practical applications less feasible. In recent years, tensor decomposition-based parameter-efficient fine-tuning techniques have emerged as a promising solution to the computational bottleneck. In this research, we investigate the use of a modified version of Factor Tuning that lessens inter-layer associations that the original Factor Tuning creates and focuses exclusively on attention mechanisms. We refer to this method as Self-Attention Factor-Tuning. To evaluate the effectiveness of our approach, we conduct experiments with Vision Transformers using all 19 datasets from the VTAB-1k benchmark for image classification. The results demonstrate that the proposed framework effectively reduces the number of parameters required to fine-tune a transformer, achieving new state-of-the-art performance on three of the 19 datasets in the benchmark and outperforming the original Factor-Tuning paradigm as well as various other competitive techniques, whilst using significantly fewer parameters.</p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Oak Ridge High School"
+        }
+       ],
+       "family": "Abohwo",
+       "given": "Jason",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        13
+       ]
+      ]
+     },
+     "title": [
+      "Self-Attention Factor-Tuning for Parameter Efficient Fine-Tuning"
+     ]
+    },
+    {
+     "DOI": "10.20944/preprints202504.0743.v1",
+     "abstract": "<jats:p>Foundation models have revolutionized artificial intelligence by achieving state-of-the-art performance across a wide range of tasks. However, fine-tuning these massive models for specific applications remains computationally expensive and memory-intensive. Parameter-Efficient Fine-Tuning (PEFT) techniques have emerged as an effective alternative, allowing adaptation with significantly fewer trainable parameters while maintaining competitive performance. This survey provides a comprehensive overview of PEFT, covering its theoretical foundations, major methodologies, empirical performance across various domains, and emerging trends. We begin by exploring the motivation behind PEFT, emphasizing the prohibitive cost of full fine-tuning and the necessity for more efficient adaptation strategies. We then categorize and discuss key PEFT techniques, including adapters, Low-Rank Adaptation (LoRA), prefix tuning, and prompt tuning. Each method is analyzed in terms of its architectural modifications, computational efficiency, and effectiveness across different tasks. Additionally, we present the theoretical underpinnings of PEFT, such as low-rank reparameterization and the role of sparsity in fine-tuning. Empirical evaluations are examined through large-scale benchmarking studies across natural language processing, vision, and speech tasks. We highlight trade-offs between efficiency and performance, demonstrating that PEFT methods can achieve near full fine-tuning accuracy with significantly reduced resource requirements. Furthermore, we discuss recent advancements in hybrid PEFT approaches, continual learning, hardware-aware optimization, and PEFT applications beyond traditional machine learning, including edge AI and scientific computing. Despite its advantages, several open challenges remain, including scalability to ultra-large models, robustness against adversarial attacks, and improved generalization across diverse tasks. We outline future research directions that aim to address these challenges and enhance the efficiency, adaptability, and security of PEFT methods. By summarizing key findings and identifying critical research gaps, this survey serves as a comprehensive resource for researchers and practitioners interested in optimizing the fine-tuning of foundation models. As PEFT continues to evolve, it holds the potential to make large-scale AI models more accessible, efficient, and widely deployable across real-world applications.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Lei",
+       "given": "Shufen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Hua",
+       "given": "Yin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-9231-5713",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Zhihao",
+       "given": "Shufen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        9
+       ]
+      ]
+     },
+     "title": [
+      "Revisiting Fine-Tuning: A Survey of Parameter-Efficient Techniques for Large AI Models"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5510257",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Coleman",
+       "given": "Eric  Nuertey",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Quarantiello",
+       "given": "Luigi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Liu",
+       "given": "Ziyue",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Yang",
+       "given": "Qinwen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Mukherjee",
+       "given": "Samrat",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Hurtado",
+       "given": "Julio",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Lomonaco",
+       "given": "Vincenzo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "title": [
+      "Parameter-Efficient Continual Fine-Tuning: A Survey"
+     ]
+    },
+    {
+     "DOI": "10.7717/peerj-cs.3231/fig-1",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Figure 1: Structural flow diagram of different efficient parameter fine-tuning methods."
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 163150
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

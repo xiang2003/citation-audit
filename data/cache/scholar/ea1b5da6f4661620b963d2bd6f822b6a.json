@@ -1,0 +1,3014 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Contrastive Learning for Unsupervised Visual Representation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 207104,
+   "db_response_time_ms": 164,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Contrastive Learning for Unsupervised Visual Representation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Contrastive Learning for Unsupervised Visual Representation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Contrastive Learning for Unsupervised Visual Representation&per_page=5",
+    "x_new_oql": "get works with (Contrastive Learning for Unsupervised Visual Representation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(MoCo)": [
+      4
+     ],
+     "7": [
+      77
+     ],
+     "COCO,": [
+      83
+     ],
+     "Contrast": [
+      3
+     ],
+     "From": [
+      10
+     ],
+     "ImageNet": [
+      55
+     ],
+     "MoCo": [
+      45,
+      63,
+      69
+     ],
+     "Momentum": [
+      2
+     ],
+     "More": [
+      57
+     ],
+     "PASCAL": [
+      81
+     ],
+     "This": [
+      31,
+      93
+     ],
+     "VOC,": [
+      82
+     ],
+     "We": [
+      0
+     ],
+     "a": [
+      11,
+      21,
+      25,
+      28,
+      34
+     ],
+     "and": [
+      27,
+      36,
+      84,
+      100
+     ],
+     "as": [
+      16
+     ],
+     "been": [
+      105
+     ],
+     "between": [
+      98
+     ],
+     "build": [
+      20
+     ],
+     "building": [
+      33
+     ],
+     "by": [
+      62,
+      90
+     ],
+     "can": [
+      70
+     ],
+     "classification.": [
+      56
+     ],
+     "closed": [
+      107
+     ],
+     "common": [
+      51
+     ],
+     "competitive": [
+      47
+     ],
+     "consistent": [
+      37
+     ],
+     "contrastive": [
+      14,
+      42
+     ],
+     "counterpart": [
+      75
+     ],
+     "datasets,": [
+      86
+     ],
+     "detection/segmentation": [
+      78
+     ],
+     "dictionary": [
+      17,
+      23,
+      38
+     ],
+     "downstream": [
+      67
+     ],
+     "dynamic": [
+      22
+     ],
+     "enables": [
+      32
+     ],
+     "encoder.": [
+      30
+     ],
+     "facilitates": [
+      41
+     ],
+     "for": [
+      5
+     ],
+     "gap": [
+      97
+     ],
+     "has": [
+      104
+     ],
+     "importantly,": [
+      58
+     ],
+     "in": [
+      76,
+      108
+     ],
+     "it": [
+      89
+     ],
+     "its": [
+      72
+     ],
+     "large": [
+      35,
+      91
+     ],
+     "largely": [
+      106
+     ],
+     "learned": [
+      61
+     ],
+     "learning": [
+      15,
+      103
+     ],
+     "learning.": [
+      9,
+      44
+     ],
+     "linear": [
+      52
+     ],
+     "look-up,": [
+      18
+     ],
+     "many": [
+      109
+     ],
+     "margins.": [
+      92
+     ],
+     "moving-averaged": [
+      29
+     ],
+     "on": [
+      13,
+      54,
+      80
+     ],
+     "on-the-fly": [
+      39
+     ],
+     "other": [
+      85
+     ],
+     "outperform": [
+      71
+     ],
+     "perspective": [
+      12
+     ],
+     "pre-training": [
+      74
+     ],
+     "present": [
+      1
+     ],
+     "protocol": [
+      53
+     ],
+     "provides": [
+      46
+     ],
+     "queue": [
+      26
+     ],
+     "representation": [
+      8,
+      102
+     ],
+     "representations": [
+      60
+     ],
+     "results": [
+      48
+     ],
+     "sometimes": [
+      87
+     ],
+     "suggests": [
+      94
+     ],
+     "supervised": [
+      73,
+      101
+     ],
+     "surpassing": [
+      88
+     ],
+     "tasks": [
+      79
+     ],
+     "tasks.": [
+      68,
+      111
+     ],
+     "that": [
+      40,
+      95
+     ],
+     "the": [
+      50,
+      59,
+      96
+     ],
+     "to": [
+      66
+     ],
+     "transfer": [
+      64
+     ],
+     "under": [
+      49
+     ],
+     "unsupervised": [
+      6,
+      43,
+      99
+     ],
+     "vision": [
+      110
+     ],
+     "visual": [
+      7
+     ],
+     "we": [
+      19
+     ],
+     "well": [
+      65
+     ],
+     "with": [
+      24
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research (FAIR)"
+       }
+      ],
+      "author": {
+       "display_name": "Kaiming He",
+       "id": "https://openalex.org/A5100700361",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7318-9658"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7318-9658",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research (FAIR)"
+      ],
+      "raw_author_name": "Kaiming He",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research (FAIR)"
+       }
+      ],
+      "author": {
+       "display_name": "Haoqi Fan",
+       "id": "https://openalex.org/A5022792966",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research (FAIR)"
+      ],
+      "raw_author_name": "Haoqi Fan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research (FAIR)"
+       }
+      ],
+      "author": {
+       "display_name": "Yuxin Wu",
+       "id": "https://openalex.org/A5018369948",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7348-6609"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7348-6609",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research (FAIR)"
+      ],
+      "raw_author_name": "Yuxin Wu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research (FAIR)"
+       }
+      ],
+      "author": {
+       "display_name": "Saining Xie",
+       "id": "https://openalex.org/A5102416863",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-5567-1164"
+       ],
+       "orcid": "https://orcid.org/0009-0005-5567-1164",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research (FAIR)"
+      ],
+      "raw_author_name": "Saining Xie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research (FAIR)"
+       }
+      ],
+      "author": {
+       "display_name": "Ross Girshick",
+       "id": "https://openalex.org/A5049246408",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research (FAIR)"
+      ],
+      "raw_author_name": "Ross Girshick",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/cvpr42600.2020.00975",
+    "id": "https://openalex.org/W3035524453",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/cvpr42600.2020.00975",
+     "id": "doi:10.1109/cvpr42600.2020.00975",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/cvpr42600.2020.00975",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210176548",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1063-6919",
+       "2332-564X",
+       "2575-7075"
+      ],
+      "issn_l": "1063-6919",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Momentum Contrast for Unsupervised Visual Representation Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"unlabeled\",": [
+      143
+     ],
+     "(CO2),": [
+      116
+     ],
+     "(MoCo)": [
+      171
+     ],
+     "1%": [
+      186
+     ],
+     "1.1%": [
+      182
+     ],
+     "10%": [
+      188
+     ],
+     "2.9%": [
+      173
+     ],
+     "3.8%": [
+      180
+     ],
+     "An": [
+      51
+     ],
+     "CO2": [
+      167,
+      209
+     ],
+     "Consistent": [
+      114
+     ],
+     "Contrast": [
+      115,
+      170
+     ],
+     "Contrastive": [
+      0
+     ],
+     "Empirically,": [
+      166
+     ],
+     "Given": [
+      27
+     ],
+     "ImageNet": [
+      177
+     ],
+     "It": [
+      192
+     ],
+     "Momentum": [
+      169
+     ],
+     "PASCAL": [
+      204
+     ],
+     "Regarding": [
+      129
+     ],
+     "This": [
+      206
+     ],
+     "To": [
+      98
+     ],
+     "VOC.": [
+      205
+     ],
+     "Without": [
+      14
+     ],
+     "a": [
+      6,
+      28,
+      119,
+      152,
+      156
+     ],
+     "accuracy": [
+      175,
+      184
+     ],
+     "address": [
+      99
+     ],
+     "adopted": [
+      4
+     ],
+     "also": [
+      193
+     ],
+     "an": [
+      23
+     ],
+     "and": [
+      42,
+      72,
+      159,
+      181,
+      187,
+      200
+     ],
+     "annotation,": [
+      16
+     ],
+     "as": [
+      5,
+      40,
+      49,
+      80,
+      95,
+      142,
+      155
+     ],
+     "assignment": [
+      57
+     ],
+     "been": [
+      3
+     ],
+     "belong": [
+      89
+     ],
+     "better": [
+      211
+     ],
+     "between": [
+      68,
+      162
+     ],
+     "by": [
+      103,
+      172
+     ],
+     "can": [
+      62
+     ],
+     "class": [
+      94
+     ],
+     "classification,": [
+      197
+     ],
+     "common": [
+      18
+     ],
+     "consistency": [
+      104,
+      120,
+      145,
+      161
+     ],
+     "contrastive": [
+      126
+     ],
+     "core": [
+      7
+     ],
+     "corresponding": [
+      149
+     ],
+     "crop": [
+      71,
+      74,
+      135,
+      138,
+      154
+     ],
+     "crop,": [
+      31
+     ],
+     "crops": [
+      35,
+      43
+     ],
+     "current": [
+      125
+     ],
+     "data,": [
+      111
+     ],
+     "detection,": [
+      199
+     ],
+     "discrimination": [
+      25
+     ],
+     "downstream": [
+      216
+     ],
+     "each": [
+      73,
+      137
+     ],
+     "encourages": [
+      160
+     ],
+     "equally": [
+      81
+     ],
+     "even": [
+      88
+     ],
+     "for": [
+      9,
+      214
+     ],
+     "framework.": [
+      128
+     ],
+     "from": [
+      36,
+      44,
+      75,
+      139
+     ],
+     "has": [
+      2
+     ],
+     "heterogeneous": [
+      66
+     ],
+     "human": [
+      15
+     ],
+     "image": [
+      30,
+      39,
+      196
+     ],
+     "images": [
+      48,
+      141
+     ],
+     "images,": [
+      77
+     ],
+     "important": [
+      52
+     ],
+     "improves": [
+      168
+     ],
+     "in": [
+      106
+     ],
+     "inspired": [
+      102
+     ],
+     "instance": [
+      24
+     ],
+     "into": [
+      123
+     ],
+     "introduces": [
+      118
+     ],
+     "is": [
+      20,
+      59
+     ],
+     "issue,": [
+      101
+     ],
+     "it": [
+      61
+     ],
+     "label": [
+      56
+     ],
+     "label,": [
+      158
+     ],
+     "labeled": [
+      189
+     ],
+     "labels": [
+      34
+     ],
+     "learning": [
+      1,
+      108,
+      127
+     ],
+     "learning.": [
+      13
+     ],
+     "learns": [
+      210
+     ],
+     "limitation": [
+      53
+     ],
+     "linear": [
+      178
+     ],
+     "may": [
+      87
+     ],
+     "method": [
+      8
+     ],
+     "negative,": [
+      82
+     ],
+     "negatives.": [
+      50
+     ],
+     "not": [
+      63
+     ],
+     "object": [
+      198
+     ],
+     "of": [
+      54,
+      85,
+      132,
+      151
+     ],
+     "on": [
+      109,
+      176,
+      185,
+      203
+     ],
+     "other": [
+      45,
+      76,
+      140
+     ],
+     "perform": [
+      22
+     ],
+     "positive": [
+      153
+     ],
+     "positives,": [
+      41
+     ],
+     "practice": [
+      19
+     ],
+     "propose": [
+      113
+     ],
+     "protocol,": [
+      179
+     ],
+     "pseudo": [
+      157
+     ],
+     "query": [
+      29,
+      70,
+      134
+     ],
+     "query.": [
+      97
+     ],
+     "randomly": [
+      46
+     ],
+     "reflect": [
+      64
+     ],
+     "regularization": [
+      105,
+      121
+     ],
+     "representation": [
+      12
+     ],
+     "representations": [
+      213
+     ],
+     "same": [
+      38,
+      92
+     ],
+     "sampled": [
+      47
+     ],
+     "segmentation": [
+      202
+     ],
+     "semantic": [
+      93,
+      201
+     ],
+     "semi-supervised": [
+      107,
+      190
+     ],
+     "settings.": [
+      191
+     ],
+     "shows": [
+      207
+     ],
+     "similarities.": [
+      165
+     ],
+     "similarity": [
+      67,
+      131,
+      150
+     ],
+     "some": [
+      84
+     ],
+     "strategy": [
+      58
+     ],
+     "takes": [
+      147
+     ],
+     "taking": [
+      78
+     ],
+     "task": [
+      33
+     ],
+     "task:": [
+      26
+     ],
+     "tasks.": [
+      217
+     ],
+     "term": [
+      122,
+      146
+     ],
+     "that": [
+      60,
+      208
+     ],
+     "the": [
+      17,
+      37,
+      65,
+      69,
+      91,
+      96,
+      124,
+      130,
+      133,
+      144,
+      148
+     ],
+     "them": [
+      79,
+      86
+     ],
+     "these": [
+      163,
+      215
+     ],
+     "this": [
+      32,
+      55,
+      100
+     ],
+     "to": [
+      21,
+      90,
+      136,
+      195
+     ],
+     "top-1": [
+      174
+     ],
+     "top-5": [
+      183
+     ],
+     "transfers": [
+      194
+     ],
+     "two": [
+      164
+     ],
+     "unlabeled": [
+      110
+     ],
+     "unsupervised": [
+      10
+     ],
+     "visual": [
+      11,
+      212
+     ],
+     "we": [
+      112
+     ],
+     "which": [
+      117
+     ],
+     "while": [
+      83
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Chen Wei",
+       "id": "https://openalex.org/A5100756973",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0486-3084"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0486-3084",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Wei, Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Huiyu Wang",
+       "id": "https://openalex.org/A5100670142",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6622-3579"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6622-3579",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Wang, Huiyu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I183067930"
+        ],
+        "raw_affiliation_string": "Shanghai Jiao Tong University"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Shen",
+       "id": "https://openalex.org/A5048353325",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1235-598X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1235-598X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Shanghai Jiao Tong University",
+        "id": "https://openalex.org/I183067930",
+        "lineage": [
+         "https://openalex.org/I183067930"
+        ],
+        "ror": "https://ror.org/0220qvk04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University",
+       "Shanghai Jiao Tong University"
+      ],
+      "raw_author_name": "Shen, Wei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Alan Yuille",
+       "id": "https://openalex.org/A5086706224",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5207-9249"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5207-9249",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Yuille, Alan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2010.02217",
+    "id": "https://openalex.org/W3092113703",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2021/U4XLJhqwNF1",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=U4XLJhqwNF1",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2021",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "CO2: Consistent Contrast for Unsupervised Visual Representation Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CueCo),": [
+      4
+     ],
+     "68.56%": [
+      104
+     ],
+     "78.65%": [
+      108
+     ],
+     "91.40%": [
+      98
+     ],
+     "By": [
+      118
+     ],
+     "CIFAR-10,": [
+      103
+     ],
+     "CIFAR-100,": [
+      106
+     ],
+     "Cluster": [
+      2
+     ],
+     "Contrast": [
+      3
+     ],
+     "CueCo": [
+      28,
+      67,
+      124
+     ],
+     "ImageNet-100": [
+      110
+     ],
+     "Inspired": [
+      24
+     ],
+     "Our": [
+      95
+     ],
+     "ResNet-18": [
+      116
+     ],
+     "This": [
+      42
+     ],
+     "We": [
+      0
+     ],
+     "a": [
+      5,
+      48,
+      51,
+      60,
+      69,
+      81,
+      115,
+      126
+     ],
+     "accuracy": [
+      101
+     ],
+     "achieves": [
+      97
+     ],
+     "advancements,": [
+      27
+     ],
+     "advancing": [
+      130
+     ],
+     "align": [
+      35
+     ],
+     "and": [
+      21,
+      34,
+      50,
+      80,
+      107
+     ],
+     "apart,": [
+      76
+     ],
+     "approach": [
+      7
+     ],
+     "average": [
+      62
+     ],
+     "backbone.": [
+      117
+     ],
+     "by": [
+      25
+     ],
+     "classification": [
+      100
+     ],
+     "cluster,": [
+      91
+     ],
+     "clustering": [
+      22,
+      82
+     ],
+     "clustering,": [
+      123
+     ],
+     "combines": [
+      15
+     ],
+     "compactness.": [
+      94
+     ],
+     "contrastive": [
+      19,
+      70,
+      120
+     ],
+     "designed": [
+      30
+     ],
+     "direction": [
+      128
+     ],
+     "dissimilar": [
+      74
+     ],
+     "effectively": [
+      14
+     ],
+     "employs": [
+      68
+     ],
+     "enhancing": [
+      77
+     ],
+     "evaluation": [
+      113
+     ],
+     "feature": [
+      36,
+      40
+     ],
+     "features": [
+      75,
+      87
+     ],
+     "for": [
+      129
+     ],
+     "integrating": [
+      119
+     ],
+     "inter-class": [
+      78
+     ],
+     "intra-class": [
+      93
+     ],
+     "introduce": [
+      1
+     ],
+     "is": [
+      29,
+      57
+     ],
+     "key": [
+      55
+     ],
+     "key,": [
+      52
+     ],
+     "learning": [
+      12,
+      20,
+      121
+     ],
+     "learning.": [
+      134
+     ],
+     "linear": [
+      112
+     ],
+     "loss": [
+      71
+     ],
+     "method": [
+      43,
+      96
+     ],
+     "methods.": [
+      23
+     ],
+     "network": [
+      56
+     ],
+     "networks,": [
+      47
+     ],
+     "neural": [
+      46
+     ],
+     "new": [
+      127
+     ],
+     "novel": [
+      6
+     ],
+     "objective": [
+      83
+     ],
+     "of": [
+      18,
+      63,
+      88
+     ],
+     "on": [
+      102,
+      105,
+      109
+     ],
+     "outputs.": [
+      66
+     ],
+     "promoting": [
+      92
+     ],
+     "pull": [
+      85
+     ],
+     "push": [
+      73
+     ],
+     "query": [
+      49,
+      65
+     ],
+     "recent": [
+      26
+     ],
+     "representation": [
+      11,
+      133
+     ],
+     "representations": [
+      37
+     ],
+     "same": [
+      90
+     ],
+     "scatter": [
+      33
+     ],
+     "separation,": [
+      79
+     ],
+     "sets": [
+      125
+     ],
+     "simultaneously": [
+      32
+     ],
+     "slow-moving": [
+      61
+     ],
+     "space.": [
+      41
+     ],
+     "strengths": [
+      17
+     ],
+     "that": [
+      13
+     ],
+     "the": [
+      16,
+      39,
+      54,
+      64,
+      89
+     ],
+     "through": [
+      59
+     ],
+     "to": [
+      8,
+      31,
+      72,
+      84
+     ],
+     "together": [
+      86
+     ],
+     "top-1": [
+      99
+     ],
+     "two": [
+      45
+     ],
+     "unsupervised": [
+      9,
+      131
+     ],
+     "updated": [
+      58
+     ],
+     "using": [
+      111
+     ],
+     "utilizes": [
+      44
+     ],
+     "visual": [
+      10,
+      132
+     ],
+     "where": [
+      53
+     ],
+     "with": [
+      114,
+      122
+     ],
+     "within": [
+      38
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ],
+        "raw_affiliation_string": "Imperial College London,Department of Electrical and Electronic Engineering,London,UK"
+       }
+      ],
+      "author": {
+       "display_name": "Nikolaos Giakoumoglou",
+       "id": "https://openalex.org/A5053386215",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3216-5454"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3216-5454",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "Imperial College London",
+        "id": "https://openalex.org/I47508984",
+        "lineage": [
+         "https://openalex.org/I47508984"
+        ],
+        "ror": "https://ror.org/041kmwe10",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Imperial College London,Department of Electrical and Electronic Engineering,London,UK"
+      ],
+      "raw_author_name": "Nikolaos Giakoumoglou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ],
+        "raw_affiliation_string": "Imperial College London,Department of Electrical and Electronic Engineering,London,UK"
+       }
+      ],
+      "author": {
+       "display_name": "Tania Stathaki",
+       "id": "https://openalex.org/A5028031376",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8578-0525"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8578-0525",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "Imperial College London",
+        "id": "https://openalex.org/I47508984",
+        "lineage": [
+         "https://openalex.org/I47508984"
+        ],
+        "ror": "https://ror.org/041kmwe10",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Imperial College London,Department of Electrical and Electronic Engineering,London,UK"
+      ],
+      "raw_author_name": "Tania Stathaki",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icip55913.2025.11084524",
+    "id": "https://openalex.org/W4413278297",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icip55913.2025.11084524",
+     "id": "doi:10.1109/icip55913.2025.11084524",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/icip55913.2025.11084524",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2025 IEEE International Conference on Image Processing (ICIP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings - International Conference on Image Processing",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210223844",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1522-4880",
+       "2381-8549"
+      ],
+      "issn_l": "1522-4880",
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Cluster Contrast for Unsupervised Visual Representation Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "Experiments": [
+      77
+     ],
+     "Momentum": [
+      14
+     ],
+     "Similar": [
+      40
+     ],
+     "The": [
+      52
+     ],
+     "This": [
+      0
+     ],
+     "a": [
+      4,
+      17,
+      63
+     ],
+     "able": [
+      86
+     ],
+     "achieve": [
+      98
+     ],
+     "allowing": [
+      91
+     ],
+     "and": [
+      36,
+      45,
+      72
+     ],
+     "apart.": [
+      51
+     ],
+     "are": [
+      42,
+      48
+     ],
+     "better": [
+      74
+     ],
+     "brief": [
+      1
+     ],
+     "builds": [
+      54
+     ],
+     "but": [
+      61
+     ],
+     "by": [
+      24
+     ],
+     "called": [
+      11
+     ],
+     "comparing": [
+      25
+     ],
+     "competitive": [
+      99
+     ],
+     "contrast": [
+      15,
+      84
+     ],
+     "contrast.": [
+      13
+     ],
+     "contrastive": [
+      18,
+      59
+     ],
+     "datasets": [
+      80
+     ],
+     "demonstrate": [
+      81
+     ],
+     "directly": [
+      94
+     ],
+     "dissimilar": [
+      30,
+      46
+     ],
+     "efficient": [
+      33
+     ],
+     "examples.": [
+      104
+     ],
+     "extraction": [
+      35
+     ],
+     "far": [
+      50
+     ],
+     "feature": [
+      34
+     ],
+     "features": [
+      26
+     ],
+     "fewer": [
+      102
+     ],
+     "for": [
+      32
+     ],
+     "generate": [
+      73
+     ],
+     "grouped": [
+      43
+     ],
+     "high-quality": [
+      89
+     ],
+     "images": [
+      31,
+      41,
+      47
+     ],
+     "improve": [
+      68
+     ],
+     "in": [
+      58
+     ],
+     "includes": [
+      62
+     ],
+     "is": [
+      85
+     ],
+     "labelled": [
+      103
+     ],
+     "learn": [
+      22,
+      88
+     ],
+     "learning": [
+      7,
+      9,
+      19,
+      60,
+      70
+     ],
+     "learning.": [
+      39
+     ],
+     "method": [
+      10,
+      53
+     ],
+     "momentum": [
+      12,
+      64,
+      83
+     ],
+     "novel": [
+      5
+     ],
+     "of": [
+      27
+     ],
+     "on": [
+      78
+     ],
+     "optimisation": [
+      65
+     ],
+     "performance": [
+      71,
+      100
+     ],
+     "placed": [
+      49
+     ],
+     "presents": [
+      3
+     ],
+     "previous": [
+      56
+     ],
+     "quality": [
+      75
+     ],
+     "related": [
+      28
+     ],
+     "report": [
+      2
+     ],
+     "representation": [
+      8,
+      38,
+      69
+     ],
+     "representations": [
+      23
+     ],
+     "representations,": [
+      90
+     ],
+     "representations.": [
+      76
+     ],
+     "step": [
+      66
+     ],
+     "technique": [
+      20
+     ],
+     "that": [
+      82
+     ],
+     "them": [
+      96
+     ],
+     "to": [
+      21,
+      67,
+      87,
+      93,
+      97
+     ],
+     "together,": [
+      44
+     ],
+     "unsupervised": [
+      6,
+      37
+     ],
+     "upon": [
+      55
+     ],
+     "us": [
+      92
+     ],
+     "use": [
+      95
+     ],
+     "uses": [
+      16
+     ],
+     "various": [
+      79
+     ],
+     "with": [
+      101
+     ],
+     "works": [
+      57
+     ],
+     "yet": [
+      29
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I196699116"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Artificial Intelligence , Wuhan University of Technology , Wuhan , Hubei , 430070 , China"
+       }
+      ],
+      "author": {
+       "display_name": "Ebou A Sowe",
+       "id": "https://openalex.org/A5115057738",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-5506-6283"
+       ],
+       "orcid": "https://orcid.org/0009-0000-5506-6283",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Wuhan University of Technology",
+        "id": "https://openalex.org/I196699116",
+        "lineage": [
+         "https://openalex.org/I196699116"
+        ],
+        "ror": "https://ror.org/03fe7t173",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Artificial Intelligence , Wuhan University of Technology , Wuhan , Hubei , 430070 , China"
+      ],
+      "raw_author_name": "Ebou A Sowe",
+      "raw_orcid": "https://orcid.org/0009-0000-5506-6283"
+     }
+    ],
+    "doi": "https://doi.org/10.64030/3067-2457.02.01.02",
+    "id": "https://openalex.org/W4411747429",
+    "primary_location": {
+     "doi": "https://doi.org/10.64030/3067-2457.02.01.02",
+     "id": "doi:10.64030/3067-2457.02.01.02",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.64030/3067-2457.02.01.02",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://doi.org/10.64030/3067-2457.02.01.02",
+     "raw_source_name": "Journal of Advances in Civil and Mechanical Engineering",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Journal of Advances in Civil and Mechanical Engineering",
+      "host_organization": "https://openalex.org/P4404682386",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404682386"
+      ],
+      "host_organization_lineage_names": [
+       "WeCMELive Inc"
+      ],
+      "host_organization_name": "WeCMELive Inc",
+      "id": "https://openalex.org/S5407048872",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "3067-2457"
+      ],
+      "issn_l": "3067-2457",
+      "listed_in": [],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Momentum Contrast for Unsupervised Visual Representation Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "2": [
+      151
+     ],
+     "6": [
+      210,
+      211
+     ],
+     "89.9%,": [
+      168
+     ],
+     "94.7%,": [
+      165
+     ],
+     "96.5%": [
+      166
+     ],
+     "Considering": [
+      97
+     ],
+     "DECaLS.": [
+      160
+     ],
+     "Deep": [
+      17
+     ],
+     "Galaxy": [
+      0,
+      149,
+      158
+     ],
+     "However,": [
+      56
+     ],
+     "In": [
+      74
+     ],
+     "SDSS-DR17,": [
+      153
+     ],
+     "Such": [
+      41
+     ],
+     "The": [
+      161,
+      170,
+      189
+     ],
+     "We": [
+      136
+     ],
+     "Zoo": [
+      150,
+      159
+     ],
+     "a": [
+      60,
+      122
+     ],
+     "ability": [
+      182
+     ],
+     "accuracy": [
+      163
+     ],
+     "achieves": [
+      164
+     ],
+     "adapted": [
+      206
+     ],
+     "aim": [
+      86
+     ],
+     "allow": [
+      31
+     ],
+     "an": [
+      64,
+      79
+     ],
+     "and": [
+      13,
+      66,
+      104,
+      121,
+      138,
+      152,
+      154,
+      167,
+      180,
+      196,
+      202
+     ],
+     "applied": [
+      184
+     ],
+     "approach,": [
+      80
+     ],
+     "are": [
+      199
+     ],
+     "available": [
+      201
+     ],
+     "based": [
+      81
+     ],
+     "be": [
+      23,
+      204
+     ],
+     "can": [
+      203
+     ],
+     "classification": [
+      38
+     ],
+     "classifications": [
+      144,
+      156
+     ],
+     "code": [
+      190
+     ],
+     "complicated": [
+      67
+     ],
+     "contour": [
+      105
+     ],
+     "contrastive": [
+      83
+     ],
+     "contribute": [
+      6
+     ],
+     "convolutional": [
+      18,
+      123
+     ],
+     "cross": [
+      173
+     ],
+     "data": [
+      53,
+      146,
+      187
+     ],
+     "data.": [
+      96
+     ],
+     "demonstrates": [
+      175
+     ],
+     "dominated": [
+      106
+     ],
+     "easily": [
+      205
+     ],
+     "evolution": [
+      14
+     ],
+     "expensive": [
+      65
+     ],
+     "experiment": [
+      171
+     ],
+     "extraction": [
+      112
+     ],
+     "feature": [
+      111
+     ],
+     "features": [
+      29
+     ],
+     "features.": [
+      135
+     ],
+     "follow": [
+      44
+     ],
+     "for": [
+      32,
+      54,
+      70
+     ],
+     "formation": [
+      12
+     ],
+     "forthcoming": [
+      71
+     ],
+     "four": [
+      155
+     ],
+     "from": [
+      148,
+      157
+     ],
+     "fusion": [
+      132
+     ],
+     "galaxies": [
+      62
+     ],
+     "galaxies.": [
+      16,
+      40
+     ],
+     "galaxy": [
+      89,
+      108
+     ],
+     "generalization": [
+      181
+     ],
+     "have": [
+      20
+     ],
+     "hidden": [
+      28
+     ],
+     "https://github.com/kustcn/galaxy_contrastive": [
+      212
+     ],
+     "images,": [
+      109
+     ],
+     "in": [
+      26,
+      35
+     ],
+     "incorporates": [
+      118
+     ],
+     "information": [
+      103
+     ],
+     "is": [
+      63
+     ],
+     "labeled": [
+      52
+     ],
+     "labeling": [
+      58
+     ],
+     "layer": [
+      113
+     ],
+     "learning": [
+      27,
+      47,
+      88
+     ],
+     "learning,": [
+      84
+     ],
+     "low": [
+      101
+     ],
+     "method": [
+      117,
+      141,
+      195
+     ],
+     "million": [
+      61
+     ],
+     "model": [
+      177
+     ],
+     "models": [
+      198
+     ],
+     "morphological": [
+      37,
+      90
+     ],
+     "morphology": [
+      1
+     ],
+     "mostly": [
+      43
+     ],
+     "multi-hierarchy": [
+      134
+     ],
+     "network": [
+      124
+     ],
+     "networks": [
+      19,
+      42
+     ],
+     "new": [
+      186,
+      208
+     ],
+     "of": [
+      10,
+      15,
+      39,
+      59,
+      87,
+      100,
+      107,
+      114,
+      133,
+      145,
+      172
+     ],
+     "on": [
+      82,
+      142
+     ],
+     "only": [
+      94
+     ],
+     "our": [
+      140,
+      176,
+      193
+     ],
+     "paper,": [
+      76
+     ],
+     "paradigm,": [
+      48
+     ],
+     "particularly": [
+      69
+     ],
+     "performance": [
+      34
+     ],
+     "possesses": [
+      178
+     ],
+     "present": [
+      78
+     ],
+     "pretrained": [
+      197
+     ],
+     "process,": [
+      68
+     ],
+     "projects.": [
+      73
+     ],
+     "properties": [
+      4,
+      99
+     ],
+     "proposed": [
+      116,
+      194
+     ],
+     "proven": [
+      21
+     ],
+     "provide": [
+      126
+     ],
+     "publicly": [
+      200
+     ],
+     "reflects": [
+      2
+     ],
+     "representation": [
+      92,
+      129
+     ],
+     "requires": [
+      50
+     ],
+     "respectively.": [
+      169
+     ],
+     "reveals": [
+      192
+     ],
+     "rich": [
+      127
+     ],
+     "semantic": [
+      102,
+      128
+     ],
+     "sets": [
+      147
+     ],
+     "sets.": [
+      188
+     ],
+     "structural": [
+      3
+     ],
+     "successful": [
+      25
+     ],
+     "sufficient": [
+      51
+     ],
+     "supervised": [
+      46
+     ],
+     "survey": [
+      72
+     ],
+     "surveys.": [
+      209
+     ],
+     "test": [
+      139
+     ],
+     "testing": [
+      162
+     ],
+     "that": [
+      5,
+      30,
+      191
+     ],
+     "the": [
+      8,
+      11,
+      36,
+      45,
+      57,
+      98,
+      110,
+      115,
+      131
+     ],
+     "this": [
+      75
+     ],
+     "three": [
+      143
+     ],
+     "to": [
+      7,
+      22,
+      125,
+      185,
+      207
+     ],
+     "train": [
+      137
+     ],
+     "training.": [
+      55
+     ],
+     "transfer": [
+      179
+     ],
+     "transformers": [
+      120
+     ],
+     "understanding": [
+      9
+     ],
+     "unlabeled": [
+      95
+     ],
+     "unprecedented": [
+      33
+     ],
+     "using": [
+      93
+     ],
+     "validation": [
+      174
+     ],
+     "very": [
+      24
+     ],
+     "via": [
+      130
+     ],
+     "vision": [
+      119
+     ],
+     "visual": [
+      91
+     ],
+     "we": [
+      77
+     ],
+     "when": [
+      183
+     ],
+     "which": [
+      49
+     ],
+     "with": [
+      85
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Computer Technology Application Key Lab of Yunnan Province, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+       }
+      ],
+      "author": {
+       "display_name": "Shoulin Wei",
+       "id": null,
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3547-4025"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3547-4025",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Kunming University of Science and Technology",
+        "id": "https://openalex.org/I10660446",
+        "lineage": [
+         "https://openalex.org/I10660446"
+        ],
+        "ror": "https://ror.org/00xyeez13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Technology Application Key Lab of Yunnan Province, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China",
+       "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+      ],
+      "raw_author_name": "Shoulin Wei",
+      "raw_orcid": "https://orcid.org/0000-0002-3547-4025"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+       }
+      ],
+      "author": {
+       "display_name": "Yadi Li",
+       "id": "https://openalex.org/A5101487701",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1553-7922"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1553-7922",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Kunming University of Science and Technology",
+        "id": "https://openalex.org/I10660446",
+        "lineage": [
+         "https://openalex.org/I10660446"
+        ],
+        "ror": "https://ror.org/00xyeez13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+      ],
+      "raw_author_name": "Yadi Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Lu",
+       "id": "https://openalex.org/A5045807606",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0827-0382"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0827-0382",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Kunming University of Science and Technology",
+        "id": "https://openalex.org/I10660446",
+        "lineage": [
+         "https://openalex.org/I10660446"
+        ],
+        "ror": "https://ror.org/00xyeez13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+      ],
+      "raw_author_name": "Wei Lu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I19820366",
+         "https://openalex.org/I4210164580"
+        ],
+        "raw_affiliation_string": "National Astronomical Observatories Chinese Academy of Sciences, Beijing, 100012, People's Republic of China"
+       }
+      ],
+      "author": {
+       "display_name": "Nan Li",
+       "id": "https://openalex.org/A5100341008",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6800-7389"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6800-7389",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Chinese Academy of Sciences",
+        "id": "https://openalex.org/I19820366",
+        "lineage": [
+         "https://openalex.org/I19820366"
+        ],
+        "ror": "https://ror.org/034t30j35",
+        "type": "government"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "National Astronomical Observatories",
+        "id": "https://openalex.org/I4210164580",
+        "lineage": [
+         "https://openalex.org/I19820366",
+         "https://openalex.org/I4210164580"
+        ],
+        "ror": "https://ror.org/058pyyv44",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "National Astronomical Observatories Chinese Academy of Sciences, Beijing, 100012, People's Republic of China"
+      ],
+      "raw_author_name": "Nan Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+       }
+      ],
+      "author": {
+       "display_name": "Bo Liang",
+       "id": "https://openalex.org/A5009935839",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0604-0949",
+        "https://orcid.org/0009-0004-5582-2906"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0604-0949",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Kunming University of Science and Technology",
+        "id": "https://openalex.org/I10660446",
+        "lineage": [
+         "https://openalex.org/I10660446"
+        ],
+        "ror": "https://ror.org/00xyeez13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+      ],
+      "raw_author_name": "Bo Liang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Dai",
+       "id": "https://openalex.org/A5038067157",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8278-0159",
+        "https://orcid.org/0000-0002-6858-7210"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8278-0159",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Kunming University of Science and Technology",
+        "id": "https://openalex.org/I10660446",
+        "lineage": [
+         "https://openalex.org/I10660446"
+        ],
+        "ror": "https://ror.org/00xyeez13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China liangbo@astrolab.cn"
+      ],
+      "raw_author_name": "Wei Dai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I10660446"
+        ],
+        "raw_affiliation_string": "Faculty of Science, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhijian Zhang",
+       "id": "https://openalex.org/A5103678880",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9949-9969"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9949-9969",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Kunming University of Science and Technology",
+        "id": "https://openalex.org/I10660446",
+        "lineage": [
+         "https://openalex.org/I10660446"
+        ],
+        "ror": "https://ror.org/00xyeez13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of Science, Kunming University of Science and Technology, Kunming, 650500, People's Republic of China"
+      ],
+      "raw_author_name": "Zhijian Zhang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1088/1538-3873/aca04e",
+    "id": "https://openalex.org/W4310220169",
+    "primary_location": {
+     "doi": "https://doi.org/10.1088/1538-3873/aca04e",
+     "id": "doi:10.1088/1538-3873/aca04e",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1088/1538-3873/aca04e",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://iopscience.iop.org/article/10.1088/1538-3873/aca04e/pdf",
+     "raw_source_name": "Publications of the Astronomical Society of the Pacific",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Publications of the Astronomical Society of the Pacific",
+      "host_organization": "https://openalex.org/P4310311669",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311669"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Physics"
+      ],
+      "host_organization_name": "Institute of Physics",
+      "id": "https://openalex.org/S82835231",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0004-6280",
+       "1538-3873"
+      ],
+      "issn_l": "0004-6280",
+      "listed_in": [
+       "cwts-core",
+       "dongbi-b",
+       "jufo-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Unsupervised Galaxy Morphological Visual Representation with Deep Contrastive Learning"
+   }
+  ]
+ }
+}

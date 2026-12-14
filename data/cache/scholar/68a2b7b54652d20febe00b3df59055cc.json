@@ -1,0 +1,38 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Reinforcement Learning for Abstractive Summarization"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "This paper presents a deep context-aware model with a copy mechanism based on reinforcement learning for abstractive text summarization. Our model is optimized using weighted ROUGEs as global prediction-based rewards and the self-critical policy gradient training algorithm, which can reduce the inconsistency between training and testing by directly optimizing the evaluation metrics. To alleviate the lexical diversity and component diversity problems caused by global prediction rewards, we improve the richness of the multi-head self-attention mechanism to capture context through global deep context representation with copy mechanism. We conduct experiments and demonstrate that our model outperforms many existing benchmarks over the Gigaword, LCSTS, and CNN/DM datasets. The experimental results demonstrate that our model has a significant effect on improving the quality of summarization.",
+    "authors": [
+     {
+      "authorId": "2218769294",
+      "name": "Caidong Tan"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 258961594,
+     "DBLP": "conf/cacml/Tan23",
+     "DOI": "10.1145/3590003.3590019"
+    },
+    "matchScore": 98.95766,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3590003.3590019?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3590003.3590019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "BRONZE",
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3590003.3590019?download=true"
+    },
+    "paperId": "8972162cd4d1c1cf36c90575017caa065007b353",
+    "title": "Deep Reinforcement Learning with Copy-oriented Context Awareness and Weighted Rewards for Abstractive Summarization",
+    "venue": "CACML",
+    "year": 2023
+   }
+  ]
+ }
+}

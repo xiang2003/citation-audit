@@ -1,0 +1,47 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "WEFE: The Word Embeddings Fairness Evaluation Framework"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Word embeddings are known to exhibit stereotypical biases towards gender, race, religion, among other criteria. Severa fairness metrics have been proposed in order to automatically quantify these biases. Although all metrics have a similar objective, the relationship between them is by no means clear. Two issues that prevent a clean comparison is that they operate with different inputs, and that their outputs are incompatible with each other. In this paper we propose WEFE, the word embeddings fairness evaluation framework, to encapsulate, evaluate and compare fairness metrics. Our framework needs a list of pre-trained embeddings and a set of fairness criteria, and it is based on checking correlations between fairness rankings induced by these criteria. We conduct a case study showing that rankings produced by existing fairness methods tend to correlate when measuring gender bias. This correlation is considerably less for other biases like race or religion. We also compare the fairness rankings with an embedding benchmark showing that there is no clear correlation between fairness and good performance in downstream tasks.",
+    "authors": [
+     {
+      "authorId": "83429878",
+      "name": "P. Badilla"
+     },
+     {
+      "authorId": "2998375",
+      "name": "Felipe Bravo-Marquez"
+     },
+     {
+      "authorId": "30501537",
+      "name": "Jorge Pérez"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 220483093,
+     "DBLP": "conf/ijcai/BadillaBP20",
+     "DOI": "10.24963/ijcai.2020/60",
+     "MAG": "3035448343"
+    },
+    "matchScore": 222.28204,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.24963/ijcai.2020/60?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.24963/ijcai.2020/60, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBYNCND",
+     "status": "GREEN",
+     "url": "https://repositorio.uchile.cl/handle/2250/191090"
+    },
+    "paperId": "f23630ad84563ddb7a7dec3248843adff5ca32e0",
+    "title": "WEFE: The Word Embeddings Fairness Evaluation Framework",
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "year": 2020
+   }
+  ]
+ }
+}

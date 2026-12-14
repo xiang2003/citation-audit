@@ -1,0 +1,434 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions Lei Huang",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1145/3703155",
+     "abstract": "<jats:p>The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition. Nevertheless, LLMs are prone to hallucination, generating plausible yet nonfactual content. This phenomenon raises significant concerns over the reliability of LLMs in real-world information retrieval (IR) systems and has attracted intensive research to detect and mitigate such hallucinations. Given the open-ended general-purpose attributes inherent to LLMs, LLM hallucinations present distinct challenges that diverge from prior task-specific models. This divergence highlights the urgency for a nuanced understanding and comprehensive overview of recent advances in LLM hallucinations. In this survey, we begin with an innovative taxonomy of hallucination in the era of LLM and then delve into the factors contributing to hallucinations. Subsequently, we present a thorough overview of hallucination detection methods and benchmarks. Our discussion then transfers to representative methodologies for mitigating LLM hallucinations. Additionally, we delve into the current limitations faced by retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR systems. Finally, we highlight the promising research directions on LLM hallucinations, including hallucination in large vision-language models and understanding of knowledge boundaries in LLM hallucinations.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0002-9650-8353",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Huang",
+       "given": "Lei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7449-3093",
+       "affiliation": [
+        {
+         "name": "Huawei Inc., Shenzhen, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Yu",
+       "given": "Weijiang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-8631-3858",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Ma",
+       "given": "Weitao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0002-4063-668X",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhong",
+       "given": "Weihong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5909-1339",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Feng",
+       "given": "Zhangyin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-5363-3886",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Wang",
+       "given": "Haotian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7845-1544",
+       "affiliation": [
+        {
+         "name": "Huawei Inc., Shenzhen, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Chen",
+       "given": "Qianglong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3380-6409",
+       "affiliation": [
+        {
+         "name": "Huawei Inc., Shenzhen, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Peng",
+       "given": "Weihua",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6011-0496",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Feng",
+       "given": "Xiaocheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2543-5604",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Qin",
+       "given": "Bing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-1999-2600",
+       "affiliation": [
+        {
+         "name": "Harbin Institute of Technology, Harbin, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Liu",
+       "given": "Ting",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "ACM Transactions on Information Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions"
+     ]
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-4566507/v1",
+     "abstract": "<title>Abstract</title>\n        <p>Rapid advancements in natural language processing have led to the development of highly sophisticated models capable of generating human-like text, yet challenges remain in ensuring that these models produce culturally accurate and ethically consistent responses. The novel concept of this study lies in the comprehensive evaluation of ChatGPT 4o and Gemini 1.5 Flash on culturally specific ethical questions, providing a detailed comparison of their performance across diverse cultural contexts. Automated evaluation metrics, including semantic similarity, cultural relevance, and ethical consistency, were employed to assess the models' capabilities, revealing significant insights into their strengths and limitations. The results indicated that while both models exhibit high cultural relevance and ethical consistency, notable differences in their performance across various regions suggest areas for further improvement. Statistical analysis confirmed the significance of these differences, emphasizing the necessity for ongoing refinement of training methodologies. The study demonstrates the importance of integrating deeper cultural insights and ethical frameworks into model development, contributing valuable knowledge to the field of AI ethics and cultural competence.</p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-5917-0359",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Zhao",
+       "given": "Jiajing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-9829-8158",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Huang",
+       "given": "Cheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-6138-0816",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Li",
+       "given": "Xian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        12
+       ]
+      ]
+     },
+     "title": [
+      "A Comparative Study of Cultural Hallucination in Large Language Models on Culturally Specific Ethical Questions"
+     ]
+    },
+    {
+     "DOI": "10.3724/2096-7004.di.2025.0131",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Liu",
+       "given": "Xinyi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Lu",
+       "given": "Yuting",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wei",
+       "given": "Shunping",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Data Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        4
+       ]
+      ]
+     },
+     "title": [
+      "Survey on Hallucination in Reasoning Large Language Model: Evaluation, Taxonomy, Intervention, and Open Issues"
+     ]
+    },
+    {
+     "DOI": "10.46647/ijetms.2026.v10i02.001",
+     "abstract": "<jats:p>Large Language Models (LLMs) have demonstrated impressive performance in a wide range of natural language processing operations, but their propensity to produce plausible-sounding, but factually incorrect information is often known as hallucination is a significant impediment to their use in high-stakes areas of application, like medicine, law, and scientific research. It is in this paper that the current state-of-the-art LLMs have their hallucination phenomena surveyed, and a new four-tier taxonomy defining hallucinations by origin is introduced: (1) intrinsic factual contradictions, (2) extrinsic knowledge conflicts, (3) temporal reasoning failures, and (4) contextual coherence breakdowns. We evaluate five top LLMs, GPT-4, Claude 3 Opus, Gemini Pro 1.5, Llama 3 70B, and Mistral 8x7B on the TruthfulQA, HaluEval, and factscore benchmarks and find hallucination rates of 18.7 percent to 34.2 percent. Moreover, we engage in a strict comparative assessment of such mitigation strategies as Retrieval-Augmented Generation (RAG), Reinforcement Learning on Human Feedback (RLHF), Chain-of-Thought prompting, and hybrid ensemble technologies. The experiments we carried out prove that the RLHF+RAG hybrid has the best accuracy of 91.5% which is far better than the individual methods. The survey will equip the practitioners and researchers with practical information regarding which type of hallucination mitigation strategies to choose given the task-specific requirements and computational limitations.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Sudhakar Murthy Molli",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Ramya Krishna Kurra",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "International Journal of Engineering Technology and Management Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        10
+       ]
+      ]
+     },
+     "title": [
+      "Hallucination in Large Language Models: A Comprehensive Survey, Taxonomy, and Mitigation Strategies"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.6176720",
+     "abstract": "<jats:p>Vision-based multimodal learning has experienced rapid advancement through the integration of large-scale vision-language models (VLMs) and multimodal large language models (MLLMs). In this review, we adopt a historical and task-oriented perspective to systematically examine the evolution of multimodal vision models from early visual-semantic embedding frameworks to modern instruction-tuned MLLMs. We categorize model developments across major architectural paradigms, including dual-encoder contrastive frameworks, transformer-based fusion architectures, and unified generative models. Further, we analyze their practical implementations across key vision-centric tasks such as image captioning, visual question answering (VQA), visual grounding, and cross-modal generation. Comparative insights are drawn between traditional multimodal fusion strategies and the emerging trend of large-scale multimodal pretraining. We also provide a detailed overview of benchmark datasets, evaluating their representativeness, scalability, and limitations in real-world multimodal scenarios. Building upon this analysis, we identify open challenges in the field, including fine-grained cross-modal alignment, computational efficiency, generalization across modalities, and multimodal reasoning under limited supervision. Finally, we discuss potential research directions such as self-supervised multimodal pretraining, dynamic fusion via adaptive attention mechanisms, and the integration of multimodal reasoning with ethical and human-centered AI principles. Through this comprehensive synthesis of past and present multimodal vision research, we aim to establish a unified reference framework for advancing future developments in visual-language understanding and cross-modal intelligence.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-3584-1283",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Singh",
+       "given": "Gurpreet",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Vision–Language Foundation Models and Multimodal Large Language Models: A Comprehensive Survey of Architectures, Benchmarks, and Open Challenges"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 298042
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

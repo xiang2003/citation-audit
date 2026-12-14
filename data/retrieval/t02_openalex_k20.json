@@ -1,0 +1,353 @@
+{
+  "candidates": [
+    {
+      "abstract": "The large language models, as predicted by scaling law forecasts, have made groundbreaking progress in many fields, particularly in natural language generation tasks, where they have approached or even surpassed human levels. However, the unprecedented scale of their parameters brings significant computational and storage costs. These large language models require substantial computational resources and GPU memory to operate. When adapting large language models to specific downstream tasks, their massive parameter scale poses a significant challenge in fine-tuning on hardware platforms with limited computational power and GPU memory. To address this issue, parameter-efficient fine-tuning (PEFT) offers a practical solution by efficiently adjusting the parameters of large pre-trained models to suit various downstream tasks. Specifically, PEFT adjusts the parameters of pre-trained large language models to adapt to specific tasks or domains, minimizing the introduction of additional parameters and the computational resources required. This review mainly introduces the preliminary knowledge of PEFT, the core ideas and principles of various PEFT algorithms, the applications of PEFT, and potential future research directions. By reading this review, we believe that interested parties can quickly grasp the PEFT methodology, thereby accelerating its development and innovation.",
+      "authors": [
+        "Luping Wang",
+        "Sheng Chen",
+        "Linnan Jiang",
+        "Shu Pan",
+        "Runze Cai",
+        "Sen Yang",
+        "Fei Yang"
+      ],
+      "doi": "10.1007/s10462-025-11236-4",
+      "id": "https://openalex.org/W4410061981",
+      "key": "R1",
+      "source": "openalex",
+      "title": "Parameter-efficient fine-tuning in large language models: a survey of methodologies",
+      "venue": "Artificial Intelligence Review",
+      "year": 2025
+    },
+    {
+      "abstract": "The success of large language models (LLMs), like GPT-4 and ChatGPT, has led to the development of numerous cost-effective and accessible alternatives that are created by finetuning open-access LLMs with task-specific data (e.g., ChatDoctor) or instruction data (e.g., Alpaca). Among the various fine-tuning methods, adapter-based parameter-efficient fine-tuning (PEFT) is undoubtedly one of the most attractive topics, as it only requires fine-tuning a few external parameters instead of the entire LLMs while achieving comparable or even better performance. To enable further research on PEFT methods of LLMs, this paper presents LLM-Adapters, an easy-to-use framework that integrates various adapters into LLMs and can execute these adapter-based PEFT methods of LLMs for different tasks. The framework includes state-of-the-art open-access LLMs such as LLaMA, BLOOM, and GPT-J, as well as widely used adapters such as Series adapters, Parallel adapter, Prompt-based learning and Reparametrization-based methods. Moreover, we conduct extensive empirical studies on the impact of adapter types, placement locations, and hyper-parameters to the best design for each adapter-based methods. We evaluate the effectiveness of the adapters on fourteen datasets from two different reasoning tasks, Arithmetic Reasoning and Commonsense Reasoning. The results demonstrate that using adapter-based PEFT in smaller-scale LLMs (7B) with few extra trainable parameters yields comparable, and in some cases superior, performance to powerful LLMs (175B) in zero-shot inference on simple math reasoning datasets.",
+      "authors": [
+        "Zhiqiang Hu",
+        "Lei Wang",
+        "Yihuai Lan",
+        "Wanyu Xu",
+        "Ee‐Peng Lim",
+        "Lidong Bing",
+        "Xing Xu",
+        "Soujanya Poria",
+        "Roy Lee"
+      ],
+      "doi": "10.18653/v1/2023.emnlp-main.319",
+      "id": "https://openalex.org/W4389524317",
+      "key": "R2",
+      "source": "openalex",
+      "title": "LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2023
+    },
+    {
+      "abstract": "Parameter-Efficient Fine-Tuning (PEFT) provides a practical way for users to customize Large Language Models (LLMs) with their private data in LLM service scenarios. However, the inherently sensitive nature of private data demands robust privacy preservation measures during the customization of LLM services to ensure data security, maintain user trust, and comply with stringent regulatory standards. Based on PEFT, we propose Privacy-Preserving Parameter-Efficient Fine-Tuning (RAPT), a framework that offers privacy protection for LLM services. RAPT adopts a local privacy approach, enabling users to privatize their data locally using a text-to-text local differential privacy mechanism. Since PEFT performs poorly when directly trained on privatized data, we introduce a novel privatized token reconstruction task that is trained jointly with the downstream task, allowing LLMs to learn better task-dependent representations. Despite the simplicity of our framework, experiments show that RAPT achieves competitive performance across tasks while providing privacy guarantees against adversaries.",
+      "authors": [
+        "Yansong Li",
+        "Zhixing Tan",
+        "Paula Branco",
+        "Yang Liu"
+      ],
+      "doi": "10.1109/taslpro.2025.3612842",
+      "id": "https://openalex.org/W4414630937",
+      "key": "R3",
+      "source": "openalex",
+      "title": "Privacy-Preserving Parameter-Efficient Fine-Tuning for Large Language Model Services",
+      "venue": "IEEE Transactions on Audio Speech and Language Processing",
+      "year": 2025
+    },
+    {
+      "abstract": "Recently, there has been a surge in the development of advanced intelligent generative content (AIGC), especially large language models (LLMs). For many downstream tasks, it is necessary to fine-tune LLMs using private data. While federated learning offers a promising privacy-preserving solution to LLM fine-tuning, the substantial size of an LLM, combined with high computational and communication demands, makes it hard to apply to handle downstream tasks. More importantly, private edge servers often possess varying computing and network resources in real-world scenarios, introducing additional complexities to LLM fine-tuning. To tackle these problems, we design and implement an automated federated pipeline, named, to fine-tune LLMs on heterogeneous edge servers with minimal training cost and no additional inference latency. firstly identifies the weights to be fine-tuned based on their contributions to the LLM training. It then configures a low-rank adapter for each selected weight within the resource constraints of the edge server and aggregates these local adapters from all edge servers to fine-tune the whole LLM. Finally, it appropriately quantizes the parameters of LLM to reduce memory consumption according to the requirements of edge servers. Extensive experiments demonstrate that expedites model training and achieves higher accuracy than the state-of-the-art benchmarks.",
+      "authors": [
+        "Zihan Fang",
+        "Zheng Lin",
+        "Zhe Chen",
+        "Xianhao Chen",
+        "Yue Gao",
+        "Yuguang Michael Fang"
+      ],
+      "doi": "10.1109/tmc.2025.3649881",
+      "id": "https://openalex.org/W7117783816",
+      "key": "R4",
+      "source": "openalex",
+      "title": "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "year": 2025
+    },
+    {
+      "abstract": "Fine-tuning is often necessary to enhance the adaptability of Large Language Models (LLM) to downstream tasks. Nonetheless, the process of updating billions of parameters demands significant computational resources and training time, which poses a substantial obstacle to the widespread application of large-scale models in various scenarios. To address this issue, Parameter-Efficient Fine-Tuning (PEFT) has emerged as a prominent paradigm in recent research. However, current PEFT approaches that employ a limited set of global parameters (such as LoRA, which adds low-rank approximation matrices to all weights) face challenges in flexibly combining different computational modules in downstream tasks. In this work, we introduce a novel PEFT method: MoELoRA. We consider LoRA as Mixture of Experts (MoE), and to mitigate the random routing phenomenon observed in MoE, we propose the utilization of contrastive learning to encourage experts to learn distinct features. We conducted experiments on 11 tasks in math reasoning and common-sense reasoning benchmarks. With the same number of parameters, our approach outperforms LoRA significantly. In math reasoning, MoELoRA achieved an average performance that was 4.2% higher than LoRA, and demonstrated competitive performance compared to the 175B GPT-3.5 on several benchmarks.",
+      "authors": [
+        "Tongxu Luo",
+        "Jiahe Lei",
+        "Fangyu Lei",
+        "Weihao Liu",
+        "Shizhu He",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "doi": "10.48550/arxiv.2402.12851",
+      "id": "https://openalex.org/W4392012668",
+      "key": "R5",
+      "source": "openalex",
+      "title": "MoELoRA: Contrastive Learning Guided Mixture of Experts on Parameter-Efficient Fine-Tuning for Large Language Models",
+      "venue": "arXiv",
+      "year": 2024
+    },
+    {
+      "abstract": "Automated Program Repair (APR) aims to fix bugs by generating patches. And existing work has demonstrated that \"pre-training and fine-tuning\" paradigm enables Large Language Models (LLMs) improve fixing capabilities on APR. However, existing work mainly focuses on Full-Model Fine-Tuning (FMFT) for APR and limited research has been conducted on the execution-based evaluation of Parameter-Efficient Fine-Tuning (PEFT) for APR. Comparing to FMFT, PEFT can reduce computing resource consumption without compromising performance and has been widely adopted to other software engineering tasks. To fill this gap, we enhance the existing APR dataset by employing prompt engineering to create an instruction dataset, APR-Instruction, at first. Secondly, we fine-tune four pre-trained LLMs using four different PEFT methods with APR-Instruction. The best fine-tuned model fixes 58% more bugs than the state-of-the-art LLM-based APR techniques. The results also show that ( IA ) 3 improves the creativity of LLMs more effectively through fine-tuning and achieves the highest fixing capability compared to the other three PEFT methods. Thirdly, we explore the optimal configuration of PEFT hyperparameters, and assess the impact of instruction dataset size, showing that a larger number of parameters and a larger training dataset do not necessarily result in better performance for PEFT. Lastly, we analyze peak memory usage and trainable parameters to show the efficiency of PEFT. This work provides a comprehensive exploration of PEFT on APR and suggests potentially promising directions for extension to other software engineering downstream tasks. APR-Instruction, PEFT weights, and the fine-tuning code are publicly available as open-source resources.",
+      "authors": [
+        "Guochang Li",
+        "Chen Zhi",
+        "Jialiang Chen",
+        "Junxiao Han",
+        "Shuiguang Deng"
+      ],
+      "doi": "10.1145/3691620.3695066",
+      "id": "https://openalex.org/W4403536352",
+      "key": "R6",
+      "source": "openalex",
+      "title": "Exploring Parameter-Efficient Fine-Tuning of Large Language Model on Automated Program Repair",
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "year": 2024
+    },
+    {
+      "abstract": "Large Language Models (LLMs) have become pivotal in advancing the field of artificial intelligence, yet their immense sizes pose significant challenges for both fine-tuning and deployment. Current post-training pruning methods, while reducing the sizes of LLMs, often fail to maintain their original performance. To address these challenges, this paper introduces SPP, a Sparsity-Preserved Parameter-efficient fine-tuning method. Different from existing post-training pruning approaches that struggle with performance retention, SPP proposes to employ lightweight learnable column and row matrices to optimize sparse LLM weights, keeping the structure and sparsity of pruned pre-trained models intact. By element-wise multiplication and residual addition, SPP ensures the consistency of model sparsity pattern and ratio during both training and weight-merging processes. We demonstrate the effectiveness of SPP by applying it to the LLaMA and LLaMA-2 model families with recent post-training pruning methods. Our results show that SPP significantly enhances the performance of models with different sparsity patterns (i.e. unstructured and N:M sparsity), especially for those with high sparsity ratios (e.g. 75%), making it a promising solution for the efficient fine-tuning of sparse LLMs. Code will be made available at https://github.com/Lucky-Lance/SPP.",
+      "authors": [
+        "Xudong Lu",
+        "Aojun Zhou",
+        "Yuhui Xu",
+        "Renrui Zhang",
+        "Peng Gao",
+        "Hongsheng Li"
+      ],
+      "doi": "10.48550/arxiv.2405.16057",
+      "id": "https://openalex.org/W4399115265",
+      "key": "R7",
+      "source": "openalex",
+      "title": "SPP: Sparsity-Preserved Parameter-Efficient Fine-Tuning for Large Language Models",
+      "venue": "International Conference on Machine Learning",
+      "year": 2024
+    },
+    {
+      "abstract": "Large Language Models (LLMs) are gaining significant popularity in recent years for specialized tasks using prompts due to their low computational cost. Standard methods like prefix tuning utilize special, modifiable tokens that lack semantic meaning and require extensive training for best performance, often falling short. In this context, we propose a novel method called Semantic Knowledge Tuning (SK-Tuning) for prompt and prefix tuning that employs meaningful words instead of random tokens. This method involves using a fixed LLM to understand and process the semantic content of the prompt through zero-shot capabilities. Following this, it integrates the processed prompt with the input text to improve the model's performance on particular tasks. Our experimental results show that SK-Tuning exhibits faster training times, fewer parameters, and superior performance on tasks such as text classification and understanding compared to other tuning methods. This approach offers a promising method for optimizing the efficiency and effectiveness of LLMs in processing language tasks.",
+      "authors": [
+        "Nusrat Jahan Prottasha",
+        "Asif Mahmud",
+        "Md. Shohanur Islam Sobuj",
+        "Prakash Bhat",
+        "Md. Kowsher",
+        "Niloofar Yousefi",
+        "Özlem Özmen Garibay"
+      ],
+      "doi": "10.1038/s41598-024-75599-4",
+      "id": "https://openalex.org/W4405842131",
+      "key": "R8",
+      "source": "openalex",
+      "title": "Parameter-efficient fine-tuning of large language models using semantic knowledge tuning",
+      "venue": "Scientific Reports",
+      "year": 2024
+    },
+    {
+      "abstract": "This review surveys the rapid evolution of Meta AI's LLaMA (Large Language Model Meta AI) series - from LLaMA 1 through LLaMA 4 and the specialized parameter-efficient fine-tuning (PEFT) methods developed for these models. We first describe the LLaMA family of foundation models (7B-65B to 288B parameters), their architectures (including native multimodal and Mixtureof-Experts variants), and key performance characteristics. We then describe and discuss the concept of PEFT, which adapts large pre-trained models by updating only a small subset of parameters, and review five PEFT methods that have been applied to LLaMA: LoRA (Low-Rank Adaptation), LLaMA-Adapter V1 and V2, LLaMA-Excitor, and QLoRA (Quantized LoRA). We discuss each method's mechanism, parameter savings, and example application to LLaMA (e.g., instruction tuning, multimodal tasks). We provide structured discussion and analysis of model and adapter architectures, parameter counts, and benchmark results (including examples where fine-tuned LLaMA models outperform larger baselines). Finally, we examine real-world use cases where LLaMA-based models and PEFT have been successfully applied (e.g., legal and medical domains), and we discuss ongoing challenges and future research directions (such as scaling to even larger contexts and improving robustness). This survey paper provides a one-stop resource for ML researchers and practitioners interested in LLaMA models and efficient fine-tuning strategies.",
+      "authors": [
+        "Abdulhady Abas Abdullah",
+        "Arkaitz Zubiaga",
+        "Seyedali Mirjalili",
+        "Amir H. Gandomi",
+        "Fatemeh Daneshfar",
+        "Mohammad Sadra Amini",
+        "Alan Salam Mohammed",
+        "Hadi Veisi"
+      ],
+      "doi": "10.48550/arxiv.2510.12178",
+      "id": "https://openalex.org/W4415269742",
+      "key": "R9",
+      "source": "openalex",
+      "title": "Evolution of meta's llama models and parameter-efficient fine-tuning of large language models: a survey",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "abstract": "As the parameter scale of large language models (LLMs) continues to increase, these models have demonstrated remarkable performance across a wide range of natural language processing(NLP) tasks. However, deploying such models in resource-constrained downstream applications poses substantial challenges, primarily due to their enormous parameter counts and the accompanying computational costs. Parameter-efficient fine-tuning (PEFT) has therefore become increasingly important, as it enables models to retain strong performance while significantly reducing training overhead. In this dissertation, we provide a comprehensive overview of PEFT methodologies, with a particular focus on analyzing the underlying principles and mechanisms of a diverse set of representative approaches. Based on these analyses, we propose a structured taxonomy comprising four categories: additive, selective, reparameterized, and hybrid fine-tuning methods. Finally, we perform experiments with several representative PEFT methods to evaluate their practical effectiveness and examine their applications within the field of natural language processing.",
+      "authors": [
+        "Jiaqing Li"
+      ],
+      "doi": null,
+      "id": "https://openalex.org/W7140349573",
+      "key": "R10",
+      "source": "openalex",
+      "title": "Parameter-efficient fine-tuning of large language models (LLMs)",
+      "venue": "DR-NTU (Nanyang Technological University)",
+      "year": 2026
+    },
+    {
+      "abstract": "Fine-tuning large language models (LLMs) on downstream tasks requires substantial computational resources. Selective-PEFT, a class of parameter-efficient fine-tuning (PEFT) methodologies, aims to mitigate these computational challenges by selectively fine-tuning only a small fraction of the model parameters. Although parameter-efficient, these techniques often fail to match the performance of fully fine-tuned models, primarily due to inherent biases introduced during parameter selection. Traditional selective-PEFT techniques use a fixed set of parameters selected using different importance heuristics, failing to capture parameter importance dynamically and often leading to suboptimal performance. We introduce ID3, a novel selective-PEFT method that calculates parameter importance continually, and dynamically unmasks parameters by balancing exploration and exploitation in parameter selection. Our empirical study on 16 tasks spanning natural language understanding, mathematical reasoning, and summarization demonstrates the effectiveness of our method compared to fixed-masking selective-PEFT techniques. We analytically show that ID3 reduces the number of gradient updates by a factor of two, enhancing computational efficiency. Since ID3 is robust to random initialization of neurons and operates directly on the optimization process, it is highly flexible and can be integrated with existing additive and reparameterization-based PEFT techniques such as Adapters and LoRA, respectively.1",
+      "authors": [
+        "Aradhye Agarwal",
+        "Suhas Kamasetty Ramesh",
+        "Ayan Sengupta",
+        "Tanmoy Chakraborty"
+      ],
+      "doi": "10.1162/tacl.a.59",
+      "id": "https://openalex.org/W7114928357",
+      "key": "R11",
+      "source": "openalex",
+      "title": "Step-by-Step Unmasking for Parameter-Efficient Fine-Tuning of Large Language Models",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "year": 2025
+    },
+    {
+      "abstract": "Large Language Models (LLMs) have demonstrated remarkable efficacy across diverse domains, yet their deployment in sensitive sectors is constrained by data privacy. Federated Learning (FL) offers a promising paradigm for collaborative model training without exposing raw data, while Parameter-Efficient Fine-Tuning (PEFT) techniques substantially reduce adaptation costs. This survey systematically reviews the integration of FL and PEFT for LLMs, elucidating foundational architectures, mainstream PEFT methodologies, and federated adaptation frameworks. We analyze representative approaches, highlight open challenges, including communication bottlenecks, task and model heterogeneity, parameter anonymity, and adaptation profile misalignment, and propose future research directions. Our work aims to provide a comprehensive reference for advancing privacy-preserving, scalable, and efficient LLM fine-tuning in federated environments.",
+      "authors": [
+        "Quan Wen",
+        "Xiongtao Zhang",
+        "Nan Xiang",
+        "Jiwei Chen",
+        "Xun Wang",
+        "Jialong Zhang"
+      ],
+      "doi": "10.1109/bigdia68682.2025.11383022",
+      "id": "https://openalex.org/W7130322963",
+      "key": "R12",
+      "source": "openalex",
+      "title": "A Survey on Federated Parameter-Efficient Fine-Tuning for Large Language Models",
+      "venue": "International Conference on Big Data and Information Analytics (BigDIA)",
+      "year": 2025
+    },
+    {
+      "abstract": "Large language model (LLM) is considered a milestone towards achieving Artificial General Intelligence (AGI). With its advanced emergent capabilities, it adapt to a wide range of specific applications. Fine-tuning LLMs for various downstream tasks has become a new paradigm. Low-Rank Adaptation (LoRA) is well-known for its parameter efficiency. It can reduce the number of parameters needed to fine-tune LLMs by several orders of magnitude. However, LoRA-based approaches encounter a significant limitation due to the bottleneck imposed by rank one decomposition. As the parameters count in LLMs increase, even rank one decomposition might surpass the number of parameters truly necessary for handling more downstream tasks. In this paper, we propose a new method for Parameter-Efficient Fine-Tuning (PEFT) via deconvolution in subspace, dubbed as DCFT. We innovatively use deconvolution to complete details and enhance knowledge in subspace incremental matrices, and dynamically control parameters by adjusting the kernel size, unconstrained by rank-one decomposition. Extensive experiments are conducted to validate the effectiveness of DCFT. Results show that compared to LoRA, DCFT achieve an 8$\\times$ reduction in parameters, and still achieves highly impressive performance. Our code is available here: https://github.com/Godz-z/DCFT.",
+      "authors": [
+        "Jia-Chen Zhang",
+        "Yu-Jie Xiong",
+        "Chun-ming Xia",
+        "Dong-Hai Zhu",
+        "Xiaopeng Qiu"
+      ],
+      "doi": "10.48550/arxiv.2503.01419",
+      "id": "https://openalex.org/W4415084771",
+      "key": "R13",
+      "source": "openalex",
+      "title": "Parameter-Efficient Fine-Tuning of Large Language Models via Deconvolution in Subspace",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "abstract": "Parameter-efficient Fine-tuning (PEFT) methods have emerged as powerful techniques for adapting pre-trained Large Language Models (LLMs) to specific tasks with reduced computational and memory overhead. However, despite their promising potential, there remains a gap in understanding how these methods perform in distributed computing settings. In this paper, we present a comprehensive characterization of the communication dynamics in distributed PEFT for LLMs. Our study emphasizes the crucial role of communication efficiency in the performance and scalability of PEFT methods when utilized across GPU clusters. Through systematic analysis of various PEFT techniques and LLM sizes, we have illustrated how communication overhead can significantly impact throughput, training time, and overall model performance. Our findings indicate that PEFT methods inherently reduce communication and computational burdens compared to full fine-tuning. These improvements yield up to 1.75x speedup by using PEFT methods such as Low-Rank Adaptation (LoRA) to fine-tune GPT-like billion parameter generative LLMs. We conduct this characterization study on modern GPU clusters with InfiniBand interconnect with up to 32 NVIDIA A100 GPUs. To the best of our knowledge, this is the first effort that evaluates the performance of PEFT methods in distributed computing environments. Ultimately, this work strives to provide valuable insights into the efficacy and practical implications of employing PEFT methods and facilitate the development of scalable approaches for fine-tuning large-scale models.",
+      "authors": [
+        "Nawras Alnaasan",
+        "Horng-Ruey Huang",
+        "Aamir Shafi",
+        "Hari Subramoni",
+        "Dhabaleswar K. DK Panda"
+      ],
+      "doi": "10.1109/hoti63208.2024.00014",
+      "id": "https://openalex.org/W4402389822",
+      "key": "R14",
+      "source": "openalex",
+      "title": "Characterizing Communication in Distributed Parameter-Efficient Fine-Tuning for Large Language Models",
+      "venue": "IEEE Symposium on High-Performance Interconnects (HOTI)",
+      "year": 2024
+    },
+    {
+      "abstract": "Recent studies integrate Low-Rank Adaptation (LoRA) and Mixture-of-Experts (MoE) to further enhance the performance of parameter-efficient fine-tuning (PEFT) methods in Large Language Model (LLM) applications. Existing methods employ homogeneous MoE-LoRA architectures composed of LoRA experts with either similar or identical structures and capacities. However, these approaches often suffer from representation collapse and expert load imbalance, which negatively impact the potential of LLMs. To address these challenges, we propose a heterogeneous Mixture-of-Adapters (MoA) approach. This method dynamically integrates PEFT adapter experts with diverse structures, leveraging their complementary representational capabilities to foster expert specialization, thereby enhancing the effective transfer of pre-trained knowledge to downstream tasks. MoA supports two variants: (i) Soft MoA achieves fine-grained integration by performing a weighted fusion of all expert outputs; (ii) Sparse MoA activates adapter experts sparsely based on their contribution, achieving this with negligible performance degradation. Experimental results demonstrate that heterogeneous MoA outperforms homogeneous MoE-LoRA methods in both performance and parameter efficiency. Our project is available at https://github.com/DCDmllm/MoA .",
+      "authors": [
+        "Jie Cao",
+        "Tianwei Lin",
+        "Bo Yuan",
+        "Rolan Yan",
+        "Hongyang He",
+        "Wenqiao Zhang",
+        "Juncheng Li",
+        "Dongping Zhang",
+        "Siliang Tang",
+        "Yueting Zhuang"
+      ],
+      "doi": "10.18653/v1/2026.acl-long.965",
+      "id": "https://openalex.org/W4417078050",
+      "key": "R15",
+      "source": "openalex",
+      "title": "MoA: Heterogeneous Mixture of Adapters for Parameter-Efficient Fine-Tuning of Large Language Models",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2026
+    },
+    {
+      "abstract": "Parameter-efficient fine-tuning (PEFT) methods, which fine-tune only a subset of model parameters, offer a promising solution by reducing the computational costs of tuning large language models (LLMs) while maintaining their performance. Existing studies have explored using PEFT and LLMs for various code-related tasks and found that the effectiveness of PEFT techniques is task-dependent. The state-of-the-art is limited to using LLMs with full fine-tuning to generate unit tests. The application of PEFT techniques in unit test generation remains underexplored. This paper investigates both full fine-tuning and various PEFT methods, including LoRA, (IA)^3, and prompt tuning, across thirteen models of different architectures and sizes. We use well-established benchmark datasets to evaluate their effectiveness in unit test generation and measure syntax correctness, CodeBLEU, pass@1, instruction coverage, branch coverage, and mutation score of the generated tests. Our findings show that LoRA can deliver performance comparable to full fine-tuning for unit test generation in several cases. If training costs are valued, prompt tuning is the most cost-effective approach, particularly for large models. However, the models tuned with full fine-tuning or PEFT may generate fewer executable test cases than the baseline model because they generate more tests calling nonexistent methods or having type mismatches. For the generated ones that are executable, the ones from the tuned models show better test coverage than those from the baseline model.",
+      "authors": [
+        "André Storhaug",
+        "Jingyue Li"
+      ],
+      "doi": "10.48550/arxiv.2411.02462",
+      "id": "https://openalex.org/W4404355680",
+      "key": "R16",
+      "source": "openalex",
+      "title": "Parameter-Efficient Fine-Tuning of Large Language Models for Unit Test Generation: An Empirical Study",
+      "venue": "arXiv",
+      "year": 2024
+    },
+    {
+      "abstract": "This paper delves into the pressing need in Parameter-Efficient Fine-Tuning (PEFT) for Large Language Models (LLMs). While LLMs possess remarkable capabilities, their extensive parameter requirements and associated computational demands hinder their practicality and scalability for real-world applications. Our position paper highlights current states and the necessity of further studying into the topic, and recognizes significant challenges and open issues that must be addressed to fully harness the powerful abilities of LLMs. These challenges encompass novel efficient PEFT architectures, PEFT for different learning settings, PEFT combined with model compression techniques, and the exploration of PEFT for multi-modal LLMs. By presenting this position paper, we aim to stimulate further research and foster discussions surrounding more efficient and accessible PEFT for LLMs.",
+      "authors": [
+        "Chengyu Wang",
+        "Junbing Yan",
+        "Wei Zhang",
+        "Jun Yan Huang"
+      ],
+      "doi": "10.48550/arxiv.2311.13126",
+      "id": "https://openalex.org/W4388992977",
+      "key": "R17",
+      "source": "openalex",
+      "title": "Towards Better Parameter-Efficient Fine-Tuning for Large Language Models: A Position Paper",
+      "venue": "arXiv",
+      "year": 2023
+    },
+    {
+      "abstract": "Large language models (LLMs) require substantial resources for task-specific adaptation, that motivates the development of parameter-efficient fine-tuning (PEFT) methods. This paper presents quantum-amplitude embedded adaptation (QAA), a novel PEFT framework that logarithmically compresses activation vectors using quantum-amplitude embedding and applies expressive non-linear transformations via parameterized quantum circuits (PQCs). By replacing linear adapters in attention modules with compact quantum modules, QAA achieves high expressivity while drastically reducing the number of trainable parameters. Empirical results demonstrate that QAA performs on par with or better than existing PEFT under constrained memory and compute budgets, highlighting its potential for efficient LLM fine-tuning.",
+      "authors": [
+        "Emily Jimin Roh",
+        "Joongheon Kim"
+      ],
+      "doi": "10.1145/3746252.3760795",
+      "id": "https://openalex.org/W4416018107",
+      "key": "R18",
+      "source": "openalex",
+      "title": "Quantum-Amplitude Embedded Adaptation for Parameter-Efficient Fine-Tuning in Large Language Models",
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "year": 2025
+    },
+    {
+      "abstract": "Parameter-Efficient Fine-Tuning (PEFT) is essential for adapting Large Language Models (LLMs) under resource constraints, yet existing methods often treat initialization and optimization as separate concerns. This paper introduces OLoRA+, a novel hybrid approach that synergistically combines the structural stability of Orthonormal Low-Rank Adaptation (OLoRA) with the accelerated convergence of LoRA+. By initializing adapter matrices via QR decomposition of pre-trained weights and applying differential learning rates to the upstream and downstream projection matrices, OLoRA+ aims to enhance both stability and feature learning speed. We evaluated the method on the LLMs models using a subset of the Alpaca instruction-following dataset. Empirical results demonstrate that OLoRA+ consistently outperforms the standard OLoRA baseline across Evaluation Loss, BLEU, and ROUGE metrics without incurring additional computational costs. Crucially important that our analysis uncovers two distinct effective learning regimes: a ”Refinement” strategy (learning rate ratio λ < 1) that optimizes the initial orthonormal basis, and an ”Exploration” strategy (λ>1) that seeks new parameter directions. These findings suggest that OLoRA+ offers a more versatile and robust framework for efficient LLM adaptation than its predecessors.",
+      "authors": [
+        "Samariddin Samariddin"
+      ],
+      "doi": "10.66693/mathai.1009",
+      "id": "https://openalex.org/W7168150598",
+      "key": "R19",
+      "source": "openalex",
+      "title": "OLORA+: A HYBRID APPROACH TO PARAMETER- EFFICIENT FINE-TUNING OF LARGE LANGUAGE MODELS",
+      "venue": "",
+      "year": 2026
+    },
+    {
+      "abstract": "Personality detection automatically identifies an individual's personality from various data sources, such as social media texts. However, as the parameter scale of language models continues to grow, the computational cost becomes increasingly difficult to manage. Fine-tuning also grows more complex, making it harder to justify the effort and reliably predict outcomes. We introduce a novel parameter-efficient fine-tuning framework, PersLLM, to address these challenges. In PersLLM, a large language model (LLM) extracts high-dimensional representations from raw data and stores them in a dynamic memory layer. PersLLM then updates the downstream layers with a replaceable output network, enabling flexible adaptation to various personality detection scenarios. By storing the features in the memory layer, we eliminate the need for repeated complex computations by the LLM. Meanwhile, the lightweight output network serves as a proxy for evaluating the overall effectiveness of the framework, improving the predictability of results. Experimental results on key benchmark datasets like Kaggle and Pandora show that PersLLM significantly reduces computational cost while maintaining competitive performance and strong adaptability.",
+      "authors": [
+        "Lingzhi Shen",
+        "Yunfei Long",
+        "Xiaohao Cai",
+        "G. Chen",
+        "Imran Razzak",
+        "Shoaib Jameel"
+      ],
+      "doi": "10.48550/arxiv.2504.05411",
+      "id": "https://openalex.org/W4416526996",
+      "key": "R20",
+      "source": "openalex",
+      "title": "Less but Better: Parameter-Efficient Fine-Tuning of Large Language Models for Personality Detection",
+      "venue": "arXiv",
+      "year": 2025
+    }
+  ],
+  "topic": {
+    "id": "t02",
+    "topic": "parameter-efficient fine-tuning of large language models"
+  }
+}

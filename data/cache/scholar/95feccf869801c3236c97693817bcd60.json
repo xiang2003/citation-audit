@@ -1,0 +1,43 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Chain-of-Thought Reasoning Without Prompting"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "In enhancing the reasoning capabilities of large language models (LLMs), prior research primarily focuses on specific prompting techniques such as few-shot or zero-shot chain-of-thought (CoT) prompting. These methods, while effective, often involve manually intensive prompt engineering. Our study takes a novel approach by asking: Can LLMs reason effectively without prompting? Our findings reveal that, intriguingly, CoT reasoning paths can be elicited from pre-trained LLMs by simply altering the \\textit{decoding} process. Rather than conventional greedy decoding, we investigate the top-$k$ alternative tokens, uncovering that CoT paths are frequently inherent in these sequences. This approach not only bypasses the confounders of prompting but also allows us to assess the LLMs' \\textit{intrinsic} reasoning abilities. Moreover, we observe that the presence of a CoT in the decoding path correlates with a higher confidence in the model's decoded answer. This confidence metric effectively differentiates between CoT and non-CoT paths. Extensive empirical studies on various reasoning benchmarks show that the proposed CoT-decoding effectively elicits reasoning capabilities from language models, which were previously obscured by standard greedy decoding.",
+    "authors": [
+     {
+      "authorId": "2275277634",
+      "name": "Xue-Zhi Wang"
+     },
+     {
+      "authorId": "2256313467",
+      "name": "Denny Zhou"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2402.10200",
+     "CorpusId": 267681847,
+     "DBLP": "conf/nips/0002Z24",
+     "DOI": "10.48550/arXiv.2402.10200"
+    },
+    "matchScore": 196.62296,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.10200, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "c8b1206ef8e6fdebd3b9ad2165937256ab8b5652",
+    "title": "Chain-of-Thought Reasoning Without Prompting",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024
+   }
+  ]
+ }
+}

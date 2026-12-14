@@ -1,0 +1,3148 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Training Data Analysis for Detecting Hallucinations in Language Models",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 68436,
+   "db_response_time_ms": 258,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Training Data Analysis for Detecting Hallucinations in Language Models) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Training Data Analysis for Detecting Hallucinations in Language Models"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Training Data Analysis for Detecting Hallucinations in Language Models&per_page=5",
+    "x_new_oql": "get works with (Training Data Analysis for Detecting Hallucinations in Language Models) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(FDPO).": [
+      157
+     ],
+     "(InstructBLIP)": [
+      49
+     ],
+     "(LVLMs)": [
+      6
+     ],
+     "(RS).": [
+      175
+     ],
+     "(VQA).": [
+      24
+     ],
+     "15%": [
+      219
+     ],
+     "16k": [
+      99
+     ],
+     "30": [
+      54
+     ],
+     "41%": [
+      196
+     ],
+     "55%": [
+      198
+     ],
+     "57%": [
+      221
+     ],
+     "Answering": [
+      23
+     ],
+     "Dataset": [
+      81
+     ],
+     "Detection": [
+      80
+     ],
+     "Direct": [
+      154
+     ],
+     "FDPO": [
+      182
+     ],
+     "Fine-grained": [
+      153
+     ],
+     "Hallucination": [
+      79
+     ],
+     "However,": [
+      25
+     ],
+     "InstructBLIP": [
+      149,
+      166,
+      194
+     ],
+     "Instruction": [
+      0
+     ],
+     "LLaVA": [
+      215
+     ],
+     "LVLMs": [
+      48
+     ],
+     "Language": [
+      4
+     ],
+     "Large": [
+      2
+     ],
+     "M-HalDetect": [
+      96
+     ],
+     "M-HalDetect,": [
+      76
+     ],
+     "Models": [
+      5
+     ],
+     "Multimodal": [
+      78
+     ],
+     "Optimization": [
+      156
+     ],
+     "Preference": [
+      155
+     ],
+     "Question": [
+      22
+     ],
+     "The": [
+      232
+     ],
+     "To": [
+      71,
+      137
+     ],
+     "Unlike": [
+      118
+     ],
+     "VQA": [
+      103
+     ],
+     "Vision": [
+      3
+     ],
+     "Visual": [
+      21
+     ],
+     "We": [
+      41,
+      158,
+      176,
+      200
+     ],
+     "a": [
+      13,
+      35,
+      52,
+      77
+     ],
+     "accuracy": [
+      230
+     ],
+     "across": [
+      12
+     ],
+     "additionally": [
+      127
+     ],
+     "address": [
+      72
+     ],
+     "advanced": [
+      9
+     ],
+     "also": [
+      159,
+      201
+     ],
+     "and": [
+      68,
+      88,
+      94,
+      132,
+      167,
+      183,
+      186,
+      197,
+      216,
+      220,
+      223
+     ],
+     "annotate": [
+      128
+     ],
+     "annotations": [
+      101
+     ],
+     "are": [
+      30,
+      135
+     ],
+     "at": [
+      236
+     ],
+     "available": [
+      235
+     ],
+     "be": [
+      84
+     ],
+     "benchmark": [
+      89
+     ],
+     "best-of-n": [
+      172
+     ],
+     "both": [
+      129,
+      181
+     ],
+     "by": [
+      195,
+      218
+     ],
+     "can": [
+      83
+     ],
+     "challenging": [
+      36
+     ],
+     "comprehensive": [
+      109
+     ],
+     "consider": [
+      123
+     ],
+     "consists": [
+      97
+     ],
+     "contain": [
+      51
+     ],
+     "correlation": [
+      226
+     ],
+     "current": [
+      46
+     ],
+     "dataset": [
+      113,
+      143,
+      233
+     ],
+     "demonstrate": [
+      138
+     ],
+     "descriptions": [
+      131
+     ],
+     "descriptions,": [
+      67
+     ],
+     "descriptions.": [
+      117
+     ],
+     "detailed": [
+      27,
+      115
+     ],
+     "detection": [
+      93,
+      112
+     ],
+     "diverse": [
+      14
+     ],
+     "effectiveness": [
+      170
+     ],
+     "entity": [
+      130
+     ],
+     "especially": [
+      19
+     ],
+     "evaluate": [
+      168
+     ],
+     "evaluated": [
+      229
+     ],
+     "evaluation": [
+      179
+     ],
+     "even": [
+      44
+     ],
+     "examples,": [
+      104
+     ],
+     "find": [
+      42,
+      187,
+      202
+     ],
+     "fine-grained": [
+      100,
+      161
+     ],
+     "first": [
+      108
+     ],
+     "for": [
+      20,
+      38,
+      91,
+      114,
+      144
+     ],
+     "form": [
+      62
+     ],
+     "from": [
+      165
+     ],
+     "generalizes": [
+      207
+     ],
+     "generalizing": [
+      11
+     ],
+     "generating": [
+      26
+     ],
+     "grounded": [
+      32
+     ],
+     "hallucination": [
+      92,
+      111,
+      145,
+      191
+     ],
+     "hallucination,": [
+      125
+     ],
+     "hallucinations": [
+      213
+     ],
+     "hallucinatory": [
+      58
+     ],
+     "has": [
+      224
+     ],
+     "have": [
+      7
+     ],
+     "https://github.com/hendryx-scale/mhal-detect.": [
+      237
+     ],
+     "human": [
+      178,
+      228
+     ],
+     "image": [
+      116
+     ],
+     "in": [
+      10,
+      60,
+      193,
+      214
+     ],
+     "inaccurate": [
+      69
+     ],
+     "introduce": [
+      75
+     ],
+     "is": [
+      33,
+      234
+     ],
+     "it": [
+      106
+     ],
+     "mPLUG-OWL": [
+      217
+     ],
+     "making": [
+      105
+     ],
+     "model": [
+      206
+     ],
+     "models": [
+      90,
+      164
+     ],
+     "models,": [
+      211
+     ],
+     "models.": [
+      40
+     ],
+     "multi-modal": [
+      17,
+      110,
+      162,
+      210
+     ],
+     "non-existent": [
+      64
+     ],
+     "novel": [
+      152
+     ],
+     "object": [
+      124
+     ],
+     "objects,": [
+      65
+     ],
+     "of": [
+      16,
+      56,
+      63,
+      98,
+      141
+     ],
+     "on": [
+      102,
+      180
+     ],
+     "only": [
+      122
+     ],
+     "optimize": [
+      148
+     ],
+     "other": [
+      209
+     ],
+     "our": [
+      151,
+      204
+     ],
+     "percent": [
+      55
+     ],
+     "perform": [
+      177
+     ],
+     "potential": [
+      140
+     ],
+     "prevention,": [
+      146
+     ],
+     "prevention.": [
+      95
+     ],
+     "previous": [
+      119
+     ],
+     "rates": [
+      192
+     ],
+     "reduce": [
+      190
+     ],
+     "reducing": [
+      212
+     ],
+     "rejection": [
+      173,
+      184
+     ],
+     "relationships": [
+      133
+     ],
+     "relationships.": [
+      70
+     ],
+     "respectively,": [
+      222
+     ],
+     "respectively.": [
+      199
+     ],
+     "responses": [
+      28
+     ],
+     "reward": [
+      163,
+      205
+     ],
+     "sampling": [
+      174
+     ],
+     "sampling,": [
+      185
+     ],
+     "scores.": [
+      231
+     ],
+     "set": [
+      15
+     ],
+     "significantly": [
+      8
+     ],
+     "staggering": [
+      53
+     ],
+     "state-of-the-art": [
+      47
+     ],
+     "still": [
+      34,
+      50
+     ],
+     "strong": [
+      225
+     ],
+     "task": [
+      37
+     ],
+     "tasks,": [
+      18
+     ],
+     "text": [
+      59
+     ],
+     "that": [
+      29,
+      43,
+      82,
+      121,
+      134,
+      188,
+      203
+     ],
+     "the": [
+      45,
+      57,
+      61,
+      107,
+      139
+     ],
+     "their": [
+      169
+     ],
+     "these": [
+      39
+     ],
+     "they": [
+      189
+     ],
+     "this": [
+      142
+     ],
+     "this,": [
+      73
+     ],
+     "through": [
+      150
+     ],
+     "to": [
+      86,
+      208
+     ],
+     "train": [
+      87,
+      160
+     ],
+     "tuned": [
+      1
+     ],
+     "unfaithful": [
+      66
+     ],
+     "unfaithful.": [
+      136
+     ],
+     "used": [
+      85
+     ],
+     "visually": [
+      31
+     ],
+     "we": [
+      74,
+      126,
+      147
+     ],
+     "with": [
+      171,
+      227
+     ],
+     "work": [
+      120
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Scale AI"
+       }
+      ],
+      "author": {
+       "display_name": "Anisha Gunjal",
+       "id": "https://openalex.org/A5088137864",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Scale AI"
+      ],
+      "raw_author_name": "Anisha Gunjal",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Scale AI"
+       }
+      ],
+      "author": {
+       "display_name": "Jihan Yin",
+       "id": "https://openalex.org/A5007113351",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Scale AI"
+      ],
+      "raw_author_name": "Jihan Yin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Scale AI"
+       }
+      ],
+      "author": {
+       "display_name": "Erhan Bas",
+       "id": "https://openalex.org/A5047671906",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6719-0940"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6719-0940",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Scale AI"
+      ],
+      "raw_author_name": "Erhan Bas",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1609/aaai.v38i16.29771",
+    "id": "https://openalex.org/W4393160204",
+    "primary_location": {
+     "doi": "https://doi.org/10.1609/aaai.v38i16.29771",
+     "id": "doi:10.1609/aaai.v38i16.29771",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1609/aaai.v38i16.29771",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29771/31328",
+     "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "host_organization": "https://openalex.org/P4310320058",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320058"
+      ],
+      "host_organization_lineage_names": [
+       "Association for the Advancement of Artificial Intelligence"
+      ],
+      "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+      "id": "https://openalex.org/S4210191458",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2159-5399",
+       "2374-3468"
+      ],
+      "issn_l": "2159-5399",
+      "listed_in": [
+       "jufo-2",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Detecting and Preventing Hallucinations in Large Vision Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "'hallucinate'": [
+      19
+     ],
+     "(LLM)": [
+      3
+     ],
+     "Answering": [
+      25
+     ],
+     "By": [
+      181
+     ],
+     "ChatGPT1": [
+      7
+     ],
+     "Encouraging": [
+      64
+     ],
+     "Gemini2,": [
+      9
+     ],
+     "Here": [
+      101
+     ],
+     "LLMs": [
+      84,
+      114,
+      204,
+      212
+     ],
+     "Large": [
+      0
+     ],
+     "Our": [
+      126,
+      154
+     ],
+     "Researchers": [
+      75
+     ],
+     "a": [
+      53,
+      77,
+      117,
+      162,
+      184,
+      190
+     ],
+     "across": [
+      157
+     ],
+     "addresses": [
+      128
+     ],
+     "adoption": [
+      33
+     ],
+     "and": [
+      14,
+      22,
+      50,
+      90,
+      123,
+      159,
+      172,
+      205
+     ],
+     "answer.": [
+      100
+     ],
+     "answers3,4.": [
+      24
+     ],
+     "arbitrary": [
+      122
+     ],
+     "are": [
+      121,
+      214
+     ],
+     "articles6": [
+      49
+     ],
+     "as": [
+      6,
+      62
+     ],
+     "at": [
+      143
+     ],
+     "be": [
+      135
+     ],
+     "been": [
+      71
+     ],
+     "before.": [
+      180
+     ],
+     "but": [
+      17
+     ],
+     "by": [
+      140,
+      217
+     ],
+     "can": [
+      10,
+      134
+     ],
+     "capabilities": [
+      16
+     ],
+     "care": [
+      202
+     ],
+     "computing": [
+      141
+     ],
+     "confabulation,": [
+      191
+     ],
+     "data": [
+      171
+     ],
+     "datasets": [
+      158
+     ],
+     "detect": [
+      116
+     ],
+     "detecting": [
+      81,
+      182
+     ],
+     "develop": [
+      103
+     ],
+     "diverse": [
+      35
+     ],
+     "domains": [
+      60
+     ],
+     "entropy-based": [
+      110
+     ],
+     "estimators": [
+      112
+     ],
+     "even": [
+      51,
+      87
+     ],
+     "expressed": [
+      136
+     ],
+     "extra": [
+      201
+     ],
+     "fabrication": [
+      40
+     ],
+     "fact": [
+      130
+     ],
+     "facts": [
+      46
+     ],
+     "false": [
+      20
+     ],
+     "fields,": [
+      36
+     ],
+     "for": [
+      80,
+      113,
+      210
+     ],
+     "general": [
+      78
+     ],
+     "generalizes": [
+      174
+     ],
+     "generations.": [
+      125
+     ],
+     "grounded": [
+      106
+     ],
+     "hallucinations": [
+      82
+     ],
+     "hallucinations-confabulations-which": [
+      120
+     ],
+     "has": [
+      70
+     ],
+     "helps": [
+      194
+     ],
+     "human": [
+      56
+     ],
+     "humans": [
+      95
+     ],
+     "idea": [
+      133
+     ],
+     "impressive": [
+      12
+     ],
+     "in": [
+      34,
+      47,
+      58,
+      83,
+      107,
+      137
+     ],
+     "including": [
+      39
+     ],
+     "incorrect": [
+      124
+     ],
+     "information": [
+      31
+     ],
+     "is": [
+      186
+     ],
+     "know": [
+      98
+     ],
+     "knowledge": [
+      164
+     ],
+     "language": [
+      1
+     ],
+     "legal": [
+      42
+     ],
+     "level": [
+      145
+     ],
+     "life": [
+      57
+     ],
+     "likely": [
+      187
+     ],
+     "many": [
+      138
+     ],
+     "meaning": [
+      147
+     ],
+     "medical": [
+      59
+     ],
+     "method": [
+      79,
+      127,
+      155,
+      193
+     ],
+     "methods": [
+      105
+     ],
+     "might": [
+      96
+     ],
+     "model": [
+      2
+     ],
+     "must": [
+      199
+     ],
+     "necessary": [
+      30
+     ],
+     "need": [
+      76
+     ],
+     "new": [
+      89,
+      104,
+      176,
+      208
+     ],
+     "news": [
+      48
+     ],
+     "no": [
+      169
+     ],
+     "not": [
+      97,
+      178
+     ],
+     "of": [
+      41,
+      119,
+      146,
+      152,
+      165
+     ],
+     "often": [
+      18
+     ],
+     "one": [
+      132
+     ],
+     "only": [
+      72
+     ],
+     "opens": [
+      206
+     ],
+     "or": [
+      8,
+      27,
+      44,
+      68
+     ],
+     "otherwise": [
+      215
+     ],
+     "our": [
+      192
+     ],
+     "outputs": [
+      21
+     ],
+     "partially": [
+      73
+     ],
+     "posing": [
+      52
+     ],
+     "possibilities": [
+      209
+     ],
+     "precedents5": [
+      43
+     ],
+     "prevented": [
+      216
+     ],
+     "prevents": [
+      32
+     ],
+     "priori": [
+      163
+     ],
+     "problems": [
+      38
+     ],
+     "produce": [
+      189
+     ],
+     "prompt": [
+      185
+     ],
+     "proposing": [
+      109
+     ],
+     "question-answering": [
+      15
+     ],
+     "questions": [
+      92
+     ],
+     "radiology7.": [
+      63
+     ],
+     "rather": [
+      148
+     ],
+     "reasoning": [
+      13
+     ],
+     "reinforcement": [
+      69
+     ],
+     "requires": [
+      168
+     ],
+     "risk": [
+      54
+     ],
+     "robustly": [
+      173
+     ],
+     "seen": [
+      179
+     ],
+     "sequences": [
+      151
+     ],
+     "show": [
+      11
+     ],
+     "specific": [
+      150
+     ],
+     "statistics,": [
+      108
+     ],
+     "subset": [
+      118
+     ],
+     "successful8.": [
+      74
+     ],
+     "such": [
+      5,
+      61
+     ],
+     "supervision": [
+      67
+     ],
+     "systems,": [
+      4
+     ],
+     "take": [
+      200
+     ],
+     "task,": [
+      167
+     ],
+     "task-specific": [
+      170
+     ],
+     "tasks": [
+      160,
+      177
+     ],
+     "than": [
+      149
+     ],
+     "that": [
+      85,
+      131,
+      213
+     ],
+     "the": [
+      29,
+      99,
+      129,
+      144,
+      166
+     ],
+     "their": [
+      218
+     ],
+     "they": [
+      198
+     ],
+     "through": [
+      66
+     ],
+     "to": [
+      55,
+      93,
+      115,
+      175,
+      188
+     ],
+     "truthfulness": [
+      65
+     ],
+     "uncertainty": [
+      111,
+      142
+     ],
+     "understand": [
+      196
+     ],
+     "unreliability.": [
+      219
+     ],
+     "unreliably": [
+      26
+     ],
+     "unseen": [
+      91
+     ],
+     "unsubstantiated": [
+      23
+     ],
+     "untrue": [
+      45
+     ],
+     "up": [
+      207
+     ],
+     "users": [
+      195
+     ],
+     "using": [
+      211
+     ],
+     "ways": [
+      139
+     ],
+     "we": [
+      102
+     ],
+     "when": [
+      183,
+      197
+     ],
+     "which": [
+      94
+     ],
+     "with": [
+      37,
+      88,
+      203
+     ],
+     "without": [
+      28,
+      161
+     ],
+     "words.": [
+      153
+     ],
+     "works": [
+      86,
+      156
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "OATML, Department of Computer Science, University of Oxford, Oxford, UK. sebfar@gmail.com"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Sebastian Farquhar",
+       "id": "https://openalex.org/A5051690066",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9185-6415"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9185-6415",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "OATML, Department of Computer Science, University of Oxford, Oxford, UK. sebfar@gmail.com",
+       "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+      ],
+      "raw_author_name": "Sebastian Farquhar",
+      "raw_orcid": "https://orcid.org/0000-0002-9185-6415"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Jannik Kossen",
+       "id": "https://openalex.org/A5060914941",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+      ],
+      "raw_author_name": "Jannik Kossen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Lorenz Kuhn",
+       "id": "https://openalex.org/A5054381323",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+      ],
+      "raw_author_name": "Lorenz Kuhn",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Yarin Gal",
+       "id": "https://openalex.org/A5029186201",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2733-2078"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2733-2078",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "OATML, Department of Computer Science, University of Oxford, Oxford, UK"
+      ],
+      "raw_author_name": "Yarin Gal",
+      "raw_orcid": "https://orcid.org/0000-0002-2733-2078"
+     }
+    ],
+    "doi": "https://doi.org/10.1038/s41586-024-07421-0",
+    "id": "https://openalex.org/W4399803256",
+    "primary_location": {
+     "doi": "https://doi.org/10.1038/s41586-024-07421-0",
+     "id": "doi:10.1038/s41586-024-07421-0",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1038/s41586-024-07421-0",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Nature",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Nature",
+      "host_organization": "https://openalex.org/P4310319908",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319908",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Nature Portfolio",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Nature Portfolio",
+      "id": "https://openalex.org/S137773608",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0028-0836",
+       "1476-4687"
+      ],
+      "issn_l": "0028-0836",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Detecting hallucinations in large language models using semantic entropy"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LVLMs)": [
+      6
+     ],
+     "AI": [
+      13
+     ],
+     "Additionally,": [
+      104
+     ],
+     "However,": [
+      20
+     ],
+     "In": [
+      42
+     ],
+     "LVLM": [
+      87
+     ],
+     "LVLM-related": [
+      48
+     ],
+     "LVLMs": [
+      145
+     ],
+     "LVLMs,": [
+      73
+     ],
+     "LVLMs.": [
+      41,
+      103
+     ],
+     "Large": [
+      3
+     ],
+     "Models": [
+      5
+     ],
+     "Our": [
+      61
+     ],
+     "Recent": [
+      0
+     ],
+     "Subsequently,": [
+      89
+     ],
+     "The": [
+      135
+     ],
+     "Vision-Language": [
+      4
+     ],
+     "We": [
+      126
+     ],
+     "``hallucination'',": [
+      21
+     ],
+     "a": [
+      36,
+      65,
+      75
+     ],
+     "also": [
+      127
+     ],
+     "an": [
+      51,
+      55,
+      108
+     ],
+     "and": [
+      31,
+      57,
+      80,
+      94,
+      123,
+      138
+     ],
+     "are": [
+      146
+     ],
+     "attempt": [
+      52
+     ],
+     "attention": [
+      10
+     ],
+     "attracted": [
+      8
+     ],
+     "benchmarks": [
+      93
+     ],
+     "between": [
+      27
+     ],
+     "causes": [
+      113
+     ],
+     "challenge": [
+      38
+     ],
+     "challenges": [
+      84
+     ],
+     "clarification": [
+      66
+     ],
+     "components.": [
+      125
+     ],
+     "comprehensive": [
+      44
+     ],
+     "concept": [
+      69
+     ],
+     "conclude": [
+      149
+     ],
+     "content": [
+      30
+     ],
+     "corresponding": [
+      32
+     ],
+     "critically": [
+      128
+     ],
+     "data": [
+      122
+     ],
+     "delve": [
+      106
+     ],
+     "development": [
+      1
+     ],
+     "directions": [
+      140
+     ],
+     "discussed": [
+      147
+     ],
+     "dissect": [
+      47
+     ],
+     "encompassing": [
+      117
+     ],
+     "establish": [
+      54
+     ],
+     "evaluating": [
+      99
+     ],
+     "existing": [
+      130
+     ],
+     "facilitate": [
+      58
+     ],
+     "factual": [
+      28
+     ],
+     "for": [
+      15,
+      98,
+      132
+     ],
+     "from": [
+      119
+     ],
+     "future": [
+      59,
+      139
+     ],
+     "generation,": [
+      34
+     ],
+     "growing": [
+      9
+     ],
+     "hallucination": [
+      78
+     ],
+     "hallucinations": [
+      49,
+      71,
+      100,
+      143
+     ],
+     "hallucinations,": [
+      116
+     ],
+     "hallucinations.": [
+      88,
+      134
+     ],
+     "has": [
+      7
+     ],
+     "highlighting": [
+      81
+     ],
+     "implementation": [
+      18
+     ],
+     "in": [
+      50,
+      72,
+      86
+     ],
+     "inherent": [
+      85
+     ],
+     "insights": [
+      118
+     ],
+     "into": [
+      107
+     ],
+     "investigation": [
+      109
+     ],
+     "its": [
+      16
+     ],
+     "landscape": [
+      14
+     ],
+     "methodologies": [
+      95
+     ],
+     "methods": [
+      131
+     ],
+     "misalignment": [
+      26
+     ],
+     "mitigating": [
+      133
+     ],
+     "mitigation.": [
+      60
+     ],
+     "model": [
+      124
+     ],
+     "more": [
+      23
+     ],
+     "of": [
+      2,
+      39,
+      67,
+      70,
+      77,
+      110,
+      114
+     ],
+     "open": [
+      136
+     ],
+     "or": [
+      22
+     ],
+     "outline": [
+      91
+     ],
+     "overview": [
+      56
+     ],
+     "pertaining": [
+      141
+     ],
+     "poses": [
+      35
+     ],
+     "potential.": [
+      19
+     ],
+     "practical": [
+      17
+     ],
+     "presenting": [
+      74
+     ],
+     "questions": [
+      137
+     ],
+     "review": [
+      129
+     ],
+     "root": [
+      112
+     ],
+     "scrutiny": [
+      62
+     ],
+     "significant": [
+      37
+     ],
+     "specifically": [
+      97
+     ],
+     "specifically,": [
+      24
+     ],
+     "starts": [
+      63
+     ],
+     "survey,": [
+      45
+     ],
+     "survey.": [
+      151
+     ],
+     "symptoms": [
+      79
+     ],
+     "tailored": [
+      96
+     ],
+     "textual": [
+      33
+     ],
+     "the": [
+      12,
+      25,
+      68,
+      82,
+      92,
+      111,
+      120
+     ],
+     "these": [
+      115
+     ],
+     "this": [
+      43,
+      150
+     ],
+     "to": [
+      53,
+      102,
+      142,
+      148
+     ],
+     "training": [
+      121
+     ],
+     "unique": [
+      83,
+      101
+     ],
+     "utilizing": [
+      40
+     ],
+     "variety": [
+      76
+     ],
+     "visual": [
+      29
+     ],
+     "we": [
+      46,
+      90,
+      105
+     ],
+     "with": [
+      64
+     ],
+     "within": [
+      11,
+      144
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Hanchao Liu",
+       "id": "https://openalex.org/A5093854182",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Liu, Hanchao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Wenyuan Xue",
+       "id": "https://openalex.org/A5002866587",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7398-5785",
+        "https://orcid.org/0009-0002-5710-804X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7398-5785",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Xue, Wenyuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Yifei Chen",
+       "id": "https://openalex.org/A5093854184",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Chen, Yifei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Dapeng Chen",
+       "id": "https://openalex.org/A5093854185",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1930-419X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1930-419X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Chen, Dapeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Xiutian Zhao",
+       "id": "https://openalex.org/A5093854186",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Zhao, Xiutian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Ke Wang",
+       "id": "https://openalex.org/A5093854187",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Wang, Ke",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Liping Hou",
+       "id": "https://openalex.org/A5120841530",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Hou, Liping",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Rongjun Li",
+       "id": "https://openalex.org/A5093854189",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Li, Rongjun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Peng",
+       "id": "https://openalex.org/A5101530975",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3751-9802"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3751-9802",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IT Innovation and Research Center , Huawei Technologies {liuhanchao2 , xuewenyuan1 ,"
+      ],
+      "raw_author_name": "Peng, Wei",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2402.00253",
+    "id": "https://openalex.org/W4391505377",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2402.00253",
+     "id": "pmh:oai:arXiv.org:2402.00253",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2402.00253",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2402.00253",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2024,
+    "title": "A Survey on Hallucination in Large Vision-Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "'open": [
+      142
+     ],
+     "('hallucinations'),": [
+      8
+     ],
+     "(if": [
+      152
+     ],
+     "(such": [
+      83,
+      93
+     ],
+     "First,": [
+      139
+     ],
+     "Here": [
+      44
+     ],
+     "However,": [
+      106
+     ],
+     "Initially,": [
+      57
+     ],
+     "Large": [
+      0
+     ],
+     "Nonetheless,": [
+      35
+     ],
+     "Previous": [
+      12
+     ],
+     "Reframing": [
+      189
+     ],
+     "Second,": [
+      169
+     ],
+     "Subsequent": [
+      98
+     ],
+     "To": [
+      119
+     ],
+     "a": [
+      158,
+      196
+     ],
+     "abstention10,11.": [
+      138
+     ],
+     "abstentions": [
+      162
+     ],
+     "accuracy": [
+      112
+     ],
+     "accuracy-based": [
+      51
+     ],
+     "accuracy.": [
+      168
+     ],
+     "adding": [
+      131
+     ],
+     "additions": [
+      125
+     ],
+     "admitting": [
+      117
+     ],
+     "aim": [
+      101
+     ],
+     "align": [
+      120
+     ],
+     "all),": [
+      154
+     ],
+     "an": [
+      192
+     ],
+     "and": [
+      18,
+      24,
+      29,
+      50
+     ],
+     "approach": [
+      129
+     ],
+     "are": [
+      150
+     ],
+     "as": [
+      22,
+      84,
+      94,
+      111,
+      170,
+      191
+     ],
+     "at": [
+      153
+     ],
+     "benchmarks": [
+      172
+     ],
+     "classic": [
+      128
+     ],
+     "confident,": [
+      5
+     ],
+     "consistency-based": [
+      27
+     ],
+     "control": [
+      137
+     ],
+     "correct": [
+      103
+     ],
+     "creates": [
+      60
+     ],
+     "data": [
+      82
+     ],
+     "data:": [
+      69
+     ],
+     "details)": [
+      86
+     ],
+     "do": [
+      96
+     ],
+     "dominant": [
+      107
+     ],
+     "effective": [
+      19
+     ],
+     "error": [
+      132
+     ],
+     "error-free": [
+      68
+     ],
+     "errors": [
+      149
+     ],
+     "errors,": [
+      89
+     ],
+     "errors.": [
+      105
+     ],
+     "evaluations": [
+      52,
+      135,
+      144
+     ],
+     "evaluations,": [
+      183
+     ],
+     "even": [
+      39,
+      65
+     ],
+     "existing": [
+      182
+     ],
+     "explanations": [
+      17
+     ],
+     "explicitly": [
+      146
+     ],
+     "facts": [
+      76
+     ],
+     "falsehoods": [
+      7
+     ],
+     "feedback5.": [
+      34
+     ],
+     "from": [
+      32
+     ],
+     "grammar)": [
+      95
+     ],
+     "guessing": [
+      115,
+      187
+     ],
+     "guessing.": [
+      56
+     ],
+     "hallucination": [
+      64,
+      190
+     ],
+     "hallucination-specific": [
+      171
+     ],
+     "has": [
+      14
+     ],
+     "headline": [
+      108
+     ],
+     "how": [
+      47,
+      148
+     ],
+     "human": [
+      33
+     ],
+     "idealized": [
+      67
+     ],
+     "in": [
+      40,
+      80
+     ],
+     "inadvertently": [
+      53
+     ],
+     "incentive": [
+      193
+     ],
+     "incentives,": [
+      121
+     ],
+     "incentives.": [
+      188
+     ],
+     "its": [
+      161
+     ],
+     "lacking": [
+      77
+     ],
+     "language": [
+      1,
+      42,
+      202
+     ],
+     "leaderboards12,": [
+      175
+     ],
+     "learning": [
+      31,
+      71
+     ],
+     "limiting": [
+      9
+     ],
+     "make": [
+      174
+     ],
+     "metrics": [
+      109
+     ],
+     "mitigations": [
+      20
+     ],
+     "model": [
+      159
+     ],
+     "models": [
+      2
+     ],
+     "models.": [
+      203
+     ],
+     "models6,7.": [
+      43
+     ],
+     "modulates": [
+      160
+     ],
+     "more": [
+      200
+     ],
+     "next-word": [
+      48,
+      58
+     ],
+     "not.": [
+      97
+     ],
+     "numerous": [
+      16
+     ],
+     "of": [
+      130,
+      181
+     ],
+     "offered": [
+      15
+     ],
+     "one-off": [
+      85
+     ],
+     "open-rubric": [
+      179
+     ],
+     "opens": [
+      195
+     ],
+     "optimizing": [
+      167
+     ],
+     "over": [
+      116
+     ],
+     "path": [
+      198
+     ],
+     "penalized": [
+      151
+     ],
+     "penalties": [
+      133
+     ],
+     "persists": [
+      38
+     ],
+     "plausible": [
+      6
+     ],
+     "practical": [
+      197
+     ],
+     "prediction": [
+      49
+     ],
+     "pressure": [
+      62
+     ],
+     "pretraining": [
+      59
+     ],
+     "problem": [
+      37,
+      194
+     ],
+     "produce": [
+      4
+     ],
+     "propose": [
+      141
+     ],
+     "rarely": [
+      173
+     ],
+     "recurring": [
+      91
+     ],
+     "regularities": [
+      92
+     ],
+     "reinforcement": [
+      30
+     ],
+     "reliability1,2.": [
+      11
+     ],
+     "reliable": [
+      201
+     ],
+     "repeated": [
+      78
+     ],
+     "retrieval": [
+      23
+     ],
+     "reverse": [
+      185
+     ],
+     "reward": [
+      54,
+      114
+     ],
+     "rubric'": [
+      143
+     ],
+     "self-verification4": [
+      28
+     ],
+     "show": [
+      46,
+      74
+     ],
+     "sometimes": [
+      3
+     ],
+     "stages": [
+      100
+     ],
+     "stakes": [
+      165
+     ],
+     "state": [
+      147
+     ],
+     "state-of-the-art": [
+      41
+     ],
+     "stated": [
+      164
+     ],
+     "statistical": [
+      61
+     ],
+     "such": [
+      21,
+      104,
+      110
+     ],
+     "suggest": [
+      123,
+      177
+     ],
+     "support": [
+      79
+     ],
+     "systematically": [
+      113
+     ],
+     "test": [
+      156
+     ],
+     "that": [
+      75,
+      145
+     ],
+     "the": [
+      36,
+      127
+     ],
+     "their": [
+      10,
+      186
+     ],
+     "theory8,9,": [
+      72
+     ],
+     "to": [
+      102,
+      126,
+      134,
+      136,
+      163,
+      184
+     ],
+     "tool": [
+      25
+     ],
+     "towards": [
+      63,
+      199
+     ],
+     "training": [
+      81,
+      99
+     ],
+     "two": [
+      124
+     ],
+     "unavoidable": [
+      88
+     ],
+     "uncertainty.": [
+      118
+     ],
+     "unwarranted": [
+      55
+     ],
+     "use3,": [
+      26
+     ],
+     "using": [
+      70,
+      178
+     ],
+     "variants": [
+      180
+     ],
+     "we": [
+      45,
+      73,
+      122,
+      140,
+      176
+     ],
+     "whereas": [
+      90
+     ],
+     "whether": [
+      157
+     ],
+     "which": [
+      155
+     ],
+     "while": [
+      166
+     ],
+     "with": [
+      66
+     ],
+     "work": [
+      13
+     ],
+     "yield": [
+      87
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210161460"
+        ],
+        "raw_affiliation_string": "OpenAI, San Francisco, CA, USA. adam@kal.ai"
+       }
+      ],
+      "author": {
+       "display_name": "Adam Tauman Kalai",
+       "id": "https://openalex.org/A5086904495",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4559-8574"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4559-8574",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "OpenAI (United States)",
+        "id": "https://openalex.org/I4210161460",
+        "lineage": [
+         "https://openalex.org/I4210161460"
+        ],
+        "ror": "https://ror.org/05wx9n238",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "OpenAI, San Francisco, CA, USA. adam@kal.ai"
+      ],
+      "raw_author_name": "Adam Tauman Kalai",
+      "raw_orcid": "https://orcid.org/0000-0002-4559-8574"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210161460"
+        ],
+        "raw_affiliation_string": "OpenAI, San Francisco, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Ofir Nachum",
+       "id": "https://openalex.org/A5057773393",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "OpenAI (United States)",
+        "id": "https://openalex.org/I4210161460",
+        "lineage": [
+         "https://openalex.org/I4210161460"
+        ],
+        "ror": "https://ror.org/05wx9n238",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "OpenAI, San Francisco, CA, USA"
+      ],
+      "raw_author_name": "Ofir Nachum",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I130701444"
+        ],
+        "raw_affiliation_string": "Georgia Institute of Technology, Atlanta, GA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Santosh Vempala",
+       "id": "https://openalex.org/A5101983359",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3779-433X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3779-433X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Georgia Institute of Technology",
+        "id": "https://openalex.org/I130701444",
+        "lineage": [
+         "https://openalex.org/I130701444"
+        ],
+        "ror": "https://ror.org/01zkghx44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Georgia Institute of Technology, Atlanta, GA, USA"
+      ],
+      "raw_author_name": "Santosh S. Vempala",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Isara Laboratories, San Francisco, CA, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210161460"
+        ],
+        "raw_affiliation_string": "OpenAI, San Francisco, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Edwin Zhang",
+       "id": "https://openalex.org/A5054661138",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-3984-6051",
+        "https://orcid.org/0009-0006-8091-5703"
+       ],
+       "orcid": "https://orcid.org/0009-0004-3984-6051",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "OpenAI (United States)",
+        "id": "https://openalex.org/I4210161460",
+        "lineage": [
+         "https://openalex.org/I4210161460"
+        ],
+        "ror": "https://ror.org/05wx9n238",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Isara Laboratories, San Francisco, CA, USA",
+       "OpenAI, San Francisco, CA, USA"
+      ],
+      "raw_author_name": "Edwin Zhang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1038/s41586-026-10549-w",
+    "id": "https://openalex.org/W7155201584",
+    "primary_location": {
+     "doi": "https://doi.org/10.1038/s41586-026-10549-w",
+     "id": "doi:10.1038/s41586-026-10549-w",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1038/s41586-026-10549-w",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Nature",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Nature",
+      "host_organization": "https://openalex.org/P4310319908",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319908",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Nature Portfolio",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Nature Portfolio",
+      "id": "https://openalex.org/S137773608",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0028-0836",
+       "1476-4687"
+      ],
+      "issn_l": "0028-0836",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Evaluating large language models for accuracy incentivizes hallucinations"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Muhammad Amaan Dar",
+       "id": "https://openalex.org/A5165826599",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-8969-7290"
+       ],
+       "orcid": "https://orcid.org/0009-0005-8969-7290",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Muhammad Amaan Dar",
+      "raw_orcid": "https://orcid.org/0009-0005-8969-7290"
+     }
+    ],
+    "doi": "https://doi.org/10.2139/ssrn.7732763",
+    "id": "https://openalex.org/W7242014754",
+    "primary_location": {
+     "doi": "https://doi.org/10.2139/ssrn.7732763",
+     "id": "doi:10.2139/ssrn.7732763",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://doi.org/10.2139/ssrn.7732763",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7732763",
+     "raw_source_name": null,
+     "raw_type": "posted-content",
+     "source": {
+      "display_name": "SSRN Electronic Journal",
+      "host_organization": "https://openalex.org/I1318003438",
+      "host_organization_lineage": [
+       "https://openalex.org/I1318003438"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "RELX Group (Netherlands)",
+      "id": "https://openalex.org/S4210172589",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1556-5068"
+      ],
+      "issn_l": "1556-5068",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2026,
+    "title": "An Analysis of Hallucination in Large Language Models"
+   }
+  ]
+ }
+}

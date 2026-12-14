@@ -1,0 +1,3324 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Sequence-to-Sequence Models for Abstractive Summarization",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 722063,
+   "db_response_time_ms": 323,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Sequence-to-Sequence Models for Abstractive Summarization) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Sequence-to-Sequence Models for Abstractive Summarization"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Sequence-to-Sequence Models for Abstractive Summarization&per_page=5",
+    "x_new_oql": "get works with (Sequence-to-Sequence Models for Abstractive Summarization) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "AraBART": [
+      58,
+      86
+     ],
+     "AraBART,": [
+      37
+     ],
+     "Arabic": [
+      29,
+      40,
+      74,
+      79
+     ],
+     "BART,": [
+      78
+     ],
+     "BART.": [
+      54
+     ],
+     "BERT-based": [
+      75
+     ],
+     "English,": [
+      28
+     ],
+     "In": [
+      32
+     ],
+     "Like": [
+      0
+     ],
+     "T5": [
+      84
+     ],
+     "T5,": [
+      80
+     ],
+     "We": [
+      55
+     ],
+     "While": [
+      22
+     ],
+     "a": [
+      72,
+      82
+     ],
+     "abstractive": [
+      65
+     ],
+     "achieves": [
+      59
+     ],
+     "and": [
+      5,
+      46,
+      81
+     ],
+     "architectures": [
+      15
+     ],
+     "are": [
+      12,
+      17,
+      49
+     ],
+     "available.": [
+      89
+     ],
+     "based": [
+      52
+     ],
+     "baselines": [
+      70
+     ],
+     "best": [
+      61
+     ],
+     "corpora.": [
+      21
+     ],
+     "datasets,": [
+      67
+     ],
+     "decoder": [
+      48
+     ],
+     "encoder": [
+      45
+     ],
+     "end-to-end,": [
+      51
+     ],
+     "existing": [
+      24
+     ],
+     "first": [
+      39
+     ],
+     "focus": [
+      26
+     ],
+     "for": [
+      10
+     ],
+     "generation": [
+      6
+     ],
+     "in": [
+      42
+     ],
+     "including": [
+      71
+     ],
+     "is": [
+      87
+     ],
+     "language": [
+      3
+     ],
+     "large": [
+      20
+     ],
+     "model": [
+      41
+     ],
+     "model,": [
+      76
+     ],
+     "model.": [
+      85
+     ],
+     "models": [
+      9,
+      25
+     ],
+     "most": [
+      1,
+      23
+     ],
+     "multilingual": [
+      77,
+      83
+     ],
+     "multiple": [
+      64
+     ],
+     "natural": [
+      2
+     ],
+     "on": [
+      19,
+      27,
+      53,
+      63
+     ],
+     "outperforming": [
+      68
+     ],
+     "paper": [
+      34
+     ],
+     "performance": [
+      62
+     ],
+     "pretrained": [
+      18,
+      50,
+      73
+     ],
+     "propose": [
+      36
+     ],
+     "publicly": [
+      88
+     ],
+     "remains": [
+      30
+     ],
+     "sequence-to-sequence": [
+      14
+     ],
+     "show": [
+      56
+     ],
+     "state-of-the-art": [
+      8
+     ],
+     "strong": [
+      69
+     ],
+     "summarization": [
+      11,
+      66
+     ],
+     "tasks,": [
+      7
+     ],
+     "that": [
+      16,
+      57
+     ],
+     "the": [
+      38,
+      44,
+      47,
+      60
+     ],
+     "this": [
+      33
+     ],
+     "transformer-based": [
+      13
+     ],
+     "understanding": [
+      4
+     ],
+     "understudied.": [
+      31
+     ],
+     "we": [
+      35
+     ],
+     "which": [
+      43
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I142476485"
+        ],
+        "raw_affiliation_string": "École Polytechnique ,"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210139461"
+        ],
+        "raw_affiliation_string": "LIX - Laboratoire d'informatique de l'École polytechnique [Palaiseau] (1 Rue Honoré d’Estienne d’Orves, Bâtiment Alain Turing, 91120 Palaiseau - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Moussa Kamal Eddine",
+       "id": "https://openalex.org/A5046383980",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "École Polytechnique",
+        "id": "https://openalex.org/I142476485",
+        "lineage": [
+         "https://openalex.org/I142476485",
+         "https://openalex.org/I4210145102"
+        ],
+        "ror": "https://ror.org/05hy3tk52",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire d'Informatique de l'École Polytechnique",
+        "id": "https://openalex.org/I4210139461",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I142476485",
+         "https://openalex.org/I4210139461",
+         "https://openalex.org/I4210145102",
+         "https://openalex.org/I4210159245"
+        ],
+        "ror": "https://ror.org/04afed728",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "École Polytechnique ,",
+       "LIX - Laboratoire d'informatique de l'École polytechnique [Palaiseau] (1 Rue Honoré d’Estienne d’Orves, Bâtiment Alain Turing, 91120 Palaiseau - France)"
+      ],
+      "raw_author_name": "Moussa Kamal Eddine",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I4210091279",
+         "https://openalex.org/I4210156583"
+        ],
+        "raw_affiliation_string": "Université Sorbonne Paris Nord -CNRS UMR 7030 ,"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210091279",
+         "https://openalex.org/I4210156583"
+        ],
+        "raw_affiliation_string": "LIPN - Laboratoire d'Informatique de Paris-Nord (Institut Galilée, Université Paris 13, 99 avenue Jean-Baptiste Clément, F-93430, Villetaneuse - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Nadi Tomeh",
+       "id": "https://openalex.org/A5007428477",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1813-3579"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1813-3579",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Centre National de la Recherche Scientifique",
+        "id": "https://openalex.org/I1294671590",
+        "lineage": [
+         "https://openalex.org/I1294671590"
+        ],
+        "ror": "https://ror.org/02feahw73",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Université Sorbonne Paris Nord",
+        "id": "https://openalex.org/I4210091279",
+        "lineage": [
+         "https://openalex.org/I4210091279"
+        ],
+        "ror": "https://ror.org/0199hds37",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire d'Informatique de Paris-Nord",
+        "id": "https://openalex.org/I4210156583",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I4210091279",
+         "https://openalex.org/I4210156583",
+         "https://openalex.org/I4210159245"
+        ],
+        "ror": "https://ror.org/05g1zjw44",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Université Sorbonne Paris Nord -CNRS UMR 7030 ,",
+       "LIPN - Laboratoire d'Informatique de Paris-Nord (Institut Galilée, Université Paris 13, 99 avenue Jean-Baptiste Clément, F-93430, Villetaneuse - France)"
+      ],
+      "raw_author_name": "Nadi Tomeh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I120250893"
+        ],
+        "raw_affiliation_string": "New York University Abu Dhabi ,"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I120250893"
+        ],
+        "raw_affiliation_string": "New York University [Abu Dhabi] (PO Box 129188, Abu Dhabi, United Arab Emirates - United Arab Emirates)"
+       }
+      ],
+      "author": {
+       "display_name": "Nizar Y. Habash",
+       "id": "https://openalex.org/A5084517393",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1831-3457"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1831-3457",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AE"
+      ],
+      "institutions": [
+       {
+        "country_code": "AE",
+        "display_name": "New York University Abu Dhabi",
+        "id": "https://openalex.org/I120250893",
+        "lineage": [
+         "https://openalex.org/I120250893",
+         "https://openalex.org/I57206974"
+        ],
+        "ror": "https://ror.org/00e5k0821",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "New York University Abu Dhabi ,",
+       "New York University [Abu Dhabi] (PO Box 129188, Abu Dhabi, United Arab Emirates - United Arab Emirates)"
+      ],
+      "raw_author_name": "Nizar Habash",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I4210091279",
+         "https://openalex.org/I4210156583"
+        ],
+        "raw_affiliation_string": "Université Sorbonne Paris Nord -CNRS UMR 7030 ,"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210091279",
+         "https://openalex.org/I4210156583"
+        ],
+        "raw_affiliation_string": "LIPN - Laboratoire d'Informatique de Paris-Nord (Institut Galilée, Université Paris 13, 99 avenue Jean-Baptiste Clément, F-93430, Villetaneuse - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Joseph Le Roux",
+       "id": "https://openalex.org/A5113436108",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3889-8536"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3889-8536",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Centre National de la Recherche Scientifique",
+        "id": "https://openalex.org/I1294671590",
+        "lineage": [
+         "https://openalex.org/I1294671590"
+        ],
+        "ror": "https://ror.org/02feahw73",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Université Sorbonne Paris Nord",
+        "id": "https://openalex.org/I4210091279",
+        "lineage": [
+         "https://openalex.org/I4210091279"
+        ],
+        "ror": "https://ror.org/0199hds37",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire d'Informatique de Paris-Nord",
+        "id": "https://openalex.org/I4210156583",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I4210091279",
+         "https://openalex.org/I4210156583",
+         "https://openalex.org/I4210159245"
+        ],
+        "ror": "https://ror.org/05g1zjw44",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Université Sorbonne Paris Nord -CNRS UMR 7030 ,",
+       "LIPN - Laboratoire d'Informatique de Paris-Nord (Institut Galilée, Université Paris 13, 99 avenue Jean-Baptiste Clément, F-93430, Villetaneuse - France)"
+      ],
+      "raw_author_name": "Joseph Le Roux",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I73142707"
+        ],
+        "raw_affiliation_string": "Athens University of Economics and Business"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I142476485"
+        ],
+        "raw_affiliation_string": "École Polytechnique ,"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I73142707"
+        ],
+        "raw_affiliation_string": "AUEB - Athens University of Economics and Business (Patision 76, 10434, Athens - Greece)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210139461"
+        ],
+        "raw_affiliation_string": "LIX - Laboratoire d'informatique de l'École polytechnique [Palaiseau] (1 Rue Honoré d’Estienne d’Orves, Bâtiment Alain Turing, 91120 Palaiseau - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Michalis Vazirgiannis",
+       "id": "https://openalex.org/A5057695979",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5923-4440"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5923-4440",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "FR",
+       "GR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "École Polytechnique",
+        "id": "https://openalex.org/I142476485",
+        "lineage": [
+         "https://openalex.org/I142476485",
+         "https://openalex.org/I4210145102"
+        ],
+        "ror": "https://ror.org/05hy3tk52",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire d'Informatique de l'École Polytechnique",
+        "id": "https://openalex.org/I4210139461",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I142476485",
+         "https://openalex.org/I4210139461",
+         "https://openalex.org/I4210145102",
+         "https://openalex.org/I4210159245"
+        ],
+        "ror": "https://ror.org/04afed728",
+        "type": "facility"
+       },
+       {
+        "country_code": "GR",
+        "display_name": "Athens University of Economics and Business",
+        "id": "https://openalex.org/I73142707",
+        "lineage": [
+         "https://openalex.org/I73142707"
+        ],
+        "ror": "https://ror.org/03s262162",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Athens University of Economics and Business",
+       "École Polytechnique ,",
+       "AUEB - Athens University of Economics and Business (Patision 76, 10434, Athens - Greece)",
+       "LIX - Laboratoire d'informatique de l'École polytechnique [Palaiseau] (1 Rue Honoré d’Estienne d’Orves, Bâtiment Alain Turing, 91120 Palaiseau - France)"
+      ],
+      "raw_author_name": "Michalis Vazirgiannis",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2022.wanlp-1.4",
+    "id": "https://openalex.org/W4385573810",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2022.wanlp-1.4",
+     "id": "doi:10.18653/v1/2022.wanlp-1.4",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2022.wanlp-1.4",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2022.wanlp-1.4.pdf",
+     "raw_source_name": "Proceedings of the Seventh Arabic Natural Language Processing Workshop (WANLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Arabic Natural Language Processing Workshop (WANLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407085968",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NATS)": [
+      158
+     ],
+     "(seq2seq)": [
+      11
+     ],
+     "Abstractive": [
+      155
+     ],
+     "An": [
+      165
+     ],
+     "As": [
+      141
+     ],
+     "Bytecup.": [
+      207
+     ],
+     "CNN/Daily": [
+      177
+     ],
+     "Finally,": [
+      190
+     ],
+     "Generally": [
+      47
+     ],
+     "Hence,": [
+      131
+     ],
+     "In": [
+      0,
+      80
+     ],
+     "Mail": [
+      178
+     ],
+     "Many": [
+      19
+     ],
+     "NATS": [
+      197
+     ],
+     "Neural": [
+      154
+     ],
+     "Newsroom": [
+      205
+     ],
+     "Several": [
+      109
+     ],
+     "Summarizer": [
+      157
+     ],
+     "Text": [
+      156
+     ],
+     "There": [
+      66
+     ],
+     "a": [
+      15,
+      78,
+      85,
+      135
+     ],
+     "abstractive": [
+      6,
+      94,
+      128,
+      162
+     ],
+     "algorithms.": [
+      108
+     ],
+     "also": [
+      68,
+      133,
+      147
+     ],
+     "an": [
+      149
+     ],
+     "and": [
+      40,
+      43,
+      64,
+      74,
+      105,
+      117,
+      124,
+      206
+     ],
+     "applied": [
+      126
+     ],
+     "are": [
+      67
+     ],
+     "article,": [
+      82
+     ],
+     "as": [
+      37,
+      72,
+      121
+     ],
+     "been": [
+      23,
+      171
+     ],
+     "benchmark": [
+      192
+     ],
+     "brief": [
+      136
+     ],
+     "capable": [
+      31
+     ],
+     "categories:": [
+      59
+     ],
+     "challenges,": [
+      35
+     ],
+     "components.": [
+      189
+     ],
+     "comprehensive": [
+      86
+     ],
+     "concerns,": [
+      70
+     ],
+     "conducted": [
+      172
+     ],
+     "dataset": [
+      179
+     ],
+     "datasets,": [
+      203
+     ],
+     "decoding/generation.": [
+      65
+     ],
+     "develop": [
+      148
+     ],
+     "differ": [
+      53
+     ],
+     "different": [
+      34,
+      90,
+      186
+     ],
+     "effectiveness": [
+      183
+     ],
+     "efficiency": [
+      73
+     ],
+     "examine": [
+      181
+     ],
+     "experiments": [
+      169
+     ],
+     "extensive": [
+      166
+     ],
+     "few": [
+      3
+     ],
+     "first": [
+      112
+     ],
+     "fluency": [
+      39
+     ],
+     "for": [
+      76,
+      93,
+      114,
+      160
+     ],
+     "from": [
+      97
+     ],
+     "gained": [
+      14
+     ],
+     "generate": [
+      44
+     ],
+     "generation": [
+      107,
+      118
+     ],
+     "handling": [
+      33
+     ],
+     "have": [
+      13,
+      22,
+      170
+     ],
+     "high-quality": [
+      45
+     ],
+     "human": [
+      41
+     ],
+     "implemented": [
+      195
+     ],
+     "improve": [
+      26
+     ],
+     "in": [
+      54,
+      196
+     ],
+     "inference,": [
+      63
+     ],
+     "interesting": [
+      20
+     ],
+     "language": [
+      115
+     ],
+     "later": [
+      125
+     ],
+     "library,": [
+      152
+     ],
+     "literature": [
+      87
+     ],
+     "lot": [
+      16
+     ],
+     "machine": [
+      122
+     ],
+     "making": [
+      29
+     ],
+     "model.": [
+      79
+     ],
+     "modeling": [
+      116
+     ],
+     "models": [
+      12,
+      92,
+      110,
+      194
+     ],
+     "models,": [
+      28
+     ],
+     "models.": [
+      140
+     ],
+     "most": [
+      49
+     ],
+     "namely,": [
+      153,
+      204
+     ],
+     "network": [
+      60,
+      101,
+      188
+     ],
+     "neural": [
+      5,
+      187
+     ],
+     "of": [
+      17,
+      32,
+      50,
+      56,
+      100,
+      138,
+      143,
+      168,
+      184
+     ],
+     "on": [
+      89,
+      173,
+      198
+     ],
+     "one": [
+      55
+     ],
+     "open": [
+      150
+     ],
+     "other": [
+      69
+     ],
+     "parallelism": [
+      75
+     ],
+     "parameter": [
+      62
+     ],
+     "part": [
+      142
+     ],
+     "past": [
+      2
+     ],
+     "popularity.": [
+      18
+     ],
+     "proposed": [
+      24,
+      113
+     ],
+     "provide": [
+      84,
+      134
+     ],
+     "readability,": [
+      42
+     ],
+     "recently": [
+      201
+     ],
+     "released": [
+      202
+     ],
+     "review": [
+      137
+     ],
+     "saliency,": [
+      38
+     ],
+     "seq2seq": [
+      27,
+      91
+     ],
+     "sequence-to-sequence": [
+      10
+     ],
+     "set": [
+      167
+     ],
+     "several": [
+      185
+     ],
+     "source": [
+      151
+     ],
+     "speaking,": [
+      48
+     ],
+     "strategies,": [
+      104
+     ],
+     "structure,": [
+      61
+     ],
+     "structures,": [
+      102
+     ],
+     "such": [
+      36,
+      71,
+      120
+     ],
+     "summaries.": [
+      46
+     ],
+     "summarization": [
+      8,
+      96
+     ],
+     "summarization.": [
+      130,
+      164
+     ],
+     "summary": [
+      106
+     ],
+     "survey": [
+      88
+     ],
+     "survey,": [
+      145
+     ],
+     "tasks,": [
+      119
+     ],
+     "techniques": [
+      21,
+      52
+     ],
+     "text": [
+      7,
+      95,
+      129,
+      163
+     ],
+     "the": [
+      1,
+      98,
+      161,
+      174,
+      182,
+      199
+     ],
+     "them": [
+      30
+     ],
+     "these": [
+      51,
+      57,
+      139
+     ],
+     "this": [
+      81,
+      144
+     ],
+     "three": [
+      58
+     ],
+     "to": [
+      25,
+      127,
+      180
+     ],
+     "toolkit,": [
+      159
+     ],
+     "training": [
+      77,
+      103
+     ],
+     "translation,": [
+      123
+     ],
+     "two": [
+      193,
+      200
+     ],
+     "used": [
+      176
+     ],
+     "viewpoint": [
+      99
+     ],
+     "we": [
+      83,
+      132,
+      146,
+      191
+     ],
+     "were": [
+      111
+     ],
+     "widely": [
+      175
+     ],
+     "with": [
+      9
+     ],
+     "years,": [
+      4
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Tian Shi",
+       "id": "https://openalex.org/A5019616632",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7604-5665"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7604-5665",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Tian Shi",
+      "raw_orcid": "https://orcid.org/0000-0002-7604-5665"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Yaser Keneshloo",
+       "id": "https://openalex.org/A5012282263",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1962-2542"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1962-2542",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Yaser Keneshloo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Naren Ramakrishnan",
+       "id": "https://openalex.org/A5035052603",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1821-9743"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1821-9743",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Naren Ramakrishnan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Virginia Tech, Arlington, VA"
+       }
+      ],
+      "author": {
+       "display_name": "Chandan K. A. Reddy",
+       "id": "https://openalex.org/A5001022750",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2839-3662"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2839-3662",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Virginia Tech, Arlington, VA"
+      ],
+      "raw_author_name": "Chandan K. Reddy",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3419106",
+    "id": "https://openalex.org/W3119920397",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3419106",
+     "id": "doi:10.1145/3419106",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3419106",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3419106",
+     "raw_source_name": "ACM/IMS Transactions on Data Science",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM/IMS Transactions on Data Science",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4210185969",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2577-3224",
+       "2691-1922"
+      ],
+      "issn_l": "2577-3224",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Neural Abstractive Text Summarization with Sequence-to-Sequence Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(ConvS2S)": [
+      23
+     ],
+     "(SCST)": [
+      30
+     ],
+     "DUC-2004,": [
+      98
+     ],
+     "Gigaword,": [
+      97
+     ],
+     "In": [
+      0
+     ],
+     "LCSTS": [
+      100
+     ],
+     "On": [
+      58
+     ],
+     "ROUGE,": [
+      77
+     ],
+     "SCST,": [
+      65
+     ],
+     "The": [
+      102
+     ],
+     "Through": [
+      33
+     ],
+     "We": [
+      86
+     ],
+     "a": [
+      5,
+      53
+     ],
+     "abstractive": [
+      114
+     ],
+     "alignment,": [
+      40
+     ],
+     "also": [
+      79
+     ],
+     "and": [
+      25,
+      38,
+      47,
+      99
+     ],
+     "approach": [
+      8,
+      42
+     ],
+     "attending": [
+      35
+     ],
+     "automatic": [
+      12
+     ],
+     "avoids": [
+      80
+     ],
+     "bias": [
+      83
+     ],
+     "biased": [
+      54
+     ],
+     "by": [
+      15
+     ],
+     "can": [
+      43
+     ],
+     "carry": [
+      87
+     ],
+     "coherence,": [
+      45
+     ],
+     "convolutional": [
+      21
+     ],
+     "datasets.": [
+      101
+     ],
+     "deep": [
+      6
+     ],
+     "demonstrate": [
+      105
+     ],
+     "directly": [
+      66
+     ],
+     "diversity,": [
+      46
+     ],
+     "during": [
+      84
+     ],
+     "empirical": [
+      103
+     ],
+     "evaluation": [
+      91
+     ],
+     "experimental": [
+      90
+     ],
+     "exposure": [
+      82
+     ],
+     "for": [
+      31
+     ],
+     "generated": [
+      50
+     ],
+     "generation": [
+      56
+     ],
+     "hand,": [
+      61
+     ],
+     "improve": [
+      44
+     ],
+     "in": [
+      112
+     ],
+     "incorporating": [
+      16
+     ],
+     "inference.": [
+      85
+     ],
+     "information": [
+      18
+     ],
+     "informativeness": [
+      48
+     ],
+     "into": [
+      19
+     ],
+     "jointly": [
+      34
+     ],
+     "learning": [
+      7
+     ],
+     "like": [
+      64
+     ],
+     "mechanism.": [
+      57
+     ],
+     "method": [
+      111
+     ],
+     "methods": [
+      94
+     ],
+     "metric": [
+      76
+     ],
+     "model": [
+      24,
+      70
+     ],
+     "non-differentiable": [
+      75
+     ],
+     "of": [
+      49,
+      108
+     ],
+     "optimization.": [
+      32
+     ],
+     "optimizes": [
+      67
+     ],
+     "other": [
+      60
+     ],
+     "our": [
+      41,
+      109
+     ],
+     "out": [
+      88
+     ],
+     "over": [
+      95
+     ],
+     "paper,": [
+      2
+     ],
+     "probability": [
+      55
+     ],
+     "propose": [
+      4
+     ],
+     "proposed": [
+      69,
+      110
+     ],
+     "reinforcement": [
+      62
+     ],
+     "respect": [
+      72
+     ],
+     "results": [
+      104
+     ],
+     "self-critical": [
+      27
+     ],
+     "sequence": [
+      28
+     ],
+     "sequence-to-sequence": [
+      22
+     ],
+     "state-of-the-art": [
+      93
+     ],
+     "summaries": [
+      51
+     ],
+     "summarization": [
+      13
+     ],
+     "summarization.": [
+      115
+     ],
+     "superiority": [
+      107
+     ],
+     "tackle": [
+      10
+     ],
+     "tasks": [
+      14
+     ],
+     "the": [
+      11,
+      20,
+      59,
+      68,
+      74,
+      81,
+      89,
+      96,
+      106,
+      113
+     ],
+     "this": [
+      1
+     ],
+     "to": [
+      9,
+      36,
+      73
+     ],
+     "topic": [
+      17
+     ],
+     "topics": [
+      37
+     ],
+     "training": [
+      29
+     ],
+     "training,": [
+      63
+     ],
+     "using": [
+      26
+     ],
+     "via": [
+      52
+     ],
+     "we": [
+      3
+     ],
+     "which": [
+      78
+     ],
+     "with": [
+      71,
+      92
+     ],
+     "word-level": [
+      39
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent Data Center of SNG"
+       }
+      ],
+      "author": {
+       "display_name": "Li Wang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent Data Center of SNG"
+      ],
+      "raw_author_name": "Li Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I35440088"
+        ],
+        "raw_affiliation_string": "ETH Zürich"
+       }
+      ],
+      "author": {
+       "display_name": "Junlin Yao",
+       "id": "https://openalex.org/A5101821408",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1958-6913"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1958-6913",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CH"
+      ],
+      "institutions": [
+       {
+        "country_code": "CH",
+        "display_name": "ETH Zurich",
+        "id": "https://openalex.org/I35440088",
+        "lineage": [
+         "https://openalex.org/I2799323385",
+         "https://openalex.org/I35440088"
+        ],
+        "ror": "https://ror.org/05a28rw58",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ETH Zürich"
+      ],
+      "raw_author_name": "Junlin Yao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Columbia University"
+       }
+      ],
+      "author": {
+       "display_name": "Yunzhe Tao",
+       "id": "https://openalex.org/A5005542105",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5819-5304"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5819-5304",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Columbia University",
+        "id": "https://openalex.org/I78577930",
+        "lineage": [
+         "https://openalex.org/I78577930"
+        ],
+        "ror": "https://ror.org/00hj8s172",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Columbia University"
+      ],
+      "raw_author_name": "Yunzhe Tao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent Data Center of SNG"
+       }
+      ],
+      "author": {
+       "display_name": "Zhong Li",
+       "id": "https://openalex.org/A5100664779",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3849-3416"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3849-3416",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent Data Center of SNG"
+      ],
+      "raw_author_name": "Li Zhong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent AI Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Liu",
+       "id": "https://openalex.org/A5100431792",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3865-8145",
+        "https://orcid.org/0000-0002-7196-0944",
+        "https://orcid.org/0009-0007-8564-2393"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3865-8145",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab"
+      ],
+      "raw_author_name": "Wei Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Columbia University"
+       }
+      ],
+      "author": {
+       "display_name": "Qiang Du",
+       "id": "https://openalex.org/A5056115552",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1067-8937"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1067-8937",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Columbia University",
+        "id": "https://openalex.org/I78577930",
+        "lineage": [
+         "https://openalex.org/I78577930"
+        ],
+        "ror": "https://ror.org/00hj8s172",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Columbia University"
+      ],
+      "raw_author_name": "Qiang Du",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.24963/ijcai.2018/619",
+    "id": "https://openalex.org/W2964032708",
+    "primary_location": {
+     "doi": "https://doi.org/10.24963/ijcai.2018/619",
+     "id": "doi:10.24963/ijcai.2018/619",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.24963/ijcai.2018/619",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://www.ijcai.org/proceedings/2018/0619.pdf",
+     "raw_source_name": "Proceedings of the Twenty-Seventh International Joint Conference on Artificial Intelligence",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Joint Conference on Artificial Intelligence",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419999",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2018,
+    "title": "A Reinforced Topic-Aware Convolutional Sequence-to-Sequence Model for Abstractive Text Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(seq-to-seq)": [
+      2
+     ],
+     "1.33": [
+      162
+     ],
+     "Although": [
+      17
+     ],
+     "CNN/DM": [
+      133,
+      150
+     ],
+     "Experimental": [
+      115
+     ],
+     "In": [
+      53
+     ],
+     "Moreover,": [
+      147
+     ],
+     "Pre-trained": [
+      0
+     ],
+     "ROUGE-L.": [
+      165
+     ],
+     "We": [
+      81
+     ],
+     "XSum": [
+      135
+     ],
+     "a": [
+      84,
+      90,
+      95,
+      99,
+      103,
+      125
+     ],
+     "abstractive": [
+      15,
+      21
+     ],
+     "accuracy": [
+      8
+     ],
+     "additional": [
+      112
+     ],
+     "also": [
+      38,
+      82
+     ],
+     "an": [
+      111
+     ],
+     "and": [
+      102,
+      134
+     ],
+     "as": [
+      110
+     ],
+     "be": [
+      48
+     ],
+     "been": [
+      24
+     ],
+     "best-performed": [
+      159
+     ],
+     "both": [
+      131
+     ],
+     "by": [
+      27,
+      161
+     ],
+     "can": [
+      37
+     ],
+     "clear": [
+      34
+     ],
+     "combination": [
+      86,
+      122,
+      154
+     ],
+     "combining": [
+      61
+     ],
+     "consisting": [
+      88
+     ],
+     "corpora.": [
+      146
+     ],
+     "dataset,": [
+      151
+     ],
+     "datasets": [
+      136
+     ],
+     "effectiveness": [
+      59
+     ],
+     "even": [
+      137
+     ],
+     "exceeded": [
+      156
+     ],
+     "experiments.": [
+      80
+     ],
+     "extensive": [
+      79
+     ],
+     "extracts": [
+      94
+     ],
+     "fine-tuned": [
+      127
+     ],
+     "fine-tuning": [
+      28
+     ],
+     "fluency": [
+      19
+     ],
+     "for": [
+      148
+     ],
+     "from": [
+      98
+     ],
+     "generation": [
+      12
+     ],
+     "greatly": [
+      25
+     ],
+     "has": [
+      23
+     ],
+     "have": [
+      4
+     ],
+     "identify": [
+      39,
+      65
+     ],
+     "if": [
+      138
+     ],
+     "important": [
+      41,
+      67
+     ],
+     "improved": [
+      6,
+      26
+     ],
+     "in": [
+      50
+     ],
+     "included": [
+      49
+     ],
+     "including": [
+      14
+     ],
+     "input": [
+      113
+     ],
+     "investigated": [
+      57
+     ],
+     "is": [
+      32,
+      142
+     ],
+     "it": [
+      31
+     ],
+     "language": [
+      11
+     ],
+     "large-scale": [
+      145
+     ],
+     "model": [
+      87,
+      92,
+      105,
+      129,
+      141,
+      155,
+      160
+     ],
+     "models": [
+      3,
+      63,
+      77,
+      123
+     ],
+     "models,": [
+      30
+     ],
+     "most": [
+      119
+     ],
+     "new": [
+      85
+     ],
+     "not": [
+      33
+     ],
+     "of": [
+      9,
+      20,
+      43,
+      60,
+      69,
+      89,
+      120
+     ],
+     "on": [
+      130,
+      144,
+      164
+     ],
+     "outperformed": [
+      124
+     ],
+     "parts": [
+      42,
+      68
+     ],
+     "points": [
+      163
+     ],
+     "pre-trained": [
+      75,
+      143
+     ],
+     "previous": [
+      158
+     ],
+     "proposed": [
+      83,
+      153
+     ],
+     "results": [
+      116
+     ],
+     "saliency": [
+      62,
+      91
+     ],
+     "seq-to-seq": [
+      76,
+      104,
+      128,
+      140
+     ],
+     "sequence": [
+      97,
+      109
+     ],
+     "sequence-to-sequence": [
+      1
+     ],
+     "several": [
+      10
+     ],
+     "showed": [
+      117
+     ],
+     "significantly": [
+      5
+     ],
+     "simple": [
+      126
+     ],
+     "source": [
+      45,
+      71,
+      100
+     ],
+     "study,": [
+      55
+     ],
+     "summarization": [
+      22
+     ],
+     "summarization.": [
+      16
+     ],
+     "summary.": [
+      52
+     ],
+     "takes": [
+      107
+     ],
+     "tasks,": [
+      13
+     ],
+     "text": [
+      46,
+      72,
+      101
+     ],
+     "text.": [
+      114
+     ],
+     "that": [
+      64,
+      93,
+      106,
+      118
+     ],
+     "the": [
+      7,
+      18,
+      40,
+      44,
+      51,
+      58,
+      66,
+      70,
+      74,
+      108,
+      121,
+      132,
+      139,
+      149,
+      152,
+      157
+     ],
+     "these": [
+      29
+     ],
+     "they": [
+      36
+     ],
+     "this": [
+      54
+     ],
+     "through": [
+      78
+     ],
+     "to": [
+      47
+     ],
+     "token": [
+      96
+     ],
+     "we": [
+      56
+     ],
+     "whether": [
+      35
+     ],
+     "with": [
+      73
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Itsumi Saito",
+       "id": "https://openalex.org/A5008842415",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Saito, Itsumi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Kyosuke Nishida",
+       "id": "https://openalex.org/A5110780218",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8443-0651"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8443-0651",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Nishida, Kyosuke",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Kosuke Nishida",
+       "id": "https://openalex.org/A5053698849",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Nishida, Kosuke",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Junji Tomita",
+       "id": "https://openalex.org/A5011964003",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Tomita, Junji",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2003.13028",
+    "id": "https://openalex.org/W3013444301",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2003.13028",
+     "id": "pmh:oai:arXiv.org:2003.13028",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2003.13028",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2003.13028",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Abstractive Summarization with Combination of Pre-trained Sequence-to-Sequence and Saliency Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Seq2Seq)": [
+      60
+     ],
+     "(e.g.,": [
+      81,
+      90
+     ],
+     "Accordingly,": [
+      29
+     ],
+     "Additionally,": [
+      226
+     ],
+     "BART": [
+      91
+     ],
+     "BERT": [
+      132,
+      257,
+      262
+     ],
+     "BERT,": [
+      83
+     ],
+     "English": [
+      129
+     ],
+     "GPT,": [
+      82
+     ],
+     "In": [
+      157
+     ],
+     "It": [
+      251
+     ],
+     "Lastly,": [
+      271
+     ],
+     "Lately,": [
+      47
+     ],
+     "MLSum,": [
+      179
+     ],
+     "Monolingual": [
+      131
+     ],
+     "ROUGE": [
+      247
+     ],
+     "Seq2Seq": [
+      88,
+      137,
+      165
+     ],
+     "T5).": [
+      93
+     ],
+     "TR-News": [
+      177
+     ],
+     "The": [
+      0
+     ],
+     "Then,": [
+      185
+     ],
+     "There": [
+      65
+     ],
+     "These": [
+      94
+     ],
+     "Turkish": [
+      175
+     ],
+     "Turkish.": [
+      156,
+      250
+     ],
+     "Unfortunately,": [
+      120
+     ],
+     "We": [
+      206
+     ],
+     "Web": [
+      13
+     ],
+     "XLM)": [
+      85
+     ],
+     "a": [
+      23,
+      215
+     ],
+     "abstractive": [
+      55
+     ],
+     "across": [
+      267
+     ],
+     "activity.": [
+      28
+     ],
+     "addressed": [
+      97
+     ],
+     "advances": [
+      50
+     ],
+     "all": [
+      265,
+      268
+     ],
+     "amount": [
+      2,
+      217
+     ],
+     "an": [
+      35
+     ],
+     "analysis": [
+      230
+     ],
+     "and": [
+      26,
+      84,
+      86,
+      92,
+      103,
+      112,
+      134,
+      167,
+      178,
+      194,
+      241,
+      278
+     ],
+     "are": [
+      283
+     ],
+     "as": [
+      74,
+      109,
+      155
+     ],
+     "attempts": [
+      123
+     ],
+     "attention": [
+      43
+     ],
+     "automatic": [
+      30
+     ],
+     "available": [
+      10
+     ],
+     "baselines": [
+      197
+     ],
+     "become": [
+      34
+     ],
+     "been": [
+      67,
+      140
+     ],
+     "both": [
+      204
+     ],
+     "by": [
+      40
+     ],
+     "certain": [
+      98
+     ],
+     "challenges": [
+      107
+     ],
+     "challenging,": [
+      24
+     ],
+     "cross-dataset": [
+      235
+     ],
+     "datasets": [
+      193
+     ],
+     "datasets,": [
+      176
+     ],
+     "datasets.": [
+      205,
+      270
+     ],
+     "deep": [
+      52
+     ],
+     "documents": [
+      9
+     ],
+     "effect": [
+      243
+     ],
+     "enable": [
+      115
+     ],
+     "establish": [
+      195
+     ],
+     "evaluations": [
+      248,
+      273
+     ],
+     "evaluations,": [
+      236
+     ],
+     "extensive": [
+      229
+     ],
+     "field": [
+      37
+     ],
+     "finding": [
+      16
+     ],
+     "fluency,": [
+      111
+     ],
+     "for": [
+      180,
+      198,
+      220,
+      249
+     ],
+     "from": [
+      44
+     ],
+     "gained": [
+      63
+     ],
+     "gaining": [
+      41
+     ],
+     "generated": [
+      276
+     ],
+     "generating": [
+      116
+     ],
+     "generation": [
+      201,
+      239
+     ],
+     "hard": [
+      196
+     ],
+     "has": [
+      14,
+      33,
+      62,
+      214
+     ],
+     "have": [
+      66,
+      96,
+      104,
+      139
+     ],
+     "higher": [
+      117
+     ],
+     "importance": [
+      219
+     ],
+     "important": [
+      36
+     ],
+     "improved": [
+      105
+     ],
+     "improvements": [
+      69,
+      95
+     ],
+     "in": [
+      5,
+      51,
+      70,
+      100,
+      151,
+      191,
+      246
+     ],
+     "including": [
+      234
+     ],
+     "increase": [
+      4
+     ],
+     "information": [
+      21,
+      190
+     ],
+     "input": [
+      210
+     ],
+     "into": [
+      22
+     ],
+     "is": [
+      252
+     ],
+     "language": [
+      79
+     ],
+     "language.": [
+      130
+     ],
+     "languages": [
+      153
+     ],
+     "large-scale": [
+      174
+     ],
+     "learning,": [
+      53
+     ],
+     "limited": [
+      126
+     ],
+     "low-resource": [
+      152
+     ],
+     "make": [
+      161
+     ],
+     "many": [
+      68
+     ],
+     "models": [
+      61,
+      72,
+      80,
+      89,
+      133,
+      138,
+      150,
+      166,
+      213,
+      233,
+      258,
+      263,
+      282
+     ],
+     "monolingual": [
+      256
+     ],
+     "mostly": [
+      125
+     ],
+     "multilingual": [
+      135,
+      261
+     ],
+     "neural": [
+      54,
+      101
+     ],
+     "number": [
+      7
+     ],
+     "obtain": [
+      168
+     ],
+     "of": [
+      3,
+      8,
+      20,
+      38,
+      77,
+      163,
+      218,
+      223,
+      231,
+      244,
+      274,
+      280
+     ],
+     "on": [
+      11,
+      171,
+      203,
+      264
+     ],
+     "opportunity": [
+      145
+     ],
+     "options,": [
+      240
+     ],
+     "outperform": [
+      259
+     ],
+     "piece": [
+      19
+     ],
+     "popularity.": [
+      64
+     ],
+     "preprocessing": [
+      245
+     ],
+     "pretrained": [
+      78,
+      87,
+      136,
+      164
+     ],
+     "provide": [
+      228
+     ],
+     "provided.": [
+      284
+     ],
+     "providing": [
+      143
+     ],
+     "qualitative": [
+      272
+     ],
+     "quality": [
+      118
+     ],
+     "recently": [
+      142
+     ],
+     "released": [
+      141
+     ],
+     "relevant": [
+      18
+     ],
+     "research": [
+      122
+     ],
+     "researchers.": [
+      46
+     ],
+     "results": [
+      170
+     ],
+     "saliency,": [
+      110
+     ],
+     "semantics": [
+      113
+     ],
+     "sequence-to-sequence": [
+      59
+     ],
+     "shortcomings": [
+      99
+     ],
+     "show": [
+      207
+     ],
+     "shown": [
+      253
+     ],
+     "significant": [
+      42
+     ],
+     "state-of-the-art": [
+      149,
+      169
+     ],
+     "study": [
+      39
+     ],
+     "study,": [
+      159
+     ],
+     "substantial": [
+      216
+     ],
+     "success": [
+      222
+     ],
+     "such": [
+      73,
+      108,
+      148,
+      154,
+      224
+     ],
+     "summaries": [
+      277
+     ],
+     "summaries.": [
+      119
+     ],
+     "summarization": [
+      32,
+      57,
+      102,
+      183
+     ],
+     "task": [
+      202
+     ],
+     "task.": [
+      184
+     ],
+     "tasks": [
+      266
+     ],
+     "tasks.": [
+      225
+     ],
+     "tedious,": [
+      25
+     ],
+     "text": [
+      31,
+      56,
+      182,
+      238
+     ],
+     "that": [
+      208,
+      254
+     ],
+     "the": [
+      6,
+      12,
+      17,
+      45,
+      49,
+      75,
+      128,
+      144,
+      172,
+      181,
+      188,
+      192,
+      199,
+      209,
+      212,
+      221,
+      232,
+      242,
+      255,
+      260,
+      269,
+      275,
+      281
+     ],
+     "these": [
+      71,
+      121
+     ],
+     "this": [
+      158
+     ],
+     "time-consuming": [
+      27
+     ],
+     "title": [
+      189,
+      200
+     ],
+     "titles": [
+      279
+     ],
+     "to": [
+      127,
+      146,
+      211
+     ],
+     "tremendous": [
+      1
+     ],
+     "turned": [
+      15
+     ],
+     "two": [
+      173
+     ],
+     "upon": [
+      106
+     ],
+     "use": [
+      76,
+      162
+     ],
+     "utilize": [
+      147,
+      187
+     ],
+     "various": [
+      237
+     ],
+     "we": [
+      160,
+      186,
+      227
+     ],
+     "were": [
+      124
+     ],
+     "which": [
+      114
+     ],
+     "with": [
+      48,
+      58
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405392"
+        ],
+        "raw_affiliation_string": "Department of Computer Engineering, Boğaziçi University, Bebek, 34342 Istanbul, Turkey"
+       }
+      ],
+      "author": {
+       "display_name": "Batuhan Baykara",
+       "id": "https://openalex.org/A5004482136",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8549-6380"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8549-6380",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "TR"
+      ],
+      "institutions": [
+       {
+        "country_code": "TR",
+        "display_name": "Boğaziçi University",
+        "id": "https://openalex.org/I4405392",
+        "lineage": [
+         "https://openalex.org/I4405392"
+        ],
+        "ror": "https://ror.org/03z9tma90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Computer Engineering, Boğaziçi University, Bebek, 34342 Istanbul, Turkey"
+      ],
+      "raw_author_name": "Batuhan Baykara",
+      "raw_orcid": "https://orcid.org/0000-0001-8549-6380"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405392"
+        ],
+        "raw_affiliation_string": "Department of Computer Engineering, Boğaziçi University, Bebek, 34342 Istanbul, Turkey"
+       }
+      ],
+      "author": {
+       "display_name": "Tunga Güngör",
+       "id": "https://openalex.org/A5030496360",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9448-9422"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9448-9422",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "TR"
+      ],
+      "institutions": [
+       {
+        "country_code": "TR",
+        "display_name": "Boğaziçi University",
+        "id": "https://openalex.org/I4405392",
+        "lineage": [
+         "https://openalex.org/I4405392"
+        ],
+        "ror": "https://ror.org/03z9tma90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Engineering, Boğaziçi University, Bebek, 34342 Istanbul, Turkey"
+      ],
+      "raw_author_name": "Tunga Güngör",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1017/s1351324922000195",
+    "id": "https://openalex.org/W4280583607",
+    "primary_location": {
+     "doi": "https://doi.org/10.1017/s1351324922000195",
+     "id": "doi:10.1017/s1351324922000195",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1017/s1351324922000195",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B2A0C3F5A7EE2A4AA2844B3AD3A66748/S1351324922000195a.pdf/div-class-title-turkish-abstractive-text-summarization-using-pretrained-sequence-to-sequence-models-div.pdf",
+     "raw_source_name": "Natural Language Engineering",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Natural Language Engineering",
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "host_organization_name": "Cambridge University Press",
+      "id": "https://openalex.org/S18088403",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1351-3249",
+       "1469-8110"
+      ],
+      "issn_l": "1351-3249",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-3",
+       "poland-140",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Turkish abstractive text summarization using pretrained sequence-to-sequence models"
+   }
+  ]
+ }
+}

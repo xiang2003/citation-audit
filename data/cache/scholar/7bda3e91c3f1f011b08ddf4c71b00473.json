@@ -1,0 +1,533 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.7916/d8pg213k",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 22,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.7916/d8pg213k",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.7916/d8pg213k"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.7916%2Fd8pg213k",
+    "x_new_oql": "get works where DOI is https://doi.org/10.7916/d8pg213k"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "BLEU.": [
+      55
+     ],
+     "Both": [
+      14
+     ],
+     "Despite": [
+      34
+     ],
+     "However,": [
+      96
+     ],
+     "MT": [
+      8,
+      74,
+      93
+     ],
+     "MTeRater": [
+      11,
+      45,
+      57,
+      71,
+      90
+     ],
+     "MTeRater-Plus.": [
+      13
+     ],
+     "MTeRaterPlus,": [
+      65
+     ],
+     "Since": [
+      56
+     ],
+     "This": [
+      79
+     ],
+     "WMT11": [
+      6
+     ],
+     "We": [
+      0
+     ],
+     "a": [
+      47,
+      63,
+      82
+     ],
+     "achieves": [
+      46
+     ],
+     "adequacy": [
+      68
+     ],
+     "alone.": [
+      95
+     ],
+     "also": [
+      98
+     ],
+     "an": [
+      24
+     ],
+     "and": [
+      12,
+      40,
+      77
+     ],
+     "are": [
+      15
+     ],
+     "assess": [
+      31
+     ],
+     "assesses": [
+      59
+     ],
+     "automated": [
+      25
+     ],
+     "build": [
+      62
+     ],
+     "by": [
+      69
+     ],
+     "case.": [
+      113
+     ],
+     "combining": [
+      70
+     ],
+     "comparing": [
+      42
+     ],
+     "correlation": [
+      49,
+      84,
+      110
+     ],
+     "describe": [
+      1
+     ],
+     "designed": [
+      29
+     ],
+     "e": [
+      101
+     ],
+     "e-rater": [
+      22,
+      39
+     ],
+     "either": [
+      89
+     ],
+     "engine": [
+      28
+     ],
+     "equivalent": [
+      53
+     ],
+     "essay": [
+      26
+     ],
+     "evaluation": [
+      9,
+      75
+     ],
+     "every": [
+      112
+     ],
+     "features": [
+      20,
+      37,
+      103
+     ],
+     "from": [
+      21,
+      38
+     ],
+     "has": [
+      81
+     ],
+     "have": [
+      106
+     ],
+     "heuristics.": [
+      78
+     ],
+     "higher": [
+      83
+     ],
+     "human": [
+      51,
+      86
+     ],
+     "impact": [
+      108
+     ],
+     "in": [
+      111
+     ],
+     "incorporates": [
+      67
+     ],
+     "individual": [
+      92
+     ],
+     "machine-learned": [
+      16
+     ],
+     "may": [
+      104
+     ],
+     "meta-metric": [
+      80
+     ],
+     "meta-metric,": [
+      64
+     ],
+     "metrics": [
+      17,
+      76,
+      94
+     ],
+     "not": [
+      105
+     ],
+     "on": [
+      109
+     ],
+     "only": [
+      36,
+      58
+     ],
+     "or": [
+      91
+     ],
+     "other": [
+      73
+     ],
+     "our": [
+      2
+     ],
+     "proﬁciency.": [
+      33
+     ],
+     "rankings": [
+      52,
+      87
+     ],
+     "rater": [
+      102
+     ],
+     "scoring": [
+      27
+     ],
+     "sentencelevel": [
+      48
+     ],
+     "shared": [
+      7
+     ],
+     "signiﬁcant": [
+      107
+     ],
+     "submissions": [
+      3
+     ],
+     "task:": [
+      10
+     ],
+     "than": [
+      88
+     ],
+     "that": [
+      18,
+      66,
+      100
+     ],
+     "the": [
+      5
+     ],
+     "to": [
+      4,
+      30,
+      43,
+      54
+     ],
+     "translations,": [
+      44
+     ],
+     "use": [
+      19
+     ],
+     "using": [
+      35
+     ],
+     "we": [
+      61,
+      97
+     ],
+     "with": [
+      50,
+      72,
+      85
+     ],
+     "without": [
+      41
+     ],
+     "writing": [
+      32
+     ],
+     "®,": [
+      23
+     ],
+     "ﬁnd": [
+      99
+     ],
+     "ﬂuency,": [
+      60
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "[Columbia University, NY]"
+       }
+      ],
+      "author": {
+       "display_name": "Kristen Parton",
+       "id": "https://openalex.org/A5066700713",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Columbia University",
+        "id": "https://openalex.org/I78577930",
+        "lineage": [
+         "https://openalex.org/I78577930"
+        ],
+        "ror": "https://ror.org/00hj8s172",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "[Columbia University, NY]"
+      ],
+      "raw_author_name": "Parton, Kristen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341030882"
+        ],
+        "raw_affiliation_string": "Educational Testing Service , Princeton, NJ"
+       }
+      ],
+      "author": {
+       "display_name": "Joel Tetreault",
+       "id": "https://openalex.org/A5038106045",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-3552-842X"
+       ],
+       "orcid": "https://orcid.org/0009-0003-3552-842X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Educational Testing Service",
+        "id": "https://openalex.org/I1341030882",
+        "lineage": [
+         "https://openalex.org/I1341030882"
+        ],
+        "ror": "https://ror.org/03b5q4637",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Educational Testing Service , Princeton, NJ"
+      ],
+      "raw_author_name": "Tetreault, Joel",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341030882"
+        ],
+        "raw_affiliation_string": "Educational Testing Service , Princeton, NJ"
+       }
+      ],
+      "author": {
+       "display_name": "Nitin Madnani",
+       "id": "https://openalex.org/A5015235744",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9354-6851"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9354-6851",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Educational Testing Service",
+        "id": "https://openalex.org/I1341030882",
+        "lineage": [
+         "https://openalex.org/I1341030882"
+        ],
+        "ror": "https://ror.org/03b5q4637",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Educational Testing Service , Princeton, NJ"
+      ],
+      "raw_author_name": "Madnani, Nitin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I39694355"
+        ],
+        "raw_affiliation_string": "Hunter College of CUNY, New York, NY"
+       }
+      ],
+      "author": {
+       "display_name": "Martin S. Chodorow",
+       "id": "https://openalex.org/A5041834124",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5780-2598"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5780-2598",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Hunter College",
+        "id": "https://openalex.org/I39694355",
+        "lineage": [
+         "https://openalex.org/I39694355"
+        ],
+        "ror": "https://ror.org/00g2xk477",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hunter College of CUNY, New York, NY"
+      ],
+      "raw_author_name": "Chodorow, Martin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.7916/d8pg213k",
+    "id": "https://openalex.org/W2105174485",
+    "primary_location": {
+     "doi": "https://doi.org/10.7916/d8pg213k",
+     "id": "doi:10.7916/d8pg213k",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://doi.org/10.7916/d8pg213k",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": null,
+     "raw_type": "article-journal",
+     "source": {
+      "display_name": "Columbia Academic Commons (Columbia University)",
+      "host_organization": "https://openalex.org/I78577930",
+      "host_organization_lineage": [
+       "https://openalex.org/I78577930"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "Columbia University",
+      "id": "https://openalex.org/S4306402601",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": null
+    },
+    "publication_year": 2011,
+    "title": "E-rating Machine Translation"
+   }
+  ]
+ }
+}

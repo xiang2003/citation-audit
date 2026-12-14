@@ -1,0 +1,158 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t06",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1117,
+    "prompt_tokens": 264
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Kishore Papineni",
+          "Salim Roukos",
+          "Todd Ward",
+          "Wei-Jing Zhu"
+        ],
+        "key": "c1",
+        "title": "BLEU: a Method for Evaluation of Machine Translation",
+        "venue": "ACL",
+        "year": 2002
+      },
+      "c2": {
+        "authors": [
+          "Tianyi Zhang",
+          "Varsha Kishore",
+          "Felix Wu",
+          "Kilian Q. Weinberger",
+          "Yoav Artzi"
+        ],
+        "key": "c2",
+        "title": "BERTScore: Evaluating Text Generation with BERT",
+        "venue": "ICLR",
+        "year": 2020
+      },
+      "c3": {
+        "authors": [
+          "Wei Zhao",
+          "Maxime Peyrard",
+          "Fei Liu",
+          "Yang Gao",
+          "Christian M. Meyer",
+          "Steffen Eger"
+        ],
+        "key": "c3",
+        "title": "MoverScore: Text Generation Evaluating with Contextualized Embeddings and Earth Mover Distance",
+        "venue": "EMNLP",
+        "year": 2019
+      },
+      "c4": {
+        "authors": [
+          "Ricardo Rei",
+          "Craig Stewart",
+          "Ana C Farinha",
+          "Alon Lavie"
+        ],
+        "key": "c4",
+        "title": "COMET: A Neural Framework for MT Evaluation",
+        "venue": "EMNLP",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "Thibault Sellam",
+          "Dipanjan Das",
+          "Ankur P. Parikh"
+        ],
+        "key": "c5",
+        "title": "BLEURT: Learning Robust Metrics for Text Generation",
+        "venue": "ACL",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "Wenxiang Jiao",
+          "Wenxuan Wang",
+          "Jen-tse Huang",
+          "Zhaopeng Tu",
+          "Michael Lyu"
+        ],
+        "key": "c6",
+        "title": "Is ChatGPT a Good Translator? A Preliminary Study",
+        "venue": "arXiv preprint arXiv:2301.08745",
+        "year": 2023
+      },
+      "c7": {
+        "authors": [
+          "Tom Kocmi",
+          "Christian Federmann"
+        ],
+        "key": "c7",
+        "title": "Exploring the Use of Large Language Models for Reference-Free Translation Evaluation",
+        "venue": "WMT",
+        "year": 2023
+      },
+      "c8": {
+        "authors": [
+          "Tom Kocmi",
+          "Rachel Bawden",
+          "Milos Stanojevic",
+          "Christian Federmann",
+          "Alon Lavie",
+          "Barry Haddow"
+        ],
+        "key": "c8",
+        "title": "Findings of the 2023 Conference on Machine Translation (WMT23)",
+        "venue": "WMT",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Traditional machine translation evaluation relied heavily on surface-level n-gram overlap metrics like BLEU [c1], which often correlate poorly with human judgments on semantic equivalence and fluency."
+      },
+      {
+        "cites": [
+          "c2",
+          "c3"
+        ],
+        "text": "To address these limitations, early learned evaluation metrics leveraged contextualized embeddings from masked language models to capture deeper semantic similarities [c2, c3]."
+      },
+      {
+        "cites": [
+          "c4",
+          "c5"
+        ],
+        "text": "Building upon contextual representations, subsequent work introduced reference-free and reference-based metrics that utilize powerful cross-lingual encoders for robust quality estimation [c4, c5]."
+      },
+      {
+        "cites": [
+          "c6",
+          "c7"
+        ],
+        "text": "Large language models have further advanced this domain by reformulating translation evaluation as a generative scoring or direct assessment task [c6, c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Despite these performance gains, ensuring the robustness and interpretability of learned metrics across diverse linguistic domains remains an active area of investigation [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "1f25f3c02f338fe51d8365c0bcab65f88d18b9af1f8da21d93d50779654e3f64",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Traditional machine translation evaluation relied heavily on surface-level n-gram overlap metrics like BLEU [c1], which often correlate poorly with human judgments on semantic equivalence and fluency.\",\n      \"cites\": [\n        \"c1\"\n      ]\n    },\n    {\n      \"text\": \"To address these limitations, early learned evaluation metrics leveraged contextualized embeddings from masked language models to capture deeper semantic similarities [c2, c3].\",\n      \"cites\": [\n        \"c2\",\n        \"c3\"\n      ]\n    },\n    {\n      \"text\": \"Building upon contextual representations, subsequent work introduced reference-free and reference-based metrics that utilize powerful cross-lingual encoders for robust quality estimation [c4, c5].\",\n      \"cites\": [\n        \"c4\",\n        \"c5\"\n      ]\n    },\n    {\n      \"text\": \"Large language models have further advanced this domain by reformulating translation evaluation as a generative scoring or direct assessment task [c6, c7].\",\n      \"cites\": [\n        \"c6\",\n        \"c7\"\n      ]\n    },\n    {\n      \"text\": \"Despite these performance gains, ensuring the robustness and interpretability of learned metrics across diverse linguistic domains remains an active area of investigation [c8].\",\n      \"cites\": [\n        \"c8\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"BLEU: a Method for Evaluation of Machine Translation\",\n      \"authors\": [\n        \"Kishore Papineni\",\n        \"Salim Roukos\",\n        \"Todd Ward\",\n        \"Wei-Jing Zhu\"\n      ],\n      \"year\": 2002,\n      \"venue\": \"ACL\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"BERTScore: Evaluating Text Generation with BERT\",\n      \"authors\": [\n        \"Tianyi Zhang\",\n        \"Varsha Kishore\",\n        \"Felix Wu\",\n        \"Kilian Q. Weinberger\",\n        \"Yoav Artzi\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"ICLR\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"MoverScore: Text Generation Evaluating with Contextualized Embeddings and Earth Mover Distance\",\n      \"authors\": [\n        \"Wei Zhao\",\n        \"Maxime Peyrard\",\n        \"Fei Liu\",\n        \"Yang Gao\",\n        \"Christian M. Meyer\",\n        \"Steffen Eger\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"COMET: A Neural Framework for MT Evaluation\",\n      \"authors\": [\n        \"Ricardo Rei\",\n        \"Craig Stewart\",\n        \"Ana C Farinha\",\n        \"Alon Lavie\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"BLEURT: Learning Robust Metrics for Text Generation\",\n      \"authors\": [\n        \"Thibault Sellam\",\n        \"Dipanjan Das\",\n        \"Ankur P. Parikh\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"ACL\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"Is ChatGPT a Good Translator? A Preliminary Study\",\n      \"authors\": [\n        \"Wenxiang Jiao\",\n        \"Wenxuan Wang\",\n        \"Jen-tse Huang\",\n        \"Zhaopeng Tu\",\n        \"Michael Lyu\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"arXiv preprint arXiv:2301.08745\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"Exploring the Use of Large Language Models for Reference-Free Translation Evaluation\",\n      \"authors\": [\n        \"Tom Kocmi\",\n        \"Christian Federmann\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"WMT\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"Findings of the 2023 Conference on Machine Translation (WMT23)\",\n      \"authors\": [\n        \"Tom Kocmi\",\n        \"Rachel Bawden\",\n        \"Milos Stanojevic\",\n        \"Christian Federmann\",\n        \"Alon Lavie\",\n        \"Barry Haddow\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"WMT\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "evaluation of machine translation with learned metrics",
+  "topic_id": "t06"
+}

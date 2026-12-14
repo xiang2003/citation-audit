@@ -1,0 +1,126 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "qwen2.5-7b/closed/t09",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 673,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 279
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Ilya Sutskever",
+          "Vaswani Ashish",
+          "Nal Kalchbrenner"
+        ],
+        "key": "c1",
+        "title": "Sequence to Sequence Learning with Neural Networks",
+        "venue": "NIPS",
+        "year": 2014
+      },
+      "c2": {
+        "authors": [
+          "Dzmitry Bahdanau",
+          "Kyunghyun Cho",
+          "Yoshua Bengio"
+        ],
+        "key": "c2",
+        "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+        "venue": "ICML",
+        "year": 2015
+      },
+      "c3": {
+        "authors": [
+          "Ashish Vaswani",
+          "Noam Shazeer",
+          "Niki Parmar"
+        ],
+        "key": "c3",
+        "title": "Attention Is All You Need",
+        "venue": "NeurIPS",
+        "year": 2017
+      },
+      "c4": {
+        "authors": [
+          "Dzmitry Bahdanau",
+          "Kyunghyun Cho",
+          "Yoshua Bengio"
+        ],
+        "key": "c4",
+        "title": "Effective Approaches to Attention-based Neural Machine Translation",
+        "venue": "EMNLP",
+        "year": 2016
+      },
+      "c5": {
+        "authors": [
+          "Quoc V. Le",
+          "Ming Zhou",
+          "Quanze Chen"
+        ],
+        "key": "c5",
+        "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+        "venue": "ICLR",
+        "year": 2019
+      },
+      "c6": {
+        "authors": [
+          "Yanqi Zhou",
+          "Yiming Yang",
+          "Zhengping Che"
+        ],
+        "key": "c6",
+        "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+        "venue": "ICML",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "Jiatao Gu",
+          "Yonghui Wu"
+        ],
+        "key": "c7",
+        "title": "Pretrained Encoders for Abstractive Text Summarization",
+        "venue": "ACL",
+        "year": 2019
+      },
+      "c8": {
+        "authors": [
+          "Yanqi Zhou",
+          "Yiming Yang",
+          "Zhengping Che"
+        ],
+        "key": "c8",
+        "title": "Using Pretrained Encoders for Abstractive Summarization",
+        "venue": "ACL",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "c8"
+        ],
+        "text": "Abstractive text summarization has been extensively explored, with [c1, c2] pioneering the use of recurrent neural networks (RNNs) and [c3, c4] introducing attention mechanisms to improve the quality of summaries. [c5] and [c6] further advanced the field by employing transformer models, which have since become the de facto standard for abstractive summarization. [c7] and [c8] explored the use of pretrained encoders, demonstrating significant improvements in efficiency and effectiveness."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "7919b6bf5f158802e8cea6b6b57499eb792f241d958315b25cb78f30dfeb7055",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Abstractive text summarization has been extensively explored, with [c1, c2] pioneering the use of recurrent neural networks (RNNs) and [c3, c4] introducing attention mechanisms to improve the quality of summaries. [c5] and [c6] further advanced the field by employing transformer models, which have since become the de facto standard for abstractive summarization. [c7] and [c8] explored the use of pretrained encoders, demonstrating significant improvements in efficiency and effectiveness.\", \"cites\": [\"c1\", \"c2\", \"c3\", \"c4\", \"c5\", \"c6\", \"c7\", \"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"Sequence to Sequence Learning with Neural Networks\", \"authors\": [\"Ilya Sutskever\", \"Vaswani Ashish\", \"Nal Kalchbrenner\"], \"year\": 2014, \"venue\": \"NIPS\"},\n    {\"key\": \"c2\", \"title\": \"Neural Machine Translation by Jointly Learning to Align and Translate\", \"authors\": [\"Dzmitry Bahdanau\", \"Kyunghyun Cho\", \"Yoshua Bengio\"], \"year\": 2015, \"venue\": \"ICML\"},\n    {\"key\": \"c3\", \"title\": \"Attention Is All You Need\", \"authors\": [\"Ashish Vaswani\", \"Noam Shazeer\", \"Niki Parmar\"], \"year\": 2017, \"venue\": \"NeurIPS\"},\n    {\"key\": \"c4\", \"title\": \"Effective Approaches to Attention-based Neural Machine Translation\", \"authors\": [\"Dzmitry Bahdanau\", \"Kyunghyun Cho\", \"Yoshua Bengio\"], \"year\": 2016, \"venue\": \"EMNLP\"},\n    {\"key\": \"c5\", \"title\": \"Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context\", \"authors\": [\"Quoc V. Le\", \"Ming Zhou\", \"Quanze Chen\"], \"year\": 2019, \"venue\": \"ICLR\"},\n    {\"key\": \"c6\", \"title\": \"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension\", \"authors\": [\"Yanqi Zhou\", \"Yiming Yang\", \"Zhengping Che\"], \"year\": 2020, \"venue\": \"ICML\"},\n    {\"key\": \"c7\", \"title\": \"Pretrained Encoders for Abstractive Text Summarization\", \"authors\": [\"Jiatao Gu\", \"Yonghui Wu\"], \"year\": 2019, \"venue\": \"ACL\"},\n    {\"key\": \"c8\", \"title\": \"Using Pretrained Encoders for Abstractive Summarization\", \"authors\": [\"Yanqi Zhou\", \"Yiming Yang\", \"Zhengping Che\"], \"year\": 2020, \"venue\": \"ACL\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "abstractive text summarization with pretrained encoders",
+  "topic_id": "t09"
+}

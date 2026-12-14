@@ -1,0 +1,51 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Step-by-Step Unmasking for Parameter-Efficient Fine-Tuning of Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "\n Fine-tuning large language models (LLMs) on downstream tasks requires substantial computational resources. Selective-PEFT, a class of parameter-efficient fine-tuning (PEFT) methodologies, aims to mitigate these computational challenges by selectively fine-tuning only a small fraction of the model parameters. Although parameter-efficient, these techniques often fail to match the performance of fully fine-tuned models, primarily due to inherent biases introduced during parameter selection. Traditional selective-PEFT techniques use a fixed set of parameters selected using different importance heuristics, failing to capture parameter importance dynamically and often leading to suboptimal performance. We introduce ID3, a novel selective-PEFT method that calculates parameter importance continually, and dynamically unmasks parameters by balancing exploration and exploitation in parameter selection. Our empirical study on 16 tasks spanning natural language understanding, mathematical reasoning, and summarization demonstrates the effectiveness of our method compared to fixed-masking selective-PEFT techniques. We analytically show that ID3 reduces the number of gradient updates by a factor of two, enhancing computational efficiency. Since ID3 is robust to random initialization of neurons and operates directly on the optimization process, it is highly flexible and can be integrated with existing additive and reparameterization-based PEFT techniques such as Adapters and LoRA, respectively.1",
+    "authors": [
+     {
+      "authorId": "2293615078",
+      "name": "Aradhye Agarwal"
+     },
+     {
+      "authorId": "2316947889",
+      "name": "S. K. Ramesh"
+     },
+     {
+      "authorId": "34920835",
+      "name": "Ayan Sengupta"
+     },
+     {
+      "authorId": "2249914540",
+      "name": "Tanmoy Chakraborty"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2408.14470",
+     "CorpusId": 271956851,
+     "DBLP": "journals/corr/abs-2408-14470",
+     "DOI": "10.48550/arXiv.2408.14470"
+    },
+    "matchScore": 261.4943,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.14470, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "1a0da96780c6863b1a5ccbc4abfc74d7295d44e7",
+    "title": "Step-by-Step Unmasking for Parameter-Efficient Fine-tuning of Large Language Models",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2024
+   }
+  ]
+ }
+}

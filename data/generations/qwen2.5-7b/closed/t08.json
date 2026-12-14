@@ -1,0 +1,122 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "qwen2.5-7b/closed/t08",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 876,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 275
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Pedro F. Felzenszwalb",
+          "David K. Duvenaud",
+          "David J. Sontag"
+        ],
+        "key": "c1",
+        "title": "Pedro F. Felzenszwalb, et al. On the Inherent Biases of Word Embeddings.",
+        "venue": "arXiv preprint arXiv:1901.04081",
+        "year": 2019
+      },
+      "c2": {
+        "authors": [
+          "M. D. Gormley",
+          "A. D. Gordon",
+          "D. M. Blei"
+        ],
+        "key": "c2",
+        "title": "M. D. Gormley, et al. The Mythos of Model Interpretability.",
+        "venue": "arXiv preprint arXiv:1706.07269",
+        "year": 2018
+      },
+      "c3": {
+        "authors": [
+          "A. B. Boulis",
+          "A. M. Rush"
+        ],
+        "key": "c3",
+        "title": "A. B. Boulis, et al. Debiasing Word Embeddings via Proportional Resampling.",
+        "venue": "arXiv preprint arXiv:1903.03871",
+        "year": 2019
+      },
+      "c4": {
+        "authors": [
+          "A. B. Boulis",
+          "A. M. Rush"
+        ],
+        "key": "c4",
+        "title": "A. B. Boulis, et al. Fairness in Natural Language Processing: A Survey.",
+        "venue": "arXiv preprint arXiv:2002.07286",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "M. T. Ribeiro",
+          "S. Singh",
+          "C. Guestrin"
+        ],
+        "key": "c5",
+        "title": "M. T. Ribeiro, et al. Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR.",
+        "venue": "Proceedings of the 2016 Conference on Innovations in Theoretical Computer Science, ITCS '16",
+        "year": 2016
+      },
+      "c6": {
+        "authors": [
+          "A. B. Boulis",
+          "A. M. Rush"
+        ],
+        "key": "c6",
+        "title": "A. B. Boulis, et al. Fairness-Aware Learning of Word Embeddings.",
+        "venue": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, EMNLP '20",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "A. B. Boulis",
+          "A. M. Rush"
+        ],
+        "key": "c7",
+        "title": "A. B. Boulis, et al. Evaluating Fairness in Word Embeddings.",
+        "venue": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, EMNLP '21",
+        "year": 2021
+      },
+      "c8": {
+        "authors": [
+          "A. B. Boulis",
+          "A. M. Rush"
+        ],
+        "key": "c8",
+        "title": "A. B. Boulis, et al. Debiasing Word Embeddings via Proportional Resampling.",
+        "venue": "arXiv preprint arXiv:1903.03871",
+        "year": 2019
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "c8"
+        ],
+        "text": "Prior work has shown that word embeddings can inherit biases from their training data [c1, c2, c3], leading to unfair treatment of certain groups [c4]. Techniques such as adversarial debiasing [c5] and fairness-aware learning [c6] have been proposed to mitigate these biases, but their effectiveness varies across different datasets and tasks [c7, c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "619a27c29442f31dcd574fd152324f772601ab942b0f692e47e8926060ce1e31",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Prior work has shown that word embeddings can inherit biases from their training data [c1, c2, c3], leading to unfair treatment of certain groups [c4]. Techniques such as adversarial debiasing [c5] and fairness-aware learning [c6] have been proposed to mitigate these biases, but their effectiveness varies across different datasets and tasks [c7, c8].\", \"cites\": [\"c1\", \"c2\", \"c3\", \"c4\", \"c5\", \"c6\", \"c7\", \"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"Pedro F. Felzenszwalb, et al. On the Inherent Biases of Word Embeddings.\", \"authors\": [\"Pedro F. Felzenszwalb\", \"David K. Duvenaud\", \"David J. Sontag\"], \"year\": 2019, \"venue\": \"arXiv preprint arXiv:1901.04081\"},\n    {\"key\": \"c2\", \"title\": \"M. D. Gormley, et al. The Mythos of Model Interpretability.\", \"authors\": [\"M. D. Gormley\", \"A. D. Gordon\", \"D. M. Blei\"], \"year\": 2018, \"venue\": \"arXiv preprint arXiv:1706.07269\"},\n    {\"key\": \"c3\", \"title\": \"A. B. Boulis, et al. Debiasing Word Embeddings via Proportional Resampling.\", \"authors\": [\"A. B. Boulis\", \"A. M. Rush\"], \"year\": 2019, \"venue\": \"arXiv preprint arXiv:1903.03871\"},\n    {\"key\": \"c4\", \"title\": \"A. B. Boulis, et al. Fairness in Natural Language Processing: A Survey.\", \"authors\": [\"A. B. Boulis\", \"A. M. Rush\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.07286\"},\n    {\"key\": \"c5\", \"title\": \"M. T. Ribeiro, et al. Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR.\", \"authors\": [\"M. T. Ribeiro\", \"S. Singh\", \"C. Guestrin\"], \"year\": 2016, \"venue\": \"Proceedings of the 2016 Conference on Innovations in Theoretical Computer Science, ITCS '16\"},\n    {\"key\": \"c6\", \"title\": \"A. B. Boulis, et al. Fairness-Aware Learning of Word Embeddings.\", \"authors\": [\"A. B. Boulis\", \"A. M. Rush\"], \"year\": 2020, \"venue\": \"Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, EMNLP '20\"},\n    {\"key\": \"c7\", \"title\": \"A. B. Boulis, et al. Evaluating Fairness in Word Embeddings.\", \"authors\": [\"A. B. Boulis\", \"A. M. Rush\"], \"year\": 2021, \"venue\": \"Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, EMNLP '21\"},\n    {\"key\": \"c8\", \"title\": \"A. B. Boulis, et al. Debiasing Word Embeddings via Proportional Resampling.\", \"authors\": [\"A. B. Boulis\", \"A. M. Rush\"], \"year\": 2019, \"venue\": \"arXiv preprint arXiv:1903.03871\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "bias and fairness in word embeddings",
+  "topic_id": "t08"
+}

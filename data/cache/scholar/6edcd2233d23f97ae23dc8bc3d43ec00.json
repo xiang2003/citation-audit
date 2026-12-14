@@ -1,0 +1,51 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Contrastive Learning for Unsupervised Sentence Embedding"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Contrastive learning-based methods, such as unsup-SimCSE, have achieved state-of-the-art (SOTA) performances in learning unsupervised sentence embeddings. However, in previous studies, each embedding used for contrastive learning only\nderived from one sentence instance, and we call these embeddings instance-level embeddings. In other words, each embedding is regarded as a unique class of its own, which may hurt the generalization performance. In this study, we propose IS-CSE (instance smoothing contrastive sentence embedding) to smooth the boundaries of embeddings in the feature space. Specifically, we retrieve embeddings from a dynamic memory buffer according to the semantic similarity to get a positive embedding group. Then embeddings in the group are aggregated by a self-attention operation to produce a smoothed instance embedding for further analysis. We evaluate our method on standard semantic text similarity (STS) tasks and achieve an average of 78.30%, 79.47%, 77.73%, and 79.42% Spearman’s correlation on the base of BERT-base, BERT-large, RoBERTa-base, and RoBERTa-large respectively, a 2.05%, 1.06%, 1.16% and 0.52% improvement compared to unsup-SimCSE.",
+    "authors": [
+     {
+      "authorId": "144987681",
+      "name": "Hongliang He"
+     },
+     {
+      "authorId": "2108012146",
+      "name": "Jun-Lei Zhang"
+     },
+     {
+      "authorId": "2362534",
+      "name": "Zhenzhong Lan"
+     },
+     {
+      "authorId": "39939186",
+      "name": "Yue Zhang"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2305.07424",
+     "CorpusId": 258676124,
+     "DBLP": "conf/aaai/HeZLZ23",
+     "DOI": "10.48550/arXiv.2305.07424"
+    },
+    "matchScore": 162.13211,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.07424, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/2305.07424"
+    },
+    "paperId": "5349d7d21d59633553ff7ce2d57376b8e5ddd698",
+    "title": "Instance Smoothed Contrastive Learning for Unsupervised Sentence Embedding",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2023
+   }
+  ]
+ }
+}

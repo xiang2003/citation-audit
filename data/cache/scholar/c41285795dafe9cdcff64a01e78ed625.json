@@ -1,0 +1,3055 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 2751,
+   "db_response_time_ms": 179,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization&per_page=5",
+    "x_new_oql": "get works with (PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "1000": [
+      147
+     ],
+     "12": [
+      100,
+      122
+     ],
+     "6": [
+      143
+     ],
+     "Experiments": [
+      114
+     ],
+     "Finally": [
+      149
+     ],
+     "Furthermore": [
+      36
+     ],
+     "However,": [
+      24
+     ],
+     "In": [
+      47,
+      66
+     ],
+     "NLP": [
+      19
+     ],
+     "Our": [
+      129
+     ],
+     "PEGASUS": [
+      97
+     ],
+     "PEGASUS,": [
+      67
+     ],
+     "ROUGE": [
+      127
+     ],
+     "Recent": [
+      0
+     ],
+     "Transformer-based": [
+      54
+     ],
+     "Transformers": [
+      3
+     ],
+     "We": [
+      93
+     ],
+     "a": [
+      39,
+      62
+     ],
+     "abstractive": [
+      29
+     ],
+     "achieve": [
+      163
+     ],
+     "achieves": [
+      117
+     ],
+     "across": [
+      44
+     ],
+     "all": [
+      121
+     ],
+     "also": [
+      131
+     ],
+     "an": [
+      73,
+      90
+     ],
+     "and": [
+      76,
+      111,
+      157
+     ],
+     "are": [
+      70,
+      77
+     ],
+     "as": [
+      80
+     ],
+     "been": [
+      34
+     ],
+     "best": [
+      96
+     ],
+     "bills.": [
+      113
+     ],
+     "by": [
+      126
+     ],
+     "corpora": [
+      10,
+      60
+     ],
+     "datasets": [
+      124,
+      144
+     ],
+     "datasets.": [
+      168
+     ],
+     "demonstrate": [
+      115
+     ],
+     "diverse": [
+      45
+     ],
+     "document": [
+      75
+     ],
+     "domains.": [
+      46
+     ],
+     "downstream": [
+      18,
+      101,
+      123
+     ],
+     "emails,": [
+      109
+     ],
+     "encoder-decoder": [
+      55
+     ],
+     "evaluated": [
+      94
+     ],
+     "evaluation": [
+      43,
+      156
+     ],
+     "examples.": [
+      148
+     ],
+     "explored.": [
+      35
+     ],
+     "extractive": [
+      91
+     ],
+     "fine-tuned": [
+      16
+     ],
+     "for": [
+      28
+     ],
+     "from": [
+      72,
+      84
+     ],
+     "generated": [
+      78
+     ],
+     "great": [
+      13
+     ],
+     "has": [
+      11
+     ],
+     "have": [
+      32
+     ],
+     "human": [
+      155,
+      164
+     ],
+     "important": [
+      68
+     ],
+     "including": [
+      21
+     ],
+     "input": [
+      74
+     ],
+     "instructions,": [
+      108
+     ],
+     "is": [
+      38
+     ],
+     "it": [
+      116
+     ],
+     "lack": [
+      40
+     ],
+     "large": [
+      8,
+      53
+     ],
+     "legislative": [
+      112
+     ],
+     "low-resource": [
+      136
+     ],
+     "massive": [
+      58
+     ],
+     "measured": [
+      125
+     ],
+     "model": [
+      98,
+      130,
+      161
+     ],
+     "models": [
+      56
+     ],
+     "multiple": [
+      167
+     ],
+     "new": [
+      63
+     ],
+     "news,": [
+      105
+     ],
+     "not": [
+      33
+     ],
+     "objective.": [
+      65
+     ],
+     "objectives": [
+      6,
+      26
+     ],
+     "of": [
+      41
+     ],
+     "on": [
+      7,
+      17,
+      57,
+      99,
+      120,
+      135,
+      142,
+      166
+     ],
+     "one": [
+      81
+     ],
+     "only": [
+      146
+     ],
+     "our": [
+      95,
+      152,
+      160
+     ],
+     "output": [
+      82
+     ],
+     "patents,": [
+      110
+     ],
+     "performance": [
+      119,
+      134,
+      165
+     ],
+     "pre-training": [
+      2,
+      25,
+      52
+     ],
+     "previous": [
+      139
+     ],
+     "propose": [
+      51
+     ],
+     "remaining": [
+      86
+     ],
+     "removed/masked": [
+      71
+     ],
+     "results": [
+      141,
+      153
+     ],
+     "science,": [
+      106
+     ],
+     "scores.": [
+      128
+     ],
+     "self-supervised": [
+      5,
+      64
+     ],
+     "sentences": [
+      69
+     ],
+     "sentences,": [
+      87
+     ],
+     "sequence": [
+      83
+     ],
+     "show": [
+      158
+     ],
+     "shown": [
+      12
+     ],
+     "shows": [
+      132
+     ],
+     "similar": [
+      88
+     ],
+     "spanning": [
+      104
+     ],
+     "state-of-the-art": [
+      118,
+      140
+     ],
+     "stories,": [
+      107
+     ],
+     "success": [
+      14
+     ],
+     "summaries": [
+      162
+     ],
+     "summarization": [
+      31,
+      102
+     ],
+     "summarization,": [
+      137
+     ],
+     "summarization.": [
+      23
+     ],
+     "summary.": [
+      92
+     ],
+     "surpassing": [
+      138
+     ],
+     "surprising": [
+      133
+     ],
+     "systematic": [
+      42
+     ],
+     "tailored": [
+      27
+     ],
+     "tasks": [
+      20,
+      103
+     ],
+     "text": [
+      9,
+      22,
+      30,
+      59
+     ],
+     "that": [
+      159
+     ],
+     "the": [
+      85
+     ],
+     "there": [
+      37
+     ],
+     "this": [
+      48
+     ],
+     "to": [
+      89
+     ],
+     "together": [
+      79
+     ],
+     "using": [
+      154
+     ],
+     "validated": [
+      151
+     ],
+     "we": [
+      50,
+      150
+     ],
+     "when": [
+      15
+     ],
+     "with": [
+      4,
+      61,
+      145
+     ],
+     "work": [
+      1
+     ],
+     "work,": [
+      49
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ],
+        "raw_affiliation_string": "Data Science Institute , Imperial College London , London , UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ],
+        "raw_affiliation_string": "Imperial College London"
+       }
+      ],
+      "author": {
+       "display_name": "Jingqing Zhang",
+       "id": "https://openalex.org/A5055527978",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8822-736X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8822-736X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "Imperial College London",
+        "id": "https://openalex.org/I47508984",
+        "lineage": [
+         "https://openalex.org/I47508984"
+        ],
+        "ror": "https://ror.org/041kmwe10",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Data Science Institute , Imperial College London , London , UK",
+       "Imperial College London"
+      ],
+      "raw_author_name": "Zhang, Jingqing",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Brain Team , Google Re- search , Mountain View , CA , USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google,,,,,"
+       }
+      ],
+      "author": {
+       "display_name": "Yao Zhao",
+       "id": "https://openalex.org/A5110382448",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-1092-3302"
+       ],
+       "orcid": "https://orcid.org/0009-0006-1092-3302",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Brain Team , Google Re- search , Mountain View , CA , USA",
+       "Google,,,,,"
+      ],
+      "raw_author_name": "Zhao, Yao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Brain Team , Google Re- search , Mountain View , CA , USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google,,,,,"
+       }
+      ],
+      "author": {
+       "display_name": "Saleh, Mohammad",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Brain Team , Google Re- search , Mountain View , CA , USA",
+       "Google,,,,,"
+      ],
+      "raw_author_name": "Saleh, Mohammad",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Brain Team , Google Re- search , Mountain View , CA , USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "[Google Brain]"
+       }
+      ],
+      "author": {
+       "display_name": "Peter Xiaoping Liu",
+       "id": "https://openalex.org/A5100659849",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8703-6967"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8703-6967",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Brain Team , Google Re- search , Mountain View , CA , USA",
+       "[Google Brain]"
+      ],
+      "raw_author_name": "Liu, Peter J.",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1912.08777",
+    "id": "https://openalex.org/W3034715004",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.mlr.press:v119/zhang20ae",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.mlr.press/v119/zhang20ae.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.mlr.press/v119/zhang20ae/zhang20ae.pdf",
+     "raw_source_name": "Proceedings of the 37th International Conference on Machine Learning",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Machine Learning",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419644",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(BERT),": [
+      59
+     ],
+     "(CPU)": [
+      102
+     ],
+     "(MLSUM)": [
+      95
+     ],
+     "(MMR),": [
+      69
+     ],
+     "(PEGASUS).": [
+      88
+     ],
+     "(ROUGE)": [
+      122
+     ],
+     "(SG-PDS)": [
+      50
+     ],
+     "(mT5)": [
+      21
+     ],
+     "0.259": [
+      130
+     ],
+     "0.266": [
+      128
+     ],
+     "0.322": [
+      163
+     ],
+     "0.733": [
+      144
+     ],
+     "A": [
+      158
+     ],
+     "Abstractive": [
+      0,
+      86
+     ],
+     "BERTScore": [
+      142
+     ],
+     "BERTScore.": [
+      124
+     ],
+     "Bidirectional": [
+      54
+     ],
+     "Differences": [
+      169
+     ],
+     "Document": [
+      48
+     ],
+     "Encoder": [
+      55
+     ],
+     "Evaluation": [
+      121
+     ],
+     "Existing": [
+      33
+     ],
+     "Experiments": [
+      89
+     ],
+     "Extracted": [
+      83
+     ],
+     "Gap-sentences": [
+      84
+     ],
+     "Gisting": [
+      120
+     ],
+     "Marginal": [
+      67
+     ],
+     "Maximal": [
+      66
+     ],
+     "MultiLingual": [
+      93
+     ],
+     "PEGASUS": [
+      47
+     ],
+     "PEGASUS-style": [
+      156
+     ],
+     "Pretraining": [
+      81
+     ],
+     "ROUGE-L": [
+      127,
+      164
+     ],
+     "Recall-Oriented": [
+      117
+     ],
+     "Relevance": [
+      68
+     ],
+     "Representations": [
+      56
+     ],
+     "SG-PDS": [
+      105,
+      125
+     ],
+     "SUMmarization": [
+      94
+     ],
+     "Semantic-Guided": [
+      46
+     ],
+     "Summarization": [
+      49,
+      87
+     ],
+     "Text-to-Text": [
+      18
+     ],
+     "The": [
+      177
+     ],
+     "Transfer": [
+      19
+     ],
+     "Transformer": [
+      20
+     ],
+     "Transformers": [
+      58
+     ],
+     "Turkish": [
+      3,
+      34,
+      92
+     ],
+     "Understudy": [
+      118
+     ],
+     "a": [
+      98,
+      180,
+      187
+     ],
+     "ablations": [
+      111,
+      172
+     ],
+     "against": [
+      129
+     ],
+     "although": [
+      151
+     ],
+     "among": [
+      148,
+      170
+     ],
+     "an": [
+      27
+     ],
+     "and": [
+      11,
+      39,
+      62,
+      70,
+      109,
+      123,
+      141,
+      165,
+      186
+     ],
+     "article": [
+      28
+     ],
+     "as": [
+      15
+     ],
+     "at": [
+      196
+     ],
+     "baseline": [
+      161
+     ],
+     "baseline,": [
+      134
+     ],
+     "baseline.": [
+      157
+     ],
+     "baselines": [
+      108
+     ],
+     "brief": [
+      184
+     ],
+     "budget": [
+      103
+     ],
+     "but": [
+      135
+     ],
+     "by": [
+      7,
+      116
+     ],
+     "cannot": [
+      193
+     ],
+     "central": [
+      99
+     ],
+     "choose": [
+      76
+     ],
+     "claims": [
+      195
+     ],
+     "compared": [
+      104
+     ],
+     "corpus": [
+      96
+     ],
+     "directly,": [
+      38
+     ],
+     "encodes": [
+      51
+     ],
+     "every": [
+      167
+     ],
+     "evidence": [
+      192
+     ],
+     "extractive": [
+      160
+     ],
+     "fine-tune": [
+      36
+     ],
+     "fine-tuning,": [
+      185
+     ],
+     "first": [
+      24
+     ],
+     "five": [
+      107
+     ],
+     "for": [
+      85,
+      119,
+      131
+     ],
+     "from": [
+      57
+     ],
+     "full": [
+      197
+     ],
+     "gap": [
+      78
+     ],
+     "generator.": [
+      168
+     ],
+     "generators,": [
+      150
+     ],
+     "hampered": [
+      6
+     ],
+     "highest": [
+      147
+     ],
+     "importance.": [
+      32
+     ],
+     "included": [
+      139
+     ],
+     "input": [
+      42
+     ],
+     "inside": [
+      174
+     ],
+     "interval": [
+      138
+     ],
+     "is": [
+      5
+     ],
+     "lead-sentence": [
+      159
+     ],
+     "mT5": [
+      37,
+      133
+     ],
+     "mT5-small,": [
+      189
+     ],
+     "multilingual": [
+      17
+     ],
+     "news": [
+      4
+     ],
+     "noise": [
+      153
+     ],
+     "non-redundant": [
+      63
+     ],
+     "none": [
+      40
+     ],
+     "of": [
+      2,
+      26,
+      30,
+      80,
+      143,
+      154
+     ],
+     "on": [
+      90
+     ],
+     "outperformed": [
+      166
+     ],
+     "over": [
+      112
+     ],
+     "paired": [
+      137
+     ],
+     "pre-training": [
+      9
+     ],
+     "pre-training.": [
+      45
+     ],
+     "processing": [
+      100
+     ],
+     "reached": [
+      126
+     ],
+     "read": [
+      22
+     ],
+     "regardless": [
+      29
+     ],
+     "resources,": [
+      10
+     ],
+     "reuses": [
+      71
+     ],
+     "salient": [
+      61
+     ],
+     "same": [
+      73
+     ],
+     "scale.": [
+      198
+     ],
+     "scarce": [
+      8
+     ],
+     "scored": [
+      115,
+      162
+     ],
+     "seed": [
+      175
+     ],
+     "seeds,": [
+      114
+     ],
+     "selection": [
+      43
+     ],
+     "selector": [
+      74
+     ],
+     "selects": [
+      60
+     ],
+     "sentence": [
+      31
+     ],
+     "sentences": [
+      52,
+      64,
+      79
+     ],
+     "sequence-to-sequence": [
+      12
+     ],
+     "set,": [
+      183
+     ],
+     "small": [
+      181
+     ],
+     "so": [
+      190
+     ],
+     "stayed": [
+      173
+     ],
+     "study": [
+      178
+     ],
+     "such": [
+      14
+     ],
+     "summarization": [
+      1
+     ],
+     "support": [
+      194
+     ],
+     "systems": [
+      13,
+      35
+     ],
+     "test": [
+      182
+     ],
+     "the": [
+      16,
+      23,
+      72,
+      77,
+      91,
+      132,
+      136,
+      146,
+      155,
+      171,
+      191
+     ],
+     "three": [
+      110,
+      113
+     ],
+     "ties": [
+      41
+     ],
+     "to": [
+      44,
+      75
+     ],
+     "tokens": [
+      25
+     ],
+     "trained": [
+      149
+     ],
+     "under": [
+      97
+     ],
+     "unit": [
+      101
+     ],
+     "used": [
+      179
+     ],
+     "variation.": [
+      176
+     ],
+     "vocabulary-trimmed": [
+      188
+     ],
+     "was": [
+      145
+     ],
+     "with": [
+      53,
+      65,
+      82,
+      106
+     ],
+     "within": [
+      152
+     ],
+     "zero,": [
+      140
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Wipro LTD, Argyle, Texas, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Saketh Ram Gurumurthi",
+       "id": "https://openalex.org/A5147196431",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Wipro LTD, Argyle, Texas, USA"
+      ],
+      "raw_author_name": "Saketh Ram Gurumurthi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "(Computational Intelligence & Machine Learning), Pimpri Chinchwad College of Engineering and Research (PCCOER)"
+       }
+      ],
+      "author": {
+       "display_name": "Archana Kollu",
+       "id": "https://openalex.org/A5054276555",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7375-1137"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7375-1137",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "(Computational Intelligence & Machine Learning), Pimpri Chinchwad College of Engineering and Research (PCCOER)"
+      ],
+      "raw_author_name": "Archana Kollu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405277151"
+        ],
+        "raw_affiliation_string": "Dayananda Sagar Academy of Technology and Management, Bengaluru, India"
+       }
+      ],
+      "author": {
+       "display_name": "Sachchidanand Mishra",
+       "id": "https://openalex.org/A5062748071",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2445-8302"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2445-8302",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Dayananda Sagar Academy of Technology and Management",
+        "id": "https://openalex.org/I4405277151",
+        "lineage": [
+         "https://openalex.org/I4405277151"
+        ],
+        "ror": "https://ror.org/01nbw1e11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Dayananda Sagar Academy of Technology and Management, Bengaluru, India"
+      ],
+      "raw_author_name": "Sachchidanand Mishra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "New Prince Shri Bhavani College of Engineering and Technology, Chennai, India"
+       }
+      ],
+      "author": {
+       "display_name": "R. Revathi",
+       "id": "https://openalex.org/A5005228745",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1760-5028"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1760-5028",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "New Prince Shri Bhavani College of Engineering and Technology, Chennai, India"
+      ],
+      "raw_author_name": "R. Revathi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "School of Engineering and Technology, CGC University, Mohali, India"
+       }
+      ],
+      "author": {
+       "display_name": "Raman Naveen",
+       "id": "https://openalex.org/A5164402766",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Engineering and Technology, CGC University, Mohali, India"
+      ],
+      "raw_author_name": "Raman Naveen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icicke70053.2026.11796144",
+    "id": "https://openalex.org/W7240039031",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icicke70053.2026.11796144",
+     "id": "doi:10.1109/icicke70053.2026.11796144",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/icicke70053.2026.11796144",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2026 2nd International Conference on Intelligent Computing and Knowledge Extraction (ICICKE)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Intelligent Computing and Knowledge Extraction (ICICKE)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S7407096975",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Semantic-Guided Pre-Training with Extracted Gap-Sentences for Abstractive Summarization for Turkish News"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CHQ)": [
+      7
+     ],
+     "(Pre-training": [
+      99
+     ],
+     "11.14%": [
+      139
+     ],
+     "1:": [
+      17
+     ],
+     "2021": [
+      13
+     ],
+     "Abstractive": [
+      104
+     ],
+     "CHQs": [
+      21
+     ],
+     "Consumer": [
+      4
+     ],
+     "Extracted": [
+      101
+     ],
+     "F-measure": [
+      137
+     ],
+     "Gap-sentences": [
+      102
+     ],
+     "Health": [
+      5
+     ],
+     "MEDIQA": [
+      12
+     ],
+     "Many": [
+      20
+     ],
+     "Our": [
+      59,
+      110,
+      132
+     ],
+     "PEGASUS": [
+      98
+     ],
+     "Question": [
+      6,
+      18,
+      40
+     ],
+     "ROUGE-2": [
+      136
+     ],
+     "Summarization),": [
+      105
+     ],
+     "Summarization.": [
+      19
+     ],
+     "This": [
+      0
+     ],
+     "We": [
+      91
+     ],
+     "a": [
+      3,
+      55,
+      135
+     ],
+     "abstractive": [
+      88,
+      95,
+      108,
+      120
+     ],
+     "accurate": [
+      57
+     ],
+     "against": [
+      140
+     ],
+     "aiding": [
+      50
+     ],
+     "alone.": [
+      131
+     ],
+     "an": [
+      79,
+      87
+     ],
+     "and": [
+      75
+     ],
+     "answering": [
+      38
+     ],
+     "applying": [
+      64
+     ],
+     "approach": [
+      61
+     ],
+     "are": [
+      22
+     ],
+     "automated": [
+      36,
+      51
+     ],
+     "by": [
+      45
+     ],
+     "can": [
+      33
+     ],
+     "combine": [
+      83
+     ],
+     "combines": [
+      119
+     ],
+     "composed": [
+      23
+     ],
+     "dataset.": [
+      144
+     ],
+     "details": [
+      2
+     ],
+     "development": [
+      77
+     ],
+     "ensemble": [
+      80,
+      116
+     ],
+     "experiments": [
+      111
+     ],
+     "focus": [
+      70,
+      85,
+      124
+     ],
+     "focuses": [
+      62
+     ],
+     "for": [
+      14,
+      103
+     ],
+     "generate": [
+      107
+     ],
+     "generating": [
+      54
+     ],
+     "identification": [
+      71
+     ],
+     "identification,": [
+      125
+     ],
+     "improves": [
+      126
+     ],
+     "in": [
+      53
+     ],
+     "including": [
+      68
+     ],
+     "information,": [
+      31,
+      49
+     ],
+     "input": [
+      74
+     ],
+     "interfere": [
+      34
+     ],
+     "issue": [
+      44
+     ],
+     "method": [
+      81
+     ],
+     "method,": [
+      117
+     ],
+     "method.": [
+      90
+     ],
+     "mitigates": [
+      42
+     ],
+     "model": [
+      9,
+      133
+     ],
+     "model,": [
+      97
+     ],
+     "more": [
+      56
+     ],
+     "multiple": [
+      25,
+      65
+     ],
+     "of": [
+      24,
+      78,
+      138
+     ],
+     "official": [
+      142
+     ],
+     "on": [
+      63,
+      72
+     ],
+     "or": [
+      29
+     ],
+     "our": [
+      115
+     ],
+     "over": [
+      128
+     ],
+     "paper": [
+      1
+     ],
+     "performance": [
+      127
+     ],
+     "pre-processing": [
+      66
+     ],
+     "question": [
+      37,
+      69,
+      84,
+      123
+     ],
+     "removing": [
+      46
+     ],
+     "sentences": [
+      26
+     ],
+     "shared": [
+      15
+     ],
+     "show": [
+      112
+     ],
+     "shows": [
+      134
+     ],
+     "state-of-art": [
+      94
+     ],
+     "submitted": [
+      10
+     ],
+     "summaries.": [
+      109
+     ],
+     "summarization": [
+      8,
+      41,
+      60,
+      89,
+      96,
+      121,
+      130
+     ],
+     "summary.": [
+      58
+     ],
+     "systems": [
+      52
+     ],
+     "systems.": [
+      39
+     ],
+     "task": [
+      16
+     ],
+     "techniques,": [
+      67
+     ],
+     "test": [
+      143
+     ],
+     "that": [
+      113
+     ],
+     "the": [
+      73,
+      76,
+      93,
+      141
+     ],
+     "this": [
+      43,
+      47
+     ],
+     "to": [
+      11,
+      82,
+      106
+     ],
+     "typos": [
+      28
+     ],
+     "unnecessary": [
+      30,
+      48
+     ],
+     "use": [
+      92
+     ],
+     "using": [
+      114,
+      129
+     ],
+     "which": [
+      32,
+      118
+     ],
+     "with": [
+      27,
+      35,
+      86,
+      100,
+      122
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177308816"
+        ],
+        "raw_affiliation_string": "Department of Physics, Computer Science and Engineering Christopher Newport University, Virginia, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Jooyeon Lee",
+       "id": "https://openalex.org/A5100639192",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7009-2452"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7009-2452",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Christopher Newport University",
+        "id": "https://openalex.org/I177308816",
+        "lineage": [
+         "https://openalex.org/I177308816"
+        ],
+        "ror": "https://ror.org/00m4rwq02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Physics, Computer Science and Engineering Christopher Newport University, Virginia, United States"
+      ],
+      "raw_author_name": "Jooyeon Lee",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162714631"
+        ],
+        "raw_affiliation_string": "Department of Information Science and Technology George Mason University, Virginia, United States"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "{hdang20 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Huong Dang",
+       "id": "https://openalex.org/A5018702293",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "George Mason University",
+        "id": "https://openalex.org/I162714631",
+        "lineage": [
+         "https://openalex.org/I162714631"
+        ],
+        "ror": "https://ror.org/02jqj7156",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Information Science and Technology George Mason University, Virginia, United States",
+       "{hdang20 ,"
+      ],
+      "raw_author_name": "Huong Dang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Özlem Uzuner",
+       "id": "https://openalex.org/A5070926324",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8011-9850"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8011-9850",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ozlem Uzuner",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162714631"
+        ],
+        "raw_affiliation_string": "Department of Information Science and Technology George Mason University, Virginia, United States"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "{hdang20 ,"
+       }
+      ],
+      "author": {
+       "display_name": "Sam Henry",
+       "id": "https://openalex.org/A5060065886",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7246-1151"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7246-1151",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "George Mason University",
+        "id": "https://openalex.org/I162714631",
+        "lineage": [
+         "https://openalex.org/I162714631"
+        ],
+        "ror": "https://ror.org/02jqj7156",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Information Science and Technology George Mason University, Virginia, United States",
+       "{hdang20 ,"
+      ],
+      "raw_author_name": "Sam Henry",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.bionlp-1.37",
+    "id": "https://openalex.org/W3167123946",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.bionlp-1.37",
+     "id": "doi:10.18653/v1/2021.bionlp-1.37",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.bionlp-1.37",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2021.bionlp-1.37.pdf",
+     "raw_source_name": "Proceedings of the 20th Workshop on Biomedical Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Workshop on Biomedical Language Processing (BioNLP)",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S7407086806",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "MNLP at MEDIQA 2021: Fine-Tuning PEGASUS for Consumer Health Question Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Bidirectional": [
+      106
+     ],
+     "(Pre-training": [
+      111
+     ],
+     "(Recall-Oriented": [
+      125
+     ],
+     "0.37.": [
+      147
+     ],
+     "Abstractive": [
+      116
+     ],
+     "Auto-Regressive": [
+      107
+     ],
+     "BART": [
+      105
+     ],
+     "Evaluation)": [
+      129
+     ],
+     "Even": [
+      37
+     ],
+     "Extracted": [
+      113
+     ],
+     "Extracting": [
+      67
+     ],
+     "For": [
+      94
+     ],
+     "Gap-sentences": [
+      114
+     ],
+     "Gisting": [
+      128
+     ],
+     "Medical": [
+      0
+     ],
+     "PEGASUS": [
+      110,
+      131
+     ],
+     "ROUGE": [
+      124,
+      144
+     ],
+     "Researchers": [
+      22
+     ],
+     "Sequence-to-sequence)": [
+      118
+     ],
+     "Summarization": [
+      117
+     ],
+     "T5(Text-to-Text": [
+      102
+     ],
+     "The": [
+      56
+     ],
+     "Transfer": [
+      103
+     ],
+     "Transformer)": [
+      108
+     ],
+     "Transformer),": [
+      104
+     ],
+     "Understudy": [
+      126
+     ],
+     "a": [
+      45,
+      86
+     ],
+     "abstractive": [
+      64,
+      97
+     ],
+     "abstracts": [
+      53
+     ],
+     "abstracts.": [
+      44
+     ],
+     "achieving": [
+      141
+     ],
+     "address": [
+      60
+     ],
+     "addressed": [
+      90
+     ],
+     "amounts": [
+      6
+     ],
+     "an": [
+      34
+     ],
+     "and": [
+      70,
+      109,
+      121
+     ],
+     "are": [
+      2,
+      40,
+      119
+     ],
+     "articles,": [
+      20
+     ],
+     "as": [
+      101
+     ],
+     "based": [
+      122
+     ],
+     "best": [
+      57,
+      80
+     ],
+     "better": [
+      136
+     ],
+     "challenge": [
+      87
+     ],
+     "clinical": [
+      16
+     ],
+     "contain": [
+      43,
+      52
+     ],
+     "decide": [
+      31
+     ],
+     "do": [
+      33,
+      50
+     ],
+     "documents": [
+      41,
+      49,
+      76
+     ],
+     "documents'": [
+      26
+     ],
+     "enormous": [
+      5
+     ],
+     "etc.": [
+      21
+     ],
+     "exposed": [
+      3
+     ],
+     "for": [
+      115,
+      127
+     ],
+     "form": [
+      12
+     ],
+     "from": [
+      74
+     ],
+     "help": [
+      29
+     ],
+     "highest": [
+      143
+     ],
+     "identified": [
+      133
+     ],
+     "in": [
+      10,
+      91
+     ],
+     "in-depth": [
+      35
+     ],
+     "inclined": [
+      77
+     ],
+     "information": [
+      9,
+      69,
+      73
+     ],
+     "interests": [
+      81
+     ],
+     "is": [
+      63,
+      85,
+      89,
+      132
+     ],
+     "issue": [
+      62
+     ],
+     "lot": [
+      46
+     ],
+     "medical": [
+      8,
+      14,
+      48,
+      75
+     ],
+     "metrics,": [
+      130
+     ],
+     "models": [
+      140
+     ],
+     "need": [
+      24
+     ],
+     "news,": [
+      15
+     ],
+     "not": [
+      51
+     ],
+     "of": [
+      7,
+      13,
+      47,
+      82,
+      146
+     ],
+     "on": [
+      123
+     ],
+     "or": [
+      54
+     ],
+     "other": [
+      139
+     ],
+     "perform": [
+      135
+     ],
+     "reports,": [
+      18
+     ],
+     "research": [
+      19
+     ],
+     "researchers": [
+      1
+     ],
+     "score": [
+      145
+     ],
+     "several": [
+      96
+     ],
+     "solution": [
+      58
+     ],
+     "study.": [
+      36,
+      93
+     ],
+     "such": [
+      100
+     ],
+     "summaries": [
+      27
+     ],
+     "summaries.": [
+      55
+     ],
+     "summarization": [
+      98
+     ],
+     "summarization.": [
+      66
+     ],
+     "summarizing": [
+      71
+     ],
+     "techniques": [
+      99
+     ],
+     "text": [
+      65
+     ],
+     "than": [
+      137
+     ],
+     "that": [
+      28,
+      42,
+      88
+     ],
+     "the": [
+      11,
+      25,
+      72,
+      79,
+      83,
+      138,
+      142
+     ],
+     "them": [
+      30
+     ],
+     "there": [
+      39
+     ],
+     "this": [
+      61,
+      92
+     ],
+     "this,": [
+      95
+     ],
+     "though": [
+      38
+     ],
+     "to": [
+      4,
+      32,
+      59,
+      78,
+      134
+     ],
+     "trial": [
+      17
+     ],
+     "used": [
+      120
+     ],
+     "useful": [
+      68
+     ],
+     "user": [
+      84
+     ],
+     "with": [
+      112
+     ],
+     "would": [
+      23
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Sree Vidyanikethan Engineering College,Department of Information Technology,India"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+       }
+      ],
+      "author": {
+       "display_name": "Evani Lalitha",
+       "id": "https://openalex.org/A5015799035",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-4195-1678"
+       ],
+       "orcid": "https://orcid.org/0009-0004-4195-1678",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sree Vidyanikethan Engineering College,Department of Information Technology,India",
+       "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+      ],
+      "raw_author_name": "Evani Lalitha",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405270480"
+        ],
+        "raw_affiliation_string": "School of Computing Mohan Babu University (Erstwhile Sree Vidyanikethan Engineering College), Tirupati"
+       }
+      ],
+      "author": {
+       "display_name": "Kasarapu Ramani",
+       "id": "https://openalex.org/A5085673598",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Mohan Babu University",
+        "id": "https://openalex.org/I4405270480",
+        "lineage": [
+         "https://openalex.org/I4405270480"
+        ],
+        "ror": "https://ror.org/00s4s8963",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computing Mohan Babu University (Erstwhile Sree Vidyanikethan Engineering College), Tirupati"
+      ],
+      "raw_author_name": "Kasarapu Ramani",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Sree Vidyanikethan Engineering College,Department of Information Technology,India"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+       }
+      ],
+      "author": {
+       "display_name": "Dudekula Shahida",
+       "id": "https://openalex.org/A5092110935",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sree Vidyanikethan Engineering College,Department of Information Technology,India",
+       "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+      ],
+      "raw_author_name": "Dudekula Shahida",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Sree Vidyanikethan Engineering College,Department of Information Technology,India"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+       }
+      ],
+      "author": {
+       "display_name": "Esikela Venkata Sai Deepak",
+       "id": "https://openalex.org/A5104126320",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sree Vidyanikethan Engineering College,Department of Information Technology,India",
+       "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+      ],
+      "raw_author_name": "Esikela Venkata Sai Deepak",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Sree Vidyanikethan Engineering College,Department of Information Technology,India"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+       }
+      ],
+      "author": {
+       "display_name": "M Hima Bindu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sree Vidyanikethan Engineering College,Department of Information Technology,India",
+       "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+      ],
+      "raw_author_name": "M Hima Bindu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Sree Vidyanikethan Engineering College,Department of Information Technology,India"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+       }
+      ],
+      "author": {
+       "display_name": "Diguri Shaikshavali",
+       "id": "https://openalex.org/A5092110936",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sree Vidyanikethan Engineering College,Department of Information Technology,India",
+       "Department of Information Technology, Sree Vidyanikethan Engineering College, India"
+      ],
+      "raw_author_name": "Diguri Shaikshavali",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icaaic56838.2023.10140885",
+    "id": "https://openalex.org/W4379781112",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icaaic56838.2023.10140885",
+     "id": "doi:10.1109/icaaic56838.2023.10140885",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/icaaic56838.2023.10140885",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2023 2nd International Conference on Applied Artificial Intelligence and Computing (ICAAIC)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Applied Artificial Intelligence and Computing (ICAAIC)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4363607845",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Text Summarization of Medical Documents using Abstractive Techniques"
+   },
+   {
+    "abstract_inverted_index": {
+     "(1)": [
+      17
+     ],
+     "(2)": [
+      41
+     ],
+     "(Zhang": [
+      26
+     ],
+     "2019)": [
+      29
+     ],
+     "Experiments": [
+      87
+     ],
+     "FactPEGASUS": [
+      94,
+      110
+     ],
+     "FactPEGASUS,": [
+      2
+     ],
+     "Our": [
+      105
+     ],
+     "PEGASUS’s": [
+      25
+     ],
+     "The": [
+      49
+     ],
+     "We": [
+      0,
+      18,
+      42
+     ],
+     "abstractive": [
+      4
+     ],
+     "addresses": [
+      8
+     ],
+     "al.,": [
+      28
+     ],
+     "an": [
+      3
+     ],
+     "analysis": [
+      107
+     ],
+     "and": [
+      15,
+      39,
+      71,
+      80,
+      103,
+      122,
+      133
+     ],
+     "are": [
+      36
+     ],
+     "augment": [
+      19
+     ],
+     "automatic": [
+      101
+     ],
+     "baselines,": [
+      132
+     ],
+     "becoming": [
+      139
+     ],
+     "behavior": [
+      127
+     ],
+     "better": [
+      64,
+      83
+     ],
+     "between": [
+      77
+     ],
+     "both": [
+      37
+     ],
+     "bridges": [
+      74
+     ],
+     "by": [
+      99
+     ],
+     "complementary": [
+      45
+     ],
+     "components": [
+      46
+     ],
+     "connector": [
+      73
+     ],
+     "contrastive": [
+      61
+     ],
+     "contrastor": [
+      59
+     ],
+     "corrector": [
+      50
+     ],
+     "create": [
+      33
+     ],
+     "demonstrate": [
+      92
+     ],
+     "differentiate": [
+      65
+     ],
+     "does": [
+      134
+     ],
+     "downstream": [
+      90
+     ],
+     "during": [
+      13
+     ],
+     "entirely": [
+      137
+     ],
+     "et": [
+      27
+     ],
+     "evaluated": [
+      98
+     ],
+     "extractive": [
+      141
+     ],
+     "factual": [
+      69,
+      113,
+      126
+     ],
+     "factual;": [
+      40
+     ],
+     "factuality": [
+      12,
+      97
+     ],
+     "factuality.": [
+      144
+     ],
+     "few-shot": [
+      123
+     ],
+     "fine-tuning": [
+      81
+     ],
+     "fine-tuning.": [
+      48
+     ],
+     "fine-tuning:": [
+      16
+     ],
+     "for": [
+      47,
+      82
+     ],
+     "from": [
+      68
+     ],
+     "gap": [
+      76
+     ],
+     "hallucinations": [
+      52
+     ],
+     "humans.": [
+      104
+     ],
+     "important": [
+      38
+     ],
+     "improve": [
+      143
+     ],
+     "improves": [
+      96
+     ],
+     "in": [
+      54,
+      120
+     ],
+     "introduce": [
+      43
+     ],
+     "is": [
+      111
+     ],
+     "knowledge.": [
+      86
+     ],
+     "learning": [
+      62
+     ],
+     "metrics": [
+      102
+     ],
+     "model": [
+      6
+     ],
+     "more": [
+      112,
+      128,
+      140
+     ],
+     "multiple": [
+      100
+     ],
+     "nonfactual": [
+      66
+     ],
+     "not": [
+      135
+     ],
+     "objective": [
+      31,
+      119
+     ],
+     "of": [
+      11,
+      24,
+      85
+     ],
+     "on": [
+      88,
+      138
+     ],
+     "ones,": [
+      70
+     ],
+     "original": [
+      117
+     ],
+     "pre-training": [
+      14,
+      30,
+      79,
+      118
+     ],
+     "present": [
+      1,
+      53
+     ],
+     "problem": [
+      10
+     ],
+     "pseudo-summaries": [
+      34
+     ],
+     "reference": [
+      56
+     ],
+     "rely": [
+      136
+     ],
+     "removes": [
+      51
+     ],
+     "retains": [
+      125
+     ],
+     "robustly": [
+      129
+     ],
+     "selection": [
+      22
+     ],
+     "sentence": [
+      21
+     ],
+     "settings,": [
+      124
+     ],
+     "strategy": [
+      23
+     ],
+     "strong": [
+      131
+     ],
+     "substantially": [
+      95
+     ],
+     "suggests": [
+      108
+     ],
+     "summaries": [
+      67
+     ],
+     "summarization": [
+      5
+     ],
+     "summary,": [
+      57
+     ],
+     "tasks": [
+      91
+     ],
+     "than": [
+      114,
+      130
+     ],
+     "that": [
+      7,
+      35,
+      93,
+      109
+     ],
+     "the": [
+      9,
+      20,
+      55,
+      58,
+      72,
+      75,
+      78,
+      116
+     ],
+     "thorough": [
+      106
+     ],
+     "three": [
+      44,
+      89
+     ],
+     "to": [
+      32,
+      63,
+      142
+     ],
+     "transfer": [
+      84
+     ],
+     "uses": [
+      60
+     ],
+     "using": [
+      115
+     ],
+     "zero-shot": [
+      121
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I114027177"
+        ],
+        "raw_affiliation_string": "University of North Carolina at Chapel Hill"
+       }
+      ],
+      "author": {
+       "display_name": "David Wan",
+       "id": "https://openalex.org/A5122624091",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-5076-5115"
+       ],
+       "orcid": "https://orcid.org/0009-0007-5076-5115",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of North Carolina at Chapel Hill",
+        "id": "https://openalex.org/I114027177",
+        "lineage": [
+         "https://openalex.org/I114027177"
+        ],
+        "ror": "https://ror.org/0130frc33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of North Carolina at Chapel Hill"
+      ],
+      "raw_author_name": "David Wan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I114027177"
+        ],
+        "raw_affiliation_string": "University of North Carolina at Chapel Hill"
+       }
+      ],
+      "author": {
+       "display_name": "Mohit Bansal",
+       "id": "https://openalex.org/A5001987532",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5522-1351"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5522-1351",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of North Carolina at Chapel Hill",
+        "id": "https://openalex.org/I114027177",
+        "lineage": [
+         "https://openalex.org/I114027177"
+        ],
+        "ror": "https://ror.org/0130frc33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of North Carolina at Chapel Hill"
+      ],
+      "raw_author_name": "Mohit Bansal",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2022.naacl-main.74",
+    "id": "https://openalex.org/W4280625699",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2022.naacl-main.74",
+     "id": "doi:10.18653/v1/2022.naacl-main.74",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2022.naacl-main.74",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2022.naacl-main.74.pdf",
+     "raw_source_name": "Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4363608774",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "FactPEGASUS: Factuality-Aware Pre-training and Fine-tuning for Abstractive Summarization"
+   }
+  ]
+ }
+}

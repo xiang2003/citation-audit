@@ -1,0 +1,691 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.20474/japs-12.1.2",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 16,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.20474/japs-12.1.2",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.20474/japs-12.1.2"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.20474%2Fjaps-12.1.2",
+    "x_new_oql": "get works where DOI is https://doi.org/10.20474/japs-12.1.2"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(GCA‑RRF)": [
+      106
+     ],
+     "(RAG)": [
+      2
+     ],
+     "(UG‑GRAG),": [
+      54
+     ],
+     "0.861": [
+      161
+     ],
+     "1.4%.": [
+      146
+     ],
+     "53.1%,": [
+      153
+     ],
+     "538": [
+      167
+     ],
+     "65.7%,": [
+      157
+     ],
+     "86.8%,": [
+      139
+     ],
+     "87.3%": [
+      134
+     ],
+     "A": [
+      99
+     ],
+     "Bayesian": [
+      62
+     ],
+     "Calibration": [
+      143
+     ],
+     "Confidence‑Aware": [
+      101
+     ],
+     "End‑to‑end": [
+      147
+     ],
+     "Error": [
+      144
+     ],
+     "Exact": [
+      150
+     ],
+     "Expected": [
+      142
+     ],
+     "Experiments": [
+      120
+     ],
+     "Ex‑isting": [
+      23
+     ],
+     "F1": [
+      155
+     ],
+     "Fusion": [
+      104
+     ],
+     "Generation": [
+      1,
+      52
+     ],
+     "Graph‑Conditioned": [
+      100
+     ],
+     "Graph‑Enhanced": [
+      50
+     ],
+     "HotpotQA": [
+      125
+     ],
+     "MARCO": [
+      123
+     ],
+     "MS": [
+      122
+     ],
+     "Macro‑F1": [
+      137
+     ],
+     "Match": [
+      151
+     ],
+     "RAG": [
+      176
+     ],
+     "Rank": [
+      103
+     ],
+     "Reciprocal": [
+      102
+     ],
+     "Retrieval‑Augmented": [
+      0,
+      51
+     ],
+     "These": [
+      70,
+      169
+     ],
+     "This": [
+      45
+     ],
+     "UG‑GRAG": [
+      128
+     ],
+     "Uncertainty‑Guided": [
+      49
+     ],
+     "a": [
+      60,
+      73,
+      95,
+      130,
+      136,
+      163
+     ],
+     "accuracy": [
+      132
+     ],
+     "achieves": [
+      129
+     ],
+     "across": [
+      197
+     ],
+     "adaptive": [
+      24,
+      179
+     ],
+     "aggregation": [
+      93
+     ],
+     "an": [
+      141
+     ],
+     "and": [
+      19,
+      117,
+      124,
+      135,
+      158,
+      177,
+      194
+     ],
+     "answer": [
+      192
+     ],
+     "at": [
+      42,
+      162
+     ],
+     "baselines,": [
+      180
+     ],
+     "both": [
+      191
+     ],
+     "boundaries.": [
+      44
+     ],
+     "brittle": [
+      38
+     ],
+     "by": [
+      112
+     ],
+     "calibration,": [
+      35
+     ],
+     "certainty,": [
+      86
+     ],
+     "chains": [
+      90
+     ],
+     "challenges": [
+      6
+     ],
+     "classifier": [
+      131
+     ],
+     "collapsing": [
+      87
+     ],
+     "complexity": [
+      43,
+      68
+     ],
+     "confidence": [
+      34
+     ],
+     "confirming": [
+      181
+     ],
+     "consistent": [
+      172
+     ],
+     "continuous": [
+      61,
+      183
+     ],
+     "cou‑pled": [
+      186
+     ],
+     "coverage": [
+      196
+     ],
+     "cross‑document": [
+      21
+     ],
+     "demonstrate": [
+      126
+     ],
+     "derived": [
+      31
+     ],
+     "differentiable": [
+      97
+     ],
+     "distribution": [
+      40
+     ],
+     "distributional": [
+      67
+     ],
+     "drive": [
+      72
+     ],
+     "dynamic": [
+      74
+     ],
+     "encoder": [
+      64
+     ],
+     "encounter": [
+      4
+     ],
+     "entity‑relation": [
+      80
+     ],
+     "evaluation": [
+      148
+     ],
+     "evidence": [
+      17,
+      89,
+      195
+     ],
+     "evi‑dence": [
+      109
+     ],
+     "expansion": [
+      76
+     ],
+     "factual": [
+      14
+     ],
+     "fixed‑pipeline": [
+      175
+     ],
+     "framework": [
+      53
+     ],
+     "frameworks": [
+      25
+     ],
+     "from": [
+      32
+     ],
+     "gains": [
+      173
+     ],
+     "graph": [
+      75
+     ],
+     "graph‑structured": [
+      188
+     ],
+     "grows": [
+      79
+     ],
+     "hard": [
+      28
+     ],
+     "heterogeneous": [
+      9,
+      198
+     ],
+     "improves": [
+      190
+     ],
+     "in": [
+      94
+     ],
+     "jointly": [
+      111
+     ],
+     "latency": [
+      165
+     ],
+     "lookup,": [
+      18
+     ],
+     "magnitude.": [
+      119
+     ],
+     "mak‑ing": [
+      36
+     ],
+     "mechanism": [
+      77
+     ],
+     "message‑passing": [
+      92
+     ],
+     "module": [
+      105
+     ],
+     "ms.": [
+      168
+     ],
+     "multi‑hop": [
+      20,
+      88
+     ],
+     "nDCG@5": [
+      159
+     ],
+     "of": [
+      133,
+      138,
+      145,
+      152,
+      156,
+      160,
+      166
+     ],
+     "on": [
+      27,
+      121
+     ],
+     "over": [
+      174
+     ],
+     "paper": [
+      46
+     ],
+     "pass.": [
+      98
+     ],
+     "passages": [
+      110
+     ],
+     "persistent": [
+      5
+     ],
+     "post‑hoc": [
+      33
+     ],
+     "predicted": [
+      84
+     ],
+     "processing": [
+      8
+     ],
+     "produces": [
+      66
+     ],
+     "proportionally": [
+      82
+     ],
+     "proposes": [
+      47
+     ],
+     "quality": [
+      193
+     ],
+     "quantification": [
+      185
+     ],
+     "query": [
+      10
+     ],
+     "reasoning.": [
+      22
+     ],
+     "recall,": [
+      15
+     ],
+     "relevance,": [
+      116
+     ],
+     "reliability,": [
+      114
+     ],
+     "rely": [
+      26
+     ],
+     "replaces": [
+      56
+     ],
+     "represent": [
+      171
+     ],
+     "results": [
+      170
+     ],
+     "retrieval": [
+      164,
+      189
+     ],
+     "re‑weights": [
+      108
+     ],
+     "routing": [
+      29
+     ],
+     "rout‑ing": [
+      58
+     ],
+     "scores": [
+      71
+     ],
+     "scores.": [
+      69
+     ],
+     "shifts": [
+      41
+     ],
+     "single": [
+      96
+     ],
+     "single‑step": [
+      16
+     ],
+     "source": [
+      113
+     ],
+     "span": [
+      13
+     ],
+     "state‑of‑the‑art": [
+      178
+     ],
+     "streams": [
+      11
+     ],
+     "subgraph": [
+      115
+     ],
+     "subgraphs": [
+      81
+     ],
+     "systems": [
+      3
+     ],
+     "that": [
+      12,
+      65,
+      78,
+      127,
+      182
+     ],
+     "the": [
+      48
+     ],
+     "them": [
+      37
+     ],
+     "then": [
+      107
+     ],
+     "thresholds": [
+      30
+     ],
+     "threshold‑based": [
+      57
+     ],
+     "through": [
+      91
+     ],
+     "to": [
+      83
+     ],
+     "token‑level": [
+      154
+     ],
+     "uncertainty": [
+      63,
+      118,
+      184
+     ],
+     "under": [
+      39
+     ],
+     "un‑": [
+      85
+     ],
+     "when": [
+      7
+     ],
+     "which": [
+      55
+     ],
+     "with": [
+      59,
+      140,
+      187
+     ],
+     "yields": [
+      149
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I174731842"
+        ],
+        "raw_affiliation_string": "Faculty of Science, Islamia University of Bahawalpur, Rahim yar Khan, Pakistan"
+       }
+      ],
+      "author": {
+       "display_name": "Iqra Yaseen",
+       "id": "https://openalex.org/A5152762015",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "PK"
+      ],
+      "institutions": [
+       {
+        "country_code": "PK",
+        "display_name": "Islamia University of Bahawalpur",
+        "id": "https://openalex.org/I174731842",
+        "lineage": [
+         "https://openalex.org/I174731842"
+        ],
+        "ror": "https://ror.org/002rc4w13",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Science, Islamia University of Bahawalpur, Rahim yar Khan, Pakistan"
+      ],
+      "raw_author_name": "Iqra Yaseen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I52158045"
+        ],
+        "raw_affiliation_string": "China Agricultural University, Beijing, People Republic of China"
+       }
+      ],
+      "author": {
+       "display_name": "Kashif Mehmood",
+       "id": "https://openalex.org/A5159754946",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "China Agricultural University",
+        "id": "https://openalex.org/I52158045",
+        "lineage": [
+         "https://openalex.org/I52158045"
+        ],
+        "ror": "https://ror.org/04v3ywz14",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "China Agricultural University, Beijing, People Republic of China"
+      ],
+      "raw_author_name": "Kashif Mehmood",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.20474/japs-12.1.2",
+    "id": "https://openalex.org/W7161544874",
+    "primary_location": {
+     "doi": "https://doi.org/10.20474/japs-12.1.2",
+     "id": "doi:10.20474/japs-12.1.2",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.20474/japs-12.1.2",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": "https://journals.tafpublications.com/index.php/japs/article/download/879/605",
+     "raw_source_name": "Journal of Applied and Physical Sciences",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Journal of Applied and Physical Sciences",
+      "host_organization": "https://openalex.org/P4404678732",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678732"
+      ],
+      "host_organization_lineage_names": [
+       "TAF Publishing"
+      ],
+      "host_organization_name": "TAF Publishing",
+      "id": "https://openalex.org/S4210215287",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2414-3103",
+       "2519-0385"
+      ],
+      "issn_l": "2414-3103",
+      "listed_in": [
+       "cwts-core"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Uncertainty‑Guided Graph‑Enhanced Retrieval‑ Augmented Generation for Adaptive Open‑Domain Question Answering"
+   }
+  ]
+ }
+}

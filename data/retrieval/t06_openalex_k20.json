@@ -1,0 +1,325 @@
+{
+  "candidates": [
+    {
+      "abstract": "As research on machine translation moves to translating text beyond the sentence level, it remains unclear how effective automatic evaluation metrics are at scoring longer translations. In this work, we first propose a method for creating paragraph-level data for training and meta-evaluating metrics from existing sentence-level data. Then, we use these new datasets to benchmark existing sentence-level metrics as well as train learned metrics at the paragraph level. Interestingly, our experimental results demonstrate that using sentence-level metrics to score entire paragraphs is equally as effective as using a metric designed to work at the paragraph level. We speculate this result can be attributed to properties of the task of reference-based evaluation as well as limitations of our datasets with respect to capturing all types of phenomena that occur in paragraph-level translations.",
+      "authors": [
+        "Daniel Deutsch",
+        "Juraj Juraska",
+        "Mara Finkelstein",
+        "Markus Freitag"
+      ],
+      "doi": "10.18653/v1/2023.wmt-1.96",
+      "id": "https://openalex.org/W4389524559",
+      "key": "R1",
+      "source": "openalex",
+      "title": "Training and Meta-Evaluating Machine Translation Evaluation Metrics at the Paragraph Level",
+      "venue": "Conference on Machine Translation (WMT)",
+      "year": 2023
+    },
+    {
+      "abstract": "Widely used learned metrics for machine translation evaluation, such as Comet and Bleurt, estimate the quality of a translation hypothesis by providing a single sentence-level score. As such, they offer little insight into translation errors (e.g., what are the errors and what is their severity). On the other hand, generative large language models (LLMs) are amplifying the adoption of more granular strategies to evaluation, attempting to detail and categorize translation errors. In this work, we introduce xcomet, an open-source learned metric designed to bridge the gap between these approaches. xcomet integrates both sentence-level evaluation and error span detection capabilities, exhibiting state-of-the-art performance across all types of evaluation (sentence-level, system-level, and error span detection). Moreover, it does so while highlighting and categorizing error spans, thus enriching the quality assessment. We also provide a robustness analysis with stress tests, and show that xcomet is largely capable of identifying localized critical errors and hallucinations.",
+      "authors": [
+        "Nuno M. Guerreiro",
+        "Ricardo Rei",
+        "Daan van Stigt",
+        "Luísa Coheur",
+        "Pierre Colombo",
+        "André F. T. Martins"
+      ],
+      "doi": "10.1162/tacl_a_00683",
+      "id": "https://openalex.org/W4402227281",
+      "key": "R2",
+      "source": "openalex",
+      "title": "x comet: Transparent Machine Translation Evaluation through Fine-grained Error Detection",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "year": 2024
+    },
+    {
+      "abstract": "Automatic metrics are commonly used as the exclusive tool for declaring the superiority of one machine translation system's quality over another. The community choice of automatic metric guides research directions and industrial developments by deciding which models are deemed better. Evaluating metrics correlations with sets of human judgements has been limited by the size of these sets. In this paper, we corroborate how reliable metrics are in contrast to human judgements on -- to the best of our knowledge -- the largest collection of judgements reported in the literature. Arguably, pairwise rankings of two systems are the most common evaluation tasks in research or deployment scenarios. Taking human judgement as a gold standard, we investigate which metrics have the highest accuracy in predicting translation quality rankings for such system pairs. Furthermore, we evaluate the performance of various metrics across different language pairs and domains. Lastly, we show that the sole use of BLEU impeded the development of improved models leading to bad deployment decisions. We release the collection of 2.3M sentence-level human judgements for 4380 systems for further analysis and replication of our work.",
+      "authors": [
+        "Tom Kocmi",
+        "Christian Federmann",
+        "Roman Grundkiewicz",
+        "Marcin Junczys-Dowmunt",
+        "Hitokazu Matsushita",
+        "Arul Menezes"
+      ],
+      "doi": "10.48550/arxiv.2107.10821",
+      "id": "https://openalex.org/W3186081172",
+      "key": "R3",
+      "source": "openalex",
+      "title": "To Ship or Not to Ship: An Extensive Evaluation of Automatic Metrics for Machine Translation",
+      "venue": "arXiv",
+      "year": 2021
+    },
+    {
+      "abstract": "While machine translation evaluation metrics based on string overlap (e.g., BLEU) have their limitations, their computations are transparent: the BLEU score assigned to a particular candidate translation can be traced back to the presence or absence of certain words. The operations of newer learned metrics (e.g., BLEURT, COMET), which leverage pretrained language models to achieve higher correlations with human quality judgments than BLEU, are opaque in comparison. In this paper, we shed light on the behavior of these learned metrics by creating DEMETR, a diagnostic dataset with 31K English examples (translated from 10 source languages) for evaluating the sensitivity of MT evaluation metrics to 35 different linguistic perturbations spanning semantic, syntactic, and morphological error categories. All perturbations were carefully designed to form minimal pairs with the actual translation (i.e., differ in only one aspect). We find that learned metrics perform substantially better than string-based metrics on DEMETR.Additionally, learned metrics differ in their sensitivity to various phenomena (e.g., BERTSCORE is sensitive to untranslated words but relatively insensitive to gender manipulation, while COMET is much more sensitive to word repetition than to aspectual changes). We publicly release DEMETR to spur more informed future development of machine translation evaluation metrics 1 .",
+      "authors": [
+        "Marzena Karpinska",
+        "Nishant Raj",
+        "Katherine Thai",
+        "Yixiao Song",
+        "Ankita Gupta",
+        "Mohit Iyyer"
+      ],
+      "doi": "10.18653/v1/2022.emnlp-main.649",
+      "id": "https://openalex.org/W4385573754",
+      "key": "R4",
+      "source": "openalex",
+      "title": "DEMETR: Diagnosing Evaluation Metrics for Translation",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2022
+    },
+    {
+      "abstract": "Most recent sentence simplification systems use basic machine translation models to learn lexical and syntactic paraphrases from a manually simplified parallel corpus. These methods are limited by the quality and quantity of manually simplified corpora, which are expensive to build. In this paper, we conduct an in-depth adaptation of statistical machine translation to perform text simplification, taking advantage of large-scale paraphrases learned from bilingual texts and a small amount of manual simplifications with multiple references. Our work is the first to design automatic metrics that are effective for tuning and evaluating simplification systems, which will facilitate iterative development for this task.",
+      "authors": [
+        "Wei Hong Xu",
+        "Courtney Napoles",
+        "Ellie Pavlick",
+        "Quan Ze Chen",
+        "Chris Callison-Burch"
+      ],
+      "doi": "10.1162/tacl_a_00107",
+      "id": "https://openalex.org/W2534253848",
+      "key": "R5",
+      "source": "openalex",
+      "title": "Optimizing Statistical Machine Translation for Text Simplification",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "year": 2016
+    },
+    {
+      "abstract": "NIST has coordinated machine translation (MT) evaluations for several years using an automatic and repeatable evaluation measure. Under the Global Autonomous Language Exploitation (GALE) program, NIST is tasked with implementing an edit-distance-based evaluation of MT.Here \"edit distance\" is defined to be the number of modifications a human editor is required to make to a system translation such that the resulting edited translation contains the complete meaning in easily understandable English, as a single high-quality human reference translation. In preparation for this change in evaluation paradigm, NIST conducted two proof-of-concept exercises specifically designed to probe the data space, to answer questions related to editor agreement, and to establish protocols for the formal GALE evaluations. We report here our experimental design, the data used, and our findings for these exercises.",
+      "authors": [
+        "Mark A. Przybocki",
+        "Gregory A. Sanders",
+        "Audrey N. Le"
+      ],
+      "doi": "10.63317/356zj8tj4itb",
+      "id": "https://openalex.org/W2756951810",
+      "key": "R6",
+      "source": "openalex",
+      "title": "Edit Distance: A Metric for Machine Translation Evaluation",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "year": 2006
+    },
+    {
+      "abstract": "This paper describes the LAYERED metric which is used for the shared WMT'14 metrics task. Various metrics exist for MT evaluation: BLEU (Papineni, 2002), ME-TEOR (Alon Lavie, 2007), TER (Snover, 2006) etc., but are found inadequate in quite a few language settings like, for example, in case of free word order languages. In this paper, we propose an MT evaluation scheme that is based on the NLP layers: lexical, syntactic and semantic. We contend that higher layer metrics are after all needed. Results are presented on the corpora of ACL-WMT, 2013 and 2014. We end with a metric which is composed of weighted metrics at individual layers, which correlates very well with human judgment.",
+      "authors": [
+        "Shubham Gautam",
+        "Pushpak Bhattacharyya"
+      ],
+      "doi": "10.3115/v1/w14-3350",
+      "id": "https://openalex.org/W2250600942",
+      "key": "R7",
+      "source": "openalex",
+      "title": "LAYERED: Metric for Machine Translation Evaluation",
+      "venue": "Conference on Machine Translation (WMT)",
+      "year": 2014
+    },
+    {
+      "abstract": "Unlike classical lexical overlap metrics such as BLEU, most current evaluation metrics for machine translation (for example, COMET or BERTScore) are based on black-box large language models. They often achieve strong correlations with human judgments, but recent research indicates that the lower-quality classical metrics remain dominant, one of the potential reasons being that their decision processes are more transparent. To foster more widespread acceptance of novel high-quality metrics, explainability thus becomes crucial. In this concept paper, we identify key properties as well as key goals of explainable machine translation metrics and provide a comprehensive synthesis of recent techniques, relating them to our established goals and properties. In this context, we also discuss the latest state-of-the-art approaches to explainable metrics based on generative models such as ChatGPT and GPT4. Finally, we contribute a vision of next-generation approaches, including natural language explanations. We hope that our work can help catalyze and guide future research on explainable evaluation metrics and, mediately, also contribute to better and more transparent machine translation systems.",
+      "authors": [
+        "Christoph Leiter",
+        "Piyawat Lertvittayakumjorn",
+        "Marina Fomicheva",
+        "Zhao, Wei",
+        "Yang Gao",
+        "Steffen Eger"
+      ],
+      "doi": "10.48550/arxiv.2306.13041",
+      "id": "https://openalex.org/W4381797953",
+      "key": "R8",
+      "source": "openalex",
+      "title": "Towards Explainable Evaluation Metrics for Machine Translation",
+      "venue": "arXiv",
+      "year": 2023
+    },
+    {
+      "abstract": "Neural machine translation (NMT) models are conventionally trained with token-level negative log-likelihood (NLL), which does not guarantee that the generated translations will be optimized for a selected sequence-level evaluation metric. Multiple approaches are proposed to train NMT with BLEU as the reward, in order to directly improve the metric. However, it was reported that the gain in BLEU does not translate to real quality improvement, limiting the application in industry. Recently, it became clear to the community that BLEU has a low correlation with human judgment when dealing with state-of-the-art models. This leads to the emerging of model-based evaluation metrics. These new metrics are shown to have a much higher human correlation. In this paper, we investigate whether it is beneficial to optimize NMT models with the state-of-the-art model-based metric, BLEURT. We propose a contrastive-margin loss for fast and stable reward optimization suitable for large NMT models. In experiments, we perform automatic and human evaluations to compare models trained with smoothed BLEU and BLEURT to the baseline models. Results show that the reward optimization with BLEURT is able to increase the metric scores by a large margin, in contrast to limited gain when training with smoothed BLEU. The human evaluation shows that models trained with BLEURT improve adequacy and coverage of translations. Code is available via https://github.com/naver-ai/MetricMT.",
+      "authors": [
+        "Raphael Shu",
+        "Kang Min Yoo",
+        "Jung-Woo Ha"
+      ],
+      "doi": "10.48550/arxiv.2104.07541",
+      "id": "https://openalex.org/W3153818079",
+      "key": "R9",
+      "source": "openalex",
+      "title": "Reward Optimization for Neural Machine Translation with Learned Metrics",
+      "venue": "arXiv",
+      "year": 2021
+    },
+    {
+      "abstract": "Annually, at the Conference of Machine Translation (WMT), the Metrics Shared Task organizers conduct the meta-evaluation of Machine Translation (MT) metrics, ranking them according to their correlation with human judgments. Their results guide researchers toward enhancing the next generation of metrics and MT systems. With the recent introduction of neural metrics, the field has witnessed notable advancements. Nevertheless, the inherent opacity of these metrics has posed substantial challenges to the meta-evaluation process. This work highlights two issues with the meta-evaluation framework currently employed in WMT, and assesses their impact on the metrics rankings. To do this, we introduce the concept of sentinel metrics, which are designed explicitly to scrutinize the meta-evaluation process’s accuracy, robustness, and fairness. By employing sentinel metrics, we aim to validate our findings, and shed light on and monitor the potential biases or inconsistencies in the rankings. We discover that the present meta-evaluation framework favors two categories of metrics: i) those explicitly trained to mimic human quality assessments, and ii) continuous metrics. Finally, we raise concerns regarding the evaluation capabilities of state-of-the-art metrics, emphasizing that they might be basing their assessments on spurious correlations found in their training data.",
+      "authors": [
+        "Stefano Perrella",
+        "Lorenzo Proietti",
+        "Alessandro Scirè",
+        "Edoardo Barba",
+        "Roberto Navigli"
+      ],
+      "doi": "10.18653/v1/2024.acl-long.856",
+      "id": "https://openalex.org/W4402671237",
+      "key": "R10",
+      "source": "openalex",
+      "title": "Guardians of the Machine Translation Meta-Evaluation: Sentinel Metrics Fall In!",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2024
+    },
+    {
+      "abstract": "Recent advancements in large language models (LLMs) have given rise to the LLM-as-a-judge paradigm, showcasing their potential to deliver human-like judgments. However, in the field of machine translation (MT) evaluation, current LLM-as-a-judge methods fall short of learned automatic metrics. In this paper, we propose Multidimensional Multi-Agent Debate (M-MAD), a systematic LLM-based multi-agent framework for advanced LLM-as-a-judge MT evaluation. Our findings demonstrate that M-MAD achieves significant advancements by (1) decoupling heuristic MQM criteria into distinct evaluation dimensions for fine-grained assessments; (2) employing multi-agent debates to harness the collaborative reasoning capabilities of LLMs; (3) synthesizing dimension-specific results into a final evaluation judgment to ensure robust and reliable outcomes. Comprehensive experiments show that M-MAD not only outperforms all existing LLM-as-a-judge methods but also competes with state-of-the-art reference-based automatic metrics, even when powered by a suboptimal model like GPT-4o mini. Detailed ablations and analysis highlight the superiority of our framework design, offering a fresh perspective for LLM-as-a-judge paradigm. Our code and data are publicly available at https://github.com/SU-JIAYUAN/M-MAD .",
+      "authors": [
+        "Zhaopeng Feng",
+        "Jianwen Su",
+        "Jiamei Zheng",
+        "Jiahan Ren",
+        "Yan Zhang",
+        "Jian Wu",
+        "Hongwei Wang",
+        "Zuozhu Liu"
+      ],
+      "doi": "10.18653/v1/2025.acl-long.351",
+      "id": "https://openalex.org/W4412945636",
+      "key": "R11",
+      "source": "openalex",
+      "title": "M-MAD: Multidimensional Multi-Agent Debate for Advanced Machine Translation Evaluation",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2025
+    },
+    {
+      "abstract": "Neural machine translation represents an exciting leap forward in translation quality. But what longstanding weaknesses does it resolve, and which remain? We address these questions with a challenge set approach to translation evaluation and error analysis. A challenge set consists of a small set of sentences, each hand-designed to probe a system’s capacity to bridge a particular structural divergence between languages. To exemplify this approach, we present an English-French challenge set, and use it to analyze phrase-based and neural systems. The resulting analysis provides not only a more fine-grained picture of the strengths of neural systems, but also insight into which linguistic phenomena remain out of reach.",
+      "authors": [
+        "Pierre Isabelle",
+        "Colin Cherry",
+        "George F. Foster"
+      ],
+      "doi": "10.18653/v1/d17-1263",
+      "id": "https://openalex.org/W2608615602",
+      "key": "R12",
+      "source": "openalex",
+      "title": "A Challenge Set Approach to Evaluating Machine Translation",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2017
+    },
+    {
+      "abstract": "Machine translation (MT) was developed as one of the hottest research topics in the natural language processing (NLP) literature. One important issue in MT is that how to evaluate the MT system reasonably and tell us whether the translation system makes an improvement or not. The traditional manual judgment methods are expensive, time-consuming, unrepeatable, and sometimes with low agreement. On the other hand, the popular automatic MT evaluation methods have some weaknesses. Firstly, they tend to perform well on the language pairs with English as the target language, but weak when English is used as source. Secondly, some methods rely on many additional linguistic features to achieve good performance, which makes the metric unable to replicate and apply to other language pairs easily. Thirdly, some popular metrics utilize incomprehensive factors, which result in low performance on some practical tasks. In this thesis, to address the existing problems, we design novel MT evaluation methods and investigate their performances on different languages. Firstly, we design augmented factors to yield highly accurate evaluation. Secondly, we design a tunable evaluation model where weighting of factors can be optimized according to the characteristics of languages. Thirdly, in the enhanced version of our methods, we design concise linguistic feature using part-of-speech (POS) to show that our methods can yield even higher performance when using some external linguistic resources. Finally, we introduce the practical performance of our metrics in the ACL-WMT workshop shared tasks, which show that the proposed methods are robust across different languages. In addition, we also present some novel work on quality estimation of MT without using reference translations including the usage of probability models of Naïve Bayes (NB), support vector machine (SVM) classification algorithms, and CRFs.",
+      "authors": [
+        "Lifeng Han"
+      ],
+      "doi": "10.48550/arxiv.1703.08748",
+      "id": "https://openalex.org/W2605277756",
+      "key": "R13",
+      "source": "openalex",
+      "title": "LEPOR: An Augmented Machine Translation Evaluation Metric",
+      "venue": "arXiv",
+      "year": 2017
+    },
+    {
+      "abstract": "We describe our submissions to the WMT11 shared MT evaluation task: MTeRater and MTeRater-Plus. Both are machine-learned metrics that use features from e-rater ®, an automated essay scoring engine designed to assess writing proﬁciency. Despite using only features from e-rater and without comparing to translations, MTeRater achieves a sentencelevel correlation with human rankings equivalent to BLEU. Since MTeRater only assesses ﬂuency, we build a meta-metric, MTeRaterPlus, that incorporates adequacy by combining MTeRater with other MT evaluation metrics and heuristics. This meta-metric has a higher correlation with human rankings than either MTeRater or individual MT metrics alone. However, we also ﬁnd that e rater features may not have signiﬁcant impact on correlation in every case.",
+      "authors": [
+        "Kristen Parton",
+        "Joel Tetreault",
+        "Nitin Madnani",
+        "Martin S. Chodorow"
+      ],
+      "doi": "10.7916/d8pg213k",
+      "id": "https://openalex.org/W2105174485",
+      "key": "R14",
+      "source": "openalex",
+      "title": "E-rating Machine Translation",
+      "venue": "Columbia Academic Commons (Columbia University)",
+      "year": 2011
+    },
+    {
+      "abstract": "This thesis investigates the development of an empirically validated composite metric for machine translation evaluation that combines the semantic understanding of neural metrics (COMET) with the surface-level precision of lexical metrics (chrF++, BLEU, TER). To address the vulnerability of \"semantic overconfidence\" in state-of-the-art neural models, a custom human-in-the-loop framework was developed to collect high-quality pairwise preference judgments across a quality spectrum of six translation models for two typologically distinct languages: Norwegian Bokmål and Russian. Utilizing automated \"Gold Pair\" attention checks to ensure human reliability, high-density grid searches and Monte Carlo simulations were employed to identify the optimal mathematical weighting of these metrics against the human ground truth. The findings demonstrate that optimal evaluation is heavily influenced by a language’s morphological complexity; Norwegian required a balanced metric (60% COMET, 40% chrF++), whereas the morphologically complex Russian language necessitated a mainly semantic approach (87% COMET). Ultimately, this research proves that the inclusion of lexical metrics successfully acts as a \"safety net\" against catastrophic semantic hallucinations, establishing that machine translation evaluation must be treated as a language-dependent challenge rather than a one-size-fits-all paradigm.",
+      "authors": [
+        "Simon Makassiouk"
+      ],
+      "doi": null,
+      "id": "https://openalex.org/W7236959487",
+      "key": "R15",
+      "source": "openalex",
+      "title": "Novel and Aggregate Metrics for Evaluating Machine Translations",
+      "venue": "NVA (Nasjonalt vitenarkiv)",
+      "year": 2026
+    },
+    {
+      "abstract": "Existing evaluation metrics for machine translation lack crucial robustness: their correlations with human quality judgments vary considerably across languages and genres. We believe that the main reason is their inability to properly capture meaning: A good translation candidate means the same thing as the reference translation, regardless of formulation. We propose a metric that evaluates MT output based on a rich set of features motivated by textual entailment, such as lexical-semantic (in-)compatibility and argument structure overlap. We compare this metric against a combination metric of four state-of-the-art scores (BLEU, NIST, TER, and METEOR) in two different settings. The combination metric out-performs the individual scores, but is bested by the entailment-based metric. Combining the entailment and traditional features yields further improvements.",
+      "authors": [
+        "Sebastian Padó",
+        "Michel Galley",
+        "Dan Jurafsky",
+        "Christopher D. Manning"
+      ],
+      "doi": "10.3115/1687878.1687922",
+      "id": "https://openalex.org/W2127331160",
+      "key": "R16",
+      "source": "openalex",
+      "title": "Robust machine translation evaluation with entailment features",
+      "venue": "",
+      "year": 2009
+    },
+    {
+      "abstract": "Automatic evaluation measures such as BLEU (Papineni et al. (2002)) and NIST (Doddington (2002)) are indispensable in the development of Machine Translation (MT) systems, because they allow MT developers to conduct frequent, fast, and cost-effective evaluations of their evolving translation models. However, most of the automatic evaluation metrics rely on a comparison of word strings, measuring only the surface similarity of the candidate and reference translations, and will penalize any divergence. In effect,a candidate translation expressing the source meaning accurately and fluently will be given a low score if the lexical and syntactic choices it contains, even though perfectly legitimate, are not present in at least one of the references. Necessarily, this score would differ from a much more favourable human judgment that such a translation would receive. This thesis presents a method that automatically evaluates the quality of translation based on the labelled dependency structure of the sentence, rather than on its surface form. Dependencies abstract away from the some of the particulars of the surface string realization and provide a more \"normalized\" representation of (some) syntactic variants of a given sentence. The translation and reference files are analyzed by a treebank-based, probabilistic Lexical-Functional Grammar (LFG) parser (Cahill et al. (2004)) for English, which produces a set of dependency triples for each input. The translation set is compared to the reference set, and the number of matches is calculated, giving the precision, recall, and f-score for that particular translation. The use of WordNet synonyms and partial matching during the evaluation process allows for adequate treatment of lexical variation, while employing a number of best parses helps neutralize the noise introduced during the parsing stage. The dependency-based method is compared against a number of other popular MT evaluation metrics, including BLEU, NIST, GTM (Turian et al. (2003)), TER (Snover et al. (2006)), and METEOR (Banerjee and Lavie (2005)), in terms of segment- and system-level correlations with human judgments of fluency and adequacy. We also examine whether it shows bias towards statistical MT models. The comparison of the dependency-based method with other evaluation metrics is then extended to languages other than English: French, German, Spanish, and Japanese, where we apply our method to dependencies generated by Microsoft's NLPWin analyzer (Corston-Oliver and Dolan (1999); Heidorn (2000)) as well as, in the case of the Spanish data, those produced by the treebank-based, probabilistic LFG parser of Chrupa la and van Genabith (2006a,b).",
+      "authors": [
+        "Karolina Owczarzak"
+      ],
+      "doi": null,
+      "id": "https://openalex.org/W2160266640",
+      "key": "R17",
+      "source": "openalex",
+      "title": "A novel dependency-based evaluation metric for machine translation",
+      "venue": "Arrow@dit (Dublin Institute of Technology)",
+      "year": 2008
+    },
+    {
+      "abstract": "With language models being deployed increasingly in the real world, it is essential to address the issue of the fairness of their outputs. The word embedding representations of these language models often implicitly draw unwanted associations that form a social bias within the model. The nature of gendered languages like Hindi, poses an additional problem to the quantification and mitigation of bias, owing to the change in the form of the words in the sentence, based on the gender of the subject. Additionally, there is sparse work done in the realm of measuring and debiasing systems for Indic languages. In our work, we attempt to evaluate and quantify the gender bias within a Hindi-English machine translation system. We implement a modified version of the existing TGBI metric based on the grammatical considerations for Hindi. We also compare and contrast the resulting bias measurements across multiple metrics for pre-trained embeddings and the ones learned by our machine translation model.",
+      "authors": [
+        "Krithika Ramesh",
+        "Gauri Gupta",
+        "Sanjay Singh"
+      ],
+      "doi": "10.18653/v1/2021.gebnlp-1.3",
+      "id": "https://openalex.org/W3183629498",
+      "key": "R18",
+      "source": "openalex",
+      "title": "Evaluating Gender Bias in Hindi-English Machine Translation",
+      "venue": "Workshop on Gender Bias in Natural Language Processing (GeBNLP)",
+      "year": 2021
+    },
+    {
+      "abstract": "We introduce BLANC, a family of dynamic, trainable evaluation metrics for machine translation. Flexible, parametrized models can be learned from past data and automatically optimized to correlate well with human judgments for different criteria (e.g. adequacy, fluency) using different correlation measures. Towards this end, we discuss ACS (all common skip-ngrams), a practical algorithm with trainable parameters that estimates reference-candidate translation overlap by computing a weighted sum of all common skip-ngrams in polynomial time. We show that the BLEU and ROUGE metric families are special cases of BLANC, and we compare correlations with human judgments across these three metric families. We analyze the algorithmic complexity of ACS and argue that it is more powerful in modeling both local meaning and sentence-level structure, while offering the same practicality as the established algorithms it generalizes.",
+      "authors": [
+        "Lucian Vlad Lita",
+        "Monica Rogati",
+        "Alon Lavie"
+      ],
+      "doi": "10.3115/1220575.1220668",
+      "id": "https://openalex.org/W2141848945",
+      "key": "R19",
+      "source": "openalex",
+      "title": "BLANC: learning evaluation metrics for MT",
+      "venue": "",
+      "year": 2005
+    },
+    {
+      "abstract": "We present the first challenge set and evaluation protocol for the analysis of gender bias in machine translation (MT). Our approach uses two recent coreference resolution datasets composed of English sentences which cast participants into non-stereotypical gender roles (e.g., “The doctor asked the nurse to help her in the operation”). We devise an automatic gender bias evaluation method for eight target languages with grammatical gender, based on morphological analysis (e.g., the use of female inflection for the word “doctor”). Our analyses show that four popular industrial MT systems and two recent state-of-the-art academic MT models are significantly prone to gender-biased translation errors for all tested target languages. Our data and code are publicly available at https://github.com/gabrielStanovsky/mt_gender.",
+      "authors": [
+        "Gabriel Stanovsky",
+        "Noah A. Smith",
+        "Luke Zettlemoyer"
+      ],
+      "doi": "10.18653/v1/p19-1164",
+      "id": "https://openalex.org/W2947599143",
+      "key": "R20",
+      "source": "openalex",
+      "title": "Evaluating Gender Bias in Machine Translation",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2019
+    }
+  ],
+  "topic": {
+    "id": "t06",
+    "topic": "evaluation of machine translation with learned metrics"
+  }
+}

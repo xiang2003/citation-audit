@@ -1,0 +1,47 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Hallucination is Inevitable: An Innate Limitation of Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Hallucination has been widely recognized to be a significant drawback for large language models (LLMs). There have been many works that attempt to reduce the extent of hallucination. These efforts have mostly been empirical so far, which cannot answer the fundamental question whether it can be completely eliminated. In this paper, we formalize the problem and show that it is impossible to eliminate hallucination in LLMs. Specifically, we define a formal world where hallucination is defined as inconsistencies between a computable LLM and a computable ground truth function. By employing results from learning theory, we show that LLMs cannot learn all the computable functions and will therefore inevitably hallucinate if used as general problem solvers. Since the formal world is a part of the real world which is much more complicated, hallucinations are also inevitable for real world LLMs. Furthermore, for real world LLMs constrained by provable time complexity, we describe the hallucination-prone tasks and empirically validate our claims. Finally, using the formal world framework, we discuss the possible mechanisms and efficacies of existing hallucination mitigators as well as the practical implications on the safe deployment of LLMs.",
+    "authors": [
+     {
+      "authorId": "1390848082",
+      "name": "Ziwei Xu"
+     },
+     {
+      "authorId": "2239063676",
+      "name": "Sanjay Jain"
+     },
+     {
+      "authorId": "1744045",
+      "name": "Mohan Kankanhalli"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2401.11817",
+     "CorpusId": 267069207,
+     "DBLP": "journals/corr/abs-2401-11817",
+     "DOI": "10.48550/arXiv.2401.11817"
+    },
+    "matchScore": 234.68683,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.11817, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "5cd671efa2af8456c615c5faf54d1be4950f3819",
+    "title": "Hallucination is Inevitable: An Innate Limitation of Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2024
+   }
+  ]
+ }
+}

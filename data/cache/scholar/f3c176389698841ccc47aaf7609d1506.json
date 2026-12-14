@@ -1,0 +1,3006 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Sentence-Level Similarity Metrics for Machine Translation Evaluation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 93293,
+   "db_response_time_ms": 238,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Sentence-Level Similarity Metrics for Machine Translation Evaluation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Sentence-Level Similarity Metrics for Machine Translation Evaluation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Sentence-Level Similarity Metrics for Machine Translation Evaluation&per_page=5",
+    "x_new_oql": "get works with (Sentence-Level Similarity Metrics for Machine Translation Evaluation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(MT)": [
+      2
+     ],
+     "(NMT)": [
+      60
+     ],
+     "(SBSim)": [
+      108
+     ],
+     "0.7129": [
+      222
+     ],
+     "0.9052": [
+      171
+     ],
+     "0.9123": [
+      169
+     ],
+     "0.9801": [
+      199
+     ],
+     "0.9836": [
+      201
+     ],
+     "BERTScore": [
+      75
+     ],
+     "BERTScore,": [
+      131
+     ],
+     "BLEU,": [
+      36,
+      128
+     ],
+     "ChrF++": [
+      37
+     ],
+     "ChrF++,": [
+      129
+     ],
+     "English-to-Hindi": [
+      141,
+      175
+     ],
+     "English-to-Tamil": [
+      139,
+      173
+     ],
+     "Further,": [
+      179
+     ],
+     "Hindi.": [
+      96
+     ],
+     "Indian": [
+      90
+     ],
+     "MT": [
+      44
+     ],
+     "Machine": [
+      0
+     ],
+     "NMT": [
+      122,
+      142,
+      176,
+      204
+     ],
+     "SBSim": [
+      135,
+      151,
+      186
+     ],
+     "Tamil": [
+      94
+     ],
+     "The": [
+      15,
+      97,
+      124,
+      144,
+      207
+     ],
+     "Traditional": [
+      31
+     ],
+     "WMT2020": [
+      214
+     ],
+     "While": [
+      69
+     ],
+     "Yisi,": [
+      74,
+      130
+     ],
+     "a": [
+      26,
+      101,
+      114,
+      166,
+      196
+     ],
+     "account": [
+      49
+     ],
+     "address": [
+      76
+     ],
+     "also": [
+      189,
+      211
+     ],
+     "and": [
+      11,
+      25,
+      95,
+      103,
+      117,
+      132,
+      140,
+      170,
+      174,
+      200,
+      216
+     ],
+     "appear": [
+      53
+     ],
+     "are": [
+      4,
+      19,
+      39,
+      136
+     ],
+     "as": [
+      35,
+      73
+     ],
+     "as,": [
+      93
+     ],
+     "automatic": [
+      8,
+      16
+     ],
+     "average": [
+      181
+     ],
+     "based": [
+      106
+     ],
+     "be": [
+      22,
+      83,
+      192
+     ],
+     "better": [
+      86
+     ],
+     "but": [
+      46
+     ],
+     "computable": [
+      24
+     ],
+     "correlation": [
+      147,
+      167,
+      183,
+      220
+     ],
+     "current": [
+      98
+     ],
+     "dataset": [
+      215
+     ],
+     "easily": [
+      23
+     ],
+     "effectiveness": [
+      125
+     ],
+     "embedding": [
+      119
+     ],
+     "evaluate": [
+      43,
+      67,
+      87,
+      121
+     ],
+     "evaluated": [
+      137,
+      212
+     ],
+     "evaluation": [
+      9,
+      13,
+      17
+     ],
+     "evaluation.": [
+      30
+     ],
+     "existing": [
+      163
+     ],
+     "expected": [
+      20
+     ],
+     "fail": [
+      47
+     ],
+     "for": [
+      50,
+      172,
+      202
+     ],
+     "highest": [
+      194,
+      219
+     ],
+     "human": [
+      12,
+      29,
+      156,
+      225
+     ],
+     "in": [
+      54
+     ],
+     "inability": [
+      65
+     ],
+     "individual": [
+      104
+     ],
+     "is": [
+      158,
+      188,
+      210
+     ],
+     "issue,": [
+      78
+     ],
+     "languages": [
+      91
+     ],
+     "machine": [
+      58
+     ],
+     "makes": [
+      111
+     ],
+     "metric": [
+      146,
+      152,
+      182,
+      187,
+      209
+     ],
+     "metric,": [
+      109
+     ],
+     "metrics": [
+      10,
+      18,
+      33,
+      71,
+      80,
+      164
+     ],
+     "model": [
+      116
+     ],
+     "modified": [
+      84
+     ],
+     "morphologically": [
+      88
+     ],
+     "need": [
+      81
+     ],
+     "neural": [
+      57
+     ],
+     "novel": [
+      102
+     ],
+     "observed": [
+      159,
+      190
+     ],
+     "of": [
+      28,
+      113,
+      126,
+      148,
+      168,
+      184,
+      198,
+      221
+     ],
+     "on": [
+      138,
+      213
+     ],
+     "outperform": [
+      161
+     ],
+     "outputs": [
+      3
+     ],
+     "outputs.": [
+      123,
+      143
+     ],
+     "owing": [
+      62
+     ],
+     "paraphrase-BERT": [
+      115
+     ],
+     "paraphrases.": [
+      68
+     ],
+     "proposed": [
+      134,
+      150,
+      208
+     ],
+     "proposes": [
+      100
+     ],
+     "reflection": [
+      27
+     ],
+     "reports": [
+      217
+     ],
+     "respect": [
+      154
+     ],
+     "respectively.": [
+      178,
+      206
+     ],
+     "rich": [
+      89
+     ],
+     "scored": [
+      6
+     ],
+     "scores": [
+      157
+     ],
+     "scores,": [
+      38
+     ],
+     "scores.": [
+      14,
+      226
+     ],
+     "sentence-BERT": [
+      105
+     ],
+     "sentence-level": [
+      118,
+      145
+     ],
+     "similarity": [
+      107
+     ],
+     "similarity-based": [
+      70
+     ],
+     "state-of-the-art": [
+      56
+     ],
+     "string-based": [
+      32
+     ],
+     "such": [
+      34,
+      72,
+      92
+     ],
+     "synonyms": [
+      51
+     ],
+     "systems,": [
+      45,
+      61,
+      177,
+      205
+     ],
+     "that": [
+      52,
+      110
+     ],
+     "the": [
+      55,
+      127,
+      133,
+      149,
+      162,
+      180,
+      185,
+      193,
+      218,
+      224
+     ],
+     "their": [
+      64
+     ],
+     "these": [
+      79,
+      203
+     ],
+     "this": [
+      77
+     ],
+     "to": [
+      21,
+      42,
+      48,
+      63,
+      66,
+      82,
+      85,
+      120,
+      155,
+      160,
+      191
+     ],
+     "translation": [
+      1,
+      59
+     ],
+     "use": [
+      112
+     ],
+     "used": [
+      41
+     ],
+     "using": [
+      7
+     ],
+     "value": [
+      197
+     ],
+     "widely": [
+      5,
+      40
+     ],
+     "with": [
+      153,
+      165,
+      195,
+      223
+     ],
+     "work": [
+      99
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I916357946"
+        ],
+        "raw_affiliation_string": "Sri Sivasubramaniya Nadar College of Engineering, Chennai, Tamil Nadu, India"
+       }
+      ],
+      "author": {
+       "display_name": "K. Mrinalini",
+       "id": "https://openalex.org/A5111148465",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4632-2518"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4632-2518",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Sri Sivasubramaniya Nadar College of Engineering",
+        "id": "https://openalex.org/I916357946",
+        "lineage": [
+         "https://openalex.org/I916357946"
+        ],
+        "ror": "https://ror.org/054psm803",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sri Sivasubramaniya Nadar College of Engineering, Chennai, Tamil Nadu, India"
+      ],
+      "raw_author_name": "K. Mrinalini",
+      "raw_orcid": "https://orcid.org/0000-0003-4632-2518"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I916357946"
+        ],
+        "raw_affiliation_string": "Sri Sivasubramaniya Nadar College of Engineering, Chennai, Tamil Nadu, India"
+       }
+      ],
+      "author": {
+       "display_name": "Parthasarathy Vijayalakshmi",
+       "id": "https://openalex.org/A5035034970",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3171-0219"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3171-0219",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Sri Sivasubramaniya Nadar College of Engineering",
+        "id": "https://openalex.org/I916357946",
+        "lineage": [
+         "https://openalex.org/I916357946"
+        ],
+        "ror": "https://ror.org/054psm803",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sri Sivasubramaniya Nadar College of Engineering, Chennai, Tamil Nadu, India"
+      ],
+      "raw_author_name": "P. Vijayalakshmi",
+      "raw_orcid": "https://orcid.org/0000-0003-3171-0219"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405255682"
+        ],
+        "raw_affiliation_string": "Shiv Nadar University, Chennai, Tamil Nadu, India"
+       }
+      ],
+      "author": {
+       "display_name": "T. Nagarajan",
+       "id": "https://openalex.org/A5080103016",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9448-3581"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9448-3581",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Shiv Nadar University, Chennai",
+        "id": "https://openalex.org/I4405255682",
+        "lineage": [
+         "https://openalex.org/I4405255682"
+        ],
+        "ror": "https://ror.org/039rg7508",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Shiv Nadar University, Chennai, Tamil Nadu, India"
+      ],
+      "raw_author_name": "T. Nagarajan",
+      "raw_orcid": "https://orcid.org/0000-0001-9448-3581"
+     }
+    ],
+    "doi": "https://doi.org/10.1109/taslp.2022.3161160",
+    "id": "https://openalex.org/W4220806038",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/taslp.2022.3161160",
+     "id": "doi:10.1109/taslp.2022.3161160",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/taslp.2022.3161160",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210169297",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2329-9290",
+       "2329-9304"
+      ],
+      "issn_l": "2329-9290",
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "dongbi-a",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "SBSim: A Sentence-BERT Similarity-Based Evaluation Metric for Indian Language Neural Machine Translation Systems"
+   },
+   {
+    "abstract_inverted_index": {
+     "1": [
+      64
+     ],
+     "Automatic": [
+      0
+     ],
+     "MT": [
+      22
+     ],
+     "Our": [
+      44
+     ],
+     "We": [
+      24
+     ],
+     "adding": [
+      48
+     ],
+     "and": [
+      13,
+      34,
+      42,
+      58
+     ],
+     "based": [
+      5
+     ],
+     "be-tween": [
+      40
+     ],
+     "between": [
+      10
+     ],
+     "both": [
+      56
+     ],
+     "computing": [
+      7,
+      38
+     ],
+     "constituent": [
+      32
+     ],
+     "corpus-level": [
+      59
+     ],
+     "correla-tion": [
+      60
+     ],
+     "dependencies,": [
+      36
+     ],
+     "development": [
+      20
+     ],
+     "evaluation": [
+      1,
+      53
+     ],
+     "explore": [
+      25
+     ],
+     "has": [
+      17
+     ],
+     "head-modier": [
+      35
+     ],
+     "human": [
+      14,
+      62
+     ],
+     "improves": [
+      55
+     ],
+     "in": [
+      37
+     ],
+     "includ-ing": [
+      31
+     ],
+     "information": [
+      50
+     ],
+     "information,": [
+      30
+     ],
+     "judgments.": [
+      63
+     ],
+     "labels": [
+      33
+     ],
+     "machine": [
+      3
+     ],
+     "metric": [
+      54
+     ],
+     "n-gram": [
+      8
+     ],
+     "of": [
+      2,
+      21,
+      28
+     ],
+     "on": [
+      6
+     ],
+     "output": [
+      12,
+      41
+     ],
+     "ref-erence": [
+      15
+     ],
+     "reference.": [
+      43
+     ],
+     "results": [
+      45
+     ],
+     "revolutionized": [
+      18
+     ],
+     "sentence-level": [
+      57
+     ],
+     "show": [
+      46
+     ],
+     "similar-ity": [
+      9
+     ],
+     "similarity": [
+      39
+     ],
+     "syntactic": [
+      29,
+      49
+     ],
+     "system": [
+      11
+     ],
+     "systems.": [
+      23
+     ],
+     "that": [
+      47
+     ],
+     "the": [
+      19,
+      26,
+      52
+     ],
+     "to": [
+      51
+     ],
+     "transla-tion,": [
+      4
+     ],
+     "translations,": [
+      16
+     ],
+     "use": [
+      27
+     ],
+     "with": [
+      61
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Ding Liu",
+       "id": "https://openalex.org/A5101522028",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2070-9661"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2070-9661",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ding Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Daniel Gildea",
+       "id": "https://openalex.org/A5020945377",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7858-2624"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7858-2624",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Daniel Gildea",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W2165894879",
+    "primary_location": {
+     "doi": null,
+     "id": "mag:2165894879",
+     "is_accepted": false,
+     "is_oa": false,
+     "is_published": false,
+     "landing_page_url": "https://www.aclweb.org/anthology/W05-0904.pdf",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Meeting of the Association for Computational Linguistics",
+     "raw_type": null,
+     "source": null,
+     "version": null
+    },
+    "publication_year": 2005,
+    "title": "Syntactic Features for Evaluation of Machine Translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(MT).": [
+      12
+     ],
+     "(e.g.,": [
+      69
+     ],
+     "BLEU,": [
+      70
+     ],
+     "Finally,": [
+      203
+     ],
+     "However,": [
+      51,
+      101
+     ],
+     "In": [
+      147,
+      186
+     ],
+     "MT": [
+      19,
+      31,
+      56,
+      80,
+      126,
+      140
+     ],
+     "MT.": [
+      50
+     ],
+     "Several": [
+      62
+     ],
+     "TER)": [
+      71
+     ],
+     "The": [
+      0,
+      13
+     ],
+     "Then,": [
+      175
+     ],
+     "Therefore,": [
+      114
+     ],
+     "This": [
+      28
+     ],
+     "To": [
+      86,
+      158
+     ],
+     "Transformer": [
+      3,
+      99
+     ],
+     "a": [
+      59,
+      102
+     ],
+     "accurate": [
+      38
+     ],
+     "addition,": [
+      187
+     ],
+     "allow": [
+      43
+     ],
+     "analyze": [
+      200
+     ],
+     "and": [
+      54,
+      82,
+      104,
+      131,
+      181,
+      196,
+      217
+     ],
+     "architecture": [
+      4
+     ],
+     "architecture.": [
+      100
+     ],
+     "automatic": [
+      39,
+      122,
+      155,
+      172,
+      211,
+      226
+     ],
+     "automatically": [
+      52
+     ],
+     "been": [
+      95
+     ],
+     "better": [
+      159
+     ],
+     "between": [
+      79
+     ],
+     "both": [
+      129
+     ],
+     "capturing": [
+      76
+     ],
+     "challenging": [
+      60
+     ],
+     "comparing": [
+      55
+     ],
+     "comprehensive": [
+      105
+     ],
+     "conduct": [
+      197
+     ],
+     "contributions": [
+      180
+     ],
+     "current": [
+      210
+     ],
+     "date,": [
+      87
+     ],
+     "derived": [
+      24
+     ],
+     "development": [
+      36
+     ],
+     "developments": [
+      162
+     ],
+     "discuss": [
+      205
+     ],
+     "enable": [
+      128
+     ],
+     "entailed": [
+      34
+     ],
+     "established": [
+      130
+     ],
+     "evaluating": [
+      53
+     ],
+     "evaluation": [
+      40,
+      92,
+      123,
+      141,
+      156,
+      173,
+      227
+     ],
+     "existing": [
+      121
+     ],
+     "experimentation": [
+      216
+     ],
+     "experiments": [
+      198
+     ],
+     "explain": [
+      177
+     ],
+     "few": [
+      145
+     ],
+     "field,": [
+      165
+     ],
+     "for": [
+      220
+     ],
+     "from": [
+      193
+     ],
+     "further": [
+      221
+     ],
+     "growth": [
+      29
+     ],
+     "has": [
+      5,
+      33
+     ],
+     "have": [
+      64,
+      94
+     ],
+     "human": [
+      83
+     ],
+     "improve": [
+      89,
+      224
+     ],
+     "in": [
+      9,
+      30,
+      75,
+      163
+     ],
+     "increased": [
+      7
+     ],
+     "interest": [
+      8
+     ],
+     "is": [
+      58,
+      111,
+      116
+     ],
+     "it": [
+      115
+     ],
+     "key": [
+      179
+     ],
+     "limitation": [
+      207
+     ],
+     "literature": [
+      106
+     ],
+     "machine": [
+      10
+     ],
+     "methods.": [
+      27
+     ],
+     "metric": [
+      212
+     ],
+     "metrics": [
+      41,
+      68,
+      93,
+      110,
+      124,
+      192
+     ],
+     "metrics.": [
+      157,
+      174,
+      185,
+      228
+     ],
+     "missing.": [
+      113
+     ],
+     "necessary": [
+      117
+     ],
+     "network-based": [
+      18
+     ],
+     "neural": [
+      17
+     ],
+     "new": [
+      132
+     ],
+     "of": [
+      2,
+      16,
+      22,
+      37,
+      49,
+      125,
+      139,
+      154,
+      170,
+      183,
+      208
+     ],
+     "on": [
+      108
+     ],
+     "our": [
+      218
+     ],
+     "outputs": [
+      81
+     ],
+     "over": [
+      142
+     ],
+     "past": [
+      144
+     ],
+     "performance": [
+      48,
+      74
+     ],
+     "performance,": [
+      90
+     ],
+     "poor": [
+      73
+     ],
+     "present": [
+      151
+     ],
+     "problems.": [
+      202
+     ],
+     "proposed": [
+      96
+     ],
+     "provide": [
+      167
+     ],
+     "quality": [
+      15
+     ],
+     "quickly": [
+      135
+     ],
+     "reference": [
+      84
+     ],
+     "related": [
+      201
+     ],
+     "representative": [
+      191
+     ],
+     "research": [
+      32,
+      222
+     ],
+     "researchers": [
+      133
+     ],
+     "review": [
+      107
+     ],
+     "seen": [
+      6
+     ],
+     "select": [
+      189
+     ],
+     "semantic": [
+      77
+     ],
+     "shortcomings": [
+      182
+     ],
+     "show": [
+      72
+     ],
+     "shown": [
+      65
+     ],
+     "similarity": [
+      78
+     ],
+     "statistical": [
+      26
+     ],
+     "still": [
+      112
+     ],
+     "studies": [
+      63,
+      213
+     ],
+     "success": [
+      1
+     ],
+     "suggestions": [
+      219
+     ],
+     "survey": [
+      119
+     ],
+     "survey,": [
+      149
+     ],
+     "systematic": [
+      103
+     ],
+     "systems": [
+      57
+     ],
+     "task.": [
+      61
+     ],
+     "taxonomy": [
+      169
+     ],
+     "taxonomy,": [
+      195
+     ],
+     "that": [
+      21,
+      42,
+      66
+     ],
+     "the": [
+      35,
+      47,
+      98,
+      120,
+      137,
+      143,
+      152,
+      161,
+      164,
+      168,
+      171,
+      178,
+      184,
+      190,
+      194,
+      206,
+      209,
+      215,
+      225
+     ],
+     "these": [
+      109
+     ],
+     "this": [
+      148
+     ],
+     "through": [
+      214
+     ],
+     "to": [
+      45,
+      88,
+      118,
+      127,
+      134,
+      199,
+      223
+     ],
+     "track": [
+      46
+     ],
+     "traditional": [
+      67
+     ],
+     "transcends": [
+      20
+     ],
+     "translation": [
+      11,
+      14
+     ],
+     "translations": [
+      23
+     ],
+     "translations.": [
+      85
+     ],
+     "trend": [
+      138,
+      153
+     ],
+     "understand": [
+      136,
+      160
+     ],
+     "us": [
+      44
+     ],
+     "using": [
+      25,
+      97
+     ],
+     "various": [
+      91
+     ],
+     "we": [
+      150,
+      166,
+      176,
+      188,
+      204
+     ],
+     "years.": [
+      146
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Seungjun Lee",
+       "id": "https://openalex.org/A5100334429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0097-8119"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0097-8119",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Seungjun Lee",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Jungseob Lee",
+       "id": "https://openalex.org/A5035555716",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9431-6342"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9431-6342",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Jungseob Lee",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Hyeonseok Moon",
+       "id": "https://openalex.org/A5048597650",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0841-4262"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0841-4262",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Hyeonseok Moon",
+      "raw_orcid": "https://orcid.org/0000-0002-0841-4262"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405258768"
+        ],
+        "raw_affiliation_string": "Upstage, Yongin 16942, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Chanjun Park",
+       "id": "https://openalex.org/A5003145618",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7200-9632"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7200-9632",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       },
+       {
+        "country_code": "KR",
+        "display_name": "UpStage (South Korea)",
+        "id": "https://openalex.org/I4405258768",
+        "lineage": [
+         "https://openalex.org/I4405258768"
+        ],
+        "ror": "https://ror.org/015tdma78",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea",
+       "Upstage, Yongin 16942, Republic of Korea"
+      ],
+      "raw_author_name": "Chanjun Park",
+      "raw_orcid": "https://orcid.org/0000-0002-7200-9632"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Jaehyung Seo",
+       "id": "https://openalex.org/A5014883878",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4761-9818"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4761-9818",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Jaehyung Seo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Sugyeong Eo",
+       "id": "https://openalex.org/A5080903430",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8008-6160"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8008-6160",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Sugyeong Eo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Seonmin Koo",
+       "id": "https://openalex.org/A5078410336",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-8575-2306"
+       ],
+       "orcid": "https://orcid.org/0009-0007-8575-2306",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Seonmin Koo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Heuiseok Lim",
+       "id": "https://openalex.org/A5033580486",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9269-1157"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9269-1157",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Funding acquisition",
+        "id": "https://openalex.org/contributor-roles/funding-acquisition"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Heuiseok Lim",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3390/math11041006",
+    "id": "https://openalex.org/W4321094913",
+    "primary_location": {
+     "doi": "https://doi.org/10.3390/math11041006",
+     "id": "doi:10.3390/math11041006",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3390/math11041006",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.mdpi.com/2227-7390/11/4/1006/pdf?version=1676533032",
+     "raw_source_name": "Mathematics",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Mathematics",
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "id": "https://openalex.org/S4210192031",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2227-7390"
+      ],
+      "issn_l": "2227-7390",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "poland-20",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "A Survey on Evaluation Metrics for Machine Translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "Comparisons": [
+      0
+     ],
+     "However,": [
+      36
+     ],
+     "In": [
+      62
+     ],
+     "Orange,": [
+      71
+     ],
+     "Orange.": [
+      109
+     ],
+     "Pearson's": [
+      19
+     ],
+     "Spearman's": [
+      25
+     ],
+     "Unfortunately,": [
+      51
+     ],
+     "We": [
+      92
+     ],
+     "a": [
+      67,
+      87
+     ],
+     "acquire.": [
+      61
+     ],
+     "adequacy": [
+      48
+     ],
+     "also": [
+      93
+     ],
+     "and": [
+      33,
+      49,
+      57,
+      103
+     ],
+     "are": [
+      8,
+      54
+     ],
+     "as": [
+      18,
+      47
+     ],
+     "automatic": [
+      2,
+      34,
+      74,
+      101,
+      106
+     ],
+     "automatically": [
+      79
+     ],
+     "between": [
+      30
+     ],
+     "coefficient": [
+      23,
+      29
+     ],
+     "comparing": [
+      98
+     ],
+     "comparisons": [
+      38
+     ],
+     "conducted": [
+      10
+     ],
+     "corpus": [
+      12
+     ],
+     "correlation": [
+      15,
+      22,
+      28
+     ],
+     "evaluating": [
+      73
+     ],
+     "evaluation": [
+      3,
+      69,
+      77
+     ],
+     "existing": [
+      100
+     ],
+     "expensive": [
+      59
+     ],
+     "extra": [
+      81
+     ],
+     "fluency.": [
+      50
+     ],
+     "for": [
+      5,
+      72
+     ],
+     "human": [
+      31,
+      41,
+      82
+     ],
+     "inconsistent": [
+      56
+     ],
+     "introduce": [
+      66
+     ],
+     "involvement": [
+      83
+     ],
+     "judgments": [
+      42,
+      53
+     ],
+     "level": [
+      13
+     ],
+     "machine": [
+      6,
+      75
+     ],
+     "method,": [
+      70
+     ],
+     "metrics": [
+      4,
+      78,
+      102,
+      107
+     ],
+     "moment": [
+      21
+     ],
+     "new": [
+      68,
+      105
+     ],
+     "of": [
+      1,
+      43,
+      89,
+      97
+     ],
+     "often": [
+      55
+     ],
+     "on": [
+      11,
+      40
+     ],
+     "or": [
+      24
+     ],
+     "order": [
+      27
+     ],
+     "other": [
+      84
+     ],
+     "paper,": [
+      64
+     ],
+     "product": [
+      20
+     ],
+     "qualities": [
+      45
+     ],
+     "rank": [
+      26
+     ],
+     "reference": [
+      90
+     ],
+     "rely": [
+      39
+     ],
+     "results": [
+      96
+     ],
+     "scores": [
+      32
+     ],
+     "scores.": [
+      35
+     ],
+     "set": [
+      88
+     ],
+     "several": [
+      99
+     ],
+     "show": [
+      94
+     ],
+     "statistics": [
+      16
+     ],
+     "such": [
+      17,
+      37,
+      46
+     ],
+     "than": [
+      85
+     ],
+     "the": [
+      95
+     ],
+     "these": [
+      52
+     ],
+     "this": [
+      63
+     ],
+     "three": [
+      104
+     ],
+     "to": [
+      60
+     ],
+     "translation": [
+      7,
+      44,
+      76
+     ],
+     "translations.": [
+      91
+     ],
+     "using": [
+      14,
+      86,
+      108
+     ],
+     "usually": [
+      9
+     ],
+     "very": [
+      58
+     ],
+     "we": [
+      65
+     ],
+     "without": [
+      80
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1174212"
+        ],
+        "raw_affiliation_string": "University of Southern California, Marina del Rey, CA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1174212"
+        ],
+        "raw_affiliation_string": "Univ. of Southern California, Marina del Rey, CA"
+       }
+      ],
+      "author": {
+       "display_name": "Chin-Yew Lin",
+       "id": "https://openalex.org/A5090151187",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0798-6365"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0798-6365",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Southern California",
+        "id": "https://openalex.org/I1174212",
+        "lineage": [
+         "https://openalex.org/I1174212"
+        ],
+        "ror": "https://ror.org/03taz7m60",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Southern California, Marina del Rey, CA",
+       "Univ. of Southern California, Marina del Rey, CA"
+      ],
+      "raw_author_name": "Chin-Yew Lin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1174212"
+        ],
+        "raw_affiliation_string": "University of Southern California, Marina del Rey, CA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1174212"
+        ],
+        "raw_affiliation_string": "Univ. of Southern California, Marina del Rey, CA"
+       }
+      ],
+      "author": {
+       "display_name": "Franz Josef Och",
+       "id": "https://openalex.org/A5046457818",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Southern California",
+        "id": "https://openalex.org/I1174212",
+        "lineage": [
+         "https://openalex.org/I1174212"
+        ],
+        "ror": "https://ror.org/03taz7m60",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Southern California, Marina del Rey, CA",
+       "Univ. of Southern California, Marina del Rey, CA"
+      ],
+      "raw_author_name": "Franz Josef Och",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3115/1220355.1220427",
+    "id": "https://openalex.org/W2142112143",
+    "primary_location": {
+     "doi": "https://doi.org/10.3115/1220355.1220427",
+     "id": "doi:10.3115/1220355.1220427",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3115/1220355.1220427",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.3115/1220355.1220427",
+     "raw_source_name": "Proceedings of the 20th international conference on Computational Linguistics - COLING '04",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Computational Linguistics",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419219",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1525-2477"
+      ],
+      "issn_l": "1525-2477",
+      "listed_in": [
+       "jufo-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2004,
+    "title": "ORANGE: a method for evaluating automatic evaluation metrics for machine translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(RST).": [
+      38
+     ],
+     "(i)": [
+      142
+     ],
+     "(ii)": [
+      151
+     ],
+     "(iii)": [
+      160
+     ],
+     "DiscoTKparty.": [
+      112
+     ],
+     "In": [
+      0,
+      137
+     ],
+     "RST": [
+      130,
+      147,
+      166,
+      171
+     ],
+     "Rhetorical": [
+      35
+     ],
+     "Structure": [
+      36
+     ],
+     "Then,": [
+      39
+     ],
+     "Theory": [
+      37
+     ],
+     "This": [
+      74
+     ],
+     "WMT-14": [
+      108
+     ],
+     "We": [
+      16,
+      113
+     ],
+     "a": [
+      43,
+      116
+     ],
+     "accordance": [
+      32
+     ],
+     "account": [
+      99
+     ],
+     "all": [
+      143
+     ],
+     "all-subtree": [
+      24
+     ],
+     "also": [
+      114
+     ],
+     "analysis": [
+      118
+     ],
+     "and": [
+      69,
+      92,
+      126,
+      159
+     ],
+     "are": [
+      149
+     ],
+     "article,": [
+      2
+     ],
+     "as": [
+      106
+     ],
+     "aspects": [
+      144
+     ],
+     "at": [
+      65,
+      70
+     ],
+     "be": [
+      96
+     ],
+     "both": [
+      64
+     ],
+     "by": [
+      85
+     ],
+     "can": [
+      50
+     ],
+     "combination": [
+      46
+     ],
+     "combined": [
+      110
+     ],
+     "compare": [
+      27
+     ],
+     "complementary": [
+      80
+     ],
+     "correlated": [
+      175
+     ],
+     "correlation": [
+      60
+     ],
+     "could": [
+      95
+     ],
+     "design": [
+      18
+     ],
+     "detailed": [
+      117
+     ],
+     "developing": [
+      101
+     ],
+     "discourse": [
+      10,
+      28,
+      77,
+      124
+     ],
+     "discourse-aware": [
+      19
+     ],
+     "elements": [
+      125
+     ],
+     "evaluation": [
+      57,
+      90,
+      103
+     ],
+     "evaluation.": [
+      15,
+      136
+     ],
+     "existing": [
+      54,
+      89
+     ],
+     "explore": [
+      4
+     ],
+     "first": [
+      17
+     ],
+     "for": [
+      12,
+      133
+     ],
+     "from": [
+      128
+     ],
+     "help": [
+      51
+     ],
+     "human": [
+      62
+     ],
+     "improve": [
+      52
+     ],
+     "in": [
+      31
+     ],
+     "information": [
+      78,
+      83
+     ],
+     "into": [
+      98
+     ],
+     "is": [
+      79,
+      153,
+      173
+     ],
+     "it": [
+      94
+     ],
+     "judgments": [
+      63
+     ],
+     "kernels": [
+      25
+     ],
+     "level": [
+      68
+     ],
+     "level.": [
+      73
+     ],
+     "linear": [
+      45
+     ],
+     "machine": [
+      13,
+      55,
+      134
+     ],
+     "many": [
+      86
+     ],
+     "measures": [
+      49
+     ],
+     "measures,": [
+      21
+     ],
+     "metric": [
+      111
+     ],
+     "metrics": [
+      58
+     ],
+     "metrics,": [
+      91,
+      104
+     ],
+     "more": [
+      154
+     ],
+     "nuclearity": [
+      152
+     ],
+     "of": [
+      7,
+      87,
+      119,
+      122,
+      145,
+      163
+     ],
+     "parse": [
+      29,
+      131
+     ],
+     "particular,": [
+      138
+     ],
+     "positively": [
+      174
+     ],
+     "potential": [
+      6
+     ],
+     "provide": [
+      115
+     ],
+     "quality.": [
+      178
+     ],
+     "reference": [
+      170
+     ],
+     "regarding": [
+      59
+     ],
+     "relation": [
+      157
+     ],
+     "relations": [
+      127
+     ],
+     "relevance": [
+      121
+     ],
+     "relevant,": [
+      150
+     ],
+     "richer": [
+      102
+     ],
+     "segment": [
+      67
+     ],
+     "sentence-level": [
+      9
+     ],
+     "show": [
+      41,
+      140
+     ],
+     "similarity": [
+      20,
+      162
+     ],
+     "simple": [
+      44
+     ],
+     "structure": [
+      11
+     ],
+     "such": [
+      105
+     ],
+     "suggests": [
+      75
+     ],
+     "system": [
+      72
+     ],
+     "taken": [
+      97
+     ],
+     "than": [
+      156
+     ],
+     "that": [
+      42,
+      76,
+      141
+     ],
+     "the": [
+      5,
+      34,
+      66,
+      71,
+      82,
+      88,
+      107,
+      120,
+      129,
+      146,
+      161,
+      164,
+      169
+     ],
+     "these": [
+      48
+     ],
+     "this": [
+      1
+     ],
+     "thus": [
+      93
+     ],
+     "to": [
+      26,
+      81,
+      168
+     ],
+     "translation": [
+      14,
+      56,
+      135,
+      165,
+      177
+     ],
+     "tree": [
+      148,
+      167,
+      172
+     ],
+     "trees": [
+      30,
+      132
+     ],
+     "type,": [
+      158
+     ],
+     "use": [
+      23
+     ],
+     "used": [
+      84
+     ],
+     "useful": [
+      155
+     ],
+     "using": [
+      8
+     ],
+     "various": [
+      53,
+      123
+     ],
+     "we": [
+      3,
+      40,
+      139
+     ],
+     "when": [
+      100
+     ],
+     "which": [
+      22
+     ],
+     "winning": [
+      109
+     ],
+     "with": [
+      33,
+      47,
+      61,
+      176
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I172675005"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Engineering, Nanyang Technological University"
+       }
+      ],
+      "author": {
+       "display_name": "Shafiq Joty",
+       "id": "https://openalex.org/A5005443526",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9222-2641"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9222-2641",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "SG",
+        "display_name": "Nanyang Technological University",
+        "id": "https://openalex.org/I172675005",
+        "lineage": [
+         "https://openalex.org/I172675005"
+        ],
+        "ror": "https://ror.org/02e7b5302",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Engineering, Nanyang Technological University"
+      ],
+      "raw_author_name": "Shafiq Joty",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Applied Machine Learning Group, Facebook"
+       }
+      ],
+      "author": {
+       "display_name": "Francisco Guzmán",
+       "id": "https://openalex.org/A5113551755",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Applied Machine Learning Group, Facebook"
+      ],
+      "raw_author_name": "Francisco Guzmán",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210144839",
+         "https://openalex.org/I92528248"
+        ],
+        "raw_affiliation_string": "ALT, QCRI, HBKU, Qatar Foundation, HBKU Research Complex B1, P.O. Box 5825, Doha, Qatar"
+       }
+      ],
+      "author": {
+       "display_name": "Lluís Màrquez",
+       "id": "https://openalex.org/A5103372090",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "QA"
+      ],
+      "institutions": [
+       {
+        "country_code": "QA",
+        "display_name": "Hamad bin Khalifa University",
+        "id": "https://openalex.org/I4210144839",
+        "lineage": [
+         "https://openalex.org/I4210144839"
+        ],
+        "ror": "https://ror.org/03eyq4y97",
+        "type": "education"
+       },
+       {
+        "country_code": "QA",
+        "display_name": "Qatar Foundation",
+        "id": "https://openalex.org/I92528248",
+        "lineage": [
+         "https://openalex.org/I92528248"
+        ],
+        "ror": "https://ror.org/01cawbq05",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ALT, QCRI, HBKU, Qatar Foundation, HBKU Research Complex B1, P.O. Box 5825, Doha, Qatar"
+      ],
+      "raw_author_name": "Lluís Màrquez",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210144839",
+         "https://openalex.org/I92528248"
+        ],
+        "raw_affiliation_string": "ALT, QCRI, HBKU, Qatar Foundation, HBKU Research Complex B1, P.O. Box 5825, Doha, Qatar"
+       }
+      ],
+      "author": {
+       "display_name": "Preslav Nakov",
+       "id": "https://openalex.org/A5012055259",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3600-1510"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3600-1510",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "QA"
+      ],
+      "institutions": [
+       {
+        "country_code": "QA",
+        "display_name": "Hamad bin Khalifa University",
+        "id": "https://openalex.org/I4210144839",
+        "lineage": [
+         "https://openalex.org/I4210144839"
+        ],
+        "ror": "https://ror.org/03eyq4y97",
+        "type": "education"
+       },
+       {
+        "country_code": "QA",
+        "display_name": "Qatar Foundation",
+        "id": "https://openalex.org/I92528248",
+        "lineage": [
+         "https://openalex.org/I92528248"
+        ],
+        "ror": "https://ror.org/01cawbq05",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ALT, QCRI, HBKU, Qatar Foundation, HBKU Research Complex B1, P.O. Box 5825, Doha, Qatar"
+      ],
+      "raw_author_name": "Preslav Nakov",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1162/coli_a_00298",
+    "id": "https://openalex.org/W2754603668",
+    "primary_location": {
+     "doi": "https://doi.org/10.1162/coli_a_00298",
+     "id": "doi:10.1162/coli_a_00298",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1162/coli_a_00298",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": "https://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00298",
+     "raw_source_name": "Computational Linguistics",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Computational Linguistics",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S155526855",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0891-2017",
+       "1530-9312"
+      ],
+      "issn_l": "0891-2017",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "ccf-b",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2017,
+    "title": "Discourse Structure in Machine Translation Evaluation"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2404 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "The Impact of Bias in Word Embeddings on Downstream Applications",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 53277,
+   "db_response_time_ms": 170,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (The Impact of Bias in Word Embeddings on Downstream Applications) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "The Impact of Bias in Word Embeddings on Downstream Applications"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:The Impact of Bias in Word Embeddings on Downstream Applications&per_page=5",
+    "x_new_oql": "get works with (The Impact of Bias in Word Embeddings on Downstream Applications) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(SEAT)": [
+      65
+     ],
+     "(WEAT),": [
+      58
+     ],
+     "2%": [
+      175
+     ],
+     "Association": [
+      56,
+      63
+     ],
+     "Clustering": [
+      59
+     ],
+     "Dutch": [
+      36,
+      73,
+      116,
+      136,
+      187
+     ],
+     "Dutch.": [
+      50
+     ],
+     "Embeddings": [
+      55,
+      62
+     ],
+     "English": [
+      41,
+      131
+     ],
+     "Finally,": [
+      182
+     ],
+     "Furthermore,": [
+      153
+     ],
+     "Hard-Debias": [
+      84
+     ],
+     "Language": [
+      4
+     ],
+     "Natural": [
+      3
+     ],
+     "Processing": [
+      5
+     ],
+     "Recent": [
+      0
+     ],
+     "Sent-Debias": [
+      86
+     ],
+     "Sentence": [
+      61
+     ],
+     "Test": [
+      57,
+      64
+     ],
+     "The": [
+      102
+     ],
+     "This": [
+      28
+     ],
+     "We": [
+      51,
+      119
+     ],
+     "Word": [
+      54
+     ],
+     "a": [
+      167,
+      174
+     ],
+     "account": [
+      146
+     ],
+     "adequately": [
+      139
+     ],
+     "affect": [
+      22
+     ],
+     "along": [
+      192
+     ],
+     "also": [
+      46
+     ],
+     "among": [
+      106
+     ],
+     "analyze": [
+      155
+     ],
+     "and": [
+      60,
+      85,
+      89,
+      114,
+      126,
+      143,
+      173
+     ],
+     "applications.": [
+      27
+     ],
+     "approaches": [
+      44
+     ],
+     "based": [
+      43
+     ],
+     "be": [
+      47,
+      133
+     ],
+     "bias": [
+      33,
+      71,
+      82,
+      109,
+      128
+     ],
+     "bias.": [
+      199
+     ],
+     "biases": [
+      14
+     ],
+     "by": [
+      138
+     ],
+     "can": [
+      11,
+      21,
+      45,
+      132
+     ],
+     "characteristics": [
+      149
+     ],
+     "contextualized": [
+      115,
+      180
+     ],
+     "created": [
+      129
+     ],
+     "data": [
+      19,
+      142
+     ],
+     "datasets": [
+      188
+     ],
+     "debiased": [
+      97
+     ],
+     "debiasing": [
+      160
+     ],
+     "decrease": [
+      176
+     ],
+     "downstream": [
+      100,
+      163
+     ],
+     "effect": [
+      157
+     ],
+     "embeddings": [
+      10,
+      37,
+      98,
+      137,
+      172,
+      196
+     ],
+     "embeddings,": [
+      75
+     ],
+     "embeddings.": [
+      118,
+      181
+     ],
+     "encode": [
+      12
+     ],
+     "evaluate": [
+      92
+     ],
+     "explores": [
+      30
+     ],
+     "finally": [
+      90
+     ],
+     "for": [
+      130
+     ],
+     "gender": [
+      32,
+      70,
+      108
+     ],
+     "has": [
+      6
+     ],
+     "highlight": [
+      120
+     ],
+     "how": [
+      121
+     ],
+     "impact": [
+      169
+     ],
+     "implement": [
+      52
+     ],
+     "implicit": [
+      34
+     ],
+     "in": [
+      2,
+      16,
+      24,
+      35,
+      49,
+      72,
+      99,
+      112,
+      135,
+      177,
+      179
+     ],
+     "into": [
+      145
+     ],
+     "investigating": [
+      39
+     ],
+     "is": [
+      110
+     ],
+     "language": [
+      42
+     ],
+     "language.": [
+      152
+     ],
+     "measure": [
+      125
+     ],
+     "methods": [
+      66,
+      88
+     ],
+     "minorities": [
+      23
+     ],
+     "mitigated": [
+      198
+     ],
+     "mitigation": [
+      87
+     ],
+     "negligible": [
+      168
+     ],
+     "of": [
+      95,
+      150,
+      158
+     ],
+     "on": [
+      162,
+      170
+     ],
+     "others,": [
+      107
+     ],
+     "paper": [
+      29
+     ],
+     "performance": [
+      94,
+      178
+     ],
+     "present": [
+      15,
+      111
+     ],
+     "proceed": [
+      78
+     ],
+     "public": [
+      191
+     ],
+     "quantify": [
+      68
+     ],
+     "real": [
+      25
+     ],
+     "reduce": [
+      80,
+      127
+     ],
+     "release": [
+      184
+     ],
+     "research": [
+      1
+     ],
+     "results": [
+      103
+     ],
+     "revealed": [
+      7
+     ],
+     "show": [
+      166
+     ],
+     "social": [
+      13
+     ],
+     "suggest": [
+      104
+     ],
+     "taking": [
+      144
+     ],
+     "tasks": [
+      164
+     ],
+     "tasks.": [
+      101
+     ],
+     "techniques": [
+      122,
+      161
+     ],
+     "that": [
+      8
+     ],
+     "that,": [
+      105
+     ],
+     "the": [
+      17,
+      31,
+      53,
+      69,
+      81,
+      93,
+      96,
+      141,
+      147,
+      151,
+      156,
+      159,
+      185,
+      190,
+      194
+     ],
+     "then": [
+      76
+     ],
+     "to": [
+      67,
+      79,
+      124,
+      189
+     ],
+     "traditional": [
+      113,
+      171,
+      195
+     ],
+     "training": [
+      18
+     ],
+     "translated": [
+      186
+     ],
+     "translating": [
+      140
+     ],
+     "unique": [
+      148
+     ],
+     "used": [
+      48,
+      123,
+      134
+     ],
+     "we": [
+      77,
+      91,
+      154,
+      183
+     ],
+     "whether": [
+      40
+     ],
+     "which": [
+      20,
+      165
+     ],
+     "while": [
+      38
+     ],
+     "with": [
+      83,
+      193,
+      197
+     ],
+     "word": [
+      9,
+      74,
+      117
+     ],
+     "world": [
+      26
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I34352273"
+        ],
+        "raw_affiliation_string": "Maastricht University"
+       }
+      ],
+      "author": {
+       "display_name": "Rodrigo Alejandro Chávez Mulsa",
+       "id": "https://openalex.org/A5052303948",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4713-7349"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4713-7349",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Maastricht University",
+        "id": "https://openalex.org/I34352273",
+        "lineage": [
+         "https://openalex.org/I34352273"
+        ],
+        "ror": "https://ror.org/02jz4aj89",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Maastricht University"
+      ],
+      "raw_author_name": "Mulsa, Rodrigo Alejandro Chávez",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I34352273"
+        ],
+        "raw_affiliation_string": "Maastricht University"
+       }
+      ],
+      "author": {
+       "display_name": "Gerasimos Spanakis",
+       "id": "https://openalex.org/A5010354377",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0799-0241"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0799-0241",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Maastricht University",
+        "id": "https://openalex.org/I34352273",
+        "lineage": [
+         "https://openalex.org/I34352273"
+        ],
+        "ror": "https://ror.org/02jz4aj89",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Maastricht University"
+      ],
+      "raw_author_name": "Spanakis, Gerasimos",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2011.00244",
+    "id": "https://openalex.org/W3097202947",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:cris.maastrichtuniversity.nl:openaire/33e79260-e40a-4a73-9a69-323a21b72b3f",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://www.aclweb.org/anthology/volumes/2020.gebnlp-1/",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2020.gebnlp-1.0.pdf",
+     "raw_source_name": "Mulsa, R A C & Spanakis, G 2020, Evaluating Bias In Dutch Word Embeddings. in M R Costa-jussà, C Hardmeier, W Radford & K Webster (eds), Proceedings of the Second Workshop on Gender Bias in Natural Language Processing. Association for Computational Linguistics (ACL), pp. 56-71, 2nd Workshop on Gender Bias in Natural Language Processing-GeBNLP, Barcelona, Spain, 13/12/20. < https://www.aclweb.org/anthology/volumes/2020.gebnlp-1/ >",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "Research Publications (Maastricht University)",
+      "host_organization": "https://openalex.org/I34352273",
+      "host_organization_lineage": [
+       "https://openalex.org/I34352273"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "Maastricht University",
+      "id": "https://openalex.org/S4306402616",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Evaluating Bias In Dutch Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "Gender": [
+      0
+     ],
+     "In": [
+      51
+     ],
+     "Our": [
+      72,
+      86
+     ],
+     "Recently,": [
+      29
+     ],
+     "Word": [
+      9
+     ],
+     "amplify": [
+      19
+     ],
+     "analysis": [
+      73
+     ],
+     "and": [
+      18
+     ],
+     "appear": [
+      49
+     ],
+     "applications.": [
+      8
+     ],
+     "applied": [
+      78
+     ],
+     "are": [
+      23,
+      93,
+      103
+     ],
+     "been": [
+      13
+     ],
+     "bias": [
+      1
+     ],
+     "bias.": [
+      71
+     ],
+     "biased": [
+      95
+     ],
+     "biases": [
+      21
+     ],
+     "both": [
+      15
+     ],
+     "by": [
+      39
+     ],
+     "change": [
+      61
+     ],
+     "clearly": [
+      12
+     ],
+     "computation": [
+      66
+     ],
+     "computing": [
+      40
+     ],
+     "conceptual": [
+      60
+     ],
+     "contextualized": [
+      30,
+      90
+     ],
+     "current": [
+      26
+     ],
+     "data": [
+      27
+     ],
+     "debiased.": [
+      104
+     ],
+     "dependent": [
+      44
+     ],
+     "different": [
+      75
+     ],
+     "embedding": [
+      37,
+      65
+     ],
+     "embeddings": [
+      10,
+      32,
+      92
+     ],
+     "embeddings.": [
+      85
+     ],
+     "enhanced": [
+      34
+     ],
+     "even": [
+      99
+     ],
+     "findings": [
+      87
+     ],
+     "gender": [
+      20,
+      70
+     ],
+     "have": [
+      11,
+      33
+     ],
+     "highly": [
+      3
+     ],
+     "impact": [
+      57
+     ],
+     "impacting": [
+      4
+     ],
+     "in": [
+      25,
+      62,
+      67,
+      79
+     ],
+     "in.": [
+      50
+     ],
+     "includes": [
+      74
+     ],
+     "is": [
+      2
+     ],
+     "keep": [
+      17
+     ],
+     "language": [
+      6
+     ],
+     "latter": [
+      102
+     ],
+     "less": [
+      94
+     ],
+     "literature": [
+      81
+     ],
+     "measures": [
+      76
+     ],
+     "natural": [
+      5
+     ],
+     "of": [
+      58
+     ],
+     "on": [
+      45
+     ],
+     "ones": [
+      98
+     ],
+     "paper,": [
+      53
+     ],
+     "present": [
+      24
+     ],
+     "previous": [
+      35
+     ],
+     "previously": [
+      77
+     ],
+     "processing": [
+      7
+     ],
+     "proven": [
+      14
+     ],
+     "relation": [
+      68
+     ],
+     "representations": [
+      43
+     ],
+     "sentence": [
+      47
+     ],
+     "sources.": [
+      28
+     ],
+     "standard": [
+      83,
+      97
+     ],
+     "study": [
+      55
+     ],
+     "suggest": [
+      88
+     ],
+     "techniques": [
+      38
+     ],
+     "than": [
+      96
+     ],
+     "that": [
+      22,
+      89
+     ],
+     "the": [
+      46,
+      56,
+      63,
+      80,
+      101
+     ],
+     "they": [
+      48
+     ],
+     "this": [
+      52,
+      59
+     ],
+     "to": [
+      16,
+      82
+     ],
+     "vector": [
+      42
+     ],
+     "we": [
+      54
+     ],
+     "when": [
+      100
+     ],
+     "with": [
+      69
+     ],
+     "word": [
+      31,
+      36,
+      41,
+      64,
+      84,
+      91
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9617848"
+        ],
+        "raw_affiliation_string": "Universitat Politècnica de Catalunya"
+       }
+      ],
+      "author": {
+       "display_name": "Christine Basta",
+       "id": "https://openalex.org/A5082718601",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5551-0356"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5551-0356",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "ES"
+      ],
+      "institutions": [
+       {
+        "country_code": "ES",
+        "display_name": "Universitat Politècnica de Catalunya",
+        "id": "https://openalex.org/I9617848",
+        "lineage": [
+         "https://openalex.org/I9617848"
+        ],
+        "ror": "https://ror.org/03mb6wj31",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Universitat Politècnica de Catalunya"
+      ],
+      "raw_author_name": "Christine Basta",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9617848"
+        ],
+        "raw_affiliation_string": "Universitat Politècnica de Catalunya"
+       }
+      ],
+      "author": {
+       "display_name": "Marta R. Costa‐jussà",
+       "id": "https://openalex.org/A5074210163",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5703-520X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5703-520X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "ES"
+      ],
+      "institutions": [
+       {
+        "country_code": "ES",
+        "display_name": "Universitat Politècnica de Catalunya",
+        "id": "https://openalex.org/I9617848",
+        "lineage": [
+         "https://openalex.org/I9617848"
+        ],
+        "ror": "https://ror.org/03mb6wj31",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Universitat Politècnica de Catalunya"
+      ],
+      "raw_author_name": "Marta R. Costa-jussà",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9617848"
+        ],
+        "raw_affiliation_string": "Universitat Politècnica de Catalunya"
+       }
+      ],
+      "author": {
+       "display_name": "Noé Casas",
+       "id": "https://openalex.org/A5042063974",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0248-899X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0248-899X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "ES"
+      ],
+      "institutions": [
+       {
+        "country_code": "ES",
+        "display_name": "Universitat Politècnica de Catalunya",
+        "id": "https://openalex.org/I9617848",
+        "lineage": [
+         "https://openalex.org/I9617848"
+        ],
+        "ror": "https://ror.org/03mb6wj31",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Universitat Politècnica de Catalunya"
+      ],
+      "raw_author_name": "Noe Casas",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/w19-3805",
+    "id": "https://openalex.org/W2972668795",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/w19-3805",
+     "id": "doi:10.18653/v1/w19-3805",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/w19-3805",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/W19-3805.pdf",
+     "raw_source_name": "Proceedings of the First Workshop on Gender Bias in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Workshop on Gender Bias in Natural Language Processing (GeBNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087812",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Evaluating the Underlying Gender Bias in Contextualized Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(ELMo,": [
+      83
+     ],
+     "(GloVe).": [
+      58
+     ],
+     "BERT).": [
+      84
+     ],
+     "Further,": [
+      59
+     ],
+     "We": [
+      25,
+      43
+     ],
+     "Word": [
+      0
+     ],
+     "a": [
+      31,
+      45
+     ],
+     "applied": [
+      73
+     ],
+     "are": [
+      9
+     ],
+     "bias": [
+      51
+     ],
+     "bias,": [
+      65
+     ],
+     "can": [
+      13
+     ],
+     "carry": [
+      2
+     ],
+     "components": [
+      79
+     ],
+     "connotations": [
+      4
+     ],
+     "contextualized": [
+      70,
+      81
+     ],
+     "demonstrate": [
+      44
+     ],
+     "design": [
+      30
+     ],
+     "downstream": [
+      19
+     ],
+     "embeddings": [
+      1,
+      57,
+      71,
+      82
+     ],
+     "extend": [
+      68
+     ],
+     "for": [
+      33,
+      63
+     ],
+     "from": [
+      5
+     ],
+     "gender": [
+      64
+     ],
+     "in": [
+      18,
+      47
+     ],
+     "inference.": [
+      42
+     ],
+     "inferences": [
+      17,
+      49
+     ],
+     "invalid": [
+      16,
+      48
+     ],
+     "language": [
+      41
+     ],
+     "lead": [
+      14
+     ],
+     "measuring": [
+      34
+     ],
+     "mechanism": [
+      32
+     ],
+     "mitigation": [
+      52
+     ],
+     "models": [
+      20
+     ],
+     "natural": [
+      40
+     ],
+     "observation": [
+      28
+     ],
+     "of": [
+      39,
+      80
+     ],
+     "on": [
+      23,
+      54
+     ],
+     "on,": [
+      11
+     ],
+     "only": [
+      75
+     ],
+     "reduction": [
+      46
+     ],
+     "rely": [
+      22
+     ],
+     "selectively": [
+      74
+     ],
+     "show": [
+      61
+     ],
+     "static": [
+      55,
+      78
+     ],
+     "stereotypes": [
+      35
+     ],
+     "stereotypical": [
+      3
+     ],
+     "strategies": [
+      53
+     ],
+     "task": [
+      38
+     ],
+     "techniques": [
+      67
+     ],
+     "text": [
+      7
+     ],
+     "that": [
+      21,
+      62
+     ],
+     "the": [
+      6,
+      37,
+      77
+     ],
+     "them.": [
+      24
+     ],
+     "these": [
+      66
+     ],
+     "they": [
+      8
+     ],
+     "this": [
+      27
+     ],
+     "to": [
+      15,
+      29,
+      69,
+      76
+     ],
+     "trained": [
+      10
+     ],
+     "use": [
+      26
+     ],
+     "using": [
+      36
+     ],
+     "via": [
+      50
+     ],
+     "we": [
+      60
+     ],
+     "when": [
+      72
+     ],
+     "which": [
+      12
+     ],
+     "word": [
+      56
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I223532165"
+        ],
+        "raw_affiliation_string": "University of Utah"
+       }
+      ],
+      "author": {
+       "display_name": "Sunipa Dev",
+       "id": "https://openalex.org/A5090145147",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6647-9662"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6647-9662",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Utah",
+        "id": "https://openalex.org/I223532165",
+        "lineage": [
+         "https://openalex.org/I223532165"
+        ],
+        "ror": "https://ror.org/03r0ha626",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Utah"
+      ],
+      "raw_author_name": "Sunipa Dev",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I223532165"
+        ],
+        "raw_affiliation_string": "University of Utah"
+       }
+      ],
+      "author": {
+       "display_name": "Tao Li",
+       "id": "https://openalex.org/A5100455376",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1697-8022"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1697-8022",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Utah",
+        "id": "https://openalex.org/I223532165",
+        "lineage": [
+         "https://openalex.org/I223532165"
+        ],
+        "ror": "https://ror.org/03r0ha626",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Utah"
+      ],
+      "raw_author_name": "Tao Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I223532165"
+        ],
+        "raw_affiliation_string": "University of Utah"
+       }
+      ],
+      "author": {
+       "display_name": "Jeff M. Phillips",
+       "id": "https://openalex.org/A5017619650",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1169-2965"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1169-2965",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Utah",
+        "id": "https://openalex.org/I223532165",
+        "lineage": [
+         "https://openalex.org/I223532165"
+        ],
+        "ror": "https://ror.org/03r0ha626",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Utah"
+      ],
+      "raw_author_name": "Jeff M. Phillips",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I223532165"
+        ],
+        "raw_affiliation_string": "University of Utah"
+       }
+      ],
+      "author": {
+       "display_name": "Vivek Srikumar",
+       "id": "https://openalex.org/A5013135203",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0419-6568"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0419-6568",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Utah",
+        "id": "https://openalex.org/I223532165",
+        "lineage": [
+         "https://openalex.org/I223532165"
+        ],
+        "ror": "https://ror.org/03r0ha626",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Utah"
+      ],
+      "raw_author_name": "Vivek Srikumar",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1609/aaai.v34i05.6267",
+    "id": "https://openalex.org/W2969426522",
+    "primary_location": {
+     "doi": "https://doi.org/10.1609/aaai.v34i05.6267",
+     "id": "doi:10.1609/aaai.v34i05.6267",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1609/aaai.v34i05.6267",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "host_organization": "https://openalex.org/P4310320058",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320058"
+      ],
+      "host_organization_lineage_names": [
+       "Association for the Advancement of Artificial Intelligence"
+      ],
+      "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+      "id": "https://openalex.org/S4210191458",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2159-5399",
+       "2374-3468"
+      ],
+      "issn_l": "2159-5399",
+      "listed_in": [
+       "jufo-2",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "On Measuring and Mitigating Biased Inferences of Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "2×": [
+      147
+     ],
+     "Compressing": [
+      0
+     ],
+     "Finally,": [
+      113
+     ],
+     "However,": [
+      12
+     ],
+     "NLP": [
+      7
+     ],
+     "We": [
+      43,
+      54,
+      84
+     ],
+     "a": [
+      51,
+      97,
+      124,
+      131,
+      166
+     ],
+     "and": [
+      38,
+      81,
+      160
+     ],
+     "as": [
+      50,
+      123
+     ],
+     "avoid": [
+      161
+     ],
+     "best": [
+      155
+     ],
+     "better": [
+      141
+     ],
+     "between": [
+      33,
+      127
+     ],
+     "bound": [
+      91
+     ],
+     "bounds": [
+      66
+     ],
+     "by": [
+      63,
+      117
+     ],
+     "can": [
+      89,
+      137
+     ],
+     "challenging-existing": [
+      24
+     ],
+     "compressed": [
+      16,
+      69
+     ],
+     "compressed,": [
+      135
+     ],
+     "compression": [
+      27,
+      101,
+      158
+     ],
+     "context": [
+      78
+     ],
+     "cost": [
+      163
+     ],
+     "criterion": [
+      126
+     ],
+     "deploying": [
+      6
+     ],
+     "developing": [
+      64
+     ],
+     "distinguish": [
+      32
+     ],
+     "do": [
+      41
+     ],
+     "downstream": [
+      21,
+      61
+     ],
+     "drawn": [
+      129
+     ],
+     "each": [
+      169
+     ],
+     "efficiently": [
+      138
+     ],
+     "eigenspace": [
+      47,
+      57,
+      93,
+      120
+     ],
+     "embedding": [
+      143
+     ],
+     "embeddings": [
+      2,
+      17,
+      34,
+      70,
+      128
+     ],
+     "empirical": [
+      108
+     ],
+     "error": [
+      150
+     ],
+     "explain": [
+      105
+     ],
+     "fail": [
+      30
+     ],
+     "for": [
+      5,
+      67,
+      96,
+      168
+     ],
+     "from": [
+      130
+     ],
+     "generalization": [
+      65
+     ],
+     "helping": [
+      103
+     ],
+     "identify": [
+      139
+     ],
+     "important": [
+      4
+     ],
+     "in": [
+      9,
+      71,
+      76
+     ],
+     "interest.": [
+      172
+     ],
+     "is": [
+      3,
+      23
+     ],
+     "linear": [
+      80
+     ],
+     "logistic": [
+      82
+     ],
+     "lower": [
+      90,
+      148
+     ],
+     "makes": [
+      15
+     ],
+     "measure": [
+      156
+     ],
+     "measure.": [
+      53
+     ],
+     "measures": [
+      25
+     ],
+     "memory-constrained": [
+      10
+     ],
+     "method,": [
+      102
+     ],
+     "method.": [
+      112
+     ],
+     "model": [
+      167
+     ],
+     "models": [
+      8
+     ],
+     "new": [
+      52
+     ],
+     "next": [
+      154
+     ],
+     "not.": [
+      42
+     ],
+     "of": [
+      26,
+      73,
+      79,
+      110,
+      157,
+      164,
+      171
+     ],
+     "often": [
+      29
+     ],
+     "on": [
+      20
+     ],
+     "overlap": [
+      48,
+      58,
+      94,
+      121
+     ],
+     "perform": [
+      18,
+      36
+     ],
+     "performance": [
+      62,
+      109
+     ],
+     "performing": [
+      142
+     ],
+     "propose": [
+      45
+     ],
+     "quality": [
+      28
+     ],
+     "quality,": [
+      159
+     ],
+     "quantization": [
+      100
+     ],
+     "rates": [
+      151
+     ],
+     "regression.": [
+      83
+     ],
+     "relate": [
+      55
+     ],
+     "representative": [
+      132
+     ],
+     "score": [
+      49,
+      59,
+      95,
+      122
+     ],
+     "score,": [
+      75
+     ],
+     "selection": [
+      125,
+      149
+     ],
+     "set": [
+      133
+     ],
+     "settings.": [
+      11
+     ],
+     "show": [
+      86,
+      115
+     ],
+     "simple": [
+      98
+     ],
+     "strong": [
+      107
+     ],
+     "task": [
+      170
+     ],
+     "tasks": [
+      22
+     ],
+     "terms": [
+      72
+     ],
+     "than": [
+      152
+     ],
+     "that": [
+      35,
+      40,
+      87,
+      116
+     ],
+     "the": [
+      46,
+      56,
+      68,
+      77,
+      92,
+      106,
+      119,
+      140,
+      153,
+      162
+     ],
+     "then": [
+      85
+     ],
+     "this": [
+      74,
+      111
+     ],
+     "those": [
+      39
+     ],
+     "thus": [
+      44
+     ],
+     "to": [
+      31,
+      60,
+      104,
+      146
+     ],
+     "training": [
+      165
+     ],
+     "understanding": [
+      13
+     ],
+     "uniform": [
+      99
+     ],
+     "up": [
+      145
+     ],
+     "using": [
+      118
+     ],
+     "we": [
+      88,
+      114,
+      134,
+      136
+     ],
+     "well": [
+      19,
+      37
+     ],
+     "what": [
+      14
+     ],
+     "with": [
+      144
+     ],
+     "word": [
+      1
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , Stanford University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+       }
+      ],
+      "author": {
+       "display_name": "Avner May",
+       "id": "https://openalex.org/A5071979205",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , Stanford University",
+       "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+      ],
+      "raw_author_name": "May, Avner",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , Stanford University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+       }
+      ],
+      "author": {
+       "display_name": "Jian Zhang",
+       "id": "https://openalex.org/A5100409994",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7240-3541",
+        "https://orcid.org/0009-0004-9281-8869"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7240-3541",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , Stanford University",
+       "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+      ],
+      "raw_author_name": "Zhang, Jian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , Stanford University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+       }
+      ],
+      "author": {
+       "display_name": "Tri Dao",
+       "id": "https://openalex.org/A5091734792",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , Stanford University",
+       "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+      ],
+      "raw_author_name": "Dao, Tri",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Stanford University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+       }
+      ],
+      "author": {
+       "display_name": "Christopher Ré",
+       "id": "https://openalex.org/A5103852640",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4109-0108"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4109-0108",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Stanford University",
+       "Department of Computer Science, Stanford University, Stanford, CA, 94305"
+      ],
+      "raw_author_name": "Ré, Christopher",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1909.01264",
+    "id": "https://openalex.org/W2970563532",
+    "primary_location": {
+     "doi": null,
+     "id": "pmid:31885428",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/31885428",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in neural information processing systems",
+     "raw_type": "Journal Article",
+     "source": {
+      "display_name": "PubMed",
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "National Institutes of Health",
+      "id": "https://openalex.org/S4306525036",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "On the Downstream Performance of Compressed Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "2020": [
+      7
+     ],
+     "Artifacts": [
+      0
+     ],
+     "MLSys": [
+      6
+     ],
+     "evaluation": [
+      3
+     ],
+     "for": [
+      2
+     ],
+     "of": [
+      4
+     ],
+     "our": [
+      5
+     ],
+     "paper.": [
+      8
+     ],
+     "required": [
+      1
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University ()"
+       }
+      ],
+      "author": {
+       "display_name": "Megan Leszczynski",
+       "id": "https://openalex.org/A5013698287",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8065-7763"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8065-7763",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Stanford University ()"
+      ],
+      "raw_author_name": "Leszczynski, Megan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Avner May",
+       "id": "https://openalex.org/A5071979205",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Stanford University"
+      ],
+      "raw_author_name": "May, Avner",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "SambaNova Systems"
+       }
+      ],
+      "author": {
+       "display_name": "Jian Zhang",
+       "id": "https://openalex.org/A5100409994",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7240-3541",
+        "https://orcid.org/0009-0004-9281-8869"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7240-3541",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "SambaNova Systems"
+      ],
+      "raw_author_name": "Zhang, Jian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Sen Wu",
+       "id": "https://openalex.org/A5033975637",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6133-4122"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6133-4122",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Stanford University"
+      ],
+      "raw_author_name": "Wu, Sen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "SambaNova Systems"
+       }
+      ],
+      "author": {
+       "display_name": "Christopher R. Aberger",
+       "id": "https://openalex.org/A5067487295",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "SambaNova Systems"
+      ],
+      "raw_author_name": "Aberger, Christopher R.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Christopher Ré",
+       "id": "https://openalex.org/A5103852640",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4109-0108"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4109-0108",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Stanford University"
+      ],
+      "raw_author_name": "Ré, Christopher",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2003.04983",
+    "id": "https://openalex.org/W3011889129",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2003.04983",
+     "id": "pmh:oai:arXiv.org:2003.04983",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2003.04983",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2003.04983",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Understanding the Downstream Instability of Word Embeddings"
+   }
+  ]
+ }
+}

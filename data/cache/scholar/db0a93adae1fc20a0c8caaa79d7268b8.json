@@ -1,0 +1,3072 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "The Effectiveness of Chain-of-Thought Prompting in Mathematical Reasoning",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 40424,
+   "db_response_time_ms": 216,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (The Effectiveness of Chain-of-Thought Prompting in Mathematical Reasoning) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "The Effectiveness of Chain-of-Thought Prompting in Mathematical Reasoning"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:The Effectiveness of Chain-of-Thought Prompting in Mathematical Reasoning&per_page=5",
+    "x_new_oql": "get works with (The Effectiveness of Chain-of-Thought Prompting in Mathematical Reasoning) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(CoT)": [
+      24
+     ],
+     "(LLMs),": [
+      9
+     ],
+     "Can": [
+      44
+     ],
+     "CoT": [
+      55,
+      83,
+      119,
+      140
+     ],
+     "CoT-decoding": [
+      155
+     ],
+     "Extensive": [
+      144
+     ],
+     "In": [
+      0
+     ],
+     "LLMs": [
+      45,
+      63
+     ],
+     "LLMs'": [
+      107
+     ],
+     "Moreover,": [
+      111
+     ],
+     "Our": [
+      36,
+      50
+     ],
+     "Rather": [
+      70
+     ],
+     "These": [
+      26
+     ],
+     "This": [
+      91,
+      134
+     ],
+     "\\textit{decoding}": [
+      68
+     ],
+     "\\textit{intrinsic}": [
+      108
+     ],
+     "a": [
+      39,
+      118,
+      126
+     ],
+     "abilities.": [
+      110
+     ],
+     "allows": [
+      102
+     ],
+     "also": [
+      101
+     ],
+     "altering": [
+      66
+     ],
+     "alternative": [
+      79
+     ],
+     "and": [
+      141
+     ],
+     "answer.": [
+      133
+     ],
+     "approach": [
+      41,
+      92
+     ],
+     "are": [
+      85
+     ],
+     "as": [
+      19
+     ],
+     "asking:": [
+      43
+     ],
+     "assess": [
+      105
+     ],
+     "be": [
+      59
+     ],
+     "benchmarks": [
+      150
+     ],
+     "between": [
+      139
+     ],
+     "but": [
+      100
+     ],
+     "by": [
+      42,
+      64,
+      167
+     ],
+     "bypasses": [
+      95
+     ],
+     "can": [
+      58
+     ],
+     "capabilities": [
+      4,
+      159
+     ],
+     "chain-of-thought": [
+      23
+     ],
+     "confidence": [
+      128,
+      135
+     ],
+     "confounders": [
+      97
+     ],
+     "conventional": [
+      72
+     ],
+     "correlates": [
+      124
+     ],
+     "decoded": [
+      132
+     ],
+     "decoding": [
+      122
+     ],
+     "decoding,": [
+      74
+     ],
+     "decoding.": [
+      170
+     ],
+     "differentiates": [
+      138
+     ],
+     "effective,": [
+      29
+     ],
+     "effectively": [
+      47,
+      137,
+      156
+     ],
+     "elicited": [
+      60
+     ],
+     "elicits": [
+      157
+     ],
+     "empirical": [
+      145
+     ],
+     "engineering.": [
+      35
+     ],
+     "enhancing": [
+      1
+     ],
+     "few-shot": [
+      20
+     ],
+     "findings": [
+      51
+     ],
+     "focuses": [
+      13
+     ],
+     "frequently": [
+      86
+     ],
+     "from": [
+      61,
+      160
+     ],
+     "greedy": [
+      73,
+      169
+     ],
+     "higher": [
+      127
+     ],
+     "in": [
+      88,
+      120,
+      129
+     ],
+     "inherent": [
+      87
+     ],
+     "intensive": [
+      33
+     ],
+     "intriguingly,": [
+      54
+     ],
+     "investigate": [
+      76
+     ],
+     "involve": [
+      31
+     ],
+     "language": [
+      7,
+      161
+     ],
+     "large": [
+      6
+     ],
+     "manually": [
+      32
+     ],
+     "methods,": [
+      27
+     ],
+     "metric": [
+      136
+     ],
+     "model's": [
+      131
+     ],
+     "models": [
+      8
+     ],
+     "models,": [
+      162
+     ],
+     "non-CoT": [
+      142
+     ],
+     "not": [
+      93
+     ],
+     "novel": [
+      40
+     ],
+     "obscured": [
+      166
+     ],
+     "observe": [
+      113
+     ],
+     "of": [
+      5,
+      98,
+      117
+     ],
+     "often": [
+      30
+     ],
+     "on": [
+      14,
+      147
+     ],
+     "only": [
+      94
+     ],
+     "or": [
+      21
+     ],
+     "path": [
+      123
+     ],
+     "paths": [
+      57,
+      84
+     ],
+     "paths.": [
+      143
+     ],
+     "pre-trained": [
+      62
+     ],
+     "presence": [
+      116
+     ],
+     "previously": [
+      165
+     ],
+     "primarily": [
+      12
+     ],
+     "prior": [
+      10
+     ],
+     "process.": [
+      69
+     ],
+     "prompt": [
+      34
+     ],
+     "prompting": [
+      16,
+      99
+     ],
+     "prompting.": [
+      25
+     ],
+     "prompting?": [
+      49
+     ],
+     "proposed": [
+      154
+     ],
+     "reason": [
+      46
+     ],
+     "reasoning": [
+      3,
+      56,
+      109,
+      149,
+      158
+     ],
+     "research": [
+      11
+     ],
+     "reveal": [
+      52
+     ],
+     "sequences.": [
+      90
+     ],
+     "show": [
+      151
+     ],
+     "simply": [
+      65
+     ],
+     "specific": [
+      15
+     ],
+     "standard": [
+      168
+     ],
+     "studies": [
+      146
+     ],
+     "study": [
+      37
+     ],
+     "such": [
+      18
+     ],
+     "takes": [
+      38
+     ],
+     "techniques": [
+      17
+     ],
+     "than": [
+      71
+     ],
+     "that": [
+      82,
+      114,
+      152
+     ],
+     "that,": [
+      53
+     ],
+     "the": [
+      2,
+      67,
+      77,
+      96,
+      106,
+      115,
+      121,
+      130,
+      153
+     ],
+     "these": [
+      89
+     ],
+     "to": [
+      104
+     ],
+     "tokens,": [
+      80
+     ],
+     "top-$k$": [
+      78
+     ],
+     "uncovering": [
+      81
+     ],
+     "us": [
+      103
+     ],
+     "various": [
+      148
+     ],
+     "we": [
+      75,
+      112
+     ],
+     "were": [
+      164
+     ],
+     "which": [
+      163
+     ],
+     "while": [
+      28
+     ],
+     "with": [
+      125
+     ],
+     "without": [
+      48
+     ],
+     "zero-shot": [
+      22
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Xuezhi Wang",
+       "id": "https://openalex.org/A5024842018",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7592-2358"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7592-2358",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Xuezhi Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Denny Zhou",
+       "id": "https://openalex.org/A5061512999",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Denny Zhou",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/079017-2123",
+    "id": "https://openalex.org/W4415797312",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/079017-2123",
+     "id": "doi:10.52202/079017-2123",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/079017-2123",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 37",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Chain-of-Thought Reasoning Without Prompting"
+   },
+   {
+    "abstract_inverted_index": {
+     "(1)": [
+      24
+     ],
+     "(2)": [
+      42
+     ],
+     "(CoT)": [
+      1
+     ],
+     "(LLMs)": [
+      12
+     ],
+     "Chain-of-Thought": [
+      0
+     ],
+     "CoT": [
+      18,
+      67
+     ],
+     "Extensive": [
+      131
+     ],
+     "However,": [
+      17
+     ],
+     "Incorporating": [
+      77
+     ],
+     "LLM": [
+      162
+     ],
+     "Necessity": [
+      83
+     ],
+     "Necessity,": [
+      43
+     ],
+     "Our": [
+      154
+     ],
+     "Probability": [
+      79
+     ],
+     "Sufficiency": [
+      81
+     ],
+     "Sufficiency,": [
+      25
+     ],
+     "We": [
+      60
+     ],
+     "a": [
+      62,
+      157
+     ],
+     "accuracy.": [
+      153
+     ],
+     "actual": [
+      106
+     ],
+     "addition": [
+      121
+     ],
+     "allows": [
+      84
+     ],
+     "also": [
+      102
+     ],
+     "an": [
+      4
+     ],
+     "and": [
+      36,
+      41,
+      75,
+      82,
+      125,
+      137,
+      147,
+      165
+     ],
+     "answer.": [
+      59
+     ],
+     "are": [
+      50,
+      92
+     ],
+     "automated": [
+      120
+     ],
+     "benchmarks": [
+      140
+     ],
+     "but": [
+      101
+     ],
+     "capabilities.": [
+      16
+     ],
+     "causal": [
+      63,
+      78
+     ],
+     "challenges:": [
+      23
+     ],
+     "characterizes": [
+      66
+     ],
+     "commonsense": [
+      138
+     ],
+     "complex": [
+      14
+     ],
+     "comprehensively": [
+      34
+     ],
+     "conclusion;": [
+      40
+     ],
+     "confirm": [
+      141
+     ],
+     "cost-effectiveness.": [
+      166
+     ],
+     "cover": [
+      35
+     ],
+     "currently": [
+      19
+     ],
+     "determine": [
+      89
+     ],
+     "different": [
+      114
+     ],
+     "direction": [
+      159
+     ],
+     "dual": [
+      71
+     ],
+     "efficiency": [
+      146
+     ],
+     "enabling": [
+      118
+     ],
+     "endowing": [
+      8
+     ],
+     "ensures": [
+      27
+     ],
+     "experimental": [
+      132
+     ],
+     "faces": [
+      20
+     ],
+     "final": [
+      39,
+      110
+     ],
+     "for": [
+      53,
+      160
+     ],
+     "framework": [
+      64
+     ],
+     "fundamental": [
+      22
+     ],
+     "generated": [
+      30
+     ],
+     "identifies": [
+      45
+     ],
+     "improvements": [
+      143
+     ],
+     "improving": [
+      161
+     ],
+     "in": [
+      7,
+      144
+     ],
+     "indispensable": [
+      5,
+      52
+     ],
+     "inference": [
+      32,
+      47
+     ],
+     "influence": [
+      107
+     ],
+     "intermediate": [
+      31
+     ],
+     "intervention": [
+      115
+     ],
+     "language": [
+      10
+     ],
+     "large": [
+      9
+     ],
+     "lenses": [
+      72
+     ],
+     "logically": [
+      93
+     ],
+     "mathematical": [
+      136
+     ],
+     "missing": [
+      123
+     ],
+     "models": [
+      11
+     ],
+     "necessary": [
+      96
+     ],
+     "necessity.": [
+      76
+     ],
+     "not": [
+      86
+     ],
+     "of": [
+      56,
+      73,
+      80,
+      122,
+      128
+     ],
+     "on": [
+      108,
+      134
+     ],
+     "ones.": [
+      130
+     ],
+     "only": [
+      87
+     ],
+     "or": [
+      95
+     ],
+     "outcome": [
+      112
+     ],
+     "outcome,": [
+      100
+     ],
+     "performance": [
+      164
+     ],
+     "plays": [
+      3
+     ],
+     "prediction": [
+      99
+     ],
+     "promising": [
+      158
+     ],
+     "prompting": [
+      2
+     ],
+     "propose": [
+      61
+     ],
+     "provides": [
+      156
+     ],
+     "pruning": [
+      127
+     ],
+     "quantify": [
+      104
+     ],
+     "reasoning": [
+      15,
+      68,
+      111,
+      139,
+      145,
+      163
+     ],
+     "reduced": [
+      148
+     ],
+     "redundant": [
+      129
+     ],
+     "resulting": [
+      58
+     ],
+     "results": [
+      133
+     ],
+     "role": [
+      6
+     ],
+     "sacrificing": [
+      152
+     ],
+     "scenarios,": [
+      116
+     ],
+     "soundness": [
+      55
+     ],
+     "steps": [
+      33,
+      48,
+      91,
+      124
+     ],
+     "substantial": [
+      142
+     ],
+     "substantiate": [
+      37
+     ],
+     "sufficiency": [
+      74
+     ],
+     "sufficient": [
+      94
+     ],
+     "that": [
+      28,
+      49,
+      65
+     ],
+     "the": [
+      29,
+      38,
+      46,
+      54,
+      57,
+      70,
+      98,
+      109,
+      119,
+      126
+     ],
+     "their": [
+      105
+     ],
+     "thereby": [
+      117
+     ],
+     "through": [
+      69
+     ],
+     "to": [
+      88,
+      97,
+      103
+     ],
+     "token": [
+      149
+     ],
+     "truly": [
+      51
+     ],
+     "two": [
+      21
+     ],
+     "under": [
+      113
+     ],
+     "us": [
+      85
+     ],
+     "usage": [
+      150
+     ],
+     "various": [
+      135
+     ],
+     "which": [
+      26,
+      44,
+      90
+     ],
+     "with": [
+      13
+     ],
+     "without": [
+      151
+     ],
+     "work": [
+      155
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162868743"
+        ],
+        "raw_affiliation_string": "Tianjin University"
+       }
+      ],
+      "author": {
+       "display_name": "Xiangning Yu",
+       "id": "https://openalex.org/A5145130758",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tianjin University",
+        "id": "https://openalex.org/I162868743",
+        "lineage": [
+         "https://openalex.org/I162868743"
+        ],
+        "ror": "https://ror.org/012tb2g32",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tianjin University"
+      ],
+      "raw_author_name": "Xiangning Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ],
+        "raw_affiliation_string": "Harvard University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhuohan Wang",
+       "id": "https://openalex.org/A5145329563",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Harvard University",
+        "id": "https://openalex.org/I136199984",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ],
+        "ror": "https://ror.org/03vek6s52",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Harvard University"
+      ],
+      "raw_author_name": "Zhuohan Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I3045169105"
+        ],
+        "raw_affiliation_string": "Southern University of Science and Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Linyi Yang",
+       "id": "https://openalex.org/A5144763626",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Southern University of Science and Technology",
+        "id": "https://openalex.org/I3045169105",
+        "lineage": [
+         "https://openalex.org/I3045169105"
+        ],
+        "ror": "https://ror.org/049tv2d57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Southern University of Science and Technology"
+      ],
+      "raw_author_name": "Linyi Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Peking University"
+       }
+      ],
+      "author": {
+       "display_name": "Haoxuan Li",
+       "id": "https://openalex.org/A5145492360",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3620-3769"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3620-3769",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Peking University"
+      ],
+      "raw_author_name": "Haoxuan Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405261251"
+        ],
+        "raw_affiliation_string": "HKUST(GZ)"
+       }
+      ],
+      "author": {
+       "display_name": "Anjie Liu",
+       "id": "https://openalex.org/A5145421733",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "id": "https://openalex.org/I4405261251",
+        "lineage": [
+         "https://openalex.org/I4405261251"
+        ],
+        "ror": "https://ror.org/050h0vm43",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "HKUST(GZ)"
+      ],
+      "raw_author_name": "Anjie Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162868743"
+        ],
+        "raw_affiliation_string": "Tianjin University"
+       }
+      ],
+      "author": {
+       "display_name": "Xiao Xue",
+       "id": "https://openalex.org/A5146858349",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tianjin University",
+        "id": "https://openalex.org/I162868743",
+        "lineage": [
+         "https://openalex.org/I162868743"
+        ],
+        "ror": "https://ror.org/012tb2g32",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tianjin University"
+      ],
+      "raw_author_name": "Xiao Xue",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "iWudao Tech"
+       }
+      ],
+      "author": {
+       "display_name": "Jun Wang",
+       "id": "https://openalex.org/A5100384838",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0481-5341",
+        "https://orcid.org/0009-0005-2577-6221",
+        "https://orcid.org/0009-0005-2667-7460",
+        "https://orcid.org/0000-0001-9006-7951"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0481-5341",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "iWudao Tech"
+      ],
+      "raw_author_name": "Jun Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I36234482",
+         "https://openalex.org/I45129253"
+        ],
+        "raw_affiliation_string": "University College London / University of Bristol"
+       }
+      ],
+      "author": {
+       "display_name": "Mengyue Yang",
+       "id": "https://openalex.org/A5023931548",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4175-8398"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4175-8398",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Bristol",
+        "id": "https://openalex.org/I36234482",
+        "lineage": [
+         "https://openalex.org/I36234482"
+        ],
+        "ror": "https://ror.org/0524sp257",
+        "type": "education"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University College London",
+        "id": "https://openalex.org/I45129253",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I45129253"
+        ],
+        "ror": "https://ror.org/02jx3x895",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University College London / University of Bristol"
+      ],
+      "raw_author_name": "Mengyue Yang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/085713-4204",
+    "id": "https://openalex.org/W7196975040",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/085713-4204",
+     "id": "doi:10.52202/085713-4204",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/085713-4204",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 38",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Causal Sufficiency and Necessity Improves Chain-of-Thought Reasoning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CoT)": [
+      14
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "(images)": [
+      48
+     ],
+     "(text)": [
+      45
+     ],
+     "1": [
+      97
+     ],
+     "A-OKVQA": [
+      82
+     ],
+     "CoT": [
+      30
+     ],
+     "Code": [
+      122
+     ],
+     "Experimental": [
+      77
+     ],
+     "However,": [
+      28
+     ],
+     "In": [
+      61
+     ],
+     "Large": [
+      0
+     ],
+     "Multimodal-CoT": [
+      41,
+      111
+     ],
+     "Multimodal-CoT,": [
+      93
+     ],
+     "Our": [
+      107
+     ],
+     "ScienceQA": [
+      80,
+      105
+     ],
+     "We": [
+      39
+     ],
+     "With": [
+      92
+     ],
+     "a": [
+      51
+     ],
+     "achieves": [
+      100
+     ],
+     "advantages": [
+      114
+     ],
+     "analysis": [
+      108
+     ],
+     "and": [
+      46,
+      58,
+      81,
+      118
+     ],
+     "answer": [
+      59,
+      64
+     ],
+     "answer.": [
+      27
+     ],
+     "approach.": [
+      91
+     ],
+     "are": [
+      72
+     ],
+     "as": [
+      21
+     ],
+     "at": [
+      126
+     ],
+     "available": [
+      125
+     ],
+     "based": [
+      73
+     ],
+     "benchmark": [
+      83
+     ],
+     "benchmark.": [
+      106
+     ],
+     "better": [
+      68
+     ],
+     "billion": [
+      98
+     ],
+     "by": [
+      11
+     ],
+     "can": [
+      66
+     ],
+     "chain-of-thought": [
+      13
+     ],
+     "chains": [
+      20
+     ],
+     "complex": [
+      9
+     ],
+     "convergence": [
+      120
+     ],
+     "datasets": [
+      84
+     ],
+     "effectiveness": [
+      87
+     ],
+     "enhancing": [
+      119
+     ],
+     "existing": [
+      29
+     ],
+     "focused": [
+      34
+     ],
+     "framework": [
+      53
+     ],
+     "generate": [
+      17
+     ],
+     "generated": [
+      69
+     ],
+     "generation": [
+      57
+     ],
+     "hallucination": [
+      117
+     ],
+     "have": [
+      4,
+      32
+     ],
+     "https://github.com/amazon-science/mm-cot.": [
+      127
+     ],
+     "impressive": [
+      6
+     ],
+     "incorporates": [
+      43
+     ],
+     "indicates": [
+      109
+     ],
+     "infer": [
+      25
+     ],
+     "inference": [
+      65
+     ],
+     "inference.": [
+      60
+     ],
+     "information.": [
+      76
+     ],
+     "intermediate": [
+      18
+     ],
+     "into": [
+      50
+     ],
+     "is": [
+      123
+     ],
+     "language": [
+      1,
+      37,
+      44
+     ],
+     "leverage": [
+      67
+     ],
+     "leveraging": [
+      12
+     ],
+     "mitigating": [
+      116
+     ],
+     "modalities": [
+      49
+     ],
+     "modality.": [
+      38
+     ],
+     "model": [
+      95
+     ],
+     "models": [
+      2
+     ],
+     "multimodal": [
+      75
+     ],
+     "of": [
+      88,
+      115
+     ],
+     "offers": [
+      112
+     ],
+     "on": [
+      8,
+      35,
+      74,
+      79,
+      103
+     ],
+     "our": [
+      89,
+      94
+     ],
+     "parameters": [
+      99
+     ],
+     "performance": [
+      7,
+      102
+     ],
+     "primarily": [
+      33
+     ],
+     "prompting": [
+      15
+     ],
+     "propose": [
+      40
+     ],
+     "proposed": [
+      90
+     ],
+     "publicly": [
+      124
+     ],
+     "rationale": [
+      23,
+      56
+     ],
+     "rationales": [
+      70
+     ],
+     "reasoning": [
+      10,
+      19
+     ],
+     "results": [
+      78
+     ],
+     "separates": [
+      55
+     ],
+     "show": [
+      85
+     ],
+     "shown": [
+      5
+     ],
+     "speed.": [
+      121
+     ],
+     "state-of-the-art": [
+      101
+     ],
+     "studies": [
+      31
+     ],
+     "that": [
+      42,
+      54,
+      71,
+      110
+     ],
+     "the": [
+      22,
+      26,
+      36,
+      86,
+      104,
+      113
+     ],
+     "this": [
+      62
+     ],
+     "to": [
+      16,
+      24
+     ],
+     "two-stage": [
+      52
+     ],
+     "under": [
+      96
+     ],
+     "vision": [
+      47
+     ],
+     "way,": [
+      63
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I183067930"
+        ],
+        "raw_affiliation_string": "School of Electronic Information and Electrical Engineering , Shanghai Jiao Tong University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhuosheng Zhang",
+       "id": "https://openalex.org/A5070962435",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4183-3645",
+        "https://orcid.org/0000-0002-2710-5115"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4183-3645",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shanghai Jiao Tong University",
+        "id": "https://openalex.org/I183067930",
+        "lineage": [
+         "https://openalex.org/I183067930"
+        ],
+        "ror": "https://ror.org/0220qvk04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Electronic Information and Electrical Engineering , Shanghai Jiao Tong University"
+      ],
+      "raw_author_name": "Zhang, Zhuosheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "GenAI, Meta"
+       }
+      ],
+      "author": {
+       "display_name": "Aston Zhang",
+       "id": "https://openalex.org/A5024845063",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0890-0524"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0890-0524",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "GenAI, Meta"
+      ],
+      "raw_author_name": "Zhang, Aston",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1311688040"
+        ],
+        "raw_affiliation_string": "Amazon Web Services"
+       }
+      ],
+      "author": {
+       "display_name": "Mu Li",
+       "id": "https://openalex.org/A5100399461",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4433-2301"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4433-2301",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Amazon (United States)",
+        "id": "https://openalex.org/I1311688040",
+        "lineage": [
+         "https://openalex.org/I1311688040"
+        ],
+        "ror": "https://ror.org/04mv4n011",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amazon Web Services"
+      ],
+      "raw_author_name": "Li, Mu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I183067930"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering , Shanghai Jiao Tong University"
+       }
+      ],
+      "author": {
+       "display_name": "Hai  Yan Zhao",
+       "id": "https://openalex.org/A5100457332",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3392-2584"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3392-2584",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shanghai Jiao Tong University",
+        "id": "https://openalex.org/I183067930",
+        "lineage": [
+         "https://openalex.org/I183067930"
+        ],
+        "ror": "https://ror.org/0220qvk04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering , Shanghai Jiao Tong University"
+      ],
+      "raw_author_name": "Zhao, Hai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1311688040"
+        ],
+        "raw_affiliation_string": "Amazon Web Services"
+       }
+      ],
+      "author": {
+       "display_name": "George Karypis",
+       "id": "https://openalex.org/A5082384108",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2753-1437"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2753-1437",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Amazon (United States)",
+        "id": "https://openalex.org/I1311688040",
+        "lineage": [
+         "https://openalex.org/I1311688040"
+        ],
+        "ror": "https://ror.org/04mv4n011",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amazon Web Services"
+      ],
+      "raw_author_name": "Karypis, George",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1311688040"
+        ],
+        "raw_affiliation_string": "Amazon Web Services"
+       }
+      ],
+      "author": {
+       "display_name": "Alex J. Smola",
+       "id": "https://openalex.org/A5090351022",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Amazon (United States)",
+        "id": "https://openalex.org/I1311688040",
+        "lineage": [
+         "https://openalex.org/I1311688040"
+        ],
+        "ror": "https://ror.org/04mv4n011",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amazon Web Services"
+      ],
+      "raw_author_name": "Smola, Alex",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2302.00923",
+    "id": "https://openalex.org/W4319165821",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:jmlr.org:tmlr/y1pPWFVfvR",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/pdf?id=y1pPWFVfvR",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://openreview.net/pdf?id=y1pPWFVfvR",
+     "raw_source_name": "Transactions on Machine Learning Research",
+     "raw_type": "info:eu-repo/semantics/article",
+     "source": {
+      "display_name": "Transactions on machine learning research",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4393919742",
+      "is_core": false,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2835-8856"
+      ],
+      "issn_l": "2835-8856",
+      "listed_in": [
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Multimodal Chain-of-Thought Reasoning in Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CoMAT)**,": [
+      27
+     ],
+     "(CoT).": [
+      19
+     ],
+     "(LLMs),": [
+      10
+     ],
+     "(MATH)": [
+      81
+     ],
+     "(converting": [
+      36
+     ],
+     "(deriving": [
+      46
+     ],
+     "**Chain": [
+      22
+     ],
+     "*Reasoning": [
+      44
+     ],
+     "*Symbolic": [
+      34
+     ],
+     "4.48%": [
+      78
+     ],
+     "4.58%": [
+      83
+     ],
+     "Across": [
+      62
+     ],
+     "Annotated": [
+      25
+     ],
+     "Chain-of-Thought": [
+      18
+     ],
+     "CoMAT": [
+      51,
+      65,
+      92
+     ],
+     "CoT": [
+      68
+     ],
+     "Conversion*": [
+      35
+     ],
+     "Execution*": [
+      45
+     ],
+     "GaoKao": [
+      85
+     ],
+     "In": [
+      87
+     ],
+     "LLM": [
+      57
+     ],
+     "LLMs,": [
+      64
+     ],
+     "MCQ.": [
+      86
+     ],
+     "MMLU-Redux": [
+      80
+     ],
+     "Mathematical": [
+      0
+     ],
+     "Mathematically": [
+      24
+     ],
+     "Thought": [
+      26
+     ],
+     "We": [
+      20
+     ],
+     "a": [
+      3,
+      55,
+      98
+     ],
+     "achieving": [
+      75
+     ],
+     "addition": [
+      88
+     ],
+     "and": [
+      43,
+      58,
+      82,
+      95
+     ],
+     "answers": [
+      47
+     ],
+     "as": [
+      17
+     ],
+     "benchmarks,": [
+      74
+     ],
+     "challenge": [
+      5
+     ],
+     "complex": [
+      103
+     ],
+     "despite": [
+      11
+     ],
+     "enhances": [
+      29
+     ],
+     "ensures": [
+      93
+     ],
+     "entirely": [
+      53
+     ],
+     "external": [
+      60
+     ],
+     "faithfulness": [
+      94
+     ],
+     "for": [
+      6,
+      102
+     ],
+     "form)": [
+      42
+     ],
+     "four": [
+      63
+     ],
+     "from": [
+      48
+     ],
+     "gains": [
+      76
+     ],
+     "improved": [
+      90
+     ],
+     "in": [
+      13
+     ],
+     "into": [
+      40
+     ],
+     "language": [
+      8,
+      38
+     ],
+     "large": [
+      7
+     ],
+     "mathematical": [
+      104
+     ],
+     "models": [
+      9
+     ],
+     "natural": [
+      37
+     ],
+     "of": [
+      23,
+      72,
+      77
+     ],
+     "offering": [
+      97
+     ],
+     "on": [
+      69,
+      79,
+      84
+     ],
+     "operates": [
+      52
+     ],
+     "out": [
+      71
+     ],
+     "outperforms": [
+      66
+     ],
+     "performance,": [
+      91
+     ],
+     "present": [
+      21
+     ],
+     "process": [
+      101
+     ],
+     "progress": [
+      12
+     ],
+     "prompting": [
+      14
+     ],
+     "queries": [
+      39
+     ],
+     "reasoning": [
+      1,
+      30,
+      100
+     ],
+     "remains": [
+      2
+     ],
+     "representations).": [
+      50
+     ],
+     "seven": [
+      73
+     ],
+     "significant": [
+      4
+     ],
+     "single": [
+      56
+     ],
+     "six": [
+      70
+     ],
+     "solvers.": [
+      61
+     ],
+     "stages:": [
+      33
+     ],
+     "such": [
+      16
+     ],
+     "symbolic": [
+      41,
+      49
+     ],
+     "tasks.": [
+      105
+     ],
+     "techniques": [
+      15
+     ],
+     "through": [
+      31
+     ],
+     "to": [
+      89
+     ],
+     "traditional": [
+      67
+     ],
+     "transparent": [
+      99
+     ],
+     "two": [
+      32
+     ],
+     "verifiability,": [
+      96
+     ],
+     "which": [
+      28
+     ],
+     "with": [
+      54
+     ],
+     "without": [
+      59
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ],
+        "raw_affiliation_string": "Imperial College London"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "School of Informatics , The University of Edinburgh"
+       }
+      ],
+      "author": {
+       "display_name": "Joshua Ong Jun Leang",
+       "id": "https://openalex.org/A5114335069",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "Imperial College London",
+        "id": "https://openalex.org/I47508984",
+        "lineage": [
+         "https://openalex.org/I47508984"
+        ],
+        "ror": "https://ror.org/041kmwe10",
+        "type": "education"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Imperial College London",
+       "School of Informatics , The University of Edinburgh"
+      ],
+      "raw_author_name": "Joshua Ong Jun Leang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "School of Informatics , The University of Edinburgh"
+       }
+      ],
+      "author": {
+       "display_name": "Aryo Pradipta Gema",
+       "id": "https://openalex.org/A5080213009",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-1163-3531"
+       ],
+       "orcid": "https://orcid.org/0009-0007-1163-3531",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Informatics , The University of Edinburgh"
+      ],
+      "raw_author_name": "Aryo Pradipta Gema",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "School of Informatics , The University of Edinburgh"
+       }
+      ],
+      "author": {
+       "display_name": "Shay B. Cohen",
+       "id": "https://openalex.org/A5030503109",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4753-8353"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4753-8353",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Informatics , The University of Edinburgh"
+      ],
+      "raw_author_name": "Shay B Cohen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1024",
+    "id": "https://openalex.org/W4416036511",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1024",
+     "id": "doi:10.18653/v1/2025.emnlp-main.1024",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.emnlp-main.1024",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2025.emnlp-main.1024.pdf",
+     "raw_source_name": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"keeping": [
+      100
+     ],
+     "\"letting": [
+      104
+     ],
+     "(CoT)": [
+      38
+     ],
+     "(LLMs)": [
+      18
+     ],
+     "A": [
+      0
+     ],
+     "AI": [
+      4
+     ],
+     "CoT": [
+      78,
+      111
+     ],
+     "DDCoT": [
+      119,
+      165
+     ],
+     "Furthermore,": [
+      113
+     ],
+     "However,": [
+      43
+     ],
+     "LLMs": [
+      141
+     ],
+     "Recently,": [
+      14
+     ],
+     "The": [
+      161
+     ],
+     "To": [
+      76
+     ],
+     "a": [
+      117,
+      123
+     ],
+     "abilities": [
+      171
+     ],
+     "advancements": [
+      48
+     ],
+     "also": [
+      190
+     ],
+     "an": [
+      86
+     ],
+     "analysis": [
+      88
+     ],
+     "and": [
+      66,
+      74,
+      95,
+      103,
+      129,
+      144,
+      146,
+      175,
+      182,
+      194
+     ],
+     "annotation": [
+      65
+     ],
+     "attitude": [
+      125
+     ],
+     "both": [
+      173
+     ],
+     "but": [
+      56,
+      189
+     ],
+     "by": [
+      32,
+      93,
+      134,
+      164
+     ],
+     "capability": [
+      152
+     ],
+     "chain": [
+      35
+     ],
+     "challenges": [
+      91
+     ],
+     "challenges,": [
+      54
+     ],
+     "complex": [
+      9
+     ],
+     "conducts": [
+      85
+     ],
+     "contexts": [
+      51
+     ],
+     "critical": [
+      101,
+      124
+     ],
+     "dividing": [
+      136
+     ],
+     "do": [
+      106
+     ],
+     "everyone": [
+      105
+     ],
+     "evoke": [
+      77
+     ],
+     "exhibit": [
+      191
+     ],
+     "explainability.": [
+      75,
+      195
+     ],
+     "fine-tuning": [
+      183
+     ],
+     "first": [
+      84,
+      135
+     ],
+     "flexibility,": [
+      72
+     ],
+     "for": [
+      63
+     ],
+     "generalizability": [
+      193
+     ],
+     "generalizability,": [
+      73
+     ],
+     "generated": [
+      163
+     ],
+     "goal": [
+      2
+     ],
+     "have": [
+      19
+     ],
+     "heightened": [
+      53
+     ],
+     "human": [
+      41
+     ],
+     "humans.": [
+      13
+     ],
+     "impractical": [
+      61
+     ],
+     "impressive": [
+      192
+     ],
+     "improve": [
+      168
+     ],
+     "in": [
+      23,
+      69,
+      80,
+      109,
+      179
+     ],
+     "in-depth": [
+      87
+     ],
+     "including": [
+      55
+     ],
+     "incorporates": [
+      130
+     ],
+     "insights:": [
+      99
+     ],
+     "integrating": [
+      148
+     ],
+     "into": [
+      132,
+      142,
+      156
+     ],
+     "introduces": [
+      52
+     ],
+     "is": [
+      6
+     ],
+     "jobs\"": [
+      108
+     ],
+     "joint": [
+      158
+     ],
+     "key": [
+      98
+     ],
+     "labor-intensive": [
+      64
+     ],
+     "language": [
+      16,
+      29,
+      177
+     ],
+     "large": [
+      15,
+      174
+     ],
+     "learning,": [
+      184
+     ],
+     "leveraging": [
+      33
+     ],
+     "like": [
+      12
+     ],
+     "limitations": [
+      68
+     ],
+     "limited": [
+      58
+     ],
+     "long-standing": [
+      1
+     ],
+     "made": [
+      20
+     ],
+     "maintains": [
+      122
+     ],
+     "methods": [
+      188
+     ],
+     "mimic": [
+      40
+     ],
+     "modality": [
+      30
+     ],
+     "models": [
+      17,
+      155,
+      178
+     ],
+     "multi-step": [
+      25
+     ],
+     "multimodal": [
+      10,
+      50,
+      110
+     ],
+     "multimodality": [
+      94,
+      131
+     ],
+     "multimodality,": [
+      81
+     ],
+     "need": [
+      62
+     ],
+     "negative-space": [
+      127
+     ],
+     "not": [
+      57,
+      166
+     ],
+     "novel": [
+      118
+     ],
+     "of": [
+      3,
+      36,
+      46,
+      71,
+      89,
+      140,
+      153,
+      172
+     ],
+     "on": [
+      27
+     ],
+     "only": [
+      167
+     ],
+     "outperforming": [
+      186
+     ],
+     "perform": [
+      8
+     ],
+     "posed": [
+      92
+     ],
+     "presents": [
+      96
+     ],
+     "process.": [
+      160
+     ],
+     "prompting": [
+      120,
+      128,
+      181
+     ],
+     "proposes": [
+      116
+     ],
+     "rationales": [
+      162
+     ],
+     "reasoning": [
+      11,
+      26,
+      79,
+      133,
+      138,
+      143,
+      159,
+      170
+     ],
+     "reasoning.": [
+      112
+     ],
+     "recognition": [
+      145,
+      151
+     ],
+     "remarkable": [
+      21
+     ],
+     "responsibility": [
+      139
+     ],
+     "significantly": [
+      185
+     ],
+     "small": [
+      176
+     ],
+     "solely": [
+      31
+     ],
+     "state-of-the-art": [
+      187
+     ],
+     "strides": [
+      22
+     ],
+     "study": [
+      115
+     ],
+     "such": [
+      24
+     ],
+     "systems": [
+      5
+     ],
+     "terms": [
+      70
+     ],
+     "that": [
+      121
+     ],
+     "the": [
+      28,
+      34,
+      44,
+      60,
+      67,
+      137,
+      149,
+      157,
+      169
+     ],
+     "their": [
+      107
+     ],
+     "then": [
+      147
+     ],
+     "these": [
+      47,
+      90
+     ],
+     "thinking\"": [
+      102
+     ],
+     "thinking.": [
+      42
+     ],
+     "this": [
+      82,
+      114
+     ],
+     "thought": [
+      37
+     ],
+     "through": [
+      126
+     ],
+     "to": [
+      7,
+      39,
+      49,
+      59
+     ],
+     "transfer": [
+      45
+     ],
+     "two": [
+      97
+     ],
+     "visual": [
+      150,
+      154
+     ],
+     "work": [
+      83
+     ],
+     "zero-shot": [
+      180
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Zheng Ge",
+       "id": "https://openalex.org/A5103095930",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8770-2555"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8770-2555",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ge Zheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Bin Yang",
+       "id": "https://openalex.org/A5127869979",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Bin Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jiajin Tang",
+       "id": "https://openalex.org/A5127827043",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Jiajin Tang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Hong-Yu Zhou",
+       "id": "https://openalex.org/A5127823373",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Hong-Yu Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Sibei Yang",
+       "id": "https://openalex.org/A5146687053",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Sibei Yang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/075280-0228",
+    "id": "https://openalex.org/W7133189340",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/075280-0228",
+     "id": "doi:10.52202/075280-0228",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/075280-0228",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 36",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "DDCoT: Duty-Distinct Chain-of-Thought Prompting for Multimodal Reasoning in Language Models"
+   }
+  ]
+ }
+}

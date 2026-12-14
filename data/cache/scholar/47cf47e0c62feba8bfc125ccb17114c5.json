@@ -1,0 +1,52 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "When applied to open-domain question answering, large language models (LLMs) frequently generate incorrect responses based on made-up facts, which are called hallucinations. Retrieval augmented generation (RAG) is a promising strategy to avoid hallucinations, but it does not provide guarantees on its correctness. To address this challenge, we propose the Trustworthy Retrieval Augmented Question Answering, or *TRAQ*, which provides the first end-to-end statistical correctness guarantee for RAG. TRAQ uses conformal prediction, a statistical technique for constructing prediction sets that are guaranteed to contain the semantically correct response with high probability. Additionally, TRAQ leverages Bayesian optimization to minimize the size of the constructed sets. In an extensive experimental evaluation, we demonstrate that TRAQ provides the desired correctness guarantee while reducing prediction set size by 16.2% on average compared to an ablation. The implementation is available: [https://github.com/shuoli90/TRAQ](https://github.com/shuoli90/TRAQ).",
+    "authors": [
+     {
+      "authorId": "2109135300",
+      "name": "Shuo Li"
+     },
+     {
+      "authorId": "2107883360",
+      "name": "Sangdon Park"
+     },
+     {
+      "authorId": "2152635282",
+      "name": "Insup Lee"
+     },
+     {
+      "authorId": "1697444",
+      "name": "Osbert Bastani"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2024.naacl-long.210",
+     "ArXiv": "2307.04642",
+     "CorpusId": 259501744,
+     "DBLP": "conf/naacl/Li00B24",
+     "DOI": "10.18653/v1/2024.naacl-long.210"
+    },
+    "matchScore": 281.602,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.04642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://aclanthology.org/2024.naacl-long.210.pdf"
+    },
+    "paperId": "28e078b52a761cf3fe5941d3428acb7bbf608f21",
+    "title": "TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction",
+    "venue": "North American Chapter of the Association for Computational Linguistics",
+    "year": 2023
+   }
+  ]
+ }
+}

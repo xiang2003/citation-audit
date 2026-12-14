@@ -1,0 +1,643 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.52202/075280-0228",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 12,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.52202/075280-0228",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.52202/075280-0228"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.52202%2F075280-0228",
+    "x_new_oql": "get works where DOI is https://doi.org/10.52202/075280-0228"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "\"keeping": [
+      100
+     ],
+     "\"letting": [
+      104
+     ],
+     "(CoT)": [
+      38
+     ],
+     "(LLMs)": [
+      18
+     ],
+     "A": [
+      0
+     ],
+     "AI": [
+      4
+     ],
+     "CoT": [
+      78,
+      111
+     ],
+     "DDCoT": [
+      119,
+      165
+     ],
+     "Furthermore,": [
+      113
+     ],
+     "However,": [
+      43
+     ],
+     "LLMs": [
+      141
+     ],
+     "Recently,": [
+      14
+     ],
+     "The": [
+      161
+     ],
+     "To": [
+      76
+     ],
+     "a": [
+      117,
+      123
+     ],
+     "abilities": [
+      171
+     ],
+     "advancements": [
+      48
+     ],
+     "also": [
+      190
+     ],
+     "an": [
+      86
+     ],
+     "analysis": [
+      88
+     ],
+     "and": [
+      66,
+      74,
+      95,
+      103,
+      129,
+      144,
+      146,
+      175,
+      182,
+      194
+     ],
+     "annotation": [
+      65
+     ],
+     "attitude": [
+      125
+     ],
+     "both": [
+      173
+     ],
+     "but": [
+      56,
+      189
+     ],
+     "by": [
+      32,
+      93,
+      134,
+      164
+     ],
+     "capability": [
+      152
+     ],
+     "chain": [
+      35
+     ],
+     "challenges": [
+      91
+     ],
+     "challenges,": [
+      54
+     ],
+     "complex": [
+      9
+     ],
+     "conducts": [
+      85
+     ],
+     "contexts": [
+      51
+     ],
+     "critical": [
+      101,
+      124
+     ],
+     "dividing": [
+      136
+     ],
+     "do": [
+      106
+     ],
+     "everyone": [
+      105
+     ],
+     "evoke": [
+      77
+     ],
+     "exhibit": [
+      191
+     ],
+     "explainability.": [
+      75,
+      195
+     ],
+     "fine-tuning": [
+      183
+     ],
+     "first": [
+      84,
+      135
+     ],
+     "flexibility,": [
+      72
+     ],
+     "for": [
+      63
+     ],
+     "generalizability": [
+      193
+     ],
+     "generalizability,": [
+      73
+     ],
+     "generated": [
+      163
+     ],
+     "goal": [
+      2
+     ],
+     "have": [
+      19
+     ],
+     "heightened": [
+      53
+     ],
+     "human": [
+      41
+     ],
+     "humans.": [
+      13
+     ],
+     "impractical": [
+      61
+     ],
+     "impressive": [
+      192
+     ],
+     "improve": [
+      168
+     ],
+     "in": [
+      23,
+      69,
+      80,
+      109,
+      179
+     ],
+     "in-depth": [
+      87
+     ],
+     "including": [
+      55
+     ],
+     "incorporates": [
+      130
+     ],
+     "insights:": [
+      99
+     ],
+     "integrating": [
+      148
+     ],
+     "into": [
+      132,
+      142,
+      156
+     ],
+     "introduces": [
+      52
+     ],
+     "is": [
+      6
+     ],
+     "jobs\"": [
+      108
+     ],
+     "joint": [
+      158
+     ],
+     "key": [
+      98
+     ],
+     "labor-intensive": [
+      64
+     ],
+     "language": [
+      16,
+      29,
+      177
+     ],
+     "large": [
+      15,
+      174
+     ],
+     "learning,": [
+      184
+     ],
+     "leveraging": [
+      33
+     ],
+     "like": [
+      12
+     ],
+     "limitations": [
+      68
+     ],
+     "limited": [
+      58
+     ],
+     "long-standing": [
+      1
+     ],
+     "made": [
+      20
+     ],
+     "maintains": [
+      122
+     ],
+     "methods": [
+      188
+     ],
+     "mimic": [
+      40
+     ],
+     "modality": [
+      30
+     ],
+     "models": [
+      17,
+      155,
+      178
+     ],
+     "multi-step": [
+      25
+     ],
+     "multimodal": [
+      10,
+      50,
+      110
+     ],
+     "multimodality": [
+      94,
+      131
+     ],
+     "multimodality,": [
+      81
+     ],
+     "need": [
+      62
+     ],
+     "negative-space": [
+      127
+     ],
+     "not": [
+      57,
+      166
+     ],
+     "novel": [
+      118
+     ],
+     "of": [
+      3,
+      36,
+      46,
+      71,
+      89,
+      140,
+      153,
+      172
+     ],
+     "on": [
+      27
+     ],
+     "only": [
+      167
+     ],
+     "outperforming": [
+      186
+     ],
+     "perform": [
+      8
+     ],
+     "posed": [
+      92
+     ],
+     "presents": [
+      96
+     ],
+     "process.": [
+      160
+     ],
+     "prompting": [
+      120,
+      128,
+      181
+     ],
+     "proposes": [
+      116
+     ],
+     "rationales": [
+      162
+     ],
+     "reasoning": [
+      11,
+      26,
+      79,
+      133,
+      138,
+      143,
+      159,
+      170
+     ],
+     "reasoning.": [
+      112
+     ],
+     "recognition": [
+      145,
+      151
+     ],
+     "remarkable": [
+      21
+     ],
+     "responsibility": [
+      139
+     ],
+     "significantly": [
+      185
+     ],
+     "small": [
+      176
+     ],
+     "solely": [
+      31
+     ],
+     "state-of-the-art": [
+      187
+     ],
+     "strides": [
+      22
+     ],
+     "study": [
+      115
+     ],
+     "such": [
+      24
+     ],
+     "systems": [
+      5
+     ],
+     "terms": [
+      70
+     ],
+     "that": [
+      121
+     ],
+     "the": [
+      28,
+      34,
+      44,
+      60,
+      67,
+      137,
+      149,
+      157,
+      169
+     ],
+     "their": [
+      107
+     ],
+     "then": [
+      147
+     ],
+     "these": [
+      47,
+      90
+     ],
+     "thinking\"": [
+      102
+     ],
+     "thinking.": [
+      42
+     ],
+     "this": [
+      82,
+      114
+     ],
+     "thought": [
+      37
+     ],
+     "through": [
+      126
+     ],
+     "to": [
+      7,
+      39,
+      49,
+      59
+     ],
+     "transfer": [
+      45
+     ],
+     "two": [
+      97
+     ],
+     "visual": [
+      150,
+      154
+     ],
+     "work": [
+      83
+     ],
+     "zero-shot": [
+      180
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Zheng Ge",
+       "id": "https://openalex.org/A5103095930",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8770-2555"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8770-2555",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ge Zheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Bin Yang",
+       "id": "https://openalex.org/A5127869979",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Bin Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jiajin Tang",
+       "id": "https://openalex.org/A5127827043",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Jiajin Tang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Hong-Yu Zhou",
+       "id": "https://openalex.org/A5127823373",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Hong-Yu Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Sibei Yang",
+       "id": "https://openalex.org/A5146687053",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Sibei Yang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/075280-0228",
+    "id": "https://openalex.org/W7133189340",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/075280-0228",
+     "id": "doi:10.52202/075280-0228",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/075280-0228",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 36",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "DDCoT: Duty-Distinct Chain-of-Thought Prompting for Multimodal Reasoning in Language Models"
+   }
+  ]
+ }
+}

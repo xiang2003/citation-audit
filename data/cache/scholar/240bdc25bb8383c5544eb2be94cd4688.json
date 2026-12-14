@@ -1,0 +1,400 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "A Survey of Knowledge Distillation for Compressing Transformer Models Jian Li",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.3390/app16189359",
+     "abstract": "<jats:p>Multimodal sensor fusion architectures such as TransFuser achieve strong waypoint-based driving performance by fusing RGB panoramas and LiDAR bird’s-eye-view (BEV) representations through transformer attention, but their dual backbones and quadratic-cost fusion blocks preclude deployment on resource-constrained platforms. This work proposes LightFuser, a hybrid Performer–Transformer fusion architecture that retains multimodal reasoning at substantially reduced cost. LightFuser halves backbone parameters and FLOPs, applies Performer attention with FAVOR+ at the early, high-resolution fusion stage to obtain linear time and memory complexity, and reserves exact Transformer attention for the mid and late stages, where token counts are small and semantics are richer. A multi-task knowledge distillation framework transfers the decision quality of a high-capacity TransFuser teacher to the lightweight student, organized as a task-ordered curriculum: supervision starts with waypoint control and successively adds depth, semantic segmentation, and BEV objectives. On the CARLA Leaderboard, LightFuser attains a Driving Score of 42.4 (teacher: 47.3) while reducing network latency from 128.4 ms to 67.6 ms per frame. Latency is measured over network modules only and excludes simulator stepping, sensor acquisition, preprocessing, and I/O overhead; the resulting 14.8 FPS sustains a 10 Hz control cycle, meaning near-real-time operation throughout.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Institute for Machine Learning and Analytics (IMLA), University of Applied Sciences Offenburg, 77652 Offenburg, Germany"
+        },
+        {
+         "name": "National Institute of Applied Sciences and Technology, University of Carthage, Tunis 1080, Tunisia"
+        }
+       ],
+       "family": "Barhoumi",
+       "given": "Dhieddine",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        },
+        {
+         "role": "software",
+         "vocabulary": "credit"
+        },
+        {
+         "role": "data-curation",
+         "vocabulary": "credit"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9653-444X",
+       "affiliation": [
+        {
+         "name": "Institute for Machine Learning and Analytics (IMLA), University of Applied Sciences Offenburg, 77652 Offenburg, Germany"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Hensel",
+       "given": "Stefan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        },
+        {
+         "role": "methodology",
+         "vocabulary": "credit"
+        },
+        {
+         "role": "project-administration",
+         "vocabulary": "credit"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6784-1056",
+       "affiliation": [
+        {
+         "name": "Department of Electronics, Technical University of Sofia, 1756 Sofia, Bulgaria"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Marinov",
+       "given": "Marin B.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        },
+        {
+         "role": "validation",
+         "vocabulary": "credit"
+        },
+        {
+         "role": "writing-review-editing",
+         "vocabulary": "credit"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Applied Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        20
+       ]
+      ]
+     },
+     "title": [
+      "Compressing Transformer-Based Sensor Fusion Models for Autonomous Driving Using Curriculum-Based Multi-Task Knowledge Distillation"
+     ]
+    },
+    {
+     "DOI": "10.1109/hpec58863.2023.10363610",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "University of Southern California"
+        }
+       ],
+       "family": "Gupta",
+       "given": "Neelesh",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Southern California"
+        }
+       ],
+       "family": "Zhang",
+       "given": "Pengmiao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "DEVCOM Army Research Lab"
+        }
+       ],
+       "family": "Kannan",
+       "given": "Rajgopal",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Southern California"
+        }
+       ],
+       "family": "Prasanna",
+       "given": "Viktor",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2023 IEEE High Performance Extreme Computing Conference (HPEC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        9,
+        25
+       ]
+      ]
+     },
+     "title": [
+      "PaCKD: Pattern-Clustered Knowledge Distillation for Compressing Memory Access Prediction Models"
+     ]
+    },
+    {
+     "DOI": "10.1038/s41598-026-41787-7",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Sun",
+       "given": "Xiaoyu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Hongru",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Yu",
+       "given": "Xia",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Scientific Reports"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        28
+       ]
+      ]
+     },
+     "title": [
+      "Future-aware blood glucose forecasting using knowledge distillation with transformer-based sequence-to-sequence models"
+     ]
+    },
+    {
+     "DOI": "10.21437/interspeech.2021-402",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Jiang",
+       "given": "Yidi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Sharma",
+       "given": "Bidisha",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Madhavi",
+       "given": "Maulik",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Haizhou",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Interspeech 2021"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        8,
+        30
+       ]
+      ]
+     },
+     "title": [
+      "Knowledge Distillation from BERT Transformer to Speech Transformer for Intent Classification"
+     ]
+    },
+    {
+     "DOI": "10.18653/v1/2023.emnlp-industry.3",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Udagawa",
+       "given": "Takuma",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Trivedi",
+       "given": "Aashka",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Merler",
+       "given": "Michele",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Bhattacharjee",
+       "given": "Bishwaranjan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: Industry Track"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "title": [
+      "A Comparative Analysis of Task-Agnostic Distillation Methods for Compressing Transformer Language Models"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 7959323
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

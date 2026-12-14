@@ -1,0 +1,189 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.2139/ssrn.3063289",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 11,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.2139/ssrn.3063289",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.2139/ssrn.3063289"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.2139%2Fssrn.3063289",
+    "x_new_oql": "get works where DOI is https://doi.org/10.2139/ssrn.3063289"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "University of Oxford - Oxford Internet Institute, 1 St. Giles, University of Oxford, Oxford OX1 3PG Oxfordshire, Oxfordshire OX1 3JS, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Sandra Wachter",
+       "id": "https://openalex.org/A5075172090",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3800-0113"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3800-0113",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "University of Oxford - Oxford Internet Institute, 1 St. Giles, University of Oxford, Oxford OX1 3PG Oxfordshire, Oxfordshire OX1 3JS, United Kingdom"
+      ],
+      "raw_author_name": "Sandra Wachter",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ],
+        "raw_affiliation_string": "University of Oxford - Oxford Internet Institute, 1 St. Giles, University of Oxford, Oxford OX1 3PG Oxfordshire, Oxfordshire OX1 3JS, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Brent Mittelstadt",
+       "id": "https://openalex.org/A5081516308",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4709-6404"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4709-6404",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Oxford",
+        "id": "https://openalex.org/I40120149",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ],
+        "ror": "https://ror.org/052gg0110",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Oxford - Oxford Internet Institute, 1 St. Giles, University of Oxford, Oxford OX1 3PG Oxfordshire, Oxfordshire OX1 3JS, United Kingdom"
+      ],
+      "raw_author_name": "Brent Mittelstadt",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Chris Russell",
+       "id": "https://openalex.org/A5008943199",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1665-1759"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1665-1759",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Chris Russell",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.2139/ssrn.3063289",
+    "id": "https://openalex.org/W2765204106",
+    "primary_location": {
+     "doi": "https://doi.org/10.2139/ssrn.3063289",
+     "id": "doi:10.2139/ssrn.3063289",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://doi.org/10.2139/ssrn.3063289",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "SSRN Electronic Journal",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "SSRN Electronic Journal",
+      "host_organization": "https://openalex.org/I1318003438",
+      "host_organization_lineage": [
+       "https://openalex.org/I1318003438"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "RELX Group (Netherlands)",
+      "id": "https://openalex.org/S4210172589",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1556-5068"
+      ],
+      "issn_l": "1556-5068",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2017,
+    "title": "Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR"
+   }
+  ]
+ }
+}

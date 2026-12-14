@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Moreover, handling heterogeneous query streams has motivated adaptive RAG frameworks that dynamically determine retrieval necessity or classify query complexity to optimize efficiency [R4, R7].\"\"\"\n\nCited paper:\nTitle: Adaptive Fault-Tolerant Retrieval-Augmented Generation for Multi-Hop Open-Domain Question Answering\nAbstract: Large language models suffer from factual hallucination and outdated knowledge when handling open-domain question answering. Retrieval-augmented generation has become a mainstream solution, but existing frameworks struggle with mixed queries of varying complexity: they either underperform on multi-hop reasoning tasks due to insufficient retrieval, or incur redundant computation on simple queries. To address this issue, this paper proposes an adaptive fault-tolerant three-stage RAG framework. First, a fine-tuned complexity classifier with 95.5% human-consistent accuracy categorizes queries into simple and complex types, and decomposes complex ones into dependency-aware sub-queries. Second, a dynamic fault-tolerant mechanism with answerability judgment and query expansion is embedded into each sub-query solving process to compensate for retrieval failures. Third, a fusion module integrates intermediate results to generate the final answer for multi-hop queries. Experiments on six mainstream open-domain QA datasets show that the proposed method outperforms the state-of-the-art baseline by 4.6% on average, and maintains strong generalization ability under low-resource settings and different base models.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 49,
+   "model": "phi4:14b",
+   "prompt_eval_count": 468
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract describes an adaptive RAG framework that classifies query complexity and dynamically determines retrieval necessity, which supports the sentence's claim about handling heterogeneous query streams with adaptive RAG frameworks.\"}"
+ }
+}

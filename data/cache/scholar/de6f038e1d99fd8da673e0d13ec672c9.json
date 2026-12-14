@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Less but Better: Parameter-Efficient Fine-Tuning of Large Language Models for Personality Detection"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Personality detection automatically identifies an individual’s personality from various data sources, such as social media texts. However, as the parameter scale of language models continues to grow, the computational cost becomes increasingly difficult to manage. Fine-tuning also grows more complex, making it harder to justify the effort and reliably predict outcomes. We introduce a novel parameter-efficient fine-tuning framework, PersLLM, to address these challenges. In PersLLM, a large language model (LLM) extracts high-dimensional representations from raw data and stores them in a dynamic memory layer. PersLLM then updates the downstream layers with a replaceable output network, enabling flexible adaptation to various personality detection scenarios. By storing the features in the memory layer, we eliminate the need for repeated complex computations by the LLM. Meanwhile, the lightweight output network serves as a proxy for evaluating the overall effectiveness of the framework, improving the predictability of results. Experimental results on key benchmark datasets like Kaggle and Pandora show that PersLLM significantly reduces computational cost while maintaining competitive performance and strong adaptability.",
+    "authors": [
+     {
+      "authorId": "2334533734",
+      "name": "Lingzhi Shen"
+     },
+     {
+      "authorId": "2333901669",
+      "name": "Yun-Fei Long"
+     },
+     {
+      "authorId": "2333975056",
+      "name": "Xiao-Hao Cai"
+     },
+     {
+      "authorId": "2333464143",
+      "name": "Guanming Chen"
+     },
+     {
+      "authorId": "1630421985",
+      "name": "Imran Razzak"
+     },
+     {
+      "authorId": "38797620",
+      "name": "Shoaib Jameel"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2504.05411",
+     "CorpusId": 277628333,
+     "DBLP": "conf/ijcnn/ShenLCCRJ25",
+     "DOI": "10.1109/IJCNN64981.2025.11228339"
+    },
+    "matchScore": 259.42883,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.05411, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "c74049828bc50a7f673498a984e1f344c4320496",
+    "title": "Less but Better: Parameter-Efficient Fine-Tuning of Large Language Models for Personality Detection",
+    "venue": "IEEE International Joint Conference on Neural Network",
+    "year": 2025
+   }
+  ]
+ }
+}

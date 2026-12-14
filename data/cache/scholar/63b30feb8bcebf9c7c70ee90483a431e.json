@@ -1,0 +1,71 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "The task of repository-level code completion is to continue writing the unfinished code based on a broader context of the repository. While for automated code completion tools, it is difficult to utilize the useful information scattered in different files. We propose RepoCoder, a simple, generic, and effective framework to address the challenge. It streamlines the repository-level code completion process by incorporating a similarity-based retriever and a pre-trained code language model in an iterative retrieval-generation pipeline. RepoCoder makes effective utilization of repository-level information for code completion and has the ability to generate code at various levels of granularity. Moreover, we propose a new benchmark RepoEval, which consists of the latest and high-quality real-world repositories covering line, API invocation, and function body completion scenarios. Experimental results indicate that RepoCoder significantly improves the In-File completion baseline by over 10% in all settings and consistently outperforms the vanilla retrieval-augmented code completion approach. Furthermore, we validate the effectiveness of RepoCoder through comprehensive analysis, providing valuable insights for future research. Our source code and benchmark are publicly available: https://github.com/microsoft/CodeT/tree/main/RepoCoder",
+    "authors": [
+     {
+      "authorId": "2475737997",
+      "name": "Feng-Ji Zhang"
+     },
+     {
+      "authorId": "143876723",
+      "name": "B. Chen"
+     },
+     {
+      "authorId": "2211964951",
+      "name": "Yue Zhang"
+     },
+     {
+      "authorId": "46796087",
+      "name": "J. Keung"
+     },
+     {
+      "authorId": "2155352529",
+      "name": "Jin Liu"
+     },
+     {
+      "authorId": "2134434187",
+      "name": "Dao-Guang Zan"
+     },
+     {
+      "authorId": "145469202",
+      "name": "Yi Mao"
+     },
+     {
+      "authorId": "153249455",
+      "name": "Jian-Guang Lou"
+     },
+     {
+      "authorId": "2109136147",
+      "name": "Wei-Zhu Chen"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2303.12570",
+     "CorpusId": 257663528,
+     "DBLP": "conf/emnlp/ZhangCZKLZMLC23",
+     "DOI": "10.48550/arXiv.2303.12570"
+    },
+    "matchScore": 301.65103,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.12570, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": "http://arxiv.org/pdf/2303.12570"
+    },
+    "paperId": "af5c7848417882012203ac21399977ebda695a2b",
+    "title": "RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023
+   }
+  ]
+ }
+}

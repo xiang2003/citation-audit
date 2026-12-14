@@ -1,0 +1,552 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.1109/icipca65645.2025.11138499",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 17,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.1109/icipca65645.2025.11138499",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.1109/icipca65645.2025.11138499"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.1109%2Ficipca65645.2025.11138499",
+    "x_new_oql": "get works where DOI is https://doi.org/10.1109/icipca65645.2025.11138499"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "(SFT),": [
+      63
+     ],
+     "As": [
+      24
+     ],
+     "BLEU,": [
+      116
+     ],
+     "DeepSeek-Coder,": [
+      92
+     ],
+     "Experimental": [
+      105
+     ],
+     "LLMs": [
+      73
+     ],
+     "Large": [
+      0
+     ],
+     "MATLAB": [
+      18,
+      67,
+      79,
+      130
+     ],
+     "MATLAB's": [
+      39
+     ],
+     "Qwen2.5-Coder": [
+      90
+     ],
+     "Qwen2.5-MATLAB": [
+      124
+     ],
+     "ROUGE-L,": [
+      117
+     ],
+     "SFT": [
+      96
+     ],
+     "The": [
+      83,
+      134
+     ],
+     "This": [
+      53
+     ],
+     "a": [
+      25,
+      65
+     ],
+     "achieving": [
+      126
+     ],
+     "an": [
+      56
+     ],
+     "and": [
+      35,
+      42,
+      74,
+      91,
+      93,
+      102,
+      118,
+      148,
+      153
+     ],
+     "application": [
+      44
+     ],
+     "approach": [
+      58
+     ],
+     "based": [
+      59
+     ],
+     "but": [
+      15
+     ],
+     "challenges": [
+      48
+     ],
+     "code": [
+      19,
+      50,
+      80,
+      99,
+      131
+     ],
+     "complex": [
+      40
+     ],
+     "computation,": [
+      32
+     ],
+     "control": [
+      36
+     ],
+     "correctness": [
+      120
+     ],
+     "correctness.": [
+      104
+     ],
+     "dataset": [
+      69
+     ],
+     "datasets": [
+      144
+     ],
+     "demonstrates": [
+      94
+     ],
+     "design,": [
+      38
+     ],
+     "domain-specific": [
+      159
+     ],
+     "emphasize": [
+      150
+     ],
+     "employs": [
+      85
+     ],
+     "enhance": [
+      75
+     ],
+     "exceptionally": [
+      113
+     ],
+     "feasibility": [
+      154
+     ],
+     "field": [
+      10
+     ],
+     "findings": [
+      135
+     ],
+     "fine-tune": [
+      71
+     ],
+     "fine-tuning": [
+      62,
+      147
+     ],
+     "for": [
+      49,
+      158
+     ],
+     "functional": [
+      103,
+      119
+     ],
+     "further": [
+      149
+     ],
+     "generation": [
+      20,
+      51,
+      81,
+      100,
+      132
+     ],
+     "greater": [
+      47
+     ],
+     "have": [
+      4
+     ],
+     "high-quality": [
+      66
+     ],
+     "highquality": [
+      143
+     ],
+     "importance": [
+      141
+     ],
+     "improves": [
+      98
+     ],
+     "in": [
+      8,
+      30,
+      78,
+      129,
+      145
+     ],
+     "language": [
+      1,
+      13,
+      27
+     ],
+     "made": [
+      5
+     ],
+     "metrics,": [
+      121
+     ],
+     "model": [
+      125
+     ],
+     "models": [
+      2,
+      111,
+      157
+     ],
+     "models,": [
+      89
+     ],
+     "models.": [
+      52
+     ],
+     "natural": [
+      12
+     ],
+     "necessity": [
+      152
+     ],
+     "numerical": [
+      31
+     ],
+     "of": [
+      11,
+      136,
+      142,
+      155
+     ],
+     "on": [
+      17,
+      60,
+      115
+     ],
+     "optimization": [
+      57
+     ],
+     "optimized": [
+      110
+     ],
+     "optimizing": [
+      156
+     ],
+     "paper": [
+      54
+     ],
+     "perform": [
+      112
+     ],
+     "performance": [
+      77,
+      128
+     ],
+     "pose": [
+      46
+     ],
+     "powerful": [
+      87
+     ],
+     "pre-trained": [
+      72,
+      88
+     ],
+     "processing,": [
+      14,
+      34
+     ],
+     "programming": [
+      26
+     ],
+     "progress": [
+      7
+     ],
+     "proposes": [
+      55
+     ],
+     "quality": [
+      101
+     ],
+     "question-answer": [
+      68
+     ],
+     "relatively": [
+      22
+     ],
+     "remains": [
+      21
+     ],
+     "research": [
+      16
+     ],
+     "results": [
+      106
+     ],
+     "scarce.": [
+      23
+     ],
+     "scenarios": [
+      45
+     ],
+     "show": [
+      107
+     ],
+     "signal": [
+      33
+     ],
+     "significant": [
+      6
+     ],
+     "significantly": [
+      97
+     ],
+     "specific": [
+      43
+     ],
+     "study": [
+      84,
+      138
+     ],
+     "supervised": [
+      61,
+      146
+     ],
+     "syntax": [
+      41
+     ],
+     "system": [
+      37
+     ],
+     "tasks.": [
+      82,
+      133,
+      160
+     ],
+     "that": [
+      95,
+      108
+     ],
+     "the": [
+      9,
+      109,
+      123,
+      140,
+      151
+     ],
+     "their": [
+      76
+     ],
+     "this": [
+      137
+     ],
+     "to": [
+      70
+     ],
+     "top-tier": [
+      127
+     ],
+     "two": [
+      86
+     ],
+     "used": [
+      29
+     ],
+     "utilizing": [
+      64
+     ],
+     "validate": [
+      139
+     ],
+     "well": [
+      114
+     ],
+     "widely": [
+      28
+     ],
+     "with": [
+      122
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210096899"
+        ],
+        "raw_affiliation_string": "School of Science, Jiangsu University of Science and Technology,Zhenjiang,China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoliang Liu",
+       "id": "https://openalex.org/A5026400389",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2258-8813"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2258-8813",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jiangsu University of Science and Technology",
+        "id": "https://openalex.org/I4210096899",
+        "lineage": [
+         "https://openalex.org/I4210096899"
+        ],
+        "ror": "https://ror.org/00tyjp878",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Science, Jiangsu University of Science and Technology,Zhenjiang,China"
+      ],
+      "raw_author_name": "Xiangpeng Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210096899"
+        ],
+        "raw_affiliation_string": "School of Science, Jiangsu University of Science and Technology,Zhenjiang,China"
+       }
+      ],
+      "author": {
+       "display_name": "Kai Jin",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jiangsu University of Science and Technology",
+        "id": "https://openalex.org/I4210096899",
+        "lineage": [
+         "https://openalex.org/I4210096899"
+        ],
+        "ror": "https://ror.org/00tyjp878",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Science, Jiangsu University of Science and Technology,Zhenjiang,China"
+      ],
+      "raw_author_name": "Kai Jin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icipca65645.2025.11138499",
+    "id": "https://openalex.org/W4414009720",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icipca65645.2025.11138499",
+     "id": "doi:10.1109/icipca65645.2025.11138499",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/icipca65645.2025.11138499",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2025 IEEE 3rd International Conference on Image Processing and Computer Applications (ICIPCA)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE International Conference on Image Processing and Computer Applications (ICIPCA)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S7407088074",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Enhancing MATLAB Code Generation with Large Language Models"
+   }
+  ]
+ }
+}

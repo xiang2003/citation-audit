@@ -1,0 +1,1866 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Learning to Evaluate Machine Translation with Deep Neural Networks",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 598911,
+   "db_response_time_ms": 394,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Learning to Evaluate Machine Translation with Deep Neural Networks) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Learning to Evaluate Machine Translation with Deep Neural Networks"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Learning to Evaluate Machine Translation with Deep Neural Networks&per_page=5",
+    "x_new_oql": "get works with (Learning to Evaluate Machine Translation with Deep Neural Networks) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(NLP)": [
+      6
+     ],
+     "(NMT)": [
+      28
+     ],
+     "However,": [
+      40
+     ],
+     "In": [
+      0,
+      15
+     ],
+     "Machine": [
+      26
+     ],
+     "NMT,": [
+      79
+     ],
+     "Neural": [
+      25
+     ],
+     "This": [
+      67
+     ],
+     "Translation": [
+      27
+     ],
+     "a": [
+      21,
+      42
+     ],
+     "academia": [
+      37
+     ],
+     "and": [
+      31,
+      38,
+      74,
+      88
+     ],
+     "approach": [
+      23
+     ],
+     "attention": [
+      34
+     ],
+     "back": [
+      71
+     ],
+     "both": [
+      36
+     ],
+     "branches,": [
+      83
+     ],
+     "categorizes": [
+      84
+     ],
+     "deep": [
+      12
+     ],
+     "development": [
+      10,
+      60,
+      76
+     ],
+     "different": [
+      85
+     ],
+     "discusses": [
+      89
+     ],
+     "emerged": [
+      30
+     ],
+     "field.": [
+      96
+     ],
+     "from": [
+      35
+     ],
+     "future": [
+      91
+     ],
+     "got": [
+      8,
+      32
+     ],
+     "great": [
+      9
+     ],
+     "has": [
+      7,
+      29
+     ],
+     "important": [
+      82
+     ],
+     "in": [
+      48,
+      57,
+      94
+     ],
+     "industry.": [
+      39
+     ],
+     "investigates": [
+      80
+     ],
+     "investigating": [
+      58
+     ],
+     "is": [
+      54
+     ],
+     "language": [
+      4
+     ],
+     "learning": [
+      13
+     ],
+     "literature": [
+      68
+     ],
+     "little": [
+      55
+     ],
+     "machine": [
+      19
+     ],
+     "massive": [
+      33
+     ],
+     "named": [
+      24
+     ],
+     "natural": [
+      3
+     ],
+     "new": [
+      22,
+      64
+     ],
+     "number": [
+      44
+     ],
+     "of": [
+      18,
+      45,
+      62,
+      78
+     ],
+     "orientations,": [
+      87
+     ],
+     "origin": [
+      73
+     ],
+     "past": [
+      50
+     ],
+     "principal": [
+      75
+     ],
+     "process": [
+      61
+     ],
+     "processing": [
+      5
+     ],
+     "proposed": [
+      47
+     ],
+     "recent": [
+      1
+     ],
+     "research": [
+      86,
+      92
+     ],
+     "researches": [
+      46
+     ],
+     "several": [
+      51
+     ],
+     "significant": [
+      43
+     ],
+     "some": [
+      90
+     ],
+     "sub-field": [
+      17
+     ],
+     "survey": [
+      69
+     ],
+     "techniques.": [
+      14
+     ],
+     "technology": [
+      65
+     ],
+     "the": [
+      16,
+      49,
+      59,
+      72,
+      81
+     ],
+     "there": [
+      53
+     ],
+     "this": [
+      63,
+      95
+     ],
+     "timeline": [
+      77
+     ],
+     "traces": [
+      70
+     ],
+     "translation,": [
+      20
+     ],
+     "trend.": [
+      66
+     ],
+     "trends": [
+      93
+     ],
+     "with": [
+      11,
+      41
+     ],
+     "work": [
+      56
+     ],
+     "years,": [
+      2,
+      52
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141568987"
+        ],
+        "raw_affiliation_string": "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+       }
+      ],
+      "author": {
+       "display_name": "Shuoheng Yang",
+       "id": "https://openalex.org/A5075020361",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Baptist University",
+        "id": "https://openalex.org/I141568987",
+        "lineage": [
+         "https://openalex.org/I141568987"
+        ],
+        "ror": "https://ror.org/0145fw131",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+      ],
+      "raw_author_name": "Yang, Shuoheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141568987"
+        ],
+        "raw_affiliation_string": "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+       }
+      ],
+      "author": {
+       "display_name": "Yuxin Wang",
+       "id": "https://openalex.org/A5078548574",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4562-4055"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4562-4055",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Baptist University",
+        "id": "https://openalex.org/I141568987",
+        "lineage": [
+         "https://openalex.org/I141568987"
+        ],
+        "ror": "https://ror.org/0145fw131",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+      ],
+      "raw_author_name": "Wang, Yuxin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141568987"
+        ],
+        "raw_affiliation_string": "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaowen Chu",
+       "id": "https://openalex.org/A5100730785",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9745-4372"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9745-4372",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Baptist University",
+        "id": "https://openalex.org/I141568987",
+        "lineage": [
+         "https://openalex.org/I141568987"
+        ],
+        "ror": "https://ror.org/0145fw131",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+      ],
+      "raw_author_name": "Chu, Xiaowen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2002.07526",
+    "id": "https://openalex.org/W3005724337",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2002.07526",
+     "id": "pmh:oai:arXiv.org:2002.07526",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2002.07526",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2002.07526",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "A Survey of Deep Learning Techniques for Neural Machine Translation"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I15196421",
+         "https://openalex.org/I2614128279",
+         "https://openalex.org/I57201433"
+        ],
+        "raw_affiliation_string": "Swiss AI Lab IDSIA, Istituto Dalle Molle di Studi sull'Intelligenza Artificiale, University of Lugano & SUPSI, Galleria 2, 6928 Manno-Lugano, Switzerland. juergen@idsia.ch"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I2614128279",
+         "https://openalex.org/I57201433"
+        ],
+        "raw_affiliation_string": "The Swiss AI Lab IDSIA, Istituto Dalle Molle di Studi sull'Intelligenza Artificiale, University of Lugano, Switzerland"
+       }
+      ],
+      "author": {
+       "display_name": "Jürgen Schmidhuber",
+       "id": "https://openalex.org/A5071172037",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1468-6758"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1468-6758",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CH"
+      ],
+      "institutions": [
+       {
+        "country_code": "CH",
+        "display_name": "University of Applied Sciences and Arts of Southern Switzerland",
+        "id": "https://openalex.org/I15196421",
+        "lineage": [
+         "https://openalex.org/I15196421"
+        ],
+        "ror": "https://ror.org/05ep8g269",
+        "type": "education"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "Dalle Molle Institute for Artificial Intelligence Research",
+        "id": "https://openalex.org/I2614128279",
+        "lineage": [
+         "https://openalex.org/I15196421",
+         "https://openalex.org/I2614128279",
+         "https://openalex.org/I57201433"
+        ],
+        "ror": "https://ror.org/013355g38",
+        "type": "facility"
+       },
+       {
+        "country_code": "CH",
+        "display_name": "Università della Svizzera italiana",
+        "id": "https://openalex.org/I57201433",
+        "lineage": [
+         "https://openalex.org/I57201433"
+        ],
+        "ror": "https://ror.org/03c4atk17",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Swiss AI Lab IDSIA, Istituto Dalle Molle di Studi sull'Intelligenza Artificiale, University of Lugano & SUPSI, Galleria 2, 6928 Manno-Lugano, Switzerland. juergen@idsia.ch",
+       "The Swiss AI Lab IDSIA, Istituto Dalle Molle di Studi sull'Intelligenza Artificiale, University of Lugano, Switzerland"
+      ],
+      "raw_author_name": "Jürgen Schmidhuber",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.neunet.2014.09.003",
+    "id": "https://openalex.org/W2076063813",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.neunet.2014.09.003",
+     "id": "doi:10.1016/j.neunet.2014.09.003",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.neunet.2014.09.003",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Neural Networks",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Neural Networks",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S123019304",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0893-6080",
+       "1879-2782"
+      ],
+      "issn_l": "0893-6080",
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-b",
+       "cwts-core",
+       "dongbi-b",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2014,
+    "title": "Deep learning in neural networks: An overview"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "International Max Planck Research School for Intelligent Systems, Tübingen, Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I8087733"
+        ],
+        "raw_affiliation_string": "University of Tübingen, Tübingen, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Robert Geirhos",
+       "id": "https://openalex.org/A5043113119",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7698-3187"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7698-3187",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Tübingen",
+        "id": "https://openalex.org/I8087733",
+        "lineage": [
+         "https://openalex.org/I8087733"
+        ],
+        "ror": "https://ror.org/03a1kwz48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "International Max Planck Research School for Intelligent Systems, Tübingen, Germany",
+       "University of Tübingen, Tübingen, Germany"
+      ],
+      "raw_author_name": "Robert Geirhos",
+      "raw_orcid": "https://orcid.org/0000-0001-7698-3187"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "Vector Institute, University of Toronto, Toronto, Ontario, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Jörn-Henrik Jacobsen",
+       "id": "https://openalex.org/A5109463535",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Vector Institute, University of Toronto, Toronto, Ontario, Canada"
+      ],
+      "raw_author_name": "Jörn-Henrik Jacobsen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "International Max Planck Research School for Intelligent Systems, Tübingen, Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I8087733"
+        ],
+        "raw_affiliation_string": "University of Tübingen, Tübingen, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Claudio Michaelis",
+       "id": "https://openalex.org/A5076080916",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9812-317X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9812-317X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Tübingen",
+        "id": "https://openalex.org/I8087733",
+        "lineage": [
+         "https://openalex.org/I8087733"
+        ],
+        "ror": "https://ror.org/03a1kwz48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "International Max Planck Research School for Intelligent Systems, Tübingen, Germany",
+       "University of Tübingen, Tübingen, Germany"
+      ],
+      "raw_author_name": "Claudio Michaelis",
+      "raw_orcid": "https://orcid.org/0000-0001-9812-317X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "Vector Institute, University of Toronto, Toronto, Ontario, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Richard S. Zemel",
+       "id": "https://openalex.org/A5000111344",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9353-7509"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9353-7509",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Vector Institute, University of Toronto, Toronto, Ontario, Canada"
+      ],
+      "raw_author_name": "Richard Zemel",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8087733"
+        ],
+        "raw_affiliation_string": "University of Tübingen, Tübingen, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Wieland Brendel",
+       "id": "https://openalex.org/A5086801305",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Tübingen",
+        "id": "https://openalex.org/I8087733",
+        "lineage": [
+         "https://openalex.org/I8087733"
+        ],
+        "ror": "https://ror.org/03a1kwz48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Tübingen, Tübingen, Germany"
+      ],
+      "raw_author_name": "Wieland Brendel",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8087733"
+        ],
+        "raw_affiliation_string": "University of Tübingen, Tübingen, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Matthias Bethge",
+       "id": "https://openalex.org/A5061457780",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6417-7812",
+        "https://orcid.org/0009-0008-5601-6120"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6417-7812",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Tübingen",
+        "id": "https://openalex.org/I8087733",
+        "lineage": [
+         "https://openalex.org/I8087733"
+        ],
+        "ror": "https://ror.org/03a1kwz48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Tübingen, Tübingen, Germany"
+      ],
+      "raw_author_name": "Matthias Bethge",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8087733"
+        ],
+        "raw_affiliation_string": "University of Tübingen, Tübingen, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Felix A. Wichmann",
+       "id": "https://openalex.org/A5043258699",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2592-634X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2592-634X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "University of Tübingen",
+        "id": "https://openalex.org/I8087733",
+        "lineage": [
+         "https://openalex.org/I8087733"
+        ],
+        "ror": "https://ror.org/03a1kwz48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Tübingen, Tübingen, Germany"
+      ],
+      "raw_author_name": "Felix A. Wichmann",
+      "raw_orcid": "https://orcid.org/0000-0002-2592-634X"
+     }
+    ],
+    "doi": "https://doi.org/10.1038/s42256-020-00257-z",
+    "id": "https://openalex.org/W3016970897",
+    "primary_location": {
+     "doi": "https://doi.org/10.1038/s42256-020-00257-z",
+     "id": "doi:10.1038/s42256-020-00257-z",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1038/s42256-020-00257-z",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Nature Machine Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Nature Machine Intelligence",
+      "host_organization": "https://openalex.org/P4310319908",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319908",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Nature Portfolio",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Nature Portfolio",
+      "id": "https://openalex.org/S2912241403",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2522-5839"
+      ],
+      "issn_l": "2522-5839",
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "jufo-2",
+       "ki-jl-3",
+       "norway-2",
+       "poland-20",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Shortcut learning in deep neural networks"
+   },
+   {
+    "abstract_inverted_index": {
+     "Curriculum": [
+      12
+     ],
+     "German-English": [
+      61
+     ],
+     "However,": [
+      80
+     ],
+     "Machine": [
+      0
+     ],
+     "Results": [
+      64
+     ],
+     "We": [
+      36
+     ],
+     "a": [
+      38,
+      60
+     ],
+     "address": [
+      16
+     ],
+     "adopt": [
+      37
+     ],
+     "aims": [
+      14
+     ],
+     "an": [
+      56
+     ],
+     "and": [
+      54,
+      94
+     ],
+     "are": [
+      8,
+      26,
+      82
+     ],
+     "at": [
+      74
+     ],
+     "based": [
+      3
+     ],
+     "better": [
+      33
+     ],
+     "by": [
+      19
+     ],
+     "choice": [
+      87
+     ],
+     "choosing": [
+      20
+     ],
+     "convergence": [
+      72
+     ],
+     "criteria,": [
+      91
+     ],
+     "curricula": [
+      52
+     ],
+     "curriculum": [
+      42,
+      92
+     ],
+     "deep": [
+      5
+     ],
+     "design,": [
+      53
+     ],
+     "difficulty": [
+      90
+     ],
+     "during": [
+      28
+     ],
+     "evaluate": [
+      48
+     ],
+     "expensive": [
+      9
+     ],
+     "exploration": [
+      58
+     ],
+     "extensive": [
+      57
+     ],
+     "faster.": [
+      35
+     ],
+     "flexibly": [
+      47
+     ],
+     "help": [
+      31
+     ],
+     "highly": [
+      83
+     ],
+     "hyperparameters.": [
+      96
+     ],
+     "impact": [
+      50
+     ],
+     "improve": [
+      71
+     ],
+     "in": [
+      23,
+      77
+     ],
+     "is": [
+      68
+     ],
+     "issue": [
+      18
+     ],
+     "it": [
+      67
+     ],
+     "learning": [
+      13
+     ],
+     "learning,": [
+      43
+     ],
+     "lets": [
+      45
+     ],
+     "loss": [
+      76
+     ],
+     "models": [
+      34
+     ],
+     "networks": [
+      7
+     ],
+     "neural": [
+      6
+     ],
+     "no": [
+      75
+     ],
+     "of": [
+      41,
+      51,
+      88
+     ],
+     "on": [
+      4,
+      59
+     ],
+     "order": [
+      22
+     ],
+     "other": [
+      95
+     ],
+     "perform": [
+      55
+     ],
+     "possible": [
+      69
+     ],
+     "presented": [
+      27
+     ],
+     "probabilistic": [
+      39
+     ],
+     "quality.": [
+      79
+     ],
+     "results": [
+      81
+     ],
+     "sample": [
+      89
+     ],
+     "samples": [
+      25
+     ],
+     "schedule": [
+      93
+     ],
+     "sensitive": [
+      84
+     ],
+     "show": [
+      65
+     ],
+     "systems": [
+      2
+     ],
+     "task.": [
+      63
+     ],
+     "that": [
+      66
+     ],
+     "the": [
+      21,
+      49,
+      86
+     ],
+     "this": [
+      17
+     ],
+     "time": [
+      73
+     ],
+     "to": [
+      10,
+      15,
+      30,
+      70,
+      85
+     ],
+     "train": [
+      32
+     ],
+     "train.": [
+      11
+     ],
+     "training": [
+      29
+     ],
+     "translation": [
+      1,
+      62,
+      78
+     ],
+     "us": [
+      46
+     ],
+     "view": [
+      40
+     ],
+     "which": [
+      24,
+      44
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Xuan Zhang",
+       "id": "https://openalex.org/A5100342874",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5460-1176"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5460-1176",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Zhang, Xuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Gaurav Kumar",
+       "id": "https://openalex.org/A5111048122",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Kumar, Gaurav",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Huda Khayrallah",
+       "id": "https://openalex.org/A5080544452",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2920-6745"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2920-6745",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Khayrallah, Huda",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "University of Notre Dame"
+       }
+      ],
+      "author": {
+       "display_name": "Kenton Murray",
+       "id": "https://openalex.org/A5005840801",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5628-1003"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5628-1003",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Notre Dame",
+        "id": "https://openalex.org/I107639228",
+        "lineage": [
+         "https://openalex.org/I107639228"
+        ],
+        "ror": "https://ror.org/00mkhxb43",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Notre Dame"
+      ],
+      "raw_author_name": "Murray, Kenton",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1280414376"
+        ],
+        "raw_affiliation_string": "Air Force Research Laboratory"
+       }
+      ],
+      "author": {
+       "display_name": "Jeremy Gwinnup",
+       "id": "https://openalex.org/A5002603615",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-8321-9333"
+       ],
+       "orcid": "https://orcid.org/0009-0002-8321-9333",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "United States Air Force Research Laboratory",
+        "id": "https://openalex.org/I1280414376",
+        "lineage": [
+         "https://openalex.org/I1280414376",
+         "https://openalex.org/I1330347796",
+         "https://openalex.org/I4210102105",
+         "https://openalex.org/I4389425425"
+        ],
+        "ror": "https://ror.org/02e2egq70",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Air Force Research Laboratory"
+      ],
+      "raw_author_name": "Gwinnup, Jeremy",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I66946132"
+        ],
+        "raw_affiliation_string": "University of Maryland"
+       }
+      ],
+      "author": {
+       "display_name": "Marianna J. Martindale",
+       "id": "https://openalex.org/A5109498098",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Maryland, College Park",
+        "id": "https://openalex.org/I66946132",
+        "lineage": [
+         "https://openalex.org/I66946132"
+        ],
+        "ror": "https://ror.org/047s2c258",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Maryland"
+      ],
+      "raw_author_name": "Martindale, Marianna J",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Paul McNamee",
+       "id": "https://openalex.org/A5046292035",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4540-8718"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4540-8718",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "McNamee, Paul",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Kevin Duh",
+       "id": "https://openalex.org/A5070418792",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8107-4383"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8107-4383",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Duh, Kevin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I66946132"
+        ],
+        "raw_affiliation_string": "University of Maryland"
+       }
+      ],
+      "author": {
+       "display_name": "Marine Jacinthe Carpuat",
+       "id": "https://openalex.org/A5078390032",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1693-0782"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1693-0782",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Maryland, College Park",
+        "id": "https://openalex.org/I66946132",
+        "lineage": [
+         "https://openalex.org/I66946132"
+        ],
+        "ror": "https://ror.org/047s2c258",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Maryland"
+      ],
+      "raw_author_name": "Carpuat, Marine",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1811.00739",
+    "id": "https://openalex.org/W2898846200",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1811.00739",
+     "id": "pmh:oai:arXiv.org:1811.00739",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1811.00739",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1811.00739",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "An Empirical Exploration of Curriculum Learning for Neural Machine Translation"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405270606",
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Department of Psychology, Columbia University, New York, NY 10027, USA; Department of Neuroscience, Columbia University, New York, NY 10027, USA; Department of Electrical Engineering, Columbia University, New York, NY 10027, USA; Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA. Electronic address: n.kriegeskorte@columbia.edu"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Department of Electrical Engineering, Columbia University, New York, NY 10027, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Department of Neuroscience, Columbia University, New York, NY 10027, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Department of Psychology, Columbia University, New York, NY 10027, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405270606",
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Nikolaus Kriegeskorte",
+       "id": "https://openalex.org/A5084467223",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7433-9005"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7433-9005",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Mortimer B. Zuckerman Mind Brain Behavior Institute",
+        "id": "https://openalex.org/I4405270606",
+        "lineage": [
+         "https://openalex.org/I4405270606"
+        ],
+        "ror": "https://ror.org/0110mmp98",
+        "type": "facility"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Columbia University",
+        "id": "https://openalex.org/I78577930",
+        "lineage": [
+         "https://openalex.org/I78577930"
+        ],
+        "ror": "https://ror.org/00hj8s172",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Psychology, Columbia University, New York, NY 10027, USA; Department of Neuroscience, Columbia University, New York, NY 10027, USA; Department of Electrical Engineering, Columbia University, New York, NY 10027, USA; Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA. Electronic address: n.kriegeskorte@columbia.edu",
+       "Department of Electrical Engineering, Columbia University, New York, NY 10027, USA",
+       "Department of Neuroscience, Columbia University, New York, NY 10027, USA",
+       "Department of Psychology, Columbia University, New York, NY 10027, USA",
+       "Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA"
+      ],
+      "raw_author_name": "Nikolaus Kriegeskorte",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405270606",
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA. Electronic address: tal.golan@columbia.edu"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405270606",
+         "https://openalex.org/I78577930"
+        ],
+        "raw_affiliation_string": "Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Tal Golan",
+       "id": "https://openalex.org/A5037934578",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7940-7473"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7940-7473",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Mortimer B. Zuckerman Mind Brain Behavior Institute",
+        "id": "https://openalex.org/I4405270606",
+        "lineage": [
+         "https://openalex.org/I4405270606"
+        ],
+        "ror": "https://ror.org/0110mmp98",
+        "type": "facility"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Columbia University",
+        "id": "https://openalex.org/I78577930",
+        "lineage": [
+         "https://openalex.org/I78577930"
+        ],
+        "ror": "https://ror.org/00hj8s172",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA. Electronic address: tal.golan@columbia.edu",
+       "Zuckerman Mind Brain Behavior Institute, Columbia University, New York, NY 10027, USA"
+      ],
+      "raw_author_name": "Tal Golan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.cub.2019.02.034",
+    "id": "https://openalex.org/W2911925130",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.cub.2019.02.034",
+     "id": "doi:10.1016/j.cub.2019.02.034",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.cub.2019.02.034",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://www.cell.com/article/S0960982219302040/pdf",
+     "raw_source_name": "Current Biology",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Current Biology",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S128425624",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0960-9822",
+       "1879-0445"
+      ],
+      "issn_l": "0960-9822",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Neural network models and deep learning"
+   }
+  ]
+ }
+}

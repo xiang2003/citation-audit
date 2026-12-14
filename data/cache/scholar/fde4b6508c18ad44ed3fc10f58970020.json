@@ -1,0 +1,52 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Recent work pre-training Transformers with self-supervised objectives on large text corpora has shown great success when fine-tuned on downstream NLP tasks including text summarization. However, pre-training objectives tailored for abstractive text summarization have not been explored. Furthermore there is a lack of systematic evaluation across diverse domains. In this work, we propose pre-training large Transformer-based encoder-decoder models on massive text corpora with a new self-supervised objective. In PEGASUS, important sentences are removed/masked from an input document and are generated together as one output sequence from the remaining sentences, similar to an extractive summary. We evaluated our best PEGASUS model on 12 downstream summarization tasks spanning news, science, stories, instructions, emails, patents, and legislative bills. Experiments demonstrate it achieves state-of-the-art performance on all 12 downstream datasets measured by ROUGE scores. Our model also shows surprising performance on low-resource summarization, surpassing previous state-of-the-art results on 6 datasets with only 1000 examples. Finally we validated our results using human evaluation and show that our model summaries achieve human performance on multiple datasets.",
+    "authors": [
+     {
+      "authorId": "47540100",
+      "name": "Jingqing Zhang"
+     },
+     {
+      "authorId": "2143397386",
+      "name": "Yao Zhao"
+     },
+     {
+      "authorId": "144413479",
+      "name": "Mohammad Saleh"
+     },
+     {
+      "authorId": "35025299",
+      "name": "Peter J. Liu"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1912.08777",
+     "CorpusId": 209405420,
+     "DBLP": "journals/corr/abs-1912-08777",
+     "DOI": "10.48550/arXiv.1912.08777",
+     "MAG": "2996264288"
+    },
+    "matchScore": 266.7477,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1912.08777, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/1912.08777"
+    },
+    "paperId": "f4061bd225b3be5b3f5b18eb1a229ce991efefeb",
+    "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+    "venue": "International Conference on Machine Learning",
+    "year": 2019
+   }
+  ]
+ }
+}

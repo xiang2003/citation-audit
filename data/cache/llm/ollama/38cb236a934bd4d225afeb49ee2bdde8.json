@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Several studies have explored the use of large language models for code generation, including [c1, c2, c3] which demonstrated that such models can generate syntactically correct code, and [c4, c5] which focused on improving the semantic accuracy of generated code.\"\"\"\n\nCited paper:\nTitle: Enhancing MATLAB Code Generation with Large Language Models\nAbstract: Large language models (LLMs) have made significant progress in the field of natural language processing, but research on MATLAB code generation remains relatively scarce. As a programming language widely used in numerical computation, signal processing, and control system design, MATLAB's complex syntax and specific application scenarios pose greater challenges for code generation models. This paper proposes an optimization approach based on supervised fine-tuning (SFT), utilizing a high-quality MATLAB question-answer dataset to fine-tune pre-trained LLMs and enhance their performance in MATLAB code generation tasks. The study employs two powerful pre-trained models, Qwen2.5-Coder and DeepSeek-Coder, and demonstrates that SFT significantly improves code generation quality and functional correctness. Experimental results show that the optimized models perform exceptionally well on BLEU, ROUGE-L, and functional correctness metrics, with the Qwen2.5-MATLAB model achieving top-tier performance in MATLAB code generation tasks. The findings of this study validate the importance of highquality datasets in supervised fine-tuning and further emphasize the necessity and feasibility of optimizing models for domain-specific tasks.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 38,
+   "model": "phi4:14b",
+   "prompt_eval_count": 483
+  },
+  "text": "{\"label\": \"topical_only\", \"rationale\": \"The abstract discusses improving code generation quality and functional correctness, but does not specifically mention generating syntactically correct code.\"}"
+ }
+}

@@ -1,0 +1,184 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t03",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1122,
+    "prompt_tokens": 264
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Yue Zhang",
+          "Yafu Li",
+          "Liangming Pan",
+          "Kun Wang",
+          "Hanya Jiang",
+          "Muzhi Perl",
+          "Zhengliang Liu",
+          "Sen Yang",
+          "Kaiwei Liu",
+          "Yikang Shen",
+          "Hao Peng"
+        ],
+        "key": "c1",
+        "title": "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+        "venue": "arXiv preprint arXiv:2309.01219",
+        "year": 2023
+      },
+      "c2": {
+        "authors": [
+          "Stephanie Lin",
+          "Jacob Hilton",
+          "Owain Evans"
+        ],
+        "key": "c2",
+        "title": "Teaching Models to Express Uncertainty in Words",
+        "venue": "Transactions on Machine Learning Research",
+        "year": 2022
+      },
+      "c3": {
+        "authors": [
+          "Shuo Yang",
+          "Zhixuan Chu",
+          "Jiahuan Li"
+        ],
+        "key": "c3",
+        "title": "Do Large Language Models Know What They Don't Know?",
+        "venue": "ACL",
+        "year": 2023
+      },
+      "c4": {
+        "authors": [
+          "Xuezhi Wang",
+          "Jason Wei",
+          "Dale Schuurmans",
+          "Quoc Le",
+          "Ed Chi",
+          "Sharan Narang",
+          "Aakanksha Chowdhery",
+          "Denny Zhou"
+        ],
+        "key": "c4",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "venue": "ICLR",
+        "year": 2023
+      },
+      "c5": {
+        "authors": [
+          "Cunxiang Wang",
+          "Xiaoze Jiang",
+          "Zhengyan Li",
+          "Bin Bi",
+          "Jiapeng Wu",
+          "Yue Zhang"
+        ],
+        "key": "c5",
+        "title": "Factual Error Detection in Pre-trained Language Models",
+        "venue": "EMNLP",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "Zhengbao Jiang",
+          "Frank F. Xu",
+          "Luyu Gao",
+          "Zhiqing Sun",
+          "Dominique Liu",
+          "Jane Dwivedi-Yu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "key": "c6",
+        "title": "Active Retrieval Augmented Generation",
+        "venue": "EMNLP",
+        "year": 2023
+      },
+      "c7": {
+        "authors": [
+          "Ke Gao",
+          "Panupong Pasupat",
+          "Ji Yang",
+          "Yuan Cao",
+          "Xifeng Yan"
+        ],
+        "key": "c7",
+        "title": "Evaluating Verifiability of Generative Search Engines",
+        "venue": "Findings of EMNLP",
+        "year": 2023
+      },
+      "c8": {
+        "authors": [
+          "Lei Huang",
+          "Weijiang Yu",
+          "Weitao Ma",
+          "Weihong Zhong",
+          "Zhangyin Feng",
+          "Haotian Wang",
+          "Qiang Chen",
+          "Weihua Peng",
+          "Xiaocheng Feng",
+          "Bing Qin",
+          "Ting Liu"
+        ],
+        "key": "c8",
+        "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+        "venue": "arXiv preprint arXiv:2311.05232",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Detecting hallucinations in large language models has become a critical area of research to ensure the reliability and safety of deployed AI systems [c1]."
+      },
+      {
+        "cites": [
+          "c2",
+          "c3"
+        ],
+        "text": "Early approaches focused primarily on evaluating the internal states and confidence scores of models to identify ungrounded generations [c2, c3]."
+      },
+      {
+        "cites": [
+          "c4"
+        ],
+        "text": "Subsequent work demonstrated that self-consistency checking across multiple sampled outputs can effectively flag contradictory or unstable responses [c4]."
+      },
+      {
+        "cites": [
+          "c5",
+          "c6"
+        ],
+        "text": "Other prominent paradigms leverage retrieval-augmented verification methods to cross-reference model claims against established knowledge bases [c5, c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "More recently, researchers have introduced fine-grained token-level evaluation frameworks that pinpoint the exact spans where factual errors originate [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Despite these advancements, generalizing hallucination detection across diverse reasoning tasks remains an open challenge for the community [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "edc91b24a74873d785dc82ead259c318b328a88d0f8ddea434bad47bf6a0bbd8",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Detecting hallucinations in large language models has become a critical area of research to ensure the reliability and safety of deployed AI systems [c1].\",\n      \"cites\": [\"c1\"]\n    },\n    {\n      \"text\": \"Early approaches focused primarily on evaluating the internal states and confidence scores of models to identify ungrounded generations [c2, c3].\",\n      \"cites\": [\"c2\", \"c3\"]\n    },\n    {\n      \"text\": \"Subsequent work demonstrated that self-consistency checking across multiple sampled outputs can effectively flag contradictory or unstable responses [c4].\",\n      \"cites\": [\"c4\"]\n    },\n    {\n      \"text\": \"Other prominent paradigms leverage retrieval-augmented verification methods to cross-reference model claims against established knowledge bases [c5, c6].\",\n      \"cites\": [\"c5\", \"c6\"]\n    },\n    {\n      \"text\": \"More recently, researchers have introduced fine-grained token-level evaluation frameworks that pinpoint the exact spans where factual errors originate [c7].\",\n      \"cites\": [\"c7\"]\n    },\n    {\n      \"text\": \"Despite these advancements, generalizing hallucination detection across diverse reasoning tasks remains an open challenge for the community [c8].\",\n      \"cites\": [\"c8\"]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models\",\n      \"authors\": [\"Yue Zhang\", \"Yafu Li\", \"Liangming Pan\", \"Kun Wang\", \"Hanya Jiang\", \"Muzhi Perl\", \"Zhengliang Liu\", \"Sen Yang\", \"Kaiwei Liu\", \"Yikang Shen\", \"Hao Peng\"],\n      \"year\": 2023,\n      \"venue\": \"arXiv preprint arXiv:2309.01219\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"Teaching Models to Express Uncertainty in Words\",\n      \"authors\": [\"Stephanie Lin\", \"Jacob Hilton\", \"Owain Evans\"],\n      \"year\": 2022,\n      \"venue\": \"Transactions on Machine Learning Research\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"Do Large Language Models Know What They Don't Know?\",\n      \"authors\": [\"Shuo Yang\", \"Zhixuan Chu\", \"Jiahuan Li\"],\n      \"year\": 2023,\n      \"venue\": \"ACL\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"Self-Consistency Improves Chain of Thought Reasoning in Language Models\",\n      \"authors\": [\"Xuezhi Wang\", \"Jason Wei\", \"Dale Schuurmans\", \"Quoc Le\", \"Ed Chi\", \"Sharan Narang\", \"Aakanksha Chowdhery\", \"Denny Zhou\"],\n      \"year\": 2023,\n      \"venue\": \"ICLR\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"Factual Error Detection in Pre-trained Language Models\",\n      \"authors\": [\"Cunxiang Wang\", \"Xiaoze Jiang\", \"Zhengyan Li\", \"Bin Bi\", \"Jiapeng Wu\", \"Yue Zhang\"],\n      \"year\": 2020,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"Active Retrieval Augmented Generation\",\n      \"authors\": [\"Zhengbao Jiang\", \"Frank F. Xu\", \"Luyu Gao\", \"Zhiqing Sun\", \"Dominique Liu\", \"Jane Dwivedi-Yu\", \"Yiming Yang\", \"Jamie Callan\", \"Graham Neubig\"],\n      \"year\": 2023,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"Evaluating Verifiability of Generative Search Engines\",\n      \"authors\": [\"Ke Gao\", \"Panupong Pasupat\", \"Ji Yang\", \"Yuan Cao\", \"Xifeng Yan\"],\n      \"year\": 2023,\n      \"venue\": \"Findings of EMNLP\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions\",\n      \"authors\": [\"Lei Huang\", \"Weijiang Yu\", \"Weitao Ma\", \"Weihong Zhong\", \"Zhangyin Feng\", \"Haotian Wang\", \"Qiang Chen\", \"Weihua Peng\", \"Xiaocheng Feng\", \"Bing Qin\", \"Ting Liu\"],\n      \"year\": 2023,\n      \"venue\": \"arXiv preprint arXiv:2311.05232\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "detecting hallucinations in large language model outputs",
+  "topic_id": "t03"
+}

@@ -1,0 +1,1918 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Learning to Evaluate Machine Translation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 1399729,
+   "db_response_time_ms": 425,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Learning to Evaluate Machine Translation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Learning to Evaluate Machine Translation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Learning to Evaluate Machine Translation&per_page=5",
+    "x_new_oql": "get works with (Learning to Evaluate Machine Translation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I55016150"
+        ],
+        "raw_affiliation_string": "Faculty of Computer Applications, MRIIRS, Faridabad, Haryana, India"
+       }
+      ],
+      "author": {
+       "display_name": "Rashmi Agrawal",
+       "id": "https://openalex.org/A5028936264",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2095-5069"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2095-5069",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Manav Rachna International Institute of Research and Studies",
+        "id": "https://openalex.org/I55016150",
+        "lineage": [
+         "https://openalex.org/I4405253735",
+         "https://openalex.org/I55016150"
+        ],
+        "ror": "https://ror.org/02kf4r633",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Computer Applications, MRIIRS, Faridabad, Haryana, India"
+      ],
+      "raw_author_name": "Rashmi Agrawal",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I55016150"
+        ],
+        "raw_affiliation_string": "Faculty of Computer Applications, MRIIRS, Faridabad, Haryana, India"
+       }
+      ],
+      "author": {
+       "display_name": "Simran Kaur Jolly",
+       "id": "https://openalex.org/A5046186969",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Manav Rachna International Institute of Research and Studies",
+        "id": "https://openalex.org/I55016150",
+        "lineage": [
+         "https://openalex.org/I4405253735",
+         "https://openalex.org/I55016150"
+        ],
+        "ror": "https://ror.org/02kf4r633",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Computer Applications, MRIIRS, Faridabad, Haryana, India"
+      ],
+      "raw_author_name": "Simran Kaur Jolly",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/978-3-030-39119-5_2",
+    "id": "https://openalex.org/W3008785528",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/978-3-030-39119-5_2",
+     "id": "doi:10.1007/978-3-030-39119-5_2",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/978-3-030-39119-5_2",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Intelligent Systems Reference Library",
+     "raw_type": "book-chapter",
+     "source": {
+      "display_name": "Intelligent systems reference library",
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Nature",
+      "id": "https://openalex.org/S4210212400",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1868-4394",
+       "1868-4408"
+      ],
+      "issn_l": "1868-4394",
+      "listed_in": [
+       "cwts-core",
+       "norway-1"
+      ],
+      "type": "book series"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Big Data and Machine Learning for Evaluating Machine Translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "MT": [
+      37
+     ],
+     "The": [
+      64
+     ],
+     "This": [
+      29
+     ],
+     "We": [
+      0
+     ],
+     "a": [
+      2,
+      13
+     ],
+     "aid": [
+      44
+     ],
+     "alternative": [
+      61
+     ],
+     "among": [
+      60
+     ],
+     "an": [
+      36
+     ],
+     "analysis": [
+      50
+     ],
+     "and": [
+      57,
+      70,
+      77
+     ],
+     "approach": [
+      5,
+      30
+     ],
+     "automated": [
+      69
+     ],
+     "be": [
+      32
+     ],
+     "can": [
+      31,
+      52
+     ],
+     "classifiers": [
+      18
+     ],
+     "development;": [
+      56
+     ],
+     "distinguish": [
+      22
+     ],
+     "domain.": [
+      78
+     ],
+     "evaluate": [
+      35
+     ],
+     "evaluating": [
+      7
+     ],
+     "failure": [
+      49
+     ],
+     "from": [
+      26
+     ],
+     "fully": [
+      68
+     ],
+     "guide": [
+      54
+     ],
+     "help": [
+      53
+     ],
+     "human": [
+      23
+     ],
+     "improvements": [
+      40
+     ],
+     "in": [
+      45
+     ],
+     "independent": [
+      71
+     ],
+     "is": [
+      67
+     ],
+     "kind": [
+      47
+     ],
+     "language": [
+      76
+     ],
+     "language,": [
+      74
+     ],
+     "learn": [
+      20
+     ],
+     "learning": [
+      4
+     ],
+     "machine": [
+      3,
+      14,
+      27
+     ],
+     "method": [
+      65
+     ],
+     "of": [
+      10,
+      12,
+      48,
+      72
+     ],
+     "output": [
+      11,
+      62
+     ],
+     "over": [
+      41
+     ],
+     "present": [
+      1
+     ],
+     "presented": [
+      66
+     ],
+     "reference": [
+      24
+     ],
+     "select": [
+      59
+     ],
+     "source": [
+      73
+     ],
+     "strings.": [
+      63
+     ],
+     "system": [
+      55
+     ],
+     "system,": [
+      16,
+      38
+     ],
+     "target": [
+      75
+     ],
+     "that": [
+      19,
+      51
+     ],
+     "the": [
+      8,
+      46
+     ],
+     "time;": [
+      42
+     ],
+     "to": [
+      6,
+      21,
+      34,
+      43,
+      58
+     ],
+     "tracking": [
+      39
+     ],
+     "translation": [
+      15
+     ],
+     "translations": [
+      25
+     ],
+     "translations.": [
+      28
+     ],
+     "used": [
+      33
+     ],
+     "using": [
+      17
+     ],
+     "well-formedness": [
+      9
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research, One Microsoft Way, Redmond WA"
+       }
+      ],
+      "author": {
+       "display_name": "Simon H. Corston-Oliver",
+       "id": "https://openalex.org/A5046709688",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, One Microsoft Way, Redmond WA"
+      ],
+      "raw_author_name": "Simon Corston-Oliver",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research, One Microsoft Way, Redmond WA"
+       }
+      ],
+      "author": {
+       "display_name": "Michael Gamon",
+       "id": "https://openalex.org/A5067778879",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, One Microsoft Way, Redmond WA"
+      ],
+      "raw_author_name": "Michael Gamon",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research, One Microsoft Way, Redmond WA"
+       }
+      ],
+      "author": {
+       "display_name": "Chris Brockett",
+       "id": "https://openalex.org/A5015656536",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, One Microsoft Way, Redmond WA"
+      ],
+      "raw_author_name": "Chris Brockett",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3115/1073012.1073032",
+    "id": "https://openalex.org/W2162211144",
+    "primary_location": {
+     "doi": "https://doi.org/10.3115/1073012.1073032",
+     "id": "doi:10.3115/1073012.1073032",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3115/1073012.1073032",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.3115/1073012.1073032",
+     "raw_source_name": "Proceedings of the 39th Annual Meeting on Association for Computational Linguistics - ACL '01",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2001,
+    "title": "A machine learning approach to the automatic evaluation of machine translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(65.65%)": [
+      82
+     ],
+     "(65.77%)": [
+      85
+     ],
+     "(ML)": [
+      5
+     ],
+     "English-Spanish": [
+      16
+     ],
+     "Five": [
+      19
+     ],
+     "ML": [
+      30,
+      99
+     ],
+     "Machine": [
+      73
+     ],
+     "More": [
+      89
+     ],
+     "Our": [
+      66
+     ],
+     "Support": [
+      71
+     ],
+     "Vector": [
+      72
+     ],
+     "We": [
+      0,
+      32
+     ],
+     "Weka,": [
+      27
+     ],
+     "a": [
+      42,
+      53
+     ],
+     "achieved": [
+      39
+     ],
+     "adequacy": [
+      12,
+      81
+     ],
+     "an": [
+      28
+     ],
+     "and": [
+      9,
+      13,
+      63,
+      83
+     ],
+     "applying": [
+      41,
+      98
+     ],
+     "approach": [
+      45
+     ],
+     "at": [
+      78
+     ],
+     "best": [
+      77
+     ],
+     "by": [
+      40
+     ],
+     "categories:": [
+      60
+     ],
+     "classification": [
+      48
+     ],
+     "classifier": [
+      74
+     ],
+     "classifiers": [
+      25
+     ],
+     "collapsing": [
+      52
+     ],
+     "conducted": [
+      22
+     ],
+     "dimensionality": [
+      43
+     ],
+     "evaluation.": [
+      102
+     ],
+     "experiments": [
+      20
+     ],
+     "explore": [
+      94
+     ],
+     "explored": [
+      1
+     ],
+     "fluency": [
+      14,
+      84
+     ],
+     "found": [
+      33
+     ],
+     "high": [
+      61
+     ],
+     "highest": [
+      36
+     ],
+     "in": [
+      26
+     ],
+     "included": [
+      51
+     ],
+     "is": [
+      91
+     ],
+     "learning": [
+      4
+     ],
+     "low": [
+      64
+     ],
+     "machine": [
+      3,
+      17
+     ],
+     "methodologies": [
+      96
+     ],
+     "needed": [
+      92
+     ],
+     "numeric": [
+      54
+     ],
+     "of": [
+      15,
+      56,
+      86,
+      97
+     ],
+     "open-source": [
+      29
+     ],
+     "performance": [
+      37
+     ],
+     "performed": [
+      75
+     ],
+     "predict": [
+      10
+     ],
+     "predicting": [
+      79
+     ],
+     "quality": [
+      57,
+      62
+     ],
+     "quality.": [
+      65
+     ],
+     "reduction": [
+      44
+     ],
+     "research": [
+      90
+     ],
+     "results": [
+      67
+     ],
+     "scale": [
+      55
+     ],
+     "showed": [
+      68
+     ],
+     "supervised": [
+      2
+     ],
+     "task,": [
+      49
+     ],
+     "techniques": [
+      6
+     ],
+     "that": [
+      34,
+      69
+     ],
+     "the": [
+      11,
+      35,
+      47,
+      70,
+      76,
+      80,
+      87,
+      95
+     ],
+     "three": [
+      24
+     ],
+     "to": [
+      7,
+      46,
+      58,
+      93,
+      100
+     ],
+     "tool.": [
+      31
+     ],
+     "translation": [
+      101
+     ],
+     "translation.": [
+      18
+     ],
+     "translations.": [
+      88
+     ],
+     "two": [
+      59
+     ],
+     "understand": [
+      8
+     ],
+     "using": [
+      23
+     ],
+     "was": [
+      38
+     ],
+     "were": [
+      21
+     ],
+     "which": [
+      50
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I123534392"
+        ],
+        "raw_affiliation_string": "Department of Information Science, University of North Texas, Denton, Texas, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Brenda Reyes Ayala",
+       "id": "https://openalex.org/A5005823477",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9342-3832"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9342-3832",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of North Texas",
+        "id": "https://openalex.org/I123534392",
+        "lineage": [
+         "https://openalex.org/I123534392"
+        ],
+        "ror": "https://ror.org/00v97ad02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Information Science, University of North Texas, Denton, Texas, USA"
+      ],
+      "raw_author_name": "Brenda Reyes Ayala",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I123534392"
+        ],
+        "raw_affiliation_string": "Department of Information Science, University of North Texas, Denton, Texas, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Jiangping Chen",
+       "id": "https://openalex.org/A5010564026",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7016-4583"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7016-4583",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of North Texas",
+        "id": "https://openalex.org/I123534392",
+        "lineage": [
+         "https://openalex.org/I123534392"
+        ],
+        "ror": "https://ror.org/00v97ad02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Information Science, University of North Texas, Denton, Texas, USA"
+      ],
+      "raw_author_name": "Jiangping Chen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/jcdl.2017.7991590",
+    "id": "https://openalex.org/W4229815605",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/jcdl.2017.7991590",
+     "id": "doi:10.1109/jcdl.2017.7991590",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/jcdl.2017.7991590",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2017 ACM/IEEE Joint Conference on Digital Libraries (JCDL)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM/IEEE Joint Conference on Digital Libraries",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306417562",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1552-5996"
+      ],
+      "issn_l": "1552-5996",
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2017,
+    "title": "A Machine Learning Approach to Evaluating Translation Quality"
+   },
+   {
+    "abstract_inverted_index": {
+     "However,": [
+      7
+     ],
+     "The": [
+      30
+     ],
+     "There": [
+      0
+     ],
+     "This": [
+      48
+     ],
+     "a": [
+      19,
+      24,
+      51
+     ],
+     "accuracy": [
+      45
+     ],
+     "and": [
+      27,
+      41,
+      62
+     ],
+     "are": [
+      1
+     ],
+     "automatically": [
+      40
+     ],
+     "by": [
+      46
+     ],
+     "correct": [
+      37
+     ],
+     "dependency": [
+      25
+     ],
+     "errors": [
+      17,
+      39
+     ],
+     "evaluation": [
+      65
+     ],
+     "experiment.": [
+      66
+     ],
+     "for": [
+      53
+     ],
+     "improve": [
+      42
+     ],
+     "in": [
+      55
+     ],
+     "include": [
+      15
+     ],
+     "inductive": [
+      60
+     ],
+     "is": [
+      35
+     ],
+     "learning": [
+      61
+     ],
+     "machine": [
+      3,
+      12,
+      56
+     ],
+     "many": [
+      2
+     ],
+     "method": [
+      52
+     ],
+     "of": [
+      10,
+      21,
+      32,
+      64
+     ],
+     "on": [
+      18
+     ],
+     "on.": [
+      29
+     ],
+     "our": [
+      33
+     ],
+     "paper": [
+      49
+     ],
+     "preprocessing": [
+      54
+     ],
+     "preprocessing.": [
+      47
+     ],
+     "presents": [
+      50
+     ],
+     "purpose": [
+      31
+     ],
+     "recently.": [
+      6
+     ],
+     "relation": [
+      26
+     ],
+     "research": [
+      34
+     ],
+     "results": [
+      9,
+      63
+     ],
+     "selection": [
+      20
+     ],
+     "so": [
+      28
+     ],
+     "system": [
+      58
+     ],
+     "systems": [
+      5,
+      14
+     ],
+     "the": [
+      8,
+      43
+     ],
+     "these": [
+      11,
+      38
+     ],
+     "to": [
+      36
+     ],
+     "translated": [
+      22
+     ],
+     "translation": [
+      4,
+      13,
+      44,
+      57
+     ],
+     "using": [
+      59
+     ],
+     "various": [
+      16
+     ],
+     "word,": [
+      23
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205349734"
+        ],
+        "raw_affiliation_string": "Division of Electronics and Information Engineering, Graduate School of Engineering, Hokkaido University, Sapporo, Japan"
+       }
+      ],
+      "author": {
+       "display_name": "Y. Nagashima",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "Hokkaido University",
+        "id": "https://openalex.org/I205349734",
+        "lineage": [
+         "https://openalex.org/I205349734"
+        ],
+        "ror": "https://ror.org/02e16g702",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Division of Electronics and Information Engineering, Graduate School of Engineering, Hokkaido University, Sapporo, Japan"
+      ],
+      "raw_author_name": "Y. Nagashima",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205349734"
+        ],
+        "raw_affiliation_string": "Division of Electronics and Information Engineering, Graduate School of Engineering, Hokkaido University, Sapporo, Japan"
+       }
+      ],
+      "author": {
+       "display_name": "Kenji Araki",
+       "id": "https://openalex.org/A5063147657",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9668-1610"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9668-1610",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "Hokkaido University",
+        "id": "https://openalex.org/I205349734",
+        "lineage": [
+         "https://openalex.org/I205349734"
+        ],
+        "ror": "https://ror.org/02e16g702",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Division of Electronics and Information Engineering, Graduate School of Engineering, Hokkaido University, Sapporo, Japan"
+      ],
+      "raw_author_name": "K. Araki",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205349734"
+        ],
+        "raw_affiliation_string": "Division of Electronics and Information Engineering, Graduate School of Engineering, Hokkaido University, Sapporo, Japan"
+       }
+      ],
+      "author": {
+       "display_name": "Koji Tochinai",
+       "id": "https://openalex.org/A5082887287",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "Hokkaido University",
+        "id": "https://openalex.org/I205349734",
+        "lineage": [
+         "https://openalex.org/I205349734"
+        ],
+        "ror": "https://ror.org/02e16g702",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Division of Electronics and Information Engineering, Graduate School of Engineering, Hokkaido University, Sapporo, Japan"
+      ],
+      "raw_author_name": "K. Tochinai",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icsmc.2001.973035",
+    "id": "https://openalex.org/W2165063477",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icsmc.2001.973035",
+     "id": "doi:10.1109/icsmc.2001.973035",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/icsmc.2001.973035",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2001 IEEE International Conference on Systems, Man and Cybernetics. e-Systems and e-Man for Cybernetics in Cyberspace (Cat.No.01CH37236)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210195764",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1062-922X",
+       "2577-1655"
+      ],
+      "issn_l": "1062-922X",
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2002,
+    "title": "Evaluation of generality of inductive learning for preprocessing in machine translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(E5,": [
+      161
+     ],
+     "(XLM-R,": [
+      111
+     ],
+     "BERTScore": [
+      0,
+      59
+     ],
+     "BERTScore,": [
+      132
+     ],
+     "BGE,": [
+      162
+     ],
+     "BLEU,": [
+      140
+     ],
+     "COMET,": [
+      146
+     ],
+     "Chinese,": [
+      177
+     ],
+     "English–Chinese": [
+      183
+     ],
+     "English–Hausa": [
+      100
+     ],
+     "Hausa,": [
+      93
+     ],
+     "It": [
+      9
+     ],
+     "LaBSE).": [
+      113
+     ],
+     "M3E)": [
+      163
+     ],
+     "Moreover,": [
+      150
+     ],
+     "Multilingual": [
+      35
+     ],
+     "NLP": [
+      169
+     ],
+     "Our": [
+      114
+     ],
+     "The": [
+      20
+     ],
+     "To": [
+      57
+     ],
+     "WMT21": [
+      99
+     ],
+     "We": [
+      90,
+      103,
+      171
+     ],
+     "a": [
+      94,
+      178
+     ],
+     "achieves": [
+      124
+     ],
+     "align": [
+      66
+     ],
+     "aligned.": [
+      56
+     ],
+     "also": [
+      134,
+      172
+     ],
+     "always": [
+      54
+     ],
+     "an": [
+      2,
+      182
+     ],
+     "and": [
+      15,
+      83,
+      142,
+      186
+     ],
+     "are": [
+      52,
+      165
+     ],
+     "as": [
+      139
+     ],
+     "attempt": [
+      64
+     ],
+     "automatic": [
+      3
+     ],
+     "be": [
+      33
+     ],
+     "better": [
+      155
+     ],
+     "between": [
+      13,
+      79,
+      87
+     ],
+     "but": [
+      26,
+      47,
+      133
+     ],
+     "by": [
+      68
+     ],
+     "calculates": [
+      10
+     ],
+     "can": [
+      38
+     ],
+     "candidate": [
+      14
+     ],
+     "chrF,": [
+      141
+     ],
+     "conduct": [
+      104
+     ],
+     "confirms": [
+      188
+     ],
+     "contrastive": [
+      73
+     ],
+     "correlation": [
+      126
+     ],
+     "crucial,": [
+      25
+     ],
+     "different": [
+      108,
+      168
+     ],
+     "dissimilar": [
+      88
+     ],
+     "distance": [
+      78,
+      86
+     ],
+     "effectiveness": [
+      190
+     ],
+     "embedding": [
+      159
+     ],
+     "embeddings": [
+      23,
+      27,
+      48,
+      67,
+      156
+     ],
+     "embeddings.": [
+      19
+     ],
+     "evaluation": [
+      4
+     ],
+     "experiment": [
+      91
+     ],
+     "experimental": [
+      115
+     ],
+     "experiments": [
+      175
+     ],
+     "extend": [
+      173
+     ],
+     "fine-tuned": [
+      166
+     ],
+     "fine-tuning": [
+      69,
+      105,
+      148
+     ],
+     "for": [
+      6,
+      60
+     ],
+     "from": [
+      41,
+      49
+     ],
+     "further": [
+      187
+     ],
+     "generates": [
+      154
+     ],
+     "higher": [
+      125
+     ],
+     "human": [
+      128
+     ],
+     "improve": [
+      58
+     ],
+     "in": [
+      97,
+      181
+     ],
+     "increases": [
+      84
+     ],
+     "is": [
+      1,
+      24
+     ],
+     "judgments": [
+      129
+     ],
+     "knowledge": [
+      40
+     ],
+     "language,": [
+      96,
+      180
+     ],
+     "languages": [
+      30,
+      43
+     ],
+     "languages,": [
+      46,
+      62
+     ],
+     "learning": [
+      74
+     ],
+     "low-resource": [
+      29,
+      45,
+      61,
+      95
+     ],
+     "mBERT,": [
+      112
+     ],
+     "mBERT.": [
+      149
+     ],
+     "machine": [
+      7
+     ],
+     "method": [
+      121,
+      153
+     ],
+     "method.": [
+      193
+     ],
+     "metric": [
+      5,
+      145
+     ],
+     "metrics": [
+      137
+     ],
+     "models": [
+      37,
+      51,
+      71,
+      110,
+      160
+     ],
+     "not": [
+      53,
+      122
+     ],
+     "of": [
+      22,
+      28,
+      191
+     ],
+     "on": [
+      92,
+      106,
+      167
+     ],
+     "only": [
+      123
+     ],
+     "original": [
+      131
+     ],
+     "our": [
+      119,
+      151,
+      174,
+      192
+     ],
+     "poor.": [
+      34
+     ],
+     "pre-trained": [
+      36,
+      70,
+      109,
+      158
+     ],
+     "proposed": [
+      120,
+      152
+     ],
+     "quality": [
+      21
+     ],
+     "reference": [
+      16
+     ],
+     "results": [
+      116
+     ],
+     "rich-resource": [
+      42,
+      179
+     ],
+     "scores": [
+      12
+     ],
+     "semantically": [
+      80
+     ],
+     "sentences": [
+      82
+     ],
+     "sentences.": [
+      89
+     ],
+     "shortens": [
+      76
+     ],
+     "show": [
+      117
+     ],
+     "similar": [
+      81
+     ],
+     "similarity": [
+      11
+     ],
+     "state-of-the-art": [
+      144
+     ],
+     "such": [
+      138
+     ],
+     "surface-based": [
+      136
+     ],
+     "surpass": [
+      135
+     ],
+     "task,": [
+      185
+     ],
+     "task.": [
+      102
+     ],
+     "tasks.": [
+      170
+     ],
+     "tend": [
+      31
+     ],
+     "than": [
+      130,
+      157
+     ],
+     "that": [
+      118
+     ],
+     "the": [
+      77,
+      85,
+      98,
+      143,
+      189
+     ],
+     "these": [
+      50
+     ],
+     "three": [
+      107
+     ],
+     "through": [
+      18
+     ],
+     "to": [
+      32,
+      44,
+      65,
+      176
+     ],
+     "tokens": [
+      17
+     ],
+     "transfer": [
+      39
+     ],
+     "translation": [
+      101,
+      184
+     ],
+     "translation.": [
+      8
+     ],
+     "via": [
+      72
+     ],
+     "we": [
+      63
+     ],
+     "well": [
+      55
+     ],
+     "when": [
+      147
+     ],
+     "which": [
+      75,
+      164
+     ],
+     "with": [
+      127
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I115212828"
+        ],
+        "raw_affiliation_string": "School of Information Science, Beijing Language and Culture University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Gongbo Tang",
+       "id": "https://openalex.org/A5056246401",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-0443-3217"
+       ],
+       "orcid": "https://orcid.org/0009-0003-0443-3217",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Language and Culture University",
+        "id": "https://openalex.org/I115212828",
+        "lineage": [
+         "https://openalex.org/I115212828"
+        ],
+        "ror": "https://ror.org/03te2zs36",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Information Science, Beijing Language and Culture University, Beijing, China"
+      ],
+      "raw_author_name": "Gongbo Tang",
+      "raw_orcid": "https://orcid.org/0009-0003-0443-3217"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I115212828"
+        ],
+        "raw_affiliation_string": "School of Information Science, Beijing Language and Culture University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Oreen Yousuf",
+       "id": "https://openalex.org/A5043203940",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-3320-813X"
+       ],
+       "orcid": "https://orcid.org/0009-0000-3320-813X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Language and Culture University",
+        "id": "https://openalex.org/I115212828",
+        "lineage": [
+         "https://openalex.org/I115212828"
+        ],
+        "ror": "https://ror.org/03te2zs36",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Science, Beijing Language and Culture University, Beijing, China"
+      ],
+      "raw_author_name": "Oreen Yousuf",
+      "raw_orcid": "https://orcid.org/0009-0000-3320-813X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I115212828"
+        ],
+        "raw_affiliation_string": "School of Information Science, Beijing Language and Culture University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zeying Jin",
+       "id": "https://openalex.org/A5100717980",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-7205-1104"
+       ],
+       "orcid": "https://orcid.org/0009-0000-7205-1104",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Language and Culture University",
+        "id": "https://openalex.org/I115212828",
+        "lineage": [
+         "https://openalex.org/I115212828"
+        ],
+        "ror": "https://ror.org/03te2zs36",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Science, Beijing Language and Culture University, Beijing, China"
+      ],
+      "raw_author_name": "Zeying Jin",
+      "raw_orcid": "https://orcid.org/0009-0000-7205-1104"
+     }
+    ],
+    "doi": "https://doi.org/10.1109/access.2024.3406993",
+    "id": "https://openalex.org/W4399114424",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/access.2024.3406993",
+     "id": "doi:10.1109/access.2024.3406993",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/access.2024.3406993",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10540388.pdf",
+     "raw_source_name": "IEEE Access",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "IEEE Access",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S2485537415",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2169-3536"
+      ],
+      "issn_l": "2169-3536",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Improving BERTScore for Machine Translation Evaluation Through Contrastive Learning"
+   }
+  ]
+ }
+}

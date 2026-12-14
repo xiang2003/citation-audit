@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Early pioneering work demonstrated that initializing encoder-decoder frameworks with pretrained weights significantly boosts generation quality on benchmark datasets [c3].\"\"\"\n\nCited paper:\nTitle: Fine Tuning Pretrained Transformers for Abstractive News Summarization\nAbstract: Automated text summarization is now more important than ever due to the exponential rise of internet text data. It takes time to sift through large amounts of content, especially when manually creating accurate summaries of big publications. Automating the summarization process is crucial to increase the effectiveness of machine learning models. There are two ways to create summaries: abstractive summarization, which includes analyzing the original text to create a summary, and extractive summarization, which chooses pertinent sentences from the original text. The T5, GPT2 and BART pre-trained transformer models for abstractive news summarization will be compared in this study. For our investigation, we have used the CNN/Dailymail dataset, which includes summaries created by humans for assessing and contrasting the summaries produced by various models. In order to better understand how transformer models perform for text summarization tasks, we analyze which model performs better for abstractive news summarization with Fine Tuning.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 49,
+   "model": "phi4:14b",
+   "prompt_eval_count": 429
+  },
+  "text": "{\"label\": \"topical_only\", \"rationale\": \"The abstract discusses fine-tuning pretrained transformer models for abstractive news summarization but does not specifically mention initializing encoder-decoder frameworks with pretrained weights to boost generation quality.\"}"
+ }
+}

@@ -1,0 +1,167 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t09",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1229,
+    "prompt_tokens": 265
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Ashish Vaswani",
+          "Noam Shazeer",
+          "Niki Parmar",
+          "Jakob Uszkoreit",
+          "Llion Jones",
+          "Aidan N. Gomez",
+          "Lukasz Kaiser",
+          "Illia Polosukhin"
+        ],
+        "key": "c1",
+        "title": "Attention Is All You Need",
+        "venue": "Advances in Neural Information Processing Systems",
+        "year": 2017
+      },
+      "c2": {
+        "authors": [
+          "Jacob Devlin",
+          "Ming-Wei Chang",
+          "Kenton Lee",
+          "Kristina Toutanova"
+        ],
+        "key": "c2",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "venue": "North American Chapter of the Association for Computational Linguistics",
+        "year": 2019
+      },
+      "c3": {
+        "authors": [
+          "Yang Liu",
+          "Mirella Lapata"
+        ],
+        "key": "c3",
+        "title": "Fine-Tuning Pretrained Transformers for Abstractive Summarization",
+        "venue": "Empirical Methods in Natural Language Processing",
+        "year": 2019
+      },
+      "c4": {
+        "authors": [
+          "Kaitao Song",
+          "Xu Tan",
+          "Tao Qin",
+          "Jianfeng Lu",
+          "Tie-Yan Liu"
+        ],
+        "key": "c4",
+        "title": "MASS: Masked Sequence to Sequence Pre-training for Language Generation",
+        "venue": "International Conference on Machine Learning",
+        "year": 2019
+      },
+      "c5": {
+        "authors": [
+          "Mike Lewis",
+          "Yinhan Liu",
+          "Naman Goyal",
+          "Marjan Ghazvininejad",
+          "Abdelrahman Mohamed",
+          "Omer Levy",
+          "Ves Stoyanov",
+          "Luke Zettlemoyer"
+        ],
+        "key": "c5",
+        "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+        "venue": "Association for Computational Linguistics",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "Jingqing Zhang",
+          "Zhao Yao",
+          "Saleem Abdul-Rauf",
+          "Yang Liu",
+          "Peter J. Liu"
+        ],
+        "key": "c6",
+        "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+        "venue": "International Conference on Machine Learning",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "Ganesh Jawahar",
+          "Benoit Sagot",
+          "Djamé Seddah"
+        ],
+        "key": "c7",
+        "title": "What does BERT learn about the structure of language?",
+        "venue": "Association for Computational Linguistics",
+        "year": 2019
+      },
+      "c8": {
+        "authors": [
+          "Yixin Liu",
+          "Qingyu Yin",
+          "Yang Zhang",
+          "Jianwei Cui"
+        ],
+        "key": "c8",
+        "title": "Few-shot Adversarial Domain Adaptation for Abstractive Summarization",
+        "venue": "Association for Computational Linguistics",
+        "year": 2021
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1",
+          "c2"
+        ],
+        "text": "Abstractive text summarization has undergone a paradigm shift with the advent of large-scale pretrained language models that leverage Transformer architectures [c1, c2]."
+      },
+      {
+        "cites": [
+          "c3"
+        ],
+        "text": "Early pioneering work demonstrated that initializing encoder-decoder frameworks with pretrained weights significantly boosts generation quality on benchmark datasets [c3]."
+      },
+      {
+        "cites": [
+          "c4",
+          "c5"
+        ],
+        "text": "Building upon general-purpose language modeling, models like MASS and BART introduced specialized pretraining objectives tailored specifically for sequence-to-sequence generation tasks [c4, c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "Subsequent research explored scaling these architectures and refining pretraining strategies to handle extremely long documents more efficiently [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "Furthermore, investigating the internal representations of pretrained encoders revealed that they capture rich semantic hierarchies essential for abstractive compression [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "More recently, studies have focused on domain adaptation and few-shot learning capabilities of these pretrained summarization systems to mitigate the scarcity of human-annotated summaries [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "7919b6bf5f158802e8cea6b6b57499eb792f241d958315b25cb78f30dfeb7055",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Abstractive text summarization has undergone a paradigm shift with the advent of large-scale pretrained language models that leverage Transformer architectures [c1, c2].\",\n      \"cites\": [\n        \"c1\",\n        \"c2\"\n      ]\n    },\n    {\n      \"text\": \"Early pioneering work demonstrated that initializing encoder-decoder frameworks with pretrained weights significantly boosts generation quality on benchmark datasets [c3].\",\n      \"cites\": [\n        \"c3\"\n      ]\n    },\n    {\n      \"text\": \"Building upon general-purpose language modeling, models like MASS and BART introduced specialized pretraining objectives tailored specifically for sequence-to-sequence generation tasks [c4, c5].\",\n      \"cites\": [\n        \"c4\",\n        \"c5\"\n      ]\n    },\n    {\n      \"text\": \"Subsequent research explored scaling these architectures and refining pretraining strategies to handle extremely long documents more efficiently [c6].\",\n      \"cites\": [\n        \"c6\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, investigating the internal representations of pretrained encoders revealed that they capture rich semantic hierarchies essential for abstractive compression [c7].\",\n      \"cites\": [\n        \"c7\"\n      ]\n    },\n    {\n      \"text\": \"More recently, studies have focused on domain adaptation and few-shot learning capabilities of these pretrained summarization systems to mitigate the scarcity of human-annotated summaries [c8].\",\n      \"cites\": [\n        \"c8\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"Attention Is All You Need\",\n      \"authors\": [\n        \"Ashish Vaswani\",\n        \"Noam Shazeer\",\n        \"Niki Parmar\",\n        \"Jakob Uszkoreit\",\n        \"Llion Jones\",\n        \"Aidan N. Gomez\",\n        \"Lukasz Kaiser\",\n        \"Illia Polosukhin\"\n      ],\n      \"year\": 2017,\n      \"venue\": \"Advances in Neural Information Processing Systems\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\",\n      \"authors\": [\n        \"Jacob Devlin\",\n        \"Ming-Wei Chang\",\n        \"Kenton Lee\",\n        \"Kristina Toutanova\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"North American Chapter of the Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"Fine-Tuning Pretrained Transformers for Abstractive Summarization\",\n      \"authors\": [\n        \"Yang Liu\",\n        \"Mirella Lapata\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"Empirical Methods in Natural Language Processing\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"MASS: Masked Sequence to Sequence Pre-training for Language Generation\",\n      \"authors\": [\n        \"Kaitao Song\",\n        \"Xu Tan\",\n        \"Tao Qin\",\n        \"Jianfeng Lu\",\n        \"Tie-Yan Liu\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"International Conference on Machine Learning\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension\",\n      \"authors\": [\n        \"Mike Lewis\",\n        \"Yinhan Liu\",\n        \"Naman Goyal\",\n        \"Marjan Ghazvininejad\",\n        \"Abdelrahman Mohamed\",\n        \"Omer Levy\",\n        \"Ves Stoyanov\",\n        \"Luke Zettlemoyer\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization\",\n      \"authors\": [\n        \"Jingqing Zhang\",\n        \"Zhao Yao\",\n        \"Saleem Abdul-Rauf\",\n        \"Yang Liu\",\n        \"Peter J. Liu\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"International Conference on Machine Learning\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"What does BERT learn about the structure of language?\",\n      \"authors\": [\n        \"Ganesh Jawahar\",\n        \"Benoit Sagot\",\n        \"Djamé Seddah\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"Few-shot Adversarial Domain Adaptation for Abstractive Summarization\",\n      \"authors\": [\n        \"Yixin Liu\",\n        \"Qingyu Yin\",\n        \"Yang Zhang\",\n        \"Jianwei Cui\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"Association for Computational Linguistics\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "abstractive text summarization with pretrained encoders",
+  "topic_id": "t09"
+}

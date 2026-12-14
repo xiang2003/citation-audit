@@ -1,0 +1,147 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Pre-trained Language Models for Retrieval-Augmented Generation J. Yin",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1002/9781394374717.fmatter",
+     "container-title": [
+      "Advanced Retrieval‐Augmented Generation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "title": [
+      "Advanced Retrieval‐Augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.3390/electronics15173778",
+     "abstract": "<jats:p>Floor plan design normally depends on architectural training or CAD software, a barrier for homeowners, students, and small practices alike. The author asks a narrower question: can a general-purpose, pre-trained text-to-image model draw a usable floor plan straight from a written brief, and can a building code be folded into that process? To find out, four models, Gemini, DALL-E, DeepAI, and Stable Diffusion, were put through tests using ten descriptions of villas and apartment buildings. Relevant Saudi Building Code (SBC) clauses, covering minimum room sizes, corridor widths, accessibility, and fire-safety provisions, were retrieved and written into each prompt before generation, and the outputs were assessed quantitatively by accuracy and latency, with SBC compliance and realism recorded only as qualitative observations. Gemini was the fastest by a wide margin, averaging 8.3 s per plan against 40.5 for Stable Diffusion, the slowest, and it also scored highest for accuracy; that ordering is not established here, however, because the models were not scored by a common judge, and each description was generated only once. DALL-E drew the most realistic images but was slower and looser on detail. One limitation cut across all four: none reported room dimensions reliably, so compliance can be verified only in part from the image. A case is presented in which Gemini printed area labels directly on the image, yet a pixel-level measurement shows the room with the smallest printed area drawn as the largest of the three, an internal inconsistency that needs no external ground truth to demonstrate and that exposes the core limitation of current text-to-image decoders. On the strength of these results, the best model, Gemini, was built into a Django web application that turns a typed description into a viewable plan. The system is offered as an early-stage drafting assistant, not a code-verified architectural design tool. The study sets out plainly what off-the-shelf models and prompt-level guidance deliver without fine-tuning, and where they still fall short of professional, code-verified design.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0916-1110",
+       "affiliation": [
+        {
+         "name": "Department of Computer Science, College of Computing and Information Technology, Shaqra University, Shaqra 11961, Saudi Arabia"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Almutairy",
+       "given": "Fayha",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Electronics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "Retrieval-Augmented Floor Plan Generation with Pre-Trained Text-to-Image Models: A Saudi Building Code Study"
+     ]
+    },
+    {
+     "DOI": "10.1002/9781394374717.ch03",
+     "container-title": [
+      "Advanced Retrieval‐Augmented Generation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "title": [
+      "Retrieval‐Augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.1002/9781394374717.ch07",
+     "container-title": [
+      "Advanced Retrieval‐Augmented Generation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "title": [
+      "Graph‐based Retrieval‐augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.7357178",
+     "abstract": "<jats:p>AI capabilities of knowledge-intensive systems like question answering, scientific research, decision support, education and enterprise information systems have greatly benefited from the rapid development of large language models (LLMs). However, traditional parametric language models have several drawbacks, such as a lack of up-to-date information, completeness, verifiability and the ability to generate hallucinations. To overcome these drawbacks, we introduced a novel approach combining information retrieval with generative language models called Retrieval-Augmented Generation (RAG).To overcome these drawbacks, we proposed a novel approach that combines information retrieval with generative language models, which we term Retrieval-Augmented Generation (RAG). This study covers the development and the new architectures of knowledge grounded LLMs, such as dense retrieval, passage retrieval, external knowledge integration, adaptive retrieval techniques, self-reflection, corrective retrieval, evaluation techniques, and trustworthy RAG systems. The study follows a structured literature review based approach, combining basic and recent studies on retrieval augmented language modeling as well as knowledge grounded generation. Previous studies show that with a well-coordinated retrieval and generation process, RAG can significantly enhance factuality, contextual relevance, knowledge accessibility, and transparency of generated responses. The results reveal, however, that the three key factors of retrieval quality, knowledge-source reliability, retrieval relevance, generation faithfulness and comprehensive evaluation still play an important role in achieving good performance in RAG. Retrieval-based architectures have been evolving over the years with fundamental works by Lewis et al. (2020), Karpukhin et al. (2020), Borgeaud et al. (2022) and recent works like Gao et al. (2024). The study suggests that future knowledge grounded LLM should go beyond the static retrieval pipelines and be adaptive, self-correcting, secure, and trustworthy to dynamically assess and enhance their knowledge grounding process.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Bolledla",
+       "given": "Satyavenkataramanarasimhareddy",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Retrieval-Augmented Generation and Knowledge-Grounded Large Language Models"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 4243181
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

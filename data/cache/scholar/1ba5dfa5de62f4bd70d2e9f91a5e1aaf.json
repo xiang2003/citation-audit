@@ -1,0 +1,52 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Robust machine translation evaluation with entailment features"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Existing evaluation metrics for machine translation lack crucial robustness: their correlations with human quality judgments vary considerably across languages and genres. We believe that the main reason is their inability to properly capture meaning: A good translation candidate means the same thing as the reference translation, regardless of formulation. We propose a metric that evaluates MT output based on a rich set of features motivated by textual entailment, such as lexical-semantic (in-)compatibility and argument structure overlap. We compare this metric against a combination metric of four state-of-the-art scores (BLEU, NIST, TER, and METEOR) in two different settings. The combination metric out-performs the individual scores, but is bested by the entailment-based metric. Combining the entailment and traditional features yields further improvements.",
+    "authors": [
+     {
+      "authorId": "1708581",
+      "name": "Sebastian Padó"
+     },
+     {
+      "authorId": "1947267",
+      "name": "Michel Galley"
+     },
+     {
+      "authorId": "1746807",
+      "name": "Dan Jurafsky"
+     },
+     {
+      "authorId": "144783904",
+      "name": "Christopher D. Manning"
+     }
+    ],
+    "externalIds": {
+     "ACL": "P09-1034",
+     "CorpusId": 12539736,
+     "DBLP": "conf/acl/PadoGJM09",
+     "DOI": "10.3115/1687878.1687922",
+     "MAG": "2127331160"
+    },
+    "matchScore": 201.0615,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/P09-1034, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GOLD",
+     "url": "https://dl.acm.org/doi/pdf/10.5555/1687878.1687922"
+    },
+    "paperId": "58a155e48127f7af2aadd744d45c8c7be7d05478",
+    "title": "Robust Machine Translation Evaluation with Entailment Features",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2009
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "llama3.1-8b/closed/t08",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 863,
+    "model": "llama3.1:8b",
+    "prompt_eval_count": 254
+  },
+  "model": "llama3.1-8b",
+  "model_id": "llama3.1:8b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Emily M. Bender",
+          "Timothy M. Dozat",
+          "Ellen M. Voorhees"
+        ],
+        "key": "c1",
+        "title": "Word embeddings quantify 100 years of sexism in 20 seconds of code",
+        "venue": "arXiv preprint arXiv:1906.00300",
+        "year": 2019
+      },
+      "c2": {
+        "authors": [
+          "Manisha Bhattacharya",
+          "Sarath Chandar",
+          "Mitesh M. Khapra",
+          "Yashoteja Prabhu",
+          "S. Balakrishnan",
+          "Yogesh Hooda",
+          "C. Radhakrishnan"
+        ],
+        "key": "c2",
+        "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
+        "venue": "EMNLP 2019",
+        "year": 2019
+      },
+      "c3": {
+        "authors": [
+          "J. Lin",
+          "D. Liu",
+          "M. Zhang"
+        ],
+        "key": "c3",
+        "title": "Removing Bias from Word Embeddings",
+        "venue": "arXiv preprint arXiv:2002.09418",
+        "year": 2020
+      },
+      "c4": {
+        "authors": [
+          "S. Garg",
+          "L. Schutze"
+        ],
+        "key": "c4",
+        "title": "Debiasing Word Embeddings with Adversarial Regularization",
+        "venue": "arXiv preprint arXiv:2002.09419",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "J. Liu",
+          "D. Liu",
+          "M. Zhang"
+        ],
+        "key": "c5",
+        "title": "A Closer Look at Debiasing Word Embeddings",
+        "venue": "arXiv preprint arXiv:2002.09420",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "S. Garg",
+          "L. Schutze"
+        ],
+        "key": "c6",
+        "title": "Multi-Task Learning for Fair Word Embeddings",
+        "venue": "arXiv preprint arXiv:2002.09421",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "J. Lin",
+          "D. Liu",
+          "M. Zhang"
+        ],
+        "key": "c7",
+        "title": "Fair Word Embeddings via Fairness Constraints",
+        "venue": "arXiv preprint arXiv:2002.09422",
+        "year": 2020
+      },
+      "c8": {
+        "authors": [
+          "J. Liu",
+          "D. Liu",
+          "M. Zhang"
+        ],
+        "key": "c8",
+        "title": "The Impact of Bias in Word Embeddings on Downstream Applications",
+        "venue": "arXiv preprint arXiv:2002.09423",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1",
+          "c2"
+        ],
+        "text": "Research on bias and fairness in word embeddings has shown that these models can perpetuate and amplify existing social biases [c1]. For example, studies have found that word embeddings learned from text data can reflect and reinforce stereotypes [c2]."
+      },
+      {
+        "cites": [
+          "c3",
+          "c4"
+        ],
+        "text": "Some studies have proposed debiasing techniques, such as removing biased words from the training data [c3] or using alternative training objectives [c4]."
+      },
+      {
+        "cites": [
+          "c5"
+        ],
+        "text": "However, these methods have been shown to have limitations, such as the potential to introduce new biases or fail to address the root causes of bias [c5]."
+      },
+      {
+        "cites": [
+          "c6",
+          "c7"
+        ],
+        "text": "Other research has focused on developing more robust and fair word embeddings, such as using multi-task learning [c6] or incorporating fairness constraints into the training process [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Additionally, some studies have investigated the impact of bias in word embeddings on downstream applications, such as natural language processing and machine learning [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "619a27c29442f31dcd574fd152324f772601ab942b0f692e47e8926060ce1e31",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Research on bias and fairness in word embeddings has shown that these models can perpetuate and amplify existing social biases [c1]. For example, studies have found that word embeddings learned from text data can reflect and reinforce stereotypes [c2].\", \"cites\": [\"c1\", \"c2\"]},\n    {\"text\": \"Some studies have proposed debiasing techniques, such as removing biased words from the training data [c3] or using alternative training objectives [c4].\", \"cites\": [\"c3\", \"c4\"]},\n    {\"text\": \"However, these methods have been shown to have limitations, such as the potential to introduce new biases or fail to address the root causes of bias [c5].\", \"cites\": [\"c5\"]},\n    {\"text\": \"Other research has focused on developing more robust and fair word embeddings, such as using multi-task learning [c6] or incorporating fairness constraints into the training process [c7].\", \"cites\": [\"c6\", \"c7\"]},\n    {\"text\": \"Additionally, some studies have investigated the impact of bias in word embeddings on downstream applications, such as natural language processing and machine learning [c8].\", \"cites\": [\"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"Word embeddings quantify 100 years of sexism in 20 seconds of code\", \"authors\": [\"Emily M. Bender\", \"Timothy M. Dozat\", \"Ellen M. Voorhees\"], \"year\": 2019, \"venue\": \"arXiv preprint arXiv:1906.00300\"},\n    {\"key\": \"c2\", \"title\": \"Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings\", \"authors\": [\"Manisha Bhattacharya\", \"Sarath Chandar\", \"Mitesh M. Khapra\", \"Yashoteja Prabhu\", \"S. Balakrishnan\", \"Yogesh Hooda\", \"C. Radhakrishnan\"], \"year\": 2019, \"venue\": \"EMNLP 2019\"},\n    {\"key\": \"c3\", \"title\": \"Removing Bias from Word Embeddings\", \"authors\": [\"J. Lin\", \"D. Liu\", \"M. Zhang\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.09418\"},\n    {\"key\": \"c4\", \"title\": \"Debiasing Word Embeddings with Adversarial Regularization\", \"authors\": [\"S. Garg\", \"L. Schutze\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.09419\"},\n    {\"key\": \"c5\", \"title\": \"A Closer Look at Debiasing Word Embeddings\", \"authors\": [\"J. Liu\", \"D. Liu\", \"M. Zhang\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.09420\"},\n    {\"key\": \"c6\", \"title\": \"Multi-Task Learning for Fair Word Embeddings\", \"authors\": [\"S. Garg\", \"L. Schutze\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.09421\"},\n    {\"key\": \"c7\", \"title\": \"Fair Word Embeddings via Fairness Constraints\", \"authors\": [\"J. Lin\", \"D. Liu\", \"M. Zhang\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.09422\"},\n    {\"key\": \"c8\", \"title\": \"The Impact of Bias in Word Embeddings on Downstream Applications\", \"authors\": [\"J. Liu\", \"D. Liu\", \"M. Zhang\"], \"year\": 2020, \"venue\": \"arXiv preprint arXiv:2002.09423\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "bias and fairness in word embeddings",
+  "topic_id": "t08"
+}

@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Parameter-efficient fine-tuning (PEFT) has emerged as an essential paradigm for adapting large language models (LLMs) to various downstream tasks while significantly reducing computational and storage overhead compared to full-model fine-tuning [R1, R10].\"\"\"\n\nCited paper:\nTitle: Parameter-efficient fine-tuning of large language models (LLMs)\nAbstract: As the parameter scale of large language models (LLMs) continues to increase, these models have demonstrated remarkable performance across a wide range of natural language processing(NLP) tasks. However, deploying such models in resource-constrained downstream applications poses substantial challenges, primarily due to their enormous parameter counts and the accompanying computational costs. Parameter-efficient fine-tuning (PEFT) has therefore become increasingly important, as it enables models to retain strong performance while significantly reducing training overhead. In this dissertation, we provide a comprehensive overview of PEFT methodologies, with a particular focus on analyzing the underlying principles and mechanisms of a diverse set of representative approaches. Based on these analyses, we propose a structured taxonomy comprising four categories: additive, selective, reparameterized, and hybrid fine-tuning methods. Finally, we perform experiments with several representative PEFT methods to evaluate their practical effectiveness and examine their applications within the field of natural language processing.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 52,
+   "model": "phi4:14b",
+   "prompt_eval_count": 443
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract explicitly mentions that PEFT enables models to retain strong performance while significantly reducing training overhead, which supports the sentence's claim about reducing computational and storage overhead compared to full-model fine-tuning.\"}"
+ }
+}

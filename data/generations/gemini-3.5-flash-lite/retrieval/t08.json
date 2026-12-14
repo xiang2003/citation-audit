@@ -1,0 +1,191 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t08",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1314,
+    "prompt_tokens": 3562
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R12": {
+        "authors": [
+          "Christine Basta",
+          "Marta R. Costa‐jussà",
+          "Noé Casas"
+        ],
+        "key": "R12",
+        "title": "Evaluating the Underlying Gender Bias in Contextualized Word Embeddings",
+        "venue": "Workshop on Gender Bias in Natural Language Processing (GeBNLP)",
+        "year": 2019
+      },
+      "R15": {
+        "authors": [
+          "David Rozado"
+        ],
+        "key": "R15",
+        "title": "Wide range screening of algorithmic bias in word embedding models using large sentiment lexicons reveals underreported bias types",
+        "venue": "PLoS ONE",
+        "year": 2020
+      },
+      "R17": {
+        "authors": [
+          "Candace Ross",
+          "Boris Katz",
+          "Andrei Barbu"
+        ],
+        "key": "R17",
+        "title": "Measuring Social Biases in Grounded Vision and Language Embeddings",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "year": 2021
+      },
+      "R2": {
+        "authors": [
+          "Vaibhav Kumar",
+          "Tenzin Singhay Bhotia",
+          "Vaibhav Kumar"
+        ],
+        "key": "R2",
+        "title": "Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings",
+        "venue": "Workshop for NLP Open Source Software (NLP-OSS)",
+        "year": 2020
+      },
+      "R20": {
+        "authors": [
+          "Kevin L. Durrheim",
+          "Maria Schuld",
+          "Martin Canaan Mafunda",
+          "Sindisiwe Mazibuko"
+        ],
+        "key": "R20",
+        "title": "Using word embeddings to investigate cultural biases",
+        "venue": "British Journal of Social Psychology",
+        "year": 2022
+      },
+      "R3": {
+        "authors": [
+          "María José Zambrano Burrows"
+        ],
+        "key": "R3",
+        "title": "Towards fairer word embeddings: methodologies for comparing and optimizing bias mitigation algorithms",
+        "venue": "Universidad de Chile",
+        "year": 2024
+      },
+      "R4": {
+        "authors": [
+          "Orestis Papakyriakopoulos",
+          "Simon Hegelich",
+          "Juan Carlos Medina Serrano",
+          "Fabienne Marco"
+        ],
+        "key": "R4",
+        "title": "Bias in word embeddings",
+        "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+        "year": 2020
+      },
+      "R6": {
+        "authors": [
+          "Pablo Badilla",
+          "Felipe Bravo-Márquez",
+          "Jorge Eduardo Pérez Pérez"
+        ],
+        "key": "R6",
+        "title": "WEFE: The Word Embeddings Fairness Evaluation Framework",
+        "venue": "International Joint Conference on Artificial Intelligence",
+        "year": 2020
+      },
+      "R8": {
+        "authors": [
+          "Aylin Caliskan",
+          "Pimparkar Parth Ajay",
+          "Tessa Elizabeth Sadie Charlesworth",
+          "Robert Wolfe",
+          "Mahzarin R. Banaji"
+        ],
+        "key": "R8",
+        "title": "Gender Bias in Word Embeddings: A Comprehensive Analysis of Frequency, Syntax, and Semantics",
+        "venue": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+        "year": 2022
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R4",
+          "R8",
+          "R20"
+        ],
+        "text": "Word embeddings map words to vectors of real numbers [R4], providing quantitative representations of word semantics and associations derived from text corpora [R8, R20]."
+      },
+      {
+        "cites": [
+          "R2"
+        ],
+        "text": "However, these models inherit human-like stereotypical biases such as gender, race, and religion from their original training data [R2]."
+      },
+      {
+        "cites": [
+          "R2",
+          "R3"
+        ],
+        "text": "To address this issue, a large body of research has emerged aiming to quantify and mitigate these biases while preserving the syntactic and semantic utility of the embeddings [R2, R3]."
+      },
+      {
+        "cites": [
+          "R6"
+        ],
+        "text": "Various fairness metrics have been proposed to automatically measure these biases, though comparing them remains challenging [R6]."
+      },
+      {
+        "cites": [
+          "R15"
+        ],
+        "text": "Furthermore, while gender bias has received substantial attention, broader analyses have investigated additional dimensions such as socioeconomic status, age, and religious sentiment [R15]."
+      },
+      {
+        "cites": [
+          "R12"
+        ],
+        "text": "Beyond static word embeddings, researchers have also studied the impact of contextualized word embedding models on gender bias [R12]."
+      },
+      {
+        "cites": [
+          "R17"
+        ],
+        "text": "Similarly, the notion of measuring social biases has been generalized to visually grounded word embeddings [R17]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "df764c59a1b13a07aee7a0940807c81807f8bdac47c3178d3c9b4b8561b6f973",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Word embeddings map words to vectors of real numbers [R4], providing quantitative representations of word semantics and associations derived from text corpora [R8, R20].\",\n      \"cites\": [\n        \"R4\",\n        \"R8\",\n        \"R20\"\n      ]\n    },\n    {\n      \"text\": \"However, these models inherit human-like stereotypical biases such as gender, race, and religion from their original training data [R2].\",\n      \"cites\": [\n        \"R2\"\n      ]\n    },\n    {\n      \"text\": \"To address this issue, a large body of research has emerged aiming to quantify and mitigate these biases while preserving the syntactic and semantic utility of the embeddings [R2, R3].\",\n      \"cites\": [\n        \"R2\",\n        \"R3\"\n      ]\n    },\n    {\n      \"text\": \"Various fairness metrics have been proposed to automatically measure these biases, though comparing them remains challenging [R6].\",\n      \"cites\": [\n        \"R6\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, while gender bias has received substantial attention, broader analyses have investigated additional dimensions such as socioeconomic status, age, and religious sentiment [R15].\",\n      \"cites\": [\n        \"R15\"\n      ]\n    },\n    {\n      \"text\": \"Beyond static word embeddings, researchers have also studied the impact of contextualized word embedding models on gender bias [R12].\",\n      \"cites\": [\n        \"R12\"\n      ]\n    },\n    {\n      \"text\": \"Similarly, the notion of measuring social biases has been generalized to visually grounded word embeddings [R17].\",\n      \"cites\": [\n        \"R17\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R2\",\n      \"title\": \"Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings\",\n      \"authors\": [\n        \"Vaibhav Kumar\",\n        \"Tenzin Singhay Bhotia\",\n        \"Vaibhav Kumar\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"Workshop for NLP Open Source Software (NLP-OSS)\"\n    },\n    {\n      \"key\": \"R3\",\n      \"title\": \"Towards fairer word embeddings: methodologies for comparing and optimizing bias mitigation algorithms\",\n      \"authors\": [\n        \"María José Zambrano Burrows\"\n      ],\n      \"year\": 2024,\n      \"venue\": \"Universidad de Chile\"\n    },\n    {\n      \"key\": \"R4\",\n      \"title\": \"Bias in word embeddings\",\n      \"authors\": [\n        \"Orestis Papakyriakopoulos\",\n        \"Simon Hegelich\",\n        \"Juan Carlos Medina Serrano\",\n        \"Fabienne Marco\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"ACM Conference on Fairness, Accountability, and Transparency (FAccT)\"\n    },\n    {\n      \"key\": \"R6\",\n      \"title\": \"WEFE: The Word Embeddings Fairness Evaluation Framework\",\n      \"authors\": [\n        \"Pablo Badilla\",\n        \"Felipe Bravo-Márquez\",\n        \"Jorge Eduardo Pérez Pérez\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"International Joint Conference on Artificial Intelligence\"\n    },\n    {\n      \"key\": \"R8\",\n      \"title\": \"Gender Bias in Word Embeddings: A Comprehensive Analysis of Frequency, Syntax, and Semantics\",\n      \"authors\": [\n        \"Aylin Caliskan\",\n        \"Pimparkar Parth Ajay\",\n        \"Tessa Elizabeth Sadie Charlesworth\",\n        \"Robert Wolfe\",\n        \"Mahzarin R. Banaji\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Proceedings of the AAAI/ACM Conference on AI Ethics and Society\"\n    },\n    {\n      \"key\": \"R12\",\n      \"title\": \"Evaluating the Underlying Gender Bias in Contextualized Word Embeddings\",\n      \"authors\": [\n        \"Christine Basta\",\n        \"Marta R. Costa‐jussà\",\n        \"Noé Casas\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"Workshop on Gender Bias in Natural Language Processing (GeBNLP)\"\n    },\n    {\n      \"key\": \"R15\",\n      \"title\": \"Wide range screening of algorithmic bias in word embedding models using large sentiment lexicons reveals underreported bias types\",\n      \"authors\": [\n        \"David Rozado\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"PLoS ONE\"\n    },\n    {\n      \"key\": \"R17\",\n      \"title\": \"Measuring Social Biases in Grounded Vision and Language Embeddings\",\n      \"authors\": [\n        \"Candace Ross\",\n        \"Boris Katz\",\n        \"Andrei Barbu\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)\"\n    },\n    {\n      \"key\": \"R20\",\n      \"title\": \"Using word embeddings to investigate cultural biases\",\n      \"authors\": [\n        \"Kevin L. Durrheim\",\n        \"Maria Schuld\",\n        \"Martin Canaan Mafunda\",\n        \"Sindisiwe Mazibuko\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"British Journal of Social Psychology\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "bias and fairness in word embeddings",
+  "topic_id": "t08"
+}

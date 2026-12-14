@@ -1,0 +1,356 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Parameter-Efficient Transfer Learning for Neural Networks Tian Gu",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.63028/10067/2223590151162165141",
+     "abstract": "<jats:p>After the discovery that the training of neural network can be vastly accelerated by exploiting the parallelization capacities of commercially available GPUs, deep learning models have been used to tackle increasingly complex problems. Together with the complexity of these problems, the number of trainable parameters in a neural network has also seen a drastic increase. While additional parameters are often necessary to tackle more complex problems, most models have vastly more parameters than strictly required for the specific task. This has the effect that computational costs in both the training and inference phase are significantly higher than they could be. This overparameterization is often deemed necessary for good convergence behaviour on the problem setting. Indeed, larger models often generalize better than smaller models. To reduce computational cost, techniques have been introduced that shrink the model while retaining the same generalization. Because naively training a smaller network results in worse generalization, typical approaches start from a large dense network that is fully trained, and condense their encoded representations into a smaller network. In this thesis we explore two different techniques to achieve this, namely output matching, and weight pruning. First we introduce Twin Network Augmentation (TNA) which is a methodology that minimizes the distance between the outputs of two small neural networks during training. We show that this method results in better generalization than training a single bigger neural network, while requiring the same computational resources during training, and being more efficient during inference. We furthermore extend this formulation by introducing techniques promoting smarter matching of the outputs, and generalize the formulation to include an arbitrary number of neural networks. Next, we investigate the Lottery Ticket Hypothesis. This hypothesis states that within any dense overparameterized network there exists a sparse network that can be trained to the same generalization as the dense network. Specifically we focus on different aspects of the common algorithm -- Iterative Magnitude Pruning (IMP) -- to generate these sparse networks, namely the pruning criterion determining which connections should be removed from the network, and analyze the impact of different hyperparameters on generalization. Finally, we integrate TNA with the IMP algorithm and employ it to significantly reduce the computational cost associated with finding sparse trainable neural networks. Our contributions in this work thus serve to push the boundaries of parameter-efficient neural networks.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9945-1984",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Vandersmissen",
+       "given": "Benjamin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Parameter-efficient deep learning : shrinking neural networks via guided training and iterative pruning"
+     ]
+    },
+    {
+     "DOI": "10.1016/j.neunet.2025.108095",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0008-8046-4548",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gu",
+       "given": "Jiancheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Yuan",
+       "given": "Jiabin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Cai",
+       "given": "Jiyuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhou",
+       "given": "Xianfa",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Fan",
+       "given": "Lili",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Neural Networks"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        2
+       ]
+      ]
+     },
+     "title": [
+      "La-LoRA: Parameter-efficient fine-tuning with layer-wise adaptive low-rank adaptation"
+     ]
+    },
+    {
+     "DOI": "10.1016/j.neunet.2025.107755",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Feng",
+       "given": "Jianzhou",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-0456-4118",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Qiu",
+       "given": "Huaxiao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-8036-4814",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Zhao",
+       "given": "Lazhi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-7603-6905",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gu",
+       "given": "Chenghan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Qin",
+       "given": "Haonan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Yiming",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Neural Networks"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10
+       ]
+      ]
+     },
+     "title": [
+      "Balancing Learning Plasticity and Memory Stability: A parameter space strategy for class-incremental learning"
+     ]
+    },
+    {
+     "DOI": "10.1109/tnnls.2020.3016688",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-5260-885X",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Yu",
+       "given": "Litao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5382-5351",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gao",
+       "given": "Yongsheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5822-8233",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Zhou",
+       "given": "Jun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7240-3541",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Zhang",
+       "given": "Jian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "IEEE Transactions on Neural Networks and Learning Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     },
+     "title": [
+      "Parameter-Efficient Deep Neural Networks With Bilinear Projections"
+     ]
+    },
+    {
+     "DOI": "10.32657/10356/202112",
+     "author": [
+      {
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Mo",
+       "given": "Zhanfeng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Parameter-efficient inference and training for deep neural networks"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 6908772
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

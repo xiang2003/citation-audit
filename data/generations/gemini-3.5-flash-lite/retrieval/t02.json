@@ -1,0 +1,199 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t02",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1460,
+    "prompt_tokens": 3881
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Luping Wang",
+          "Sheng Chen",
+          "Linnan Jiang",
+          "Shu Pan",
+          "Runze Cai",
+          "Sen Yang"
+        ],
+        "key": "R1",
+        "title": "Parameter-efficient fine-tuning in large language models: a survey of methodologies",
+        "venue": "Artificial Intelligence Review",
+        "year": 2025
+      },
+      "R10": {
+        "authors": [
+          "Jiaqing Li"
+        ],
+        "key": "R10",
+        "title": "Parameter-efficient fine-tuning of large language models (LLMs)",
+        "venue": "DR-NTU (Nanyang Technological University)",
+        "year": 2026
+      },
+      "R11": {
+        "authors": [
+          "Aradhye Agarwal",
+          "Suhas Kamasetty Ramesh",
+          "Ayan Sengupta",
+          "Tanmoy Chakraborty"
+        ],
+        "key": "R11",
+        "title": "Step-by-Step Unmasking for Parameter-Efficient Fine-Tuning of Large Language Models",
+        "venue": "Transactions of the Association for Computational Linguistics",
+        "year": 2025
+      },
+      "R12": {
+        "authors": [
+          "Quan Wen",
+          "Xiongtao Zhang",
+          "Nan Xiang",
+          "Jiwei Chen",
+          "Xun Wang",
+          "Jialong Zhang"
+        ],
+        "key": "R12",
+        "title": "A Survey on Federated Parameter-Efficient Fine-Tuning for Large Language Models",
+        "venue": "International Conference on Big Data and Information Analytics (BigDIA)",
+        "year": 2025
+      },
+      "R13": {
+        "authors": [
+          "Jia-Chen Zhang",
+          "Yu-Jie Xiong",
+          "Chun-ming Xia",
+          "Dong-Hai Zhu",
+          "Xiaopeng Qiu"
+        ],
+        "key": "R13",
+        "title": "Parameter-Efficient Fine-Tuning of Large Language Models via Deconvolution in Subspace",
+        "venue": "arXiv",
+        "year": 2025
+      },
+      "R15": {
+        "authors": [
+          "Jie Cao",
+          "Tianwei Lin",
+          "Bo Yuan",
+          "Rolan Yan",
+          "Hongyang He",
+          "Wenqiao Zhang"
+        ],
+        "key": "R15",
+        "title": "MoA: Heterogeneous Mixture of Adapters for Parameter-Efficient Fine-Tuning of Large Language Models",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2026
+      },
+      "R19": {
+        "authors": [
+          "Samariddin Samariddin"
+        ],
+        "key": "R19",
+        "title": "OLORA+: A HYBRID APPROACH TO PARAMETER- EFFICIENT FINE-TUNING OF LARGE LANGUAGE MODELS",
+        "venue": "n/a",
+        "year": 2026
+      },
+      "R2": {
+        "authors": [
+          "Zhiqiang Hu",
+          "Lei Wang",
+          "Yihuai Lan",
+          "Wanyu Xu",
+          "Ee‐Peng Lim",
+          "Lidong Bing"
+        ],
+        "key": "R2",
+        "title": "LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2023
+      },
+      "R8": {
+        "authors": [
+          "Nusrat Jahan Prottasha",
+          "Asif Mahmud",
+          "Md. Shohanur Islam Sobuj",
+          "Prakash Bhat",
+          "Md. Kowsher",
+          "Niloofar Yousefi"
+        ],
+        "key": "R8",
+        "title": "Parameter-efficient fine-tuning of large language models using semantic knowledge tuning",
+        "venue": "Scientific Reports",
+        "year": 2024
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R1",
+          "R10"
+        ],
+        "text": "Parameter-efficient fine-tuning (PEFT) has emerged as an essential paradigm for adapting large language models (LLMs) to various downstream tasks while significantly reducing computational and storage overhead compared to full-model fine-tuning [R1, R10]."
+      },
+      {
+        "cites": [
+          "R2"
+        ],
+        "text": "Adapter-based methods represent a prominent category within this domain, enabling effective model customization by training only a small subset of external parameters rather than modifying the entire model architecture [R2]."
+      },
+      {
+        "cites": [
+          "R13",
+          "R15"
+        ],
+        "text": "To address limitations such as rank-one decomposition bottlenecks in traditional low-rank adaptation, advanced architectural designs like subspace deconvolution and heterogeneous mixture-of-adapters approaches have been proposed to further enhance representation capacity [R13, R15]."
+      },
+      {
+        "cites": [
+          "R11",
+          "R19"
+        ],
+        "text": "Beyond architectural modifications, recent studies have also explored innovative parameter selection and initialization strategies, such as dynamic unmasking to mitigate biases in selective PEFT and hybrid orthonormal initializations for accelerated convergence [R11, R19]."
+      },
+      {
+        "cites": [
+          "R8"
+        ],
+        "text": "Furthermore, novel adaptation frameworks have been developed to integrate domain-specific knowledge efficiently, including semantic knowledge tuning that replaces non-semantic tokens with meaningful words [R8]."
+      },
+      {
+        "cites": [
+          "R12"
+        ],
+        "text": "As the application scope of LLMs expands into sensitive sectors, federated learning paradigms combined with PEFT techniques have gained traction to ensure collaborative model adaptation without exposing raw private data [R12]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "1fa6e2c0e92d28216408b39cfb9f7f50734a3a233896d8d5c94dddca3fdeb889",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Parameter-efficient fine-tuning (PEFT) has emerged as an essential paradigm for adapting large language models (LLMs) to various downstream tasks while significantly reducing computational and storage overhead compared to full-model fine-tuning [R1, R10].\",\n      \"cites\": [\n        \"R1\",\n        \"R10\"\n      ]\n    },\n    {\n      \"text\": \"Adapter-based methods represent a prominent category within this domain, enabling effective model customization by training only a small subset of external parameters rather than modifying the entire model architecture [R2].\",\n      \"cites\": [\n        \"R2\"\n      ]\n    },\n    {\n      \"text\": \"To address limitations such as rank-one decomposition bottlenecks in traditional low-rank adaptation, advanced architectural designs like subspace deconvolution and heterogeneous mixture-of-adapters approaches have been proposed to further enhance representation capacity [R13, R15].\",\n      \"cites\": [\n        \"R13\",\n        \"R15\"\n      ]\n    },\n    {\n      \"text\": \"Beyond architectural modifications, recent studies have also explored innovative parameter selection and initialization strategies, such as dynamic unmasking to mitigate biases in selective PEFT and hybrid orthonormal initializations for accelerated convergence [R11, R19].\",\n      \"cites\": [\n        \"R11\",\n        \"R19\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, novel adaptation frameworks have been developed to integrate domain-specific knowledge efficiently, including semantic knowledge tuning that replaces non-semantic tokens with meaningful words [R8].\",\n      \"cites\": [\n        \"R8\"\n      ]\n    },\n    {\n      \"text\": \"As the application scope of LLMs expands into sensitive sectors, federated learning paradigms combined with PEFT techniques have gained traction to ensure collaborative model adaptation without exposing raw private data [R12].\",\n      \"cites\": [\n        \"R12\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R1\",\n      \"title\": \"Parameter-efficient fine-tuning in large language models: a survey of methodologies\",\n      \"authors\": [\n        \"Luping Wang\",\n        \"Sheng Chen\",\n        \"Linnan Jiang\",\n        \"Shu Pan\",\n        \"Runze Cai\",\n        \"Sen Yang\"\n      ],\n      \"year\": 2025,\n      \"venue\": \"Artificial Intelligence Review\"\n    },\n    {\n      \"key\": \"R2\",\n      \"title\": \"LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models\",\n      \"authors\": [\n        \"Zhiqiang Hu\",\n        \"Lei Wang\",\n        \"Yihuai Lan\",\n        \"Wanyu Xu\",\n        \"Ee‐Peng Lim\",\n        \"Lidong Bing\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R8\",\n      \"title\": \"Parameter-efficient fine-tuning of large language models using semantic knowledge tuning\",\n      \"authors\": [\n        \"Nusrat Jahan Prottasha\",\n        \"Asif Mahmud\",\n        \"Md. Shohanur Islam Sobuj\",\n        \"Prakash Bhat\",\n        \"Md. Kowsher\",\n        \"Niloofar Yousefi\"\n      ],\n      \"year\": 2024,\n      \"venue\": \"Scientific Reports\"\n    },\n    {\n      \"key\": \"R10\",\n      \"title\": \"Parameter-efficient fine-tuning of large language models (LLMs)\",\n      \"authors\": [\n        \"Jiaqing Li\"\n      ],\n      \"year\": 2026,\n      \"venue\": \"DR-NTU (Nanyang Technological University)\"\n    },\n    {\n      \"key\": \"R11\",\n      \"title\": \"Step-by-Step Unmasking for Parameter-Efficient Fine-Tuning of Large Language Models\",\n      \"authors\": [\n        \"Aradhye Agarwal\",\n        \"Suhas Kamasetty Ramesh\",\n        \"Ayan Sengupta\",\n        \"Tanmoy Chakraborty\"\n      ],\n      \"year\": 2025,\n      \"venue\": \"Transactions of the Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"R12\",\n      \"title\": \"A Survey on Federated Parameter-Efficient Fine-Tuning for Large Language Models\",\n      \"authors\": [\n        \"Quan Wen\",\n        \"Xiongtao Zhang\",\n        \"Nan Xiang\",\n        \"Jiwei Chen\",\n        \"Xun Wang\",\n        \"Jialong Zhang\"\n      ],\n      \"year\": 2025,\n      \"venue\": \"International Conference on Big Data and Information Analytics (BigDIA)\"\n    },\n    {\n      \"key\": \"R13\",\n      \"title\": \"Parameter-Efficient Fine-Tuning of Large Language Models via Deconvolution in Subspace\",\n      \"authors\": [\n        \"Jia-Chen Zhang\",\n        \"Yu-Jie Xiong\",\n        \"Chun-ming Xia\",\n        \"Dong-Hai Zhu\",\n        \"Xiaopeng Qiu\"\n      ],\n      \"year\": 2025,\n      \"venue\": \"arXiv\"\n    },\n    {\n      \"key\": \"R15\",\n      \"title\": \"MoA: Heterogeneous Mixture of Adapters for Parameter-Efficient Fine-Tuning of Large Language Models\",\n      \"authors\": [\n        \"Jie Cao\",\n        \"Tianwei Lin\",\n        \"Bo Yuan\",\n        \"Rolan Yan\",\n        \"Hongyang He\",\n        \"Wenqiao Zhang\"\n      ],\n      \"year\": 2026,\n      \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"\n    },\n    {\n      \"key\": \"R19\",\n      \"title\": \"OLORA+: A HYBRID APPROACH TO PARAMETER- EFFICIENT FINE-TUNING OF LARGE LANGUAGE MODELS\",\n      \"authors\": [\n        \"Samariddin Samariddin\"\n      ],\n      \"year\": 2026,\n      \"venue\": \"n/a\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "parameter-efficient fine-tuning of large language models",
+  "topic_id": "t02"
+}

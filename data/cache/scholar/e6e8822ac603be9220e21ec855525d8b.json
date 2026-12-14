@@ -1,0 +1,3107 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Learning to Evaluate Machine Translation: A Neural Approach",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 727888,
+   "db_response_time_ms": 361,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Learning to Evaluate Machine Translation: A Neural Approach) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Learning to Evaluate Machine Translation: A Neural Approach"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Learning to Evaluate Machine Translation: A Neural Approach&per_page=5",
+    "x_new_oql": "get works with (Learning to Evaluate Machine Translation: A Neural Approach) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Parivash Pirasteh",
+       "id": "https://openalex.org/A5004405696",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Parivash Pirasteh -",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Dosam Hwang",
+       "id": "https://openalex.org/A5032265881",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7851-7323"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7851-7323",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Dosam Hwang -",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.4156/jcis.vol3.issue3.15",
+    "id": "https://openalex.org/W2312716637",
+    "primary_location": {
+     "doi": "https://doi.org/10.4156/jcis.vol3.issue3.15",
+     "id": "doi:10.4156/jcis.vol3.issue3.15",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.4156/jcis.vol3.issue3.15",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Journal of Communications and Information Sciences",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Journal of Communications and Information Sciences",
+      "host_organization": "https://openalex.org/P4322758553",
+      "host_organization_lineage": [
+       "https://openalex.org/P4322758553"
+      ],
+      "host_organization_lineage_names": [
+       "Advanced Institute of Convergence Information Technology Research Center"
+      ],
+      "host_organization_name": "Advanced Institute of Convergence Information Technology Research Center",
+      "id": "https://openalex.org/S4210205164",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2093-9671",
+       "2233-9396"
+      ],
+      "issn_l": "2093-9671",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2013,
+    "title": "A Learning Approach to Machine Translation Evaluation Using Regression and Neural Networks"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Bg,": [
+      74
+     ],
+     "(Gu": [
+      52
+     ],
+     "(MAML,": [
+      13
+     ],
+     "(NMT).": [
+      23
+     ],
+     "(Ro,Lv,": [
+      100
+     ],
+     "(Zoph": [
+      122
+     ],
+     "(~600": [
+      163
+     ],
+     "16,000": [
+      160
+     ],
+     "2016)": [
+      125
+     ],
+     "2017)": [
+      17
+     ],
+     "2018b)": [
+      55
+     ],
+     "22.04": [
+      152
+     ],
+     "BLEU": [
+      153
+     ],
+     "Cs,": [
+      75
+     ],
+     "Da,": [
+      76
+     ],
+     "De,": [
+      77
+     ],
+     "El,": [
+      78
+     ],
+     "Es,": [
+      79
+     ],
+     "Et,": [
+      80
+     ],
+     "European": [
+      72
+     ],
+     "Fi,": [
+      101
+     ],
+     "Finn,": [
+      14
+     ],
+     "For": [
+      142
+     ],
+     "Fr,": [
+      81
+     ],
+     "Hu,": [
+      82
+     ],
+     "In": [
+      0
+     ],
+     "It,": [
+      83
+     ],
+     "Ko)": [
+      104
+     ],
+     "Lt,": [
+      84
+     ],
+     "NMT": [
+      133
+     ],
+     "Nl,": [
+      85
+     ],
+     "Pl,": [
+      86
+     ],
+     "Pt,": [
+      87
+     ],
+     "Romanian-English": [
+      155
+     ],
+     "Ru)": [
+      92
+     ],
+     "Sk,": [
+      88
+     ],
+     "Sl,": [
+      89
+     ],
+     "Sv": [
+      90
+     ],
+     "Tr": [
+      102
+     ],
+     "WMT’16": [
+      156
+     ],
+     "We": [
+      24,
+      46,
+      64,
+      108
+     ],
+     "a": [
+      29,
+      131,
+      137
+     ],
+     "achieve": [
+      148
+     ],
+     "across": [
+      61
+     ],
+     "adapt": [
+      36
+     ],
+     "al.,": [
+      16,
+      54,
+      124
+     ],
+     "algorithm": [
+      12
+     ],
+     "and": [
+      91,
+      96,
+      103,
+      126
+     ],
+     "approach": [
+      113,
+      121,
+      146
+     ],
+     "as": [
+      28,
+      93,
+      105,
+      149,
+      151
+     ],
+     "based": [
+      40,
+      120
+     ],
+     "by": [
+      157
+     ],
+     "can": [
+      147
+     ],
+     "competitive": [
+      132
+     ],
+     "different": [
+      62
+     ],
+     "diverse": [
+      98
+     ],
+     "eighteen": [
+      71
+     ],
+     "enables": [
+      127
+     ],
+     "et": [
+      15,
+      53,
+      123
+     ],
+     "evaluate": [
+      65
+     ],
+     "examples.": [
+      141
+     ],
+     "extend": [
+      6
+     ],
+     "five": [
+      97
+     ],
+     "for": [
+      18
+     ],
+     "fraction": [
+      138
+     ],
+     "frame": [
+      25
+     ],
+     "high": [
+      150
+     ],
+     "high-resource": [
+      43
+     ],
+     "input-output": [
+      59
+     ],
+     "instance,": [
+      143
+     ],
+     "introduced": [
+      9
+     ],
+     "language": [
+      44
+     ],
+     "languages": [
+      39,
+      73,
+      99
+     ],
+     "languages.": [
+      63
+     ],
+     "learn": [
+      34
+     ],
+     "learning": [
+      119
+     ],
+     "lexical": [
+      50
+     ],
+     "low-resource": [
+      19,
+      26,
+      38
+     ],
+     "machine": [
+      21
+     ],
+     "meta-learning": [
+      11,
+      30,
+      68
+     ],
+     "mismatch": [
+      60
+     ],
+     "model-agnostic": [
+      10
+     ],
+     "multilingual": [
+      42
+     ],
+     "multilingual,": [
+      117
+     ],
+     "neural": [
+      20
+     ],
+     "of": [
+      139
+     ],
+     "on": [
+      41,
+      154
+     ],
+     "only": [
+      136,
+      159
+     ],
+     "outperforms": [
+      115
+     ],
+     "overcome": [
+      57
+     ],
+     "paper,": [
+      2
+     ],
+     "parallel": [
+      164
+     ],
+     "problem": [
+      31
+     ],
+     "propose": [
+      4
+     ],
+     "proposed": [
+      67,
+      112,
+      145
+     ],
+     "recently": [
+      8
+     ],
+     "representation": [
+      51
+     ],
+     "seeing": [
+      158
+     ],
+     "sentences)": [
+      165
+     ],
+     "show": [
+      109
+     ],
+     "significantly": [
+      114
+     ],
+     "source": [
+      94
+     ],
+     "strategy": [
+      69
+     ],
+     "system": [
+      134
+     ],
+     "target": [
+      106
+     ],
+     "tasks": [
+      95
+     ],
+     "tasks.": [
+      45,
+      107
+     ],
+     "that": [
+      110
+     ],
+     "the": [
+      7,
+      48,
+      58,
+      66,
+      111,
+      116,
+      144
+     ],
+     "this": [
+      1
+     ],
+     "to": [
+      5,
+      35,
+      37,
+      56,
+      129
+     ],
+     "train": [
+      130
+     ],
+     "training": [
+      140
+     ],
+     "transfer": [
+      118
+     ],
+     "translated": [
+      161
+     ],
+     "translation": [
+      22,
+      27
+     ],
+     "universal": [
+      49
+     ],
+     "us": [
+      128
+     ],
+     "use": [
+      47
+     ],
+     "using": [
+      70
+     ],
+     "we": [
+      3,
+      33
+     ],
+     "where": [
+      32
+     ],
+     "with": [
+      135
+     ],
+     "words": [
+      162
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I889458895"
+        ],
+        "raw_affiliation_string": "The University of Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Jiatao Gu",
+       "id": "https://openalex.org/A5112542984",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3578-2711"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3578-2711",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "University of Hong Kong",
+        "id": "https://openalex.org/I889458895",
+        "lineage": [
+         "https://openalex.org/I889458895"
+        ],
+        "ror": "https://ror.org/02zhqgq86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Hong Kong"
+      ],
+      "raw_author_name": "Jiatao Gu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I889458895"
+        ],
+        "raw_affiliation_string": "The University of Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Yong Wang",
+       "id": "https://openalex.org/A5100424530",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2006-5410"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2006-5410",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "University of Hong Kong",
+        "id": "https://openalex.org/I889458895",
+        "lineage": [
+         "https://openalex.org/I889458895"
+        ],
+        "ror": "https://ror.org/02zhqgq86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Hong Kong"
+      ],
+      "raw_author_name": "Yong Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I889458895"
+        ],
+        "raw_affiliation_string": "The University of Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Yun Chen",
+       "id": "https://openalex.org/A5100416519",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6917-7814"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6917-7814",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "University of Hong Kong",
+        "id": "https://openalex.org/I889458895",
+        "lineage": [
+         "https://openalex.org/I889458895"
+        ],
+        "ror": "https://ror.org/02zhqgq86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Hong Kong"
+      ],
+      "raw_author_name": "Yun Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I889458895"
+        ],
+        "raw_affiliation_string": "The University of Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Victor O. K. Li",
+       "id": "https://openalex.org/A5056877599",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1380-9445"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1380-9445",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "University of Hong Kong",
+        "id": "https://openalex.org/I889458895",
+        "lineage": [
+         "https://openalex.org/I889458895"
+        ],
+        "ror": "https://ror.org/02zhqgq86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The University of Hong Kong"
+      ],
+      "raw_author_name": "Victor O. K. Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I109736498",
+         "https://openalex.org/I57206974"
+        ],
+        "raw_affiliation_string": "New York University, CIFAR Azrieli Global Scholar"
+       }
+      ],
+      "author": {
+       "display_name": "Kyunghyun Cho",
+       "id": "https://openalex.org/A5091175785",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1669-3211"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1669-3211",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Canadian Institute for Advanced Research",
+        "id": "https://openalex.org/I109736498",
+        "lineage": [
+         "https://openalex.org/I109736498"
+        ],
+        "ror": "https://ror.org/01sdtdd95",
+        "type": "facility"
+       },
+       {
+        "country_code": "US",
+        "display_name": "New York University",
+        "id": "https://openalex.org/I57206974",
+        "lineage": [
+         "https://openalex.org/I57206974"
+        ],
+        "ror": "https://ror.org/0190ak572",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "New York University, CIFAR Azrieli Global Scholar"
+      ],
+      "raw_author_name": "Kyunghyun Cho",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/d18-1398",
+    "id": "https://openalex.org/W2888541716",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/d18-1398",
+     "id": "doi:10.18653/v1/d18-1398",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/d18-1398",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/D18-1398.pdf",
+     "raw_source_name": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2018,
+    "title": "Meta-Learning for Low-Resource Neural Machine Translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(soft-)alignments": [
+      163
+     ],
+     "(soft-)search": [
+      109
+     ],
+     "English-to-French": [
+      155
+     ],
+     "Furthermore,": [
+      157
+     ],
+     "In": [
+      74
+     ],
+     "Neural": [
+      0
+     ],
+     "The": [
+      38
+     ],
+     "Unlike": [
+      11
+     ],
+     "With": [
+      135
+     ],
+     "a": [
+      4,
+      24,
+      49,
+      60,
+      64,
+      69,
+      72,
+      83,
+      87,
+      105,
+      113,
+      121,
+      131,
+      141
+     ],
+     "achieve": [
+      140
+     ],
+     "agree": [
+      168
+     ],
+     "aims": [
+      21
+     ],
+     "allowing": [
+      104
+     ],
+     "an": [
+      56
+     ],
+     "analysis": [
+      159
+     ],
+     "and": [
+      53,
+      98
+     ],
+     "approach": [
+      7
+     ],
+     "approach,": [
+      138
+     ],
+     "architecture,": [
+      97
+     ],
+     "are": [
+      117
+     ],
+     "as": [
+      130
+     ],
+     "at": [
+      22
+     ],
+     "automatically": [
+      108
+     ],
+     "basic": [
+      95
+     ],
+     "be": [
+      30
+     ],
+     "belong": [
+      47
+     ],
+     "bottleneck": [
+      88
+     ],
+     "building": [
+      23
+     ],
+     "by": [
+      103,
+      165
+     ],
+     "can": [
+      29
+     ],
+     "comparable": [
+      144
+     ],
+     "conjecture": [
+      78
+     ],
+     "consists": [
+      54
+     ],
+     "decoder": [
+      70
+     ],
+     "encoder": [
+      57
+     ],
+     "encoder-decoder": [
+      96
+     ],
+     "encoder-decoders": [
+      52
+     ],
+     "encodes": [
+      59
+     ],
+     "existing": [
+      147
+     ],
+     "explicitly.": [
+      134
+     ],
+     "extend": [
+      101
+     ],
+     "family": [
+      50
+     ],
+     "fixed-length": [
+      65,
+      84
+     ],
+     "for": [
+      42,
+      110
+     ],
+     "form": [
+      127
+     ],
+     "found": [
+      164
+     ],
+     "from": [
+      67
+     ],
+     "generates": [
+      71
+     ],
+     "hard": [
+      132
+     ],
+     "having": [
+      125
+     ],
+     "improving": [
+      90
+     ],
+     "in": [
+      89
+     ],
+     "into": [
+      63
+     ],
+     "intuition.": [
+      172
+     ],
+     "is": [
+      3,
+      86
+     ],
+     "jointly": [
+      31
+     ],
+     "machine": [
+      1,
+      9,
+      15,
+      19,
+      44
+     ],
+     "maximize": [
+      34
+     ],
+     "model": [
+      106,
+      167
+     ],
+     "models": [
+      39
+     ],
+     "network": [
+      27
+     ],
+     "neural": [
+      18,
+      26,
+      43
+     ],
+     "new": [
+      137
+     ],
+     "of": [
+      51,
+      55,
+      82,
+      93,
+      112,
+      154
+     ],
+     "often": [
+      46
+     ],
+     "on": [
+      151
+     ],
+     "our": [
+      171
+     ],
+     "paper,": [
+      76
+     ],
+     "parts": [
+      111,
+      129
+     ],
+     "performance": [
+      92,
+      143
+     ],
+     "performance.": [
+      37
+     ],
+     "phrase-based": [
+      149
+     ],
+     "predicting": [
+      120
+     ],
+     "propose": [
+      99
+     ],
+     "proposed": [
+      6,
+      40
+     ],
+     "qualitative": [
+      158
+     ],
+     "recently": [
+      5,
+      41
+     ],
+     "relevant": [
+      118
+     ],
+     "reveals": [
+      160
+     ],
+     "segment": [
+      133
+     ],
+     "sentence": [
+      62,
+      115
+     ],
+     "single": [
+      25
+     ],
+     "source": [
+      61,
+      114
+     ],
+     "state-of-the-art": [
+      148
+     ],
+     "statistical": [
+      14
+     ],
+     "system": [
+      150
+     ],
+     "target": [
+      122
+     ],
+     "task": [
+      153
+     ],
+     "that": [
+      28,
+      58,
+      79,
+      116,
+      161
+     ],
+     "the": [
+      12,
+      17,
+      35,
+      80,
+      91,
+      146,
+      152,
+      162,
+      166
+     ],
+     "these": [
+      128
+     ],
+     "this": [
+      75,
+      94,
+      102,
+      136
+     ],
+     "to": [
+      8,
+      33,
+      48,
+      100,
+      107,
+      119,
+      126,
+      145
+     ],
+     "traditional": [
+      13
+     ],
+     "translation": [
+      2,
+      20,
+      36,
+      45,
+      142
+     ],
+     "translation,": [
+      16
+     ],
+     "translation.": [
+      10,
+      73,
+      156
+     ],
+     "tuned": [
+      32
+     ],
+     "use": [
+      81
+     ],
+     "vector": [
+      66,
+      85
+     ],
+     "we": [
+      77,
+      139
+     ],
+     "well": [
+      169
+     ],
+     "which": [
+      68
+     ],
+     "with": [
+      170
+     ],
+     "without": [
+      124
+     ],
+     "word,": [
+      123
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I193619901"
+        ],
+        "raw_affiliation_string": "Jacobs University Bremen , Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193619901"
+        ],
+        "raw_affiliation_string": "Jacobs Univ. Bremen (Germany)"
+       }
+      ],
+      "author": {
+       "display_name": "Dzmitry Bahdanau",
+       "id": "https://openalex.org/A5010465328",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Constructor University",
+        "id": "https://openalex.org/I193619901",
+        "lineage": [
+         "https://openalex.org/I193619901"
+        ],
+        "ror": "https://ror.org/02yrs2n53",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jacobs University Bremen , Germany",
+       "Jacobs Univ. Bremen (Germany)"
+      ],
+      "raw_author_name": "Bahdanau, Dzmitry",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "Université de Montréal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "UNIVERSITE DE MONTREAL"
+       }
+      ],
+      "author": {
+       "display_name": "Kyunghyun Cho",
+       "id": "https://openalex.org/A5091175785",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1669-3211"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1669-3211",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Université de Montréal",
+        "id": "https://openalex.org/I70931966",
+        "lineage": [
+         "https://openalex.org/I70931966"
+        ],
+        "ror": "https://ror.org/0161xgx34",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Université de Montréal",
+       "UNIVERSITE DE MONTREAL"
+      ],
+      "raw_author_name": "Cho, Kyunghyun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "Université de Montréal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "UNIVERSITE DE MONTREAL"
+       }
+      ],
+      "author": {
+       "display_name": "Yoshua Bengio",
+       "id": "https://openalex.org/A5086198262",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9322-3515"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9322-3515",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Université de Montréal",
+        "id": "https://openalex.org/I70931966",
+        "lineage": [
+         "https://openalex.org/I70931966"
+        ],
+        "ror": "https://ror.org/0161xgx34",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Université de Montréal",
+       "UNIVERSITE DE MONTREAL"
+      ],
+      "raw_author_name": "Bengio, Yoshua",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1409.0473",
+    "id": "https://openalex.org/W2133564696",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1409.0473",
+     "id": "pmh:oai:arXiv.org:1409.0473",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1409.0473",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1409.0473",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2014,
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"character\"-delimited": [
+      179
+     ],
+     "\"word\"-delimited": [
+      185
+     ],
+     "(\"wordpieces\")": [
+      163
+     ],
+     "(NMT)": [
+      3
+     ],
+     "60%": [
+      268
+     ],
+     "8": [
+      97,
+      100
+     ],
+     "Also,": [
+      42
+     ],
+     "English-to-French": [
+      238
+     ],
+     "English-to-German": [
+      240
+     ],
+     "GNMT": [
+      242
+     ],
+     "GNMT,": [
+      74
+     ],
+     "Google's": [
+      75,
+      271
+     ],
+     "In": [
+      69
+     ],
+     "LSTM": [
+      94
+     ],
+     "Machine": [
+      1,
+      77
+     ],
+     "NMT": [
+      27,
+      44
+     ],
+     "NMT's": [
+      55
+     ],
+     "Neural": [
+      0,
+      76
+     ],
+     "On": [
+      235
+     ],
+     "Our": [
+      88,
+      202
+     ],
+     "These": [
+      51
+     ],
+     "This": [
+      169
+     ],
+     "To": [
+      108,
+      133,
+      146
+     ],
+     "Translation": [
+      2,
+      78
+     ],
+     "Unfortunately,": [
+      26
+     ],
+     "Using": [
+      248
+     ],
+     "WMT'14": [
+      237
+     ],
+     "a": [
+      92,
+      156,
+      172,
+      207,
+      212,
+      249,
+      254
+     ],
+     "accelerate": [
+      134
+     ],
+     "accuracy": [
+      64,
+      198
+     ],
+     "achieves": [
+      243
+     ],
+     "address": [
+      83
+     ],
+     "all": [
+      228
+     ],
+     "an": [
+      5,
+      219,
+      265
+     ],
+     "and": [
+      38,
+      60,
+      65,
+      99,
+      105,
+      111,
+      167,
+      181,
+      193,
+      210,
+      239
+     ],
+     "approach": [
+      8
+     ],
+     "are": [
+      29,
+      67
+     ],
+     "arithmetic": [
+      142
+     ],
+     "attempts": [
+      81
+     ],
+     "attention": [
+      104,
+      117
+     ],
+     "automated": [
+      10
+     ],
+     "average": [
+      266
+     ],
+     "balance": [
+      174
+     ],
+     "be": [
+      32
+     ],
+     "beam": [
+      203
+     ],
+     "benchmarks,": [
+      241
+     ],
+     "between": [
+      175
+     ],
+     "both": [
+      35,
+      63,
+      165
+     ],
+     "bottom": [
+      121
+     ],
+     "by": [
+      264
+     ],
+     "common": [
+      160
+     ],
+     "compared": [
+      269
+     ],
+     "competitive": [
+      244
+     ],
+     "computationally": [
+      33
+     ],
+     "computations.": [
+      145
+     ],
+     "connections.": [
+      107
+     ],
+     "connects": [
+      119
+     ],
+     "consists": [
+      90
+     ],
+     "conventional": [
+      22
+     ],
+     "cover": [
+      227
+     ],
+     "coverage": [
+      213
+     ],
+     "decoder": [
+      101,
+      125
+     ],
+     "decrease": [
+      113
+     ],
+     "deep": [
+      93
+     ],
+     "deployments": [
+      59
+     ],
+     "difficulty": [
+      47
+     ],
+     "divide": [
+      153
+     ],
+     "during": [
+      143
+     ],
+     "efficiency": [
+      183
+     ],
+     "employ": [
+      140
+     ],
+     "employs": [
+      206
+     ],
+     "encoder": [
+      98
+     ],
+     "encoder.": [
+      132
+     ],
+     "encourages": [
+      216
+     ],
+     "end-to-end": [
+      6
+     ],
+     "errors": [
+      263
+     ],
+     "essential.": [
+      68
+     ],
+     "evaluation": [
+      252
+     ],
+     "expensive": [
+      34
+     ],
+     "final": [
+      136
+     ],
+     "flexibility": [
+      177
+     ],
+     "for": [
+      9,
+      164
+     ],
+     "generation": [
+      217
+     ],
+     "good": [
+      173
+     ],
+     "handles": [
+      188
+     ],
+     "handling": [
+      148
+     ],
+     "have": [
+      46,
+      53
+     ],
+     "hindered": [
+      54
+     ],
+     "human": [
+      250
+     ],
+     "improve": [
+      109,
+      147
+     ],
+     "improves": [
+      195
+     ],
+     "in": [
+      36,
+      39,
+      57,
+      231
+     ],
+     "inference": [
+      144
+     ],
+     "inference.": [
+      41
+     ],
+     "input": [
+      166
+     ],
+     "into": [
+      155
+     ],
+     "is": [
+      4,
+      223
+     ],
+     "isolated": [
+      257
+     ],
+     "issues": [
+      52
+     ],
+     "issues.": [
+      87
+     ],
+     "it": [
+      260
+     ],
+     "known": [
+      30
+     ],
+     "layer": [
+      122,
+      129
+     ],
+     "layers": [
+      102
+     ],
+     "learning": [
+      7
+     ],
+     "length-normalization": [
+      208
+     ],
+     "likely": [
+      225
+     ],
+     "limited": [
+      157
+     ],
+     "low-precision": [
+      141
+     ],
+     "many": [
+      17,
+      84
+     ],
+     "mechanism": [
+      118
+     ],
+     "method": [
+      170
+     ],
+     "model": [
+      89
+     ],
+     "models": [
+      180
+     ],
+     "models,": [
+      186
+     ],
+     "most": [
+      43,
+      224
+     ],
+     "naturally": [
+      187
+     ],
+     "network": [
+      95
+     ],
+     "of": [
+      18,
+      21,
+      85,
+      91,
+      123,
+      130,
+      149,
+      159,
+      178,
+      184,
+      190,
+      199,
+      218,
+      256,
+      267
+     ],
+     "on": [
+      253
+     ],
+     "our": [
+      116
+     ],
+     "output": [
+      220
+     ],
+     "output.": [
+      168
+     ],
+     "overall": [
+      197
+     ],
+     "overcome": [
+      16
+     ],
+     "parallelism": [
+      110
+     ],
+     "penalty,": [
+      214
+     ],
+     "phrase-based": [
+      23,
+      272
+     ],
+     "potential": [
+      14
+     ],
+     "practical": [
+      58
+     ],
+     "present": [
+      73
+     ],
+     "procedure": [
+      209
+     ],
+     "production": [
+      273
+     ],
+     "provides": [
+      171
+     ],
+     "rare": [
+      49,
+      150,
+      191
+     ],
+     "reduces": [
+      261
+     ],
+     "residual": [
+      106
+     ],
+     "results": [
+      245
+     ],
+     "search": [
+      204
+     ],
+     "sentence": [
+      221
+     ],
+     "sentence.": [
+      234
+     ],
+     "sentences,": [
+      259
+     ],
+     "services,": [
+      61
+     ],
+     "set": [
+      158,
+      255
+     ],
+     "side-by-side": [
+      251
+     ],
+     "simple": [
+      258
+     ],
+     "source": [
+      233
+     ],
+     "speed": [
+      66
+     ],
+     "speed,": [
+      138
+     ],
+     "state-of-the-art.": [
+      247
+     ],
+     "sub-word": [
+      161
+     ],
+     "system,": [
+      79
+     ],
+     "system.": [
+      201,
+      274
+     ],
+     "systems": [
+      28,
+      45
+     ],
+     "systems.": [
+      25
+     ],
+     "technique": [
+      205
+     ],
+     "that": [
+      222
+     ],
+     "the": [
+      13,
+      19,
+      120,
+      124,
+      127,
+      131,
+      135,
+      176,
+      182,
+      196,
+      200,
+      229,
+      232,
+      236
+     ],
+     "therefore": [
+      112
+     ],
+     "these": [
+      86
+     ],
+     "this": [
+      70
+     ],
+     "time,": [
+      115
+     ],
+     "to": [
+      15,
+      31,
+      82,
+      126,
+      226,
+      246,
+      270
+     ],
+     "top": [
+      128
+     ],
+     "training": [
+      37,
+      114
+     ],
+     "translation": [
+      24,
+      40,
+      137,
+      189,
+      262
+     ],
+     "translation,": [
+      11
+     ],
+     "ultimately": [
+      194
+     ],
+     "units": [
+      162
+     ],
+     "use": [
+      56
+     ],
+     "uses": [
+      211
+     ],
+     "using": [
+      103
+     ],
+     "we": [
+      72,
+      139,
+      152
+     ],
+     "weaknesses": [
+      20
+     ],
+     "where": [
+      62
+     ],
+     "which": [
+      80,
+      215
+     ],
+     "with": [
+      12,
+      48,
+      96
+     ],
+     "words": [
+      154,
+      230
+     ],
+     "words,": [
+      151,
+      192
+     ],
+     "words.": [
+      50
+     ],
+     "work,": [
+      71
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Yonghui Wu",
+       "id": "https://openalex.org/A5010253402",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6780-6135"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6780-6135",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Wu, Yonghui",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Mike Schuster",
+       "id": "https://openalex.org/A5113452656",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Schuster, Mike",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Zhifeng Chen",
+       "id": "https://openalex.org/A5100715425",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8901-1002",
+        "https://orcid.org/0009-0000-3808-6733"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8901-1002",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Chen, Zhifeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Quoc Viet Le",
+       "id": "https://openalex.org/A5088551093",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1087-2844"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1087-2844",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Le, Quoc V.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Mohammad Norouzi",
+       "id": "https://openalex.org/A5103947107",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Norouzi, Mohammad",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Wolfgang Macherey",
+       "id": "https://openalex.org/A5018646392",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Macherey, Wolfgang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Maxim Krikun",
+       "id": "https://openalex.org/A5014055962",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Krikun, Maxim",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Yuan Jie Cao",
+       "id": "https://openalex.org/A5101989491",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2495-4701"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2495-4701",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Cao, Yuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Qin Gao",
+       "id": "https://openalex.org/A5079489298",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0573-9774"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0573-9774",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Gao, Qin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Klaus Macherey",
+       "id": "https://openalex.org/A5008084569",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Macherey, Klaus",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jeff Klingner",
+       "id": "https://openalex.org/A5029864677",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Klingner, Jeff",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Apurva Shah",
+       "id": "https://openalex.org/A5165966719",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Shah, Apurva",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Melvin Johnson",
+       "id": "https://openalex.org/A5076150774",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Johnson, Melvin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Xiaobing Liu",
+       "id": "https://openalex.org/A5100731169",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0458-1298"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0458-1298",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Liu, Xiaobing",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Łukasz Kaiser",
+       "id": "https://openalex.org/A5031789995",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1092-6010"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1092-6010",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kaiser, Łukasz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Stephan Gouws",
+       "id": "https://openalex.org/A5052500398",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Gouws, Stephan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Yoshikiyo Kato",
+       "id": "https://openalex.org/A5100999642",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kato, Yoshikiyo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Taku Kudo",
+       "id": "https://openalex.org/A5103575803",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kudo, Taku",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Hideto Kazawa",
+       "id": "https://openalex.org/A5034451145",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kazawa, Hideto",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Keith Stevens",
+       "id": "https://openalex.org/A5060065053",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Stevens, Keith",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "George Thomas Kurian",
+       "id": "https://openalex.org/A5142132829",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3478-518X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3478-518X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kurian, George",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Nishant P. Patil",
+       "id": "https://openalex.org/A5037285672",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6620-0038"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6620-0038",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Patil, Nishant",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Wei Wang",
+       "id": "https://openalex.org/A5100392048",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6660-5323"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6660-5323",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Wang, Wei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Cliff Young",
+       "id": "https://openalex.org/A5035427716",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2172-1651"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2172-1651",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Young, Cliff",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jason Smith",
+       "id": "https://openalex.org/A5002806249",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Smith, Jason",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jason Riesa",
+       "id": "https://openalex.org/A5015547427",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Riesa, Jason",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Alex Rudnick",
+       "id": "https://openalex.org/A5081928534",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Rudnick, Alex",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Oriol Vinyals",
+       "id": "https://openalex.org/A5003562101",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7848-7283"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7848-7283",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Vinyals, Oriol",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Greg S. Corrado",
+       "id": "https://openalex.org/A5068955381",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8817-0992"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8817-0992",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Corrado, Greg",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Macduff Hughes",
+       "id": "https://openalex.org/A5067705729",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Hughes, Macduff",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jeffrey Dean",
+       "id": "https://openalex.org/A5165940463",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Dean, Jeffrey",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1609.08144",
+    "id": "https://openalex.org/W2525778437",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1609.08144",
+     "id": "pmh:oai:arXiv.org:1609.08144",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1609.08144",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1609.08144",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2016,
+    "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NLP)": [
+      6
+     ],
+     "(NMT)": [
+      28
+     ],
+     "However,": [
+      40
+     ],
+     "In": [
+      0,
+      15
+     ],
+     "Machine": [
+      26
+     ],
+     "NMT,": [
+      79
+     ],
+     "Neural": [
+      25
+     ],
+     "This": [
+      67
+     ],
+     "Translation": [
+      27
+     ],
+     "a": [
+      21,
+      42
+     ],
+     "academia": [
+      37
+     ],
+     "and": [
+      31,
+      38,
+      74,
+      88
+     ],
+     "approach": [
+      23
+     ],
+     "attention": [
+      34
+     ],
+     "back": [
+      71
+     ],
+     "both": [
+      36
+     ],
+     "branches,": [
+      83
+     ],
+     "categorizes": [
+      84
+     ],
+     "deep": [
+      12
+     ],
+     "development": [
+      10,
+      60,
+      76
+     ],
+     "different": [
+      85
+     ],
+     "discusses": [
+      89
+     ],
+     "emerged": [
+      30
+     ],
+     "field.": [
+      96
+     ],
+     "from": [
+      35
+     ],
+     "future": [
+      91
+     ],
+     "got": [
+      8,
+      32
+     ],
+     "great": [
+      9
+     ],
+     "has": [
+      7,
+      29
+     ],
+     "important": [
+      82
+     ],
+     "in": [
+      48,
+      57,
+      94
+     ],
+     "industry.": [
+      39
+     ],
+     "investigates": [
+      80
+     ],
+     "investigating": [
+      58
+     ],
+     "is": [
+      54
+     ],
+     "language": [
+      4
+     ],
+     "learning": [
+      13
+     ],
+     "literature": [
+      68
+     ],
+     "little": [
+      55
+     ],
+     "machine": [
+      19
+     ],
+     "massive": [
+      33
+     ],
+     "named": [
+      24
+     ],
+     "natural": [
+      3
+     ],
+     "new": [
+      22,
+      64
+     ],
+     "number": [
+      44
+     ],
+     "of": [
+      18,
+      45,
+      62,
+      78
+     ],
+     "orientations,": [
+      87
+     ],
+     "origin": [
+      73
+     ],
+     "past": [
+      50
+     ],
+     "principal": [
+      75
+     ],
+     "process": [
+      61
+     ],
+     "processing": [
+      5
+     ],
+     "proposed": [
+      47
+     ],
+     "recent": [
+      1
+     ],
+     "research": [
+      86,
+      92
+     ],
+     "researches": [
+      46
+     ],
+     "several": [
+      51
+     ],
+     "significant": [
+      43
+     ],
+     "some": [
+      90
+     ],
+     "sub-field": [
+      17
+     ],
+     "survey": [
+      69
+     ],
+     "techniques.": [
+      14
+     ],
+     "technology": [
+      65
+     ],
+     "the": [
+      16,
+      49,
+      59,
+      72,
+      81
+     ],
+     "there": [
+      53
+     ],
+     "this": [
+      63,
+      95
+     ],
+     "timeline": [
+      77
+     ],
+     "traces": [
+      70
+     ],
+     "translation,": [
+      20
+     ],
+     "trend.": [
+      66
+     ],
+     "trends": [
+      93
+     ],
+     "with": [
+      11,
+      41
+     ],
+     "work": [
+      56
+     ],
+     "years,": [
+      2,
+      52
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141568987"
+        ],
+        "raw_affiliation_string": "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+       }
+      ],
+      "author": {
+       "display_name": "Shuoheng Yang",
+       "id": "https://openalex.org/A5075020361",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Baptist University",
+        "id": "https://openalex.org/I141568987",
+        "lineage": [
+         "https://openalex.org/I141568987"
+        ],
+        "ror": "https://ror.org/0145fw131",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+      ],
+      "raw_author_name": "Yang, Shuoheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141568987"
+        ],
+        "raw_affiliation_string": "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+       }
+      ],
+      "author": {
+       "display_name": "Yuxin Wang",
+       "id": "https://openalex.org/A5078548574",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4562-4055"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4562-4055",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Baptist University",
+        "id": "https://openalex.org/I141568987",
+        "lineage": [
+         "https://openalex.org/I141568987"
+        ],
+        "ror": "https://ror.org/0145fw131",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+      ],
+      "raw_author_name": "Wang, Yuxin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141568987"
+        ],
+        "raw_affiliation_string": "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaowen Chu",
+       "id": "https://openalex.org/A5100730785",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9745-4372"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9745-4372",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Baptist University",
+        "id": "https://openalex.org/I141568987",
+        "lineage": [
+         "https://openalex.org/I141568987"
+        ],
+        "ror": "https://ror.org/0145fw131",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer science Hong Kong Baptist University Hong Kong , China"
+      ],
+      "raw_author_name": "Chu, Xiaowen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2002.07526",
+    "id": "https://openalex.org/W3005724337",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2002.07526",
+     "id": "pmh:oai:arXiv.org:2002.07526",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2002.07526",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2002.07526",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "A Survey of Deep Learning Techniques for Neural Machine Translation"
+   }
+  ]
+ }
+}

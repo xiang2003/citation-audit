@@ -1,0 +1,305 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Using External Knowledge Sources to Improve the Accuracy of Generated Text J. Li",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1109/nlpke.2008.4906810",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Peng Jin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Fuxin Li",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Danqing Zhu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Yunfang Wu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Shiwen Yu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2008 International Conference on Natural Language Processing and Knowledge Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        10
+       ]
+      ]
+     },
+     "title": [
+      "Exploiting external knowledge sources to improve kernel-based Word Sense Disambiguation"
+     ]
+    },
+    {
+     "DOI": "10.1016/j.knosys.2019.07.013",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Nguyen",
+       "given": "Hien T.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Duong",
+       "given": "Phuc H.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Cambria",
+       "given": "Erik",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Knowledge-Based Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        10
+       ]
+      ]
+     },
+     "title": [
+      "Learning short-text semantic similarity with word embeddings and external knowledge sources"
+     ]
+    },
+    {
+     "DOI": "10.17918/etd-3076",
+     "abstract": "<jats:p>Finding the best way to utilize external/domain knowledge to enhance traditional text mining has been a challenging task. The difficulty centers on the lack of means in representing a document with external/domain knowledge integrated. Graphs are and versatile tools, useful in various subfields of science and engineering for their simple illustration of complicated problems. However, the graph-based approach on knowledge representation and discovery remains relatively unexplored. In this thesis, I propose a graph-based text mining system to incorporate semantic knowledge, document section knowledge, document linkage knowledge, and document category knowledge into the tasks of text clustering and topic analysis. I design a novel term-level graph knowledge representation and a graph-based clustering algorithm to incorporate semantic and document section knowledge for biomedical literature clustering and topic analysis. I present a Markov Random Field (MRF) with a Relaxation Labeling (RL) algorithm to incorporate document linkage knowledge. I evaluate different types of linkage among documents, including explicit linkage such as hyperlink and citation link, implicit linkage such as coauthor link and co-citation link, and pseudo linkage such as similarity link. I develop a novel semantic-based method to integrate Wikipedia concepts and categories external knowledge into traditional document clustering. In order to support these new approaches, I develop two automated algorithms to extract multiword phrases and ontological concepts, respectively. The evaluations of news collection, web dataset, andbiomedical literature prove the effectiveness of the proposed methods. In the experiment of document clustering, the proposed term-level graph-based method not only outperforms the baseline k-means algorithm in all configurations but is superior in terms of efficiency. The MRF-based algorithm significantly improves spherical k-means and model-based k-means clustering on the datasets containing explicit or implicit linkage; the Wikipedia knowledge-based clustering also improves the document-content-only-based clustering. On the task of topic analysis, the proposed presentation, sub graph detection, and graph ranking algorithm can effectively identify corpus-level topic terms and cluster-level topic terms.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "id": [
+          {
+           "asserted-by": "publisher",
+           "id": "https://ror.org/04bdffz58",
+           "id-type": "ROR"
+          },
+          {
+           "asserted-by": "publisher",
+           "id": "https://www.isni.org/0000000121813113",
+           "id-type": "ISNI"
+          },
+          {
+           "asserted-by": "publisher",
+           "id": "https://www.wikidata.org/entity/Q603034",
+           "id-type": "wikidata"
+          }
+         ],
+         "name": "DU"
+        }
+       ],
+       "family": "Zhang",
+       "given": "Xiaodan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4777-3022",
+       "affiliation": [
+        {
+         "name": "Drexel University (1970-)"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Hu",
+       "given": "Xiaohua",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Exploiting external/domain knowledge to enhance traditional text mining using graph-based methods"
+     ]
+    },
+    {
+     "DOI": "10.1109/icosp.2002.1181113",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Li HongLian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Wang ChunHua",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Yuan BaoZong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "6th International Conference on Signal Processing, 2002."
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Using context knowledge to improve the accuracy of recognition in voice browsing"
+     ]
+    },
+    {
+     "DOI": "10.1038/s41598-024-78601-1",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Hui",
+       "given": "Yang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Scientific Reports"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        26
+       ]
+      ]
+     },
+     "title": [
+      "Using generative adversarial network to improve the accuracy of detecting AI-generated tweets"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 12600736
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

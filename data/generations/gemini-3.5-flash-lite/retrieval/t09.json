@@ -1,0 +1,188 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t09",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1343,
+    "prompt_tokens": 3691
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R11": {
+        "authors": [
+          "Moussa Kamal Eddine",
+          "Nadi Tomeh",
+          "Nizar Y. Habash",
+          "Joseph Le Roux",
+          "Michalis Vazirgiannis"
+        ],
+        "key": "R11",
+        "title": "AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization",
+        "venue": "Arabic Natural Language Processing Workshop (WANLP)",
+        "year": 2022
+      },
+      "R17": {
+        "authors": [
+          "Yue Dong",
+          "Shuohang Wang",
+          "Zhe Gan",
+          "Yu Cheng",
+          "Jackie Chi Kit Cheung",
+          "Jun Liu"
+        ],
+        "key": "R17",
+        "title": "Multi-Fact Correction in Abstractive Text Summarization",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2020
+      },
+      "R18": {
+        "authors": [
+          "Joshua Maynez",
+          "Shashi Narayan",
+          "Bernd Bohnet",
+          "Ryan McDonald"
+        ],
+        "key": "R18",
+        "title": "On Faithfulness and Factuality in Abstractive Summarization",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2020
+      },
+      "R19": {
+        "authors": [
+          "Sebastian Goodman",
+          "Zhenzhong Lan",
+          "Radu Soricut"
+        ],
+        "key": "R19",
+        "title": "Multi-stage Pretraining for Abstractive Summarization",
+        "venue": "arXiv",
+        "year": 2019
+      },
+      "R2": {
+        "authors": [
+          "Long Phan",
+          "Hieu Tran",
+          "Hieu Pham Trung Nguyen",
+          "Trieu H. Trinh"
+        ],
+        "key": "R2",
+        "title": "ViT5: Pretrained Text-to-Text Transformer for Vietnamese Language Generation",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Student Research Workshop (NAACL SRW)",
+        "year": 2022
+      },
+      "R3": {
+        "authors": [
+          "Shuming Ma",
+          "Li Dong",
+          "Shaohan Huang",
+          "Dongdong Zhang",
+          "Alexandre F. V. Muzio",
+          "Saksham Singhal"
+        ],
+        "key": "R3",
+        "title": "DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders",
+        "venue": "arXiv",
+        "year": 2021
+      },
+      "R7": {
+        "authors": [
+          "Batuhan Baykara",
+          "Tunga Güngör"
+        ],
+        "key": "R7",
+        "title": "Turkish abstractive text summarization using pretrained sequence-to-sequence models",
+        "venue": "Natural Language Engineering",
+        "year": 2022
+      },
+      "R9": {
+        "authors": [
+          "Wojciech Kryściński",
+          "Bryan McCann",
+          "Caiming Xiong",
+          "Richard Socher"
+        ],
+        "key": "R9",
+        "title": "Evaluating the Factual Consistency of Abstractive Text Summarization",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R7"
+        ],
+        "text": "Recent advances in deep learning have popularized neural abstractive text summarization using sequence-to-sequence models incorporating pretrained language models [R7]."
+      },
+      {
+        "cites": [
+          "R3"
+        ],
+        "text": "To effectively leverage pretrained encoders, researchers have introduced models like DeltaLM, which augments pretrained multilingual encoders with a decoder to bridge the gap in natural language generation tasks [R3]."
+      },
+      {
+        "cites": [
+          "R19"
+        ],
+        "text": "Similarly, full-network initialization and multi-stage pretraining strategies have been proposed to complement summarization modeling add-ons and improve both short-form and long-form abstractive summarization [R19]."
+      },
+      {
+        "cites": [
+          "R2",
+          "R11"
+        ],
+        "text": "In addition to architecture design, pretrained encoders have also driven progress in low-resource languages, such as through the development of ViT5 for Vietnamese text generation [R2] and AraBART for Arabic abstractive summarization [R11]."
+      },
+      {
+        "cites": [
+          "R9"
+        ],
+        "text": "Beyond general summarization performance, ensuring the factual consistency of generated summaries remains a critical challenge, motivating the creation of model-based approaches for verifying factual consistency and identifying conflicts between source documents and summaries [R9]."
+      },
+      {
+        "cites": [
+          "R18"
+        ],
+        "text": "Furthermore, evaluations have shown that standard neural abstractive summarization systems are highly prone to hallucinating unfaithful content due to limitations in standard training objectives [R18]."
+      },
+      {
+        "cites": [
+          "R17"
+        ],
+        "text": "To mitigate factual errors, factual correction models can leverage knowledge from question answering to make corrections in system-generated summaries via span selection [R17]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "f4be1aaa9bedbb5e209f576f342832e14d05ef37f821bd1c0267161c7c97a268",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Recent advances in deep learning have popularized neural abstractive text summarization using sequence-to-sequence models incorporating pretrained language models [R7].\",\n      \"cites\": [\n        \"R7\"\n      ]\n    },\n    {\n      \"text\": \"To effectively leverage pretrained encoders, researchers have introduced models like DeltaLM, which augments pretrained multilingual encoders with a decoder to bridge the gap in natural language generation tasks [R3].\",\n      \"cites\": [\n        \"R3\"\n      ]\n    },\n    {\n      \"text\": \"Similarly, full-network initialization and multi-stage pretraining strategies have been proposed to complement summarization modeling add-ons and improve both short-form and long-form abstractive summarization [R19].\",\n      \"cites\": [\n        \"R19\"\n      ]\n    },\n    {\n      \"text\": \"In addition to architecture design, pretrained encoders have also driven progress in low-resource languages, such as through the development of ViT5 for Vietnamese text generation [R2] and AraBART for Arabic abstractive summarization [R11].\",\n      \"cites\": [\n        \"R2\",\n        \"R11\"\n      ]\n    },\n    {\n      \"text\": \"Beyond general summarization performance, ensuring the factual consistency of generated summaries remains a critical challenge, motivating the creation of model-based approaches for verifying factual consistency and identifying conflicts between source documents and summaries [R9].\",\n      \"cites\": [\n        \"R9\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, evaluations have shown that standard neural abstractive summarization systems are highly prone to hallucinating unfaithful content due to limitations in standard training objectives [R18].\",\n      \"cites\": [\n        \"R18\"\n      ]\n    },\n    {\n      \"text\": \"To mitigate factual errors, factual correction models can leverage knowledge from question answering to make corrections in system-generated summaries via span selection [R17].\",\n      \"cites\": [\n        \"R17\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R2\",\n      \"title\": \"ViT5: Pretrained Text-to-Text Transformer for Vietnamese Language Generation\",\n      \"authors\": [\n        \"Long Phan\",\n        \"Hieu Tran\",\n        \"Hieu Pham Trung Nguyen\",\n        \"Trieu H. Trinh\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics: Student Research Workshop (NAACL SRW)\"\n    },\n    {\n      \"key\": \"R3\",\n      \"title\": \"DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders\",\n      \"authors\": [\n        \"Shuming Ma\",\n        \"Li Dong\",\n        \"Shaohan Huang\",\n        \"Dongdong Zhang\",\n        \"Alexandre F. V. Muzio\",\n        \"Saksham Singhal\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"arXiv\"\n    },\n    {\n      \"key\": \"R7\",\n      \"title\": \"Turkish abstractive text summarization using pretrained sequence-to-sequence models\",\n      \"authors\": [\n        \"Batuhan Baykara\",\n        \"Tunga Güngör\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Natural Language Engineering\"\n    },\n    {\n      \"key\": \"R9\",\n      \"title\": \"Evaluating the Factual Consistency of Abstractive Text Summarization\",\n      \"authors\": [\n        \"Wojciech Kryściński\",\n        \"Bryan McCann\",\n        \"Caiming Xiong\",\n        \"Richard Socher\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R11\",\n      \"title\": \"AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization\",\n      \"authors\": [\n        \"Moussa Kamal Eddine\",\n        \"Nadi Tomeh\",\n        \"Nizar Y. Habash\",\n        \"Joseph Le Roux\",\n        \"Michalis Vazirgiannis\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Arabic Natural Language Processing Workshop (WANLP)\"\n    },\n    {\n      \"key\": \"R17\",\n      \"title\": \"Multi-Fact Correction in Abstractive Text Summarization\",\n      \"authors\": [\n        \"Yue Dong\",\n        \"Shuohang Wang\",\n        \"Zhe Gan\",\n        \"Yu Cheng\",\n        \"Jackie Chi Kit Cheung\",\n        \"Jun Liu\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R18\",\n      \"title\": \"On Faithfulness and Factuality in Abstractive Summarization\",\n      \"authors\": [\n        \"Joshua Maynez\",\n        \"Shashi Narayan\",\n        \"Bernd Bohnet\",\n        \"Ryan McDonald\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"\n    },\n    {\n      \"key\": \"R19\",\n      \"title\": \"Multi-stage Pretraining for Abstractive Summarization\",\n      \"authors\": [\n        \"Sebastian Goodman\",\n        \"Zhenzhong Lan\",\n        \"Radu Soricut\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"arXiv\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "abstractive text summarization with pretrained encoders",
+  "topic_id": "t09"
+}

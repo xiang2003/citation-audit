@@ -75,6 +75,8 @@ verification:
   title_match: 0.90       # >= this title similarity counts as "exists"
   title_partial: 0.75     # [partial, match) -> unresolved; below partial -> fabricated
   year_tolerance: 1       # preprint vs. publication year
+  retry_passes: 3         # extra passes for lookups whose source failed (e.g. S2 429)
+  retry_wait_s: 60        # pause before each retry pass
 
 annotation:
   n_per_stratum: 25       # human sample per (model, condition); 3 models x 2 = 150

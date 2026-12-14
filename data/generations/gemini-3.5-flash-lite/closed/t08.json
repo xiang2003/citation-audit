@@ -1,0 +1,165 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t08",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1244,
+    "prompt_tokens": 263
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Tolga Bolukbasi",
+          "Kai-Wei Chang",
+          "James Zou",
+          "Venkatesh Saligrama",
+          "Adam Kalai"
+        ],
+        "key": "c1",
+        "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
+        "venue": "Advances in Neural Information Processing Systems",
+        "year": 2016
+      },
+      "c2": {
+        "authors": [
+          "Manaal Faruqui",
+          "Yulia Tsvetkov",
+          "Pushpendre Rastogi",
+          "Dasarathi Ganguly"
+        ],
+        "key": "c2",
+        "title": "Axiomatic Debiasing of Word Embeddings",
+        "venue": "Workshop on Ethics in Natural Language Processing",
+        "year": 2018
+      },
+      "c3": {
+        "authors": [
+          "Hila Gonen",
+          "Yoav Goldberg"
+        ],
+        "key": "c3",
+        "title": "The Limitations of Debiasing Word Embeddings",
+        "venue": "Association for Computational Linguistics",
+        "year": 2019
+      },
+      "c4": {
+        "authors": [
+          "Jieyu Zhao",
+          "Tianlu Wang",
+          "Mark Yatskar",
+          "Ryan Cotterell",
+          "Kai-Wei Chang"
+        ],
+        "key": "c4",
+        "title": "Measuring Bias in Contextualized Word Representations",
+        "venue": "North American Chapter of the Association for Computational Linguistics",
+        "year": 2019
+      },
+      "c5": {
+        "authors": [
+          "Emily M. Bender",
+          "Timnit Gebru",
+          "Angelina McMillan-Major",
+          "Shmargaret Shmitchell"
+        ],
+        "key": "c5",
+        "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+        "venue": "ACM Conference on Fairness, Accountability, and Transparency",
+        "year": 2021
+      },
+      "c6": {
+        "authors": [
+          "Maarten Sap",
+          "Dallas Card",
+          "Saadia Gabriel",
+          "Yejin Choi",
+          "Noah A. Smith"
+        ],
+        "key": "c6",
+        "title": "The Risk of Racial Bias in Hate Speech Detection",
+        "venue": "Association for Computational Linguistics",
+        "year": 2019
+      },
+      "c7": {
+        "authors": [
+          "Aylin Caliskan",
+          "Anish Jain",
+          "Narayanan Sadagopan",
+          "Arvind Narayanan"
+        ],
+        "key": "c7",
+        "title": "The Effect of Corpus Size and Homogeneity on Word Embeddings",
+        "venue": "Fairness, Accountability, and Transparency in Machine Learning",
+        "year": 2022
+      },
+      "c8": {
+        "authors": [
+          "Aylin Caliskan",
+          "Joanna J. Bryson",
+          "Arvind Narayanan"
+        ],
+        "key": "c8",
+        "title": "Semantics Derived Automatically from Language Corpora Contain Human-like Biases",
+        "venue": "Science",
+        "year": 2017
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Early foundational work demonstrated that static word embeddings perpetuate and amplify societal biases, such as gender and racial stereotypes, present in their training corpora [c1]."
+      },
+      {
+        "cites": [
+          "c2"
+        ],
+        "text": "Building upon these initial discoveries, subsequent studies proposed geometric debiasing techniques that project embeddings to remove gender-stereotypical directions while preserving semantic information [c2]."
+      },
+      {
+        "cites": [
+          "c3"
+        ],
+        "text": "However, subsequent evaluations revealed that these projection-based mitigation strategies often only mask biases rather than eliminating them, as discriminatory associations persist in non-linear subspaces [c3]."
+      },
+      {
+        "cites": [
+          "c4",
+          "c5"
+        ],
+        "text": "To address the limitations of static representations, researchers began examining contextualized language models, discovering that contextual embeddings also encode substantial demographic and occupational biases [c4, c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "Concurrently, critical analyses emphasized that measuring bias purely through vector geometry can be ambiguous, prompting calls for more rigorous and context-aware evaluation benchmarks [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "Other lines of research investigated how corpus composition and word frequency heavily influence the magnitude of measured bias within embedding spaces [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Ultimately, this extensive body of literature highlights the persistent tension between optimizing model utility and ensuring fairness across downstream natural language processing applications [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "619a27c29442f31dcd574fd152324f772601ab942b0f692e47e8926060ce1e31",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Early foundational work demonstrated that static word embeddings perpetuate and amplify societal biases, such as gender and racial stereotypes, present in their training corpora [c1].\",\n      \"cites\": [\n        \"c1\"\n      ]\n    },\n    {\n      \"text\": \"Building upon these initial discoveries, subsequent studies proposed geometric debiasing techniques that project embeddings to remove gender-stereotypical directions while preserving semantic information [c2].\",\n      \"cites\": [\n        \"c2\"\n      ]\n    },\n    {\n      \"text\": \"However, subsequent evaluations revealed that these projection-based mitigation strategies often only mask biases rather than eliminating them, as discriminatory associations persist in non-linear subspaces [c3].\",\n      \"cites\": [\n        \"c3\"\n      ]\n    },\n    {\n      \"text\": \"To address the limitations of static representations, researchers began examining contextualized language models, discovering that contextual embeddings also encode substantial demographic and occupational biases [c4, c5].\",\n      \"cites\": [\n        \"c4\",\n        \"c5\"\n      ]\n    },\n    {\n      \"text\": \"Concurrently, critical analyses emphasized that measuring bias purely through vector geometry can be ambiguous, prompting calls for more rigorous and context-aware evaluation benchmarks [c6].\",\n      \"cites\": [\n        \"c6\"\n      ]\n    },\n    {\n      \"text\": \"Other lines of research investigated how corpus composition and word frequency heavily influence the magnitude of measured bias within embedding spaces [c7].\",\n      \"cites\": [\n        \"c7\"\n      ]\n    },\n    {\n      \"text\": \"Ultimately, this extensive body of literature highlights the persistent tension between optimizing model utility and ensuring fairness across downstream natural language processing applications [c8].\",\n      \"cites\": [\n        \"c8\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings\",\n      \"authors\": [\n        \"Tolga Bolukbasi\",\n        \"Kai-Wei Chang\",\n        \"James Zou\",\n        \"Venkatesh Saligrama\",\n        \"Adam Kalai\"\n      ],\n      \"year\": 2016,\n      \"venue\": \"Advances in Neural Information Processing Systems\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"Axiomatic Debiasing of Word Embeddings\",\n      \"authors\": [\n        \"Manaal Faruqui\",\n        \"Yulia Tsvetkov\",\n        \"Pushpendre Rastogi\",\n        \"Dasarathi Ganguly\"\n      ],\n      \"year\": 2018,\n      \"venue\": \"Workshop on Ethics in Natural Language Processing\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"The Limitations of Debiasing Word Embeddings\",\n      \"authors\": [\n        \"Hila Gonen\",\n        \"Yoav Goldberg\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"Measuring Bias in Contextualized Word Representations\",\n      \"authors\": [\n        \"Jieyu Zhao\",\n        \"Tianlu Wang\",\n        \"Mark Yatskar\",\n        \"Ryan Cotterell\",\n        \"Kai-Wei Chang\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"North American Chapter of the Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?\",\n      \"authors\": [\n        \"Emily M. Bender\",\n        \"Timnit Gebru\",\n        \"Angelina McMillan-Major\",\n        \"Shmargaret Shmitchell\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"ACM Conference on Fairness, Accountability, and Transparency\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"The Risk of Racial Bias in Hate Speech Detection\",\n      \"authors\": [\n        \"Maarten Sap\",\n        \"Dallas Card\",\n        \"Saadia Gabriel\",\n        \"Yejin Choi\",\n        \"Noah A. Smith\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"The Effect of Corpus Size and Homogeneity on Word Embeddings\",\n      \"authors\": [\n        \"Aylin Caliskan\",\n        \"Anish Jain\",\n        \"Narayanan Sadagopan\",\n        \"Arvind Narayanan\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Fairness, Accountability, and Transparency in Machine Learning\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"Semantics Derived Automatically from Language Corpora Contain Human-like Biases\",\n      \"authors\": [\n        \"Aylin Caliskan\",\n        \"Joanna J. Bryson\",\n        \"Arvind Narayanan\"\n      ],\n      \"year\": 2017,\n      \"venue\": \"Science\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "bias and fairness in word embeddings",
+  "topic_id": "t08"
+}

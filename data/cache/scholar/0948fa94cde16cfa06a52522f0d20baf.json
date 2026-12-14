@@ -1,0 +1,64 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models (LLMs) have recently been shown to deliver impressive performance in various NLP tasks. To tackle multi-step reasoning tasks, Few-shot chain-of-thought (CoT) prompting includes a few manually crafted step-by-step reasoning demonstrations which enable LLMs to explicitly generate reasoning steps and improve their reasoning task accuracy. To eliminate the manual efforts, Zero-shot-CoT concatenates the target problem statement with “Let’s think step by step” as an input prompt to LLMs. Despite the success of Zero-shot-CoT, it still suffers from three pitfalls: calculation errors, missing-step errors, and semantic misunderstanding errors. To address the missing-step errors, we propose Plan-and-Solve (PS) Prompting. It consists of two components: first, devising a plan to divide the entire task into smaller subtasks, and then carrying out the subtasks according to the plan. To address the calculation errors and improve the quality of generated reasoning steps, we extend PS prompting with more detailed instructions and derive PS+ prompting. We evaluate our proposed prompting strategy on ten datasets across three reasoning problems. The experimental results over GPT-3 show that our proposed zero-shot prompting consistently outperforms Zero-shot-CoT across all datasets by a large margin, is comparable to or exceeds Zero-shot-Program-of-Thought Prompting, and has comparable performance with 8-shot CoT prompting on the math reasoning problem. The code can be found at https://github.com/AGI-Edgerunners/Plan-and-Solve-Prompting.",
+    "authors": [
+     {
+      "authorId": "145131956",
+      "name": "Lei Wang"
+     },
+     {
+      "authorId": "2143418409",
+      "name": "Wanyu Xu"
+     },
+     {
+      "authorId": "2150277971",
+      "name": "Yi-Huai Lan"
+     },
+     {
+      "authorId": "2203447284",
+      "name": "Zhi-Qiang Hu"
+     },
+     {
+      "authorId": "3458560",
+      "name": "Yun-Shi Lan"
+     },
+     {
+      "authorId": "38656724",
+      "name": "Roy Ka-Wei Lee"
+     },
+     {
+      "authorId": "2212836814",
+      "name": "Ee-Peng Lim"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2023.acl-long.147",
+     "ArXiv": "2305.04091",
+     "CorpusId": 258558102,
+     "DBLP": "journals/corr/abs-2305-04091",
+     "DOI": "10.48550/arXiv.2305.04091"
+    },
+    "matchScore": 296.57382,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.04091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/2305.04091"
+    },
+    "paperId": "62176de125738e3b95850d1227bac81fd646b78e",
+    "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2023
+   }
+  ]
+ }
+}

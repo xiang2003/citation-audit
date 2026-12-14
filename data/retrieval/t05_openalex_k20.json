@@ -1,0 +1,357 @@
+{
+  "candidates": [
+    {
+      "abstract": "Multimodal sensor fusion architectures such as TransFuser achieve strong waypoint-based driving performance by fusing RGB panoramas and LiDAR bird’s-eye-view (BEV) representations through transformer attention, but their dual backbones and quadratic-cost fusion blocks preclude deployment on resource-constrained platforms. This work proposes LightFuser, a hybrid Performer–Transformer fusion architecture that retains multimodal reasoning at substantially reduced cost. LightFuser halves backbone parameters and FLOPs, applies Performer attention with FAVOR+ at the early, high-resolution fusion stage to obtain linear time and memory complexity, and reserves exact Transformer attention for the mid and late stages, where token counts are small and semantics are richer. A multi-task knowledge distillation framework transfers the decision quality of a high-capacity TransFuser teacher to the lightweight student, organized as a task-ordered curriculum: supervision starts with waypoint control and successively adds depth, semantic segmentation, and BEV objectives. On the CARLA Leaderboard, LightFuser attains a Driving Score of 42.4 (teacher: 47.3) while reducing network latency from 128.4 ms to 67.6 ms per frame. Latency is measured over network modules only and excludes simulator stepping, sensor acquisition, preprocessing, and I/O overhead; the resulting 14.8 FPS sustains a 10 Hz control cycle, meaning near-real-time operation throughout.",
+      "authors": [
+        "Dhieddine Barhoumi",
+        "Stefan Hensel",
+        "Marin B. Marinov"
+      ],
+      "doi": "10.3390/app16189359",
+      "id": "https://openalex.org/W7213998769",
+      "key": "R1",
+      "source": "openalex",
+      "title": "Compressing Transformer-Based Sensor Fusion Models for Autonomous Driving Using Curriculum-Based Multi-Task Knowledge Distillation",
+      "venue": "Applied Sciences",
+      "year": 2026
+    },
+    {
+      "abstract": "We generalize deep self-attention distillation in MINILM (Wang et al., 2020) by only using self-attention relation distillation for taskagnostic compression of pretrained Transformers. In particular, we define multi-head selfattention relations as scaled dot-product between the pairs of query, key, and value vectors within each self-attention module. Then we employ the above relational knowledge to train the student model. Besides its simplicity and unified principle, more favorably, there is no restriction in terms of the number of student's attention heads, while most previous work has to guarantee the same head number between teacher and student. Moreover, the fine-grained self-attention relations tend to fully exploit the interaction knowledge learned by Transformer. In addition, we thoroughly examine the layer selection strategy for teacher models, rather than just relying on the last layer as in MINILM. We conduct extensive experiments on compressing both monolingual and multilingual pre-trained models. Experimental results demonstrate that our models 1 distilled from base-size and large-size teachers (BERT, RoBERTa and XLM-R) outperform the state-of-the-art.",
+      "authors": [
+        "Wenhui Wang",
+        "Hangbo Bao",
+        "Shaohan Huang",
+        "Li Dong",
+        "Furu Wei"
+      ],
+      "doi": "10.18653/v1/2021.findings-acl.188",
+      "id": "https://openalex.org/W3174544005",
+      "key": "R2",
+      "source": "openalex",
+      "title": "MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "year": 2021
+    },
+    {
+      "abstract": "Despite exciting progress in pre-training for visual-linguistic (VL) representations, very few aspire to a small VL model. In this paper, we study knowledge distillation (KD) to effectively compress a transformer based large VL model into a small VL model. The major challenge arises from the inconsistent regional visual tokens extracted from different detectors of Teacher and Student, resulting in the misalignment of hidden representations and attention distributions. To address the problem, we retrain and adapt the Teacher by using the same region proposals from Student’s detector while the features are from Teacher’s own object detector. With aligned network inputs, the adapted Teacher is capable of transferring the knowledge through the intermediate representations. Specifically, we use the mean square error loss to mimic the attention distribution inside the transformer block, and present a token-wise noise contrastive loss to align the hidden state by contrasting with negative representations stored in a sample queue. To this end, we show that our proposed distillation significantly improves the performance of small VL models on image captioning and visual question answering tasks. It reaches 120.8 in CIDEr score on COCO captioning, an improvement of 5.1 over its non-distilled counterpart; and an accuracy of 69.8 on VQA 2.0, a 0.8 gain from the baseline. Our extensive experiments and ablations confirm the effectiveness of VL distillation in both pre-training and fine-tuning stages.",
+      "authors": [
+        "Zhiyuan Fang",
+        "Jianfeng Wang",
+        "Xiaowei Hu",
+        "Lijuan Wang",
+        "Yezhou Yang",
+        "Zicheng Liu"
+      ],
+      "doi": "10.1109/iccv48922.2021.00146",
+      "id": "https://openalex.org/W3139732141",
+      "key": "R3",
+      "source": "openalex",
+      "title": "Compressing Visual-linguistic Model via Knowledge Distillation",
+      "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "year": 2021
+    },
+    {
+      "abstract": "In Natural Language Processing (NLP), Transformers have already revolutionized the field by utilizing an attention-based encoder-decoder model. Recently, some pioneering works have employed Transformer-like architectures in Computer Vision (CV) and they have reported outstanding performance of these architectures in tasks such as image classification, object detection, and semantic segmentation. Vision Transformers (ViTs) have demonstrated impressive performance improvements over Convolutional Neural Networks (CNNs) due to their competitive modelling capabilities. However, these architectures demand massive computational resources which makes these models difficult to be deployed in the resource-constrained applications. Many solutions have been developed to combat this issue, such as compressive transformers and compression functions such as dilated convolution, min-max pooling, 1D convolution, etc. Model compression has recently attracted considerable research attention as a potential remedy. A number of model compression methods have been proposed in the literature such as weight quantization, weight multiplexing, pruning and Knowledge Distillation (KD). However, techniques like weight quantization, pruning and weight multiplexing typically involve complex pipelines for performing the compression. KD has been found to be a simple and much effective model compression technique that allows a relatively simple model to perform tasks almost as accurately as a complex model. This paper discusses various approaches based upon KD for effective compression of ViT models. The paper elucidates the role played by KD in reducing the computational and memory requirements of these models. The paper also presents the various challenges faced by ViTs that are yet to be resolved.",
+      "authors": [
+        "Gousia Habib",
+        "Tausifa Jan Saleem",
+        "Brejesh Lall"
+      ],
+      "doi": "10.48550/arxiv.2302.02108",
+      "id": "https://openalex.org/W4319452261",
+      "key": "R4",
+      "source": "openalex",
+      "title": "Knowledge Distillation in Vision Transformers: A Critical Review",
+      "venue": "arXiv",
+      "year": 2023
+    },
+    {
+      "abstract": "In the past few years, transformer-based pre-trained language models have achieved astounding success in both industry and academia. However, the large model size and high run-time latency are serious impediments to applying them in practice, especially on mobile phones and Internet of Things (IoT) devices. To compress the model, considerable literature has grown up around the theme of knowledge distillation (KD) recently. Nevertheless, how KD works in transformer-based models is still unclear. We tease apart the components of KD and propose a unified KD framework. Through the framework, systematic and extensive experiments that spent over 23,000 GPU hours render a comprehensive analysis from the perspectives of knowledge types, matching strategies, width-depth trade-off, initialization, model size, etc. Our empirical results shed light on the distillation in the pre-train language model and with relative significant improvement over previous state-of-the-arts(SOTA). Finally, we provide a best-practice guideline for the KD in transformer-based models.",
+      "authors": [
+        "Chengqiang Lu",
+        "Jianwei Zhang",
+        "Yunfei Chu",
+        "Zhengyu Chen",
+        "Jingren Zhou",
+        "Fei Qing Wu",
+        "Haiqing Chen",
+        "Hongxia Yang"
+      ],
+      "doi": "10.48550/arxiv.2206.14366",
+      "id": "https://openalex.org/W4283769582",
+      "key": "R5",
+      "source": "openalex",
+      "title": "Knowledge Distillation of Transformer-based Language Models Revisited",
+      "venue": "arXiv",
+      "year": 2022
+    },
+    {
+      "abstract": "Pre-trained language models (e.g., BERT (Devlin et al., 2018) and its variants) have achieved remarkable success in varieties of NLP tasks. However, these models usually consist of hundreds of millions of parameters which brings challenges for fine-tuning and online serving in real-life applications due to latency and capacity constraints. In this work, we present a simple and effective approach to compress large Transformer (Vaswani et al., 2017) based pre-trained models, termed as deep self-attention distillation. The small model (student) is trained by deeply mimicking the self-attention module, which plays a vital role in Transformer networks, of the large model (teacher). Specifically, we propose distilling the self-attention module of the last Transformer layer of the teacher, which is effective and flexible for the student. Furthermore, we introduce the scaled dot-product between values in the self-attention module as the new deep self-attention knowledge, in addition to the attention distributions (i.e., the scaled dot-product of queries and keys) that have been used in existing works. Moreover, we show that introducing a teacher assistant (Mirzadeh et al., 2019) also helps the distillation of large pre-trained Transformer models. Experimental results demonstrate that our monolingual model outperforms state-of-the-art baselines in different parameter size of student models. In particular, it retains more than 99% accuracy on SQuAD 2.0 and several GLUE benchmark tasks using 50% of the Transformer parameters and computations of the teacher model. We also obtain competitive results in applying deep self-attention distillation to multilingual pre-trained models.",
+      "authors": [
+        "Wenhui Wang",
+        "Furu Wei",
+        "Li Dong",
+        "Hangbo Bao",
+        "Nan Yang",
+        "Ming Zhou"
+      ],
+      "doi": "10.48550/arxiv.2002.10957",
+      "id": "https://openalex.org/W3101045333",
+      "key": "R6",
+      "source": "openalex",
+      "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+      "venue": "neural information processing systems",
+      "year": 2020
+    },
+    {
+      "abstract": "Despite exciting progress in pre-training for visual-linguistic (VL) representations, very few aspire to a small VL model. In this paper, we study knowledge distillation (KD) to effectively compress a transformer-based large VL model into a small VL model. The major challenge arises from the inconsistent regional visual tokens extracted from different detectors of Teacher and Student, resulting in the misalignment of hidden representations and attention distributions. To address the problem, we retrain and adapt the Teacher by using the same region proposals from Student's detector while the features are from Teacher's own object detector. With aligned network inputs, the adapted Teacher is capable of transferring the knowledge through the intermediate representations. Specifically, we use the mean square error loss to mimic the attention distribution inside the transformer block and present a token-wise noise contrastive loss to align the hidden state by contrasting with negative representations stored in a sample queue. To this end, we show that our proposed distillation significantly improves the performance of small VL models on image captioning and visual question answering tasks. It reaches 120.8 in CIDEr score on COCO captioning, an improvement of 5.1 over its non-distilled counterpart; and an accuracy of 69.8 on VQA 2.0, a 0.8 gain from the baseline. Our extensive experiments and ablations confirm the effectiveness of VL distillation in both pre-training and fine-tuning stages.",
+      "authors": [
+        "Zhiyuan Fang",
+        "Jianfeng Wang",
+        "Xiaowei Hu",
+        "Lijuan Wang",
+        "Yezhou Yang",
+        "Zicheng Liu"
+      ],
+      "doi": "10.48550/arxiv.2104.02096",
+      "id": "https://openalex.org/W3202835515",
+      "key": "R7",
+      "source": "openalex",
+      "title": "Compressing Visual-linguistic Model via Knowledge Distillation",
+      "venue": "arXiv",
+      "year": 2021
+    },
+    {
+      "abstract": "Knowledge distillation becomes a de facto standard to improve the performance of small neural networks. Most of the previous works propose to regress the representational features from the teacher to the student in a one-to-one spatial matching fashion. However, people tend to overlook the fact that, due to the architecture differences, the semantic information on the same spatial location usually vary. This greatly undermines the underlying assumption of the one-to-one distillation approach. To this end, we propose a novel one-to-all spatial matching knowledge distillation approach. Specifically, we allow each pixel of the teacher feature to be distilled to all spatial locations of the student features given its similarity, which is generated from a target-aware transformer. Our approach surpasses the state-of-the-art methods by a significant margin on various computer vision benchmarks, such as ImageNet, Pascal VOC and COCOStuff10k. Code is available at https://github.com/sihaoevery/TaT.",
+      "authors": [
+        "Sihao Lin",
+        "Hongwei Xie",
+        "Bing Wang",
+        "Kaicheng Yu",
+        "Xiaojun Chang",
+        "Xiaodan Liang",
+        "Gang Wang"
+      ],
+      "doi": "10.1109/cvpr52688.2022.01064",
+      "id": "https://openalex.org/W4281489207",
+      "key": "R8",
+      "source": "openalex",
+      "title": "Knowledge Distillation via the Target-aware Transformer",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "year": 2022
+    },
+    {
+      "abstract": "Instance-based semantic segmentation provides detailed per-pixel scene understanding information crucial for both computer vision and robotics applications. However, state-of-the-art approaches such as Mask2Former are computationally expensive and reducing this computational burden while maintaining high accuracy remains challenging. Knowledge distillation has been regarded as a potential way to compress neural networks, but to date limited work has explored how to apply this to distill information from the output queries of a model such as Mask2Former. In this paper, we match the output queries of the student and teacher models to enable a query-based knowledge distillation scheme. We independently match the teacher and the student to the groundtruth and use this to define the teacher to student relationship for knowledge distillation. Using this approach we show that it is possible to perform knowledge distillation where the student models can have a lower number of queries and the backbone can be changed from a Transformer architecture to a convolutional neural network architecture. Experiments on two challenging agricultural datasets, sweet pepper (BUP20) and sugar beet (SB20), and Cityscapes demonstrate the efficacy of our approach. Across the three datasets the student models obtain an average absolute performance improvement in AP of 1.8 and 1.9 points for ResNet-50 and Swin-Tiny backbone respectively. To the best of our knowledge, this is the first work to propose knowledge distillation schemes for instance semantic segmentation with transformer-based models.",
+      "authors": [
+        "Maohui Li",
+        "Michael Halstead",
+        "Chris McCool"
+      ],
+      "doi": "10.1109/cvprw63382.2024.00552",
+      "id": "https://openalex.org/W4402903995",
+      "key": "R9",
+      "source": "openalex",
+      "title": "Knowledge Distillation for Efficient Instance Semantic Segmentation with Transformers",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "year": 2024
+    },
+    {
+      "abstract": "In the past few years, transformers have achieved promising performances on various computer vision tasks. Unfortunately, the immense inference overhead of most existing vision transformers withholds their from being deployed on edge devices such as cell phones and smart watches. Knowledge distillation is a widely used paradigm for compressing cumbersome architectures via transferring information to a compact student. However, most of them are designed for convolutional neural networks (CNNs), which do not fully investigate the character of vision transformer (ViT). In this paper, we utilize the patch-level information and propose a fine-grained manifold distillation method. Specifically, we train a tiny student model to match a pre-trained teacher model in the patch-level manifold space. Then, we decouple the manifold matching loss into three terms with careful design to further reduce the computational costs for the patch relationship. Equipped with the proposed method, a DeiT-Tiny model containing 5M parameters achieves 76.5% top-1 accuracy on ImageNet-1k, which is +2.0% higher than previous distillation approaches. Transfer learning results on other classification benchmarks and downstream vision tasks also demonstrate the superiority of our method over the state-of-the-art algorithms.",
+      "authors": [
+        "Zhiwei Hao",
+        "Jianyuan Guo",
+        "Ding Jia",
+        "Kai Han",
+        "Yehui Tang",
+        "Chao Zhang",
+        "Han Hu",
+        "Yunhe Wang"
+      ],
+      "doi": "10.52202/068431-0666",
+      "id": "https://openalex.org/W7133185110",
+      "key": "R10",
+      "source": "openalex",
+      "title": "Learning Efficient Vision Transformers Via Fine-Grained Manifold Distillation",
+      "venue": "neural information processing systems",
+      "year": 2022
+    },
+    {
+      "abstract": "Pre-trained language models such as BERT have proven to be highly effective for natural language processing (NLP) tasks. However, the high demand for computing resources in training such models hinders their application in practice. In order to alleviate this resource hunger in large-scale model training, we propose a Patient Knowledge Distillation approach to compress an original large model (teacher) into an equally-effective lightweight shallow network (student). Different from previous knowledge distillation methods, which only use the output from the last layer of the teacher network for distillation, our student model patiently learns from multiple intermediate layers of the teacher model for incremental knowledge extraction, following two strategies: (i) PKD-Last: learning from the last k layers; and (ii) PKD-Skip: learning from every k layers. These two patient distillation schemes enable the exploitation of rich information in the teacher’s hidden layers, and encourage the student model to patiently learn from and imitate the teacher through a multi-layer distillation process. Empirically, this translates into improved results on multiple NLP tasks with a significant gain in training efficiency, without sacrificing model accuracy.",
+      "authors": [
+        "Siqi Sun",
+        "Yu Cheng",
+        "Zhe Gan",
+        "Jingjing Liu"
+      ],
+      "doi": "10.18653/v1/d19-1441",
+      "id": "https://openalex.org/W2969515962",
+      "key": "R11",
+      "source": "openalex",
+      "title": "Patient Knowledge Distillation for BERT Model Compression",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2019
+    },
+    {
+      "abstract": "Despite the remarkable performance on various Natural Language Processing (NLP) tasks, the parametric complexity of pretrained language models has remained a major obstacle due to limited computational resources in many practical applications. Techniques such as knowledge distillation, network pruning, and quantization have been developed for language model compression. However, it has remained challenging to achieve an optimal tradeoff between model size and inference accuracy. To address this issue, we propose a novel and efficient uncertainty-driven knowledge distillation compression method for transformer-based pretrained language models. Specifically, we design a method of parameter retention and feedforward network parameter distillation to compress N-stacked transformer modules into one module in the fine-tuning stage. A key innovation of our approach is to add the uncertainty estimation module (UEM) into the student network such that it can guide the student network's feature reconstruction in the latent space (similar to the teacher's). Across multiple datasets in the natural language inference tasks of GLUE, we have achieved more than 95% accuracy of the original BERT, while only using about 50% of the parameters.",
+      "authors": [
+        "Tianyu Huang",
+        "Weisheng Dong",
+        "Fangfang Wu",
+        "Xin Li",
+        "Guangming Shi"
+      ],
+      "doi": "10.1109/taslp.2023.3289303",
+      "id": "https://openalex.org/W4382119231",
+      "key": "R12",
+      "source": "openalex",
+      "title": "Uncertainty-Driven Knowledge Distillation for Language Model Compression",
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "year": 2023
+    },
+    {
+      "abstract": "In recent years, Transformer has become a very popular architecture in deep learning and has also achieved the same state-of-the-art performance as convolutional neural networks on multiple image recognition baselines. Transformer can obtain global perceptual fields through a self-attention mechanism and can enhance the weights of unique discriminable features for image retrieval tasks to improve the retrieval quality. However, Transformer is computationally intensive and finds it difficult to satisfy real-time requirements when used for retrieval tasks. In this paper, we propose a Transformer-based image hash learning framework and compress the constructed framework to perform efficient image retrieval using knowledge distillation. By combining the self-attention mechanism of the Transformer model, the image hash code is enabled to be global and unique. At the same time, this advantage is instilled into the efficient lightweight model by knowledge distillation, thus reducing the computational complexity and having the advantage of an attention mechanism in the Transformer. The experimental results on the MIRFlickr-25K dataset and NUS-WIDE dataset show that our approach can effectively improve the accuracy and efficiency of image retrieval.",
+      "authors": [
+        "Yuanhai Lv",
+        "Chongyan Wang",
+        "Wanteng Yuan",
+        "Xiaohao Qian",
+        "Wujun Yang",
+        "Wanqing Zhao"
+      ],
+      "doi": "10.3390/electronics11182810",
+      "id": "https://openalex.org/W4295106814",
+      "key": "R13",
+      "source": "openalex",
+      "title": "Transformer-Based Distillation Hash Learning for Image Retrieval",
+      "venue": "Electronics",
+      "year": 2022
+    },
+    {
+      "abstract": "Deep and large pre-trained language models (e.g., BERT, GPT-3) are state-of-the-art for various natural language processing tasks. However, the huge size of these models brings challenges to fine-tuning and online deployment due to latency and cost constraints. Existing knowledge distillation methods reduce the model size, but they may encounter difficulties transferring knowledge from the teacher model to the student model due to the limited data from the downstream tasks. In this work, we propose AD^2, a novel and effective data augmentation approach to improving the task-specific knowledge transfer when compressing large pre-trained transformer models. Different from prior methods, AD^2 performs distillation by using an enhanced training set that contains both original inputs and adversarially perturbed samples that mimic the output distribution from the teacher. Experimental results show that this method allows better transfer of knowledge from the teacher to the student during distillation, producing student models that retain 99.6\\% accuracy of the teacher model while outperforming existing task-specific knowledge distillation baselines by 1.2 points on average over a variety of natural language understanding tasks. Moreover, compared with alternative data augmentation methods, such as text-editing-based approaches, AD^2 is up to 28 times faster while achieving comparable or higher accuracy. In addition, when AD^2 is combined with more advanced task-agnostic distillation, we can advance the state-of-the-art performance even more. On top of the encouraging performance, this paper also provides thorough ablation studies and analysis. The discovered interplay between KD and adversarial data augmentation for compressing pre-trained Transformers may further inspire more advanced KD algorithms for compressing even larger scale models.",
+      "authors": [
+        "Minjia Zhang",
+        "Niranjan Uma Naresh",
+        "Yuxiong He"
+      ],
+      "doi": "10.1609/aaai.v36i10.21423",
+      "id": "https://openalex.org/W4283789538",
+      "key": "R14",
+      "source": "openalex",
+      "title": "Adversarial Data Augmentation for Task-Specific Knowledge Distillation of Pre-trained Transformers",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "year": 2022
+    },
+    {
+      "abstract": "Transformers have revolutionized the object detection landscape by introducing DETRs, acclaimed for their simplicity and efficacy. Despite their advantages, the substantial size of these models poses significant challenges for practical deployment, particularly in resource-constrained environments. This paper addresses the challenge of compressing DETR by leveraging knowledge distillation, a technique that holds promise for maintaining model performance while reducing size. A critical aspect of DETRs' performance is their reliance on queries to interpret object representations accurately. Traditional distillation methods often focus exclusively on positive queries, identified through bipartite matching, neglecting the rich information present in hard-negative queries. Our visual analysis indicates that hard-negative queries, focusing on foreground elements, are crucial for enhancing distillation outcomes. To this end, we introduce a novel Group Query Selection strategy, which diverges from traditional query selection in DETR distillation by segmenting queries based on their Generalized Intersection over Union (GIoU) with ground truth objects, thereby uncovering valuable hard-negative queries for distillation. Furthermore, we present the Knowledge Distillation via Query Selection for DETR (QSKD) framework, which incorporates Attention-Guided Feature Distillation (AGFD) and Local Alignment Prediction Distillation (LAPD). These components optimize the distillation process by focusing on the most informative aspects of the teacher model's intermediate features and output. Our comprehensive experimental evaluation of the MS-COCO dataset demonstrates the effectiveness of our approach, significantly improving average precision (AP) across various DETR architectures without incurring substantial computational costs. Specifically, the AP of Conditional DETR ResNet-18 increased from 35.8 to 39.9.",
+      "authors": [
+        "Yi Liu",
+        "Luting Wang",
+        "Zongheng Tang",
+        "Yue Liao",
+        "Yifan Sun",
+        "Lijun Zhang",
+        "Si Liu"
+      ],
+      "doi": "10.48550/arxiv.2409.06443",
+      "id": "https://openalex.org/W4403623801",
+      "key": "R15",
+      "source": "openalex",
+      "title": "Knowledge Distillation via Query Selection for Detection Transformer",
+      "venue": "arXiv",
+      "year": 2024
+    },
+    {
+      "abstract": "In the era of Large Language Models (LLMs), Knowledge Distillation (KD) emerges as a pivotal methodology for transferring advanced capabilities from leading proprietary LLMs, such as GPT-4, to their open-source counterparts like LLaMA and Mistral. Additionally, as open-source LLMs flourish, KD plays a crucial role in both compressing these models, and facilitating their self-improvement by employing themselves as teachers. This paper presents a comprehensive survey of KD's role within the realm of LLM, highlighting its critical function in imparting advanced knowledge to smaller models and its utility in model compression and self-improvement. Our survey is meticulously structured around three foundational pillars: \\textit{algorithm}, \\textit{skill}, and \\textit{verticalization} -- providing a comprehensive examination of KD mechanisms, the enhancement of specific cognitive abilities, and their practical implications across diverse fields. Crucially, the survey navigates the intricate interplay between data augmentation (DA) and KD, illustrating how DA emerges as a powerful paradigm within the KD framework to bolster LLMs' performance. By leveraging DA to generate context-rich, skill-specific training data, KD transcends traditional boundaries, enabling open-source models to approximate the contextual adeptness, ethical alignment, and deep semantic insights characteristic of their proprietary counterparts. This work aims to provide an insightful guide for researchers and practitioners, offering a detailed overview of current methodologies in KD and proposing future research directions. Importantly, we firmly advocate for compliance with the legal terms that regulate the use of LLMs, ensuring ethical and lawful application of KD of LLMs. An associated Github repository is available at https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs.",
+      "authors": [
+        "Xiaohan Xu",
+        "Ming Li",
+        "Chongyang Tao",
+        "Tao Shen",
+        "Reynold Cheng",
+        "Li, Jinyang",
+        "Can Xu",
+        "Dacheng Tao",
+        "Tianyi Zhou"
+      ],
+      "doi": "10.48550/arxiv.2402.13116",
+      "id": "https://openalex.org/W4392019445",
+      "key": "R16",
+      "source": "openalex",
+      "title": "A Survey on Knowledge Distillation of Large Language Models",
+      "venue": "arXiv",
+      "year": 2024
+    },
+    {
+      "abstract": "Semantic segmentation benchmarks in the realm of autonomous driving are dominated by large pre-trained transformers, yet their widespread adoption is impeded by substantial computational costs and prolonged training durations. To lift this constraint, we look at efficient semantic segmentation from a perspective of comprehensive knowledge distillation and aim to bridge the gap between multi-source knowledge extractions and transformer-specific patch embeddings. We put forward the Transformer-based Knowledge Distillation (TransKD) framework which learns compact student transformers by distilling both feature maps and patch embeddings of large teacher transformers, bypassing the long pre-training process and reducing the FLOPs by >85.0%. Specifically, we propose two fundamental modules to realize feature map distillation and patch embedding distillation, respectively: 1) Cross Selective Fusion (CSF) enables knowledge transfer between cross-stage features via channel attention and feature map distillation within hierarchical transformers; 2) Patch Embedding Alignment (PEA) performs dimensional transformation within the patchifying process to facilitate the patch embedding distillation. Furthermore, we introduce two optimization modules to enhance the patch embedding distillation from different perspectives: 1) Global-Local Context Mixer (GL-Mixer) extracts both global and local information of a representative embedding; 2) Embedding Assistant (EA) acts as an embedding method to seamlessly bridge teacher and student models with the teacher’s number of channels. Experiments on Cityscapes, ACDC, NYUv2, and Pascal VOC2012 datasets show that TransKD outperforms state-of-the-art distillation frameworks and rivals the time-consuming pre-training method. The source code is publicly available athttps://github.com/RuipingL/TransKD.",
+      "authors": [
+        "Ruiping Liu",
+        "Kailun Yang",
+        "Alina Roitberg",
+        "Jiaming Zhang",
+        "Kunyu Peng",
+        "Huayao Liu",
+        "Yaonan Wang",
+        "Rainer Stiefelhagen"
+      ],
+      "doi": "10.1109/tits.2024.3455416",
+      "id": "https://openalex.org/W4402742685",
+      "key": "R17",
+      "source": "openalex",
+      "title": "TransKD: Transformer Knowledge Distillation for Efficient Semantic Segmentation",
+      "venue": "IEEE Transactions on Intelligent Transportation Systems",
+      "year": 2024
+    },
+    {
+      "abstract": "Recently, Transformer has achieved state-of-the-art performance in neural machine translation. However, the number of parameters in Transformer is so large that it needs to be compressed before deployed and executed on resource-restricted devices. In this paper, we propose a compressed version of Transformer called Compressed-Transformer. We introduce two techniques, factorizing parameters and block reduction, to compress Transformer model. Consequently, the number of parameters can be reduced by more than 50%. We exploit a stage-wise distillation strategy with the temperature dynamically adjusted in knowledge distillation practice to transfer knowledge from base Transformer (teacher) to Compressed-Transformer (student). A Chinese-to-English (Zh~En) dataset of United Nations Parallel Corpus and a German-to-English (De~En) dataset of Multi30K are used, and the experimental results show that our compressed model achieves BLEU score only slightly lower than uncompressed teacher model. Specially, when the number of parameters is reduced by 59.3%, the student model can achieve BLEU score of 40.69, only 1.64 lower than that of the teacher model, and the inference speed is improved by 17% on Zh~En dataset. The experiments on De~En dataset also achieve the similar results.",
+      "authors": [
+        "Yuan Chen",
+        "Pan, Rong"
+      ],
+      "doi": "10.1145/3443279.3443302",
+      "id": "https://openalex.org/W3128362158",
+      "key": "R18",
+      "source": "openalex",
+      "title": "Compressed-Transformer: Distilling Knowledge from Transformer for Neural Machine Translation",
+      "venue": "International Conference on Natural Language Processing and Information Retrieval (NLPIR)",
+      "year": 2020
+    },
+    {
+      "abstract": "Knowledge distillation (KD) in transformers often faces challenges due to misalignment in the number of attention heads between teacher and student models. Existing methods either require identical head counts or introduce projectors to bridge dimensional gaps, limiting flexibility and efficiency. We propose Squeezing-Heads Distillation (SHD), a novel approach that enables seamless knowledge transfer between models with varying head counts by compressing multi-head attention maps via efficient linear approximation. Unlike prior work, SHD eliminates alignment barriers without additional parameters or architectural modifications. Our method dynamically approximates the combined effect of multiple teacher heads into fewer student heads, preserving fine-grained attention patterns while reducing redundancy. Experiments across language (LLaMA, GPT) and vision (DiT, MDT) generative and vision (DeiT) discriminative tasks demonstrate SHD's effectiveness: it outperforms logit-based and feature-alignment KD baselines, achieving state-of-the-art results in image classification, image generation language fine-tuning, and language pre-training. The key innovations of flexible head compression, projector-free design, and linear-time complexity make SHD a versatile and scalable solution for distilling modern transformers. This work bridges a critical gap in KD, enabling efficient deployment of compact models without compromising performance.",
+      "authors": [
+        "Zhaodong Bing",
+        "Linze Li",
+        "Jiajun Liang"
+      ],
+      "doi": "10.48550/arxiv.2502.07436",
+      "id": "https://openalex.org/W4407424906",
+      "key": "R19",
+      "source": "openalex",
+      "title": "Optimizing Knowledge Distillation in Transformers: Enabling Multi-Head Attention without Alignment Barriers",
+      "venue": "arXiv",
+      "year": 2025
+    },
+    {
+      "abstract": "Vision Transformer (ViT) models have recently drawn much attention in computer vision due to their high model capability. However, ViT models suffer from huge number of parameters, restricting their applicability on devices with limited memory. To alleviate this problem, we propose MiniViT, a new compression framework, which achieves parameter reduction in vision transformers while retaining the same performance. The central idea of MiniViT is to multiplex the weights of consecutive transformer blocks. More specifically, we make the weights shared across layers, while imposing a transformation on the weights to increase diversity. Weight distillation over self-attention is also applied to transfer knowledge from large-scale ViT models to weight-multiplexed compact models. Comprehensive experiments demonstrate the efficacy of MiniViT, showing that it can reduce the size of the pre-trained Swin-B transformer by 48%, while achieving an increase of 1.0% in Top-1 accuracy on ImageNet. Moreover, using a single-layer of parameters, MiniViT is able to compress DeiT-B by 9.7 times from 86M to 9M parameters, without seriously compromising the performance. Finally, we verify the transferability of MiniViT by reporting its performance on downstream benchmarks. Code and models are available at here.",
+      "authors": [
+        "Jinnian Zhang",
+        "Houwen Peng",
+        "Kan Wu",
+        "Mengchen Liu",
+        "Bin Xiao",
+        "Jianlong Fu",
+        "Lu Yuan"
+      ],
+      "doi": "10.1109/cvpr52688.2022.01183",
+      "id": "https://openalex.org/W4312769570",
+      "key": "R20",
+      "source": "openalex",
+      "title": "MiniViT: Compressing Vision Transformers with Weight Multiplexing",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "year": 2022
+    }
+  ],
+  "topic": {
+    "id": "t05",
+    "topic": "knowledge distillation for compressing transformer models"
+  }
+}

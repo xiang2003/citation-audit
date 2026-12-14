@@ -1,0 +1,75 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Chain-of-thought (CoT) via prompting is the de facto method for eliciting reasoning capabilities from large language models (LLMs). But for what kinds of tasks is this extra ``thinking'' really helpful? To analyze this, we conducted a quantitative meta-analysis covering over 100 papers using CoT and ran our own evaluations of 20 datasets across 14 models. Our results show that CoT gives strong performance benefits primarily on tasks involving math or logic, with much smaller gains on other types of tasks. On MMLU, directly generating the answer without CoT leads to almost identical accuracy as CoT unless the question or model's response contains an equals sign, indicating symbolic operations and reasoning. Following this finding, we analyze the behavior of CoT on these problems by separating planning and execution and comparing against tool-augmented LLMs. Much of CoT's gain comes from improving symbolic execution, but it underperforms relative to using a symbolic solver. Our results indicate that CoT can be applied selectively, maintaining performance while saving inference costs. Furthermore, they suggest a need to move beyond prompt-based CoT to new paradigms that better leverage intermediate computation across the whole range of LLM applications.",
+    "authors": [
+     {
+      "authorId": "2150345078",
+      "name": "Z. Sprague"
+     },
+     {
+      "authorId": "2304461507",
+      "name": "Fangcong Yin"
+     },
+     {
+      "authorId": "2261903308",
+      "name": "Juan Diego Rodriguez"
+     },
+     {
+      "authorId": "2285428192",
+      "name": "Dong-Wei Jiang"
+     },
+     {
+      "authorId": "7341605",
+      "name": "Manya Wadhwa"
+     },
+     {
+      "authorId": "2187681933",
+      "name": "Prasann Singhal"
+     },
+     {
+      "authorId": "2309536381",
+      "name": "Xinyu Zhao"
+     },
+     {
+      "authorId": "50183897",
+      "name": "Xi Ye"
+     },
+     {
+      "authorId": "2261742833",
+      "name": "Kyle Mahowald"
+     },
+     {
+      "authorId": "1814094",
+      "name": "Greg Durrett"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2409.12183",
+     "CorpusId": 272708032,
+     "DBLP": "journals/corr/abs-2409-12183",
+     "DOI": "10.48550/arXiv.2409.12183"
+    },
+    "matchScore": 352.61752,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.12183, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "7362b81b808ebafd403eaec6f60a124340d68d71",
+    "title": "To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024
+   }
+  ]
+ }
+}

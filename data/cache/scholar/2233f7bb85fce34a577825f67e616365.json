@@ -1,0 +1,57 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Adaptive Fault-Tolerant Retrieval-Augmented Generation for Multi-Hop Open-Domain Question Answering"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models suffer from factual hallucination and outdated knowledge when handling open-domain question answering. Retrieval-augmented generation has become a mainstream solution, but existing frameworks struggle with mixed queries of varying complexity: they either underperform on multi-hop reasoning tasks due to insufficient retrieval, or incur redundant computation on simple queries. To address this issue, this paper proposes an adaptive fault-tolerant three-stage RAG framework. First, a fine-tuned complexity classifier with 95.5% human-consistent accuracy categorizes queries into simple and complex types, and decomposes complex ones into dependency-aware sub-queries. Second, a dynamic fault-tolerant mechanism with answerability judgment and query expansion is embedded into each sub-query solving process to compensate for retrieval failures. Third, a fusion module integrates intermediate results to generate the final answer for multi-hop queries. Experiments on six mainstream open-domain QA datasets show that the proposed method outperforms the state-of-the-art baseline by 4.6% on average, and maintains strong generalization ability under low-resource settings and different base models.",
+    "authors": [
+     {
+      "authorId": "2268300074",
+      "name": "Pu-Fan Liu"
+     },
+     {
+      "authorId": "2359207057",
+      "name": "Bo Li"
+     },
+     {
+      "authorId": "2222537630",
+      "name": "Shi-Xuan Li"
+     },
+     {
+      "authorId": "34449896",
+      "name": "Xin-Liang Ge"
+     },
+     {
+      "authorId": "2375417508",
+      "name": "Zhong-Yang Ran"
+     },
+     {
+      "authorId": "2504137644",
+      "name": "Kai Li"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 293255033,
+     "DOI": "10.1109/DIS72268.2026.11725720"
+    },
+    "matchScore": 282.4689,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/DIS72268.2026.11725720?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/DIS72268.2026.11725720, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "82d5cc9cace12374864cff8d5753c390e74c50d5",
+    "title": "Adaptive Fault-Tolerant Retrieval-Augmented Generation for Multi-Hop Open-Domain Question Answering",
+    "venue": "Symposium on Designing Interactive Systems",
+    "year": 2026
+   }
+  ]
+ }
+}

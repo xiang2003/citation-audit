@@ -1,0 +1,48 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "BLANC: learning evaluation metrics for MT"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "We introduce BLANC, a family of dynamic, trainable evaluation metrics for machine translation. Flexible, parametrized models can be learned from past data and automatically optimized to correlate well with human judgments for different criteria (e.g. adequacy, fluency) using different correlation measures. Towards this end, we discuss ACS (all common skip-ngrams), a practical algorithm with trainable parameters that estimates reference-candidate translation overlap by computing a weighted sum of all common skip-ngrams in polynomial time. We show that the BLEU and ROUGE metric families are special cases of BLANC, and we compare correlations with human judgments across these three metric families. We analyze the algorithmic complexity of ACS and argue that it is more powerful in modeling both local meaning and sentence-level structure, while offering the same practicality as the established algorithms it generalizes.",
+    "authors": [
+     {
+      "authorId": "1683225",
+      "name": "L. V. Lita"
+     },
+     {
+      "authorId": "1845150",
+      "name": "Monica Rogati"
+     },
+     {
+      "authorId": "1784914",
+      "name": "A. Lavie"
+     }
+    ],
+    "externalIds": {
+     "ACL": "H05-1093",
+     "CorpusId": 7298933,
+     "DBLP": "conf/naacl/LitaRL05",
+     "DOI": "10.3115/1220575.1220668",
+     "MAG": "2141848945"
+    },
+    "matchScore": 185.11652,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/H05-1093, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GOLD",
+     "url": "https://dl.acm.org/doi/pdf/10.3115/1220575.1220668"
+    },
+    "paperId": "7a2afdf19a760a8c9419d00edfa336b42001b2ab",
+    "title": "BLANC: Learning Evaluation Metrics for MT",
+    "venue": "Human Language Technology - The Baltic Perspectiv",
+    "year": 2005
+   }
+  ]
+ }
+}

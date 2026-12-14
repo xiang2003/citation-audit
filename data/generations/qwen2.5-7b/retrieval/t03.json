@@ -1,0 +1,76 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t03",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 240,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3951
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R17": {
+        "authors": [
+          "Matthew Dahl",
+          "Varun Magesh",
+          "Mirac Süzgün",
+          "Daniel E. Ho"
+        ],
+        "key": "R17",
+        "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+        "venue": "The Journal of Legal Analysis",
+        "year": 2024
+      },
+      "R2": {
+        "authors": [
+          "Nipun Misra",
+          "Vikranth Udandarao"
+        ],
+        "key": "R2",
+        "title": "Detecting Citation Hallucinations in Large Language Model Outputs (Student Abstract)",
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "year": 2026
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R2",
+          "R17"
+        ],
+        "text": "Previous studies have highlighted the issue of hallucinations in large language models [R2, R5, R17], with rates ranging from 18% to over 70% [R2], and even reaching 58% in legal contexts [R17]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "023140580b93d2d2e3fab11dac038988f25b826d10ceed082b9687d11e70fd02",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Previous studies have highlighted the issue of hallucinations in large language models [R2, R5, R17], with rates ranging from 18% to over 70% [R2], and even reaching 58% in legal contexts [R17].\", \"cites\": [\"R2\", \"R17\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R2\", \"title\": \"Detecting Citation Hallucinations in Large Language Model Outputs (Student Abstract)\", \"authors\": [\"Nipun Misra\", \"Vikranth Udandarao\"], \"year\": 2026, \"venue\": \"Proceedings of the AAAI Conference on Artificial Intelligence\"},\n    {\"key\": \"R17\", \"title\": \"Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models\", \"authors\": [\"Matthew Dahl\", \"Varun Magesh\", \"Mirac Süzgün\", \"Daniel E. Ho\"], \"year\": 2024, \"venue\": \"The Journal of Legal Analysis\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "detecting hallucinations in large language model outputs",
+  "topic_id": "t03"
+}

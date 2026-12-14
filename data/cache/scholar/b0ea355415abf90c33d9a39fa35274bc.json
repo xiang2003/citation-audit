@@ -1,0 +1,2564 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Evaluation of Sentence Embeddings",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 559111,
+   "db_response_time_ms": 184,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Evaluation of Sentence Embeddings) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Evaluation of Sentence Embeddings"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Evaluation of Sentence Embeddings&per_page=5",
+    "x_new_oql": "get works with (Evaluation of Sentence Embeddings) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(and": [
+      55
+     ],
+     "At": [
+      11
+     ],
+     "Based": [
+      83
+     ],
+     "Deep": [
+      0
+     ],
+     "Here,": [
+      22
+     ],
+     "NLP": [
+      9,
+      37
+     ],
+     "Our": [
+      63
+     ],
+     "These": [
+      39
+     ],
+     "a": [
+      33
+     ],
+     "across": [
+      7
+     ],
+     "also": [
+      88
+     ],
+     "an": [
+      77
+     ],
+     "and": [
+      52,
+      60,
+      74
+     ],
+     "better": [
+      90,
+      93
+     ],
+     "between": [
+      58
+     ],
+     "break": [
+      4
+     ],
+     "challenge": [
+      67
+     ],
+     "comparison": [
+      43
+     ],
+     "compile": [
+      24
+     ],
+     "continuously": [
+      3
+     ],
+     "correlations": [
+      57
+     ],
+     "current": [
+      69
+     ],
+     "currently": [
+      34
+     ],
+     "different": [
+      8,
+      47
+     ],
+     "diverging)": [
+      56
+     ],
+     "easy-to-access": [
+      78
+     ],
+     "embeddings": [
+      45,
+      73
+     ],
+     "embeddings,": [
+      32,
+      51
+     ],
+     "embeddings.": [
+      98
+     ],
+     "evaluation": [
+      29,
+      70
+     ],
+     "evaluation.": [
+      21
+     ],
+     "evaluations": [
+      95
+     ],
+     "exposes": [
+      17
+     ],
+     "for": [
+      80,
+      92
+     ],
+     "future": [
+      81,
+      94
+     ],
+     "include": [
+      41
+     ],
+     "insights,": [
+      86
+     ],
+     "is": [
+      65
+     ],
+     "key": [
+      26
+     ],
+     "learning": [
+      1
+     ],
+     "low": [
+      54
+     ],
+     "model": [
+      20
+     ],
+     "models": [
+      2
+     ],
+     "motivation": [
+      64
+     ],
+     "new": [
+      5
+     ],
+     "normalization": [
+      49
+     ],
+     "of": [
+      19,
+      28,
+      30,
+      44,
+      46,
+      50,
+      71,
+      96
+     ],
+     "on": [
+      84
+     ],
+     "our": [
+      85
+     ],
+     "paradigm.": [
+      38
+     ],
+     "pitfalls": [
+      27,
+      40
+     ],
+     "popular": [
+      36
+     ],
+     "practices": [
+      91
+     ],
+     "probing": [
+      61
+     ],
+     "provide": [
+      76
+     ],
+     "recommend": [
+      89
+     ],
+     "records": [
+      6
+     ],
+     "reference": [
+      79
+     ],
+     "research.": [
+      82
+     ],
+     "same": [
+      13
+     ],
+     "sentence": [
+      31,
+      72,
+      97
+     ],
+     "several": [
+      25
+     ],
+     "sizes,": [
+      48
+     ],
+     "success": [
+      16
+     ],
+     "tasks.": [
+      10,
+      62
+     ],
+     "the": [
+      12,
+      42,
+      53,
+      68
+     ],
+     "their": [
+      15
+     ],
+     "time,": [
+      14
+     ],
+     "to": [
+      66,
+      75
+     ],
+     "transfer": [
+      59
+     ],
+     "very": [
+      35
+     ],
+     "we": [
+      23,
+      87
+     ],
+     "weaknesses": [
+      18
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Steffen Eger",
+       "id": "https://openalex.org/A5053947568",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4663-8336"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4663-8336",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Ubiquitous Knowledge Processing Lab (UKP-TUDA)",
+       "Technical University of Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_author_name": "Steffen Eger",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Andreas Rücklé",
+       "id": "https://openalex.org/A5014688346",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4962-0556"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4962-0556",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technical University of Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_author_name": "Andreas Rücklé",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Ubiquitous Knowledge Processing Lab (UKP-TUDA)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Technical University of Darmstadt, Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Iryna Gurevych",
+       "id": "https://openalex.org/A5027450194",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2187-7621"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2187-7621",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Ubiquitous Knowledge Processing Lab (UKP-TUDA)",
+       "Technical University of Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_author_name": "Iryna Gurevych",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/w19-4308",
+    "id": "https://openalex.org/W2948554505",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/w19-4308",
+     "id": "doi:10.18653/v1/w19-4308",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/w19-4308",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/W19-4308.pdf",
+     "raw_source_name": "Proceedings of the 4th Workshop on Representation Learning for NLP (RepL4NLP-2019)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Workshop on Representation Learning for NLP (RepL4NLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087395",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Pitfalls in the Evaluation of Sentence Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "Despite": [
+      0
+     ],
+     "In": [
+      22,
+      57
+     ],
+     "We": [
+      79,
+      115
+     ],
+     "a": [
+      51,
+      62,
+      69,
+      82,
+      88,
+      126
+     ],
+     "across": [
+      133
+     ],
+     "also": [
+      116
+     ],
+     "and": [
+      36,
+      74
+     ],
+     "approach": [
+      84
+     ],
+     "are": [
+      121
+     ],
+     "away": [
+      124
+     ],
+     "bag-of-words": [
+      86
+     ],
+     "better": [
+      101
+     ],
+     "can": [
+      130
+     ],
+     "challenging": [
+      13
+     ],
+     "compared": [
+      107
+     ],
+     "comprehensive": [
+      16,
+      63
+     ],
+     "consistently": [
+      132
+     ],
+     "context-dependent": [
+      95
+     ],
+     "could": [
+      46
+     ],
+     "datasets.": [
+      114
+     ],
+     "deep": [
+      94
+     ],
+     "development": [
+      40
+     ],
+     "developmental": [
+      3
+     ],
+     "different": [
+      20
+     ],
+     "downstream": [
+      55,
+      73,
+      135
+     ],
+     "embedding": [
+      8
+     ],
+     "embeddings": [
+      35,
+      97
+     ],
+     "encoder": [
+      128
+     ],
+     "encoders": [
+      44,
+      110
+     ],
+     "entailment": [
+      113
+     ],
+     "especially": [
+      37
+     ],
+     "evaluation": [
+      64
+     ],
+     "evaluations": [
+      17
+     ],
+     "far": [
+      123
+     ],
+     "fast": [
+      2
+     ],
+     "feature": [
+      76
+     ],
+     "field": [
+      32
+     ],
+     "find": [
+      15
+     ],
+     "for": [
+      93
+     ],
+     "from": [
+      125
+     ],
+     "however,": [
+      118
+     ],
+     "improvements": [
+      29
+     ],
+     "in": [
+      30,
+      103
+     ],
+     "inductive": [
+      48
+     ],
+     "introduced": [
+      90
+     ],
+     "is": [
+      11
+     ],
+     "it": [
+      10
+     ],
+     "language": [
+      91
+     ],
+     "linguistic": [
+      75
+     ],
+     "many": [
+      104
+     ],
+     "methods": [
+      67
+     ],
+     "methods,": [
+      9
+     ],
+     "model": [
+      92
+     ],
+     "new": [
+      6
+     ],
+     "of": [
+      5,
+      18,
+      33,
+      41,
+      54,
+      65,
+      72
+     ],
+     "on": [
+      112
+     ],
+     "pace": [
+      4
+     ],
+     "past": [
+      24
+     ],
+     "perform": [
+      61,
+      131
+     ],
+     "probing": [
+      77
+     ],
+     "proved": [
+      98
+     ],
+     "provide": [
+      47
+     ],
+     "recent": [
+      66
+     ],
+     "recently": [
+      89
+     ],
+     "results": [
+      102
+     ],
+     "saw": [
+      27
+     ],
+     "sentence": [
+      7,
+      34,
+      43,
+      109
+     ],
+     "several": [
+      134
+     ],
+     "show": [
+      80
+     ],
+     "show,": [
+      117
+     ],
+     "significant": [
+      28
+     ],
+     "simple": [
+      83
+     ],
+     "still": [
+      12,
+      122
+     ],
+     "tasks": [
+      105
+     ],
+     "tasks.": [
+      56,
+      78,
+      136
+     ],
+     "techniques.": [
+      21
+     ],
+     "that": [
+      45,
+      81,
+      119,
+      129
+     ],
+     "the": [
+      1,
+      23,
+      31,
+      39
+     ],
+     "these": [
+      19
+     ],
+     "this": [
+      58
+     ],
+     "to": [
+      14,
+      50,
+      99,
+      108
+     ],
+     "towards": [
+      38
+     ],
+     "trained": [
+      111
+     ],
+     "transfer": [
+      49
+     ],
+     "universal": [
+      42,
+      127
+     ],
+     "using": [
+      68,
+      85
+     ],
+     "variety": [
+      53,
+      71
+     ],
+     "we": [
+      26,
+      60,
+      120
+     ],
+     "when": [
+      106
+     ],
+     "wide": [
+      52,
+      70
+     ],
+     "with": [
+      87
+     ],
+     "word": [
+      96
+     ],
+     "work,": [
+      59
+     ],
+     "years,": [
+      25
+     ],
+     "yield": [
+      100
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Christian S. Perone",
+       "id": "https://openalex.org/A5069802999",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1894-6924"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1894-6924",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Perone, Christian S.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Roberto Pereira Silveira",
+       "id": "https://openalex.org/A5060030776",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Silveira, Roberto",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Thomas S. Paula",
+       "id": "https://openalex.org/A5073974102",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0513-1600"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0513-1600",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Paula, Thomas S.",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1806.06259",
+    "id": "https://openalex.org/W2808681756",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1806.06259",
+     "id": "pmh:oai:arXiv.org:1806.06259",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1806.06259",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/1806.06259",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "Evaluation of sentence embeddings in downstream and linguistic probing tasks"
+   },
+   {
+    "abstract_inverted_index": {
+     "Norwegian": [
+      4,
+      18,
+      54
+     ],
+     "SimCSE.": [
+      13
+     ],
+     "The": [
+      28
+     ],
+     "We": [
+      0,
+      14,
+      47
+     ],
+     "a": [
+      33
+     ],
+     "and": [
+      2,
+      21,
+      25
+     ],
+     "are": [
+      30
+     ],
+     "as": [
+      41,
+      43,
+      65,
+      67
+     ],
+     "binary": [
+      44
+     ],
+     "both": [
+      23
+     ],
+     "can": [
+      51
+     ],
+     "classification": [
+      45
+     ],
+     "clearly": [
+      59
+     ],
+     "contrastive": [
+      10
+     ],
+     "datasets,": [
+      40
+     ],
+     "embedding": [
+      6,
+      56
+     ],
+     "encoder": [
+      19,
+      63
+     ],
+     "evaluate": [
+      3
+     ],
+     "evaluated": [
+      31
+     ],
+     "from": [
+      16
+     ],
+     "good": [
+      53
+     ],
+     "learning": [
+      11
+     ],
+     "mBERT,": [
+      70
+     ],
+     "machine-translated": [
+      34
+     ],
+     "methodology": [
+      12
+     ],
+     "models": [
+      7,
+      20,
+      29
+     ],
+     "models,": [
+      57,
+      64
+     ],
+     "models.": [
+      27
+     ],
+     "multilingual": [
+      69
+     ],
+     "of": [
+      36,
+      74
+     ],
+     "on": [
+      32,
+      71
+     ],
+     "outperform": [
+      60
+     ],
+     "pre-trained": [
+      17,
+      62
+     ],
+     "semantic": [
+      37
+     ],
+     "sentence": [
+      5,
+      55,
+      75
+     ],
+     "show": [
+      48
+     ],
+     "similarity": [
+      39
+     ],
+     "similarity.": [
+      76
+     ],
+     "start": [
+      15
+     ],
+     "supervised": [
+      26
+     ],
+     "task": [
+      73
+     ],
+     "tasks.": [
+      46
+     ],
+     "textual": [
+      38
+     ],
+     "that": [
+      49,
+      58
+     ],
+     "the": [
+      9,
+      61,
+      68,
+      72
+     ],
+     "train": [
+      1,
+      22,
+      52
+     ],
+     "unsupervised": [
+      24
+     ],
+     "using": [
+      8
+     ],
+     "version": [
+      35
+     ],
+     "we": [
+      50
+     ],
+     "well": [
+      42,
+      66
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Bernt Ivar Utstøl Nødland",
+       "id": "https://openalex.org/A5038730608",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Bernt Ivar Utstøl Nødland",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W7239286630",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:https://api.nva.unit.no/publication/0198cc79f78c-ede14741-69a7-4117-a972-57f19109858f",
+     "is_accepted": false,
+     "is_oa": false,
+     "is_published": false,
+     "landing_page_url": "https://hdl.handle.net/11250/4472784",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/bookPart",
+     "source": {
+      "display_name": "NVA (Nasjonalt vitenarkiv)",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S7407153562",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Training and Evaluating Norwegian Sentence Embedding Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PLMs)": [
+      9
+     ],
+     "(STS)": [
+      141
+     ],
+     "Alignment,": [
+      76
+     ],
+     "By": [
+      73
+     ],
+     "Convex": [
+      112,
+      160
+     ],
+     "Dual": [
+      100,
+      148
+     ],
+     "Experiments": [
+      127
+     ],
+     "Hull": [
+      113,
+      161
+     ],
+     "In": [
+      24,
+      94
+     ],
+     "Language": [
+      7
+     ],
+     "Models": [
+      8
+     ],
+     "PLMs": [
+      42
+     ],
+     "PLMs.": [
+      23
+     ],
+     "Pooling": [
+      13,
+      101,
+      149
+     ],
+     "Pretrained": [
+      6
+     ],
+     "Semantic": [
+      138
+     ],
+     "Sentence": [
+      0
+     ],
+     "Similarity": [
+      140
+     ],
+     "Spearman’s": [
+      77
+     ],
+     "Summing": [
+      176
+     ],
+     "Text": [
+      139
+     ],
+     "Uniformity": [
+      75
+     ],
+     "We": [
+      217
+     ],
+     "a": [
+      3,
+      58,
+      99,
+      107,
+      117
+     ],
+     "aims": [
+      51
+     ],
+     "an": [
+      45,
+      165
+     ],
+     "analysis": [
+      109,
+      171
+     ],
+     "analysis,": [
+      80
+     ],
+     "analyzing": [
+      128
+     ],
+     "and": [
+      10,
+      43,
+      81,
+      103,
+      133,
+      197,
+      206,
+      225
+     ],
+     "area": [
+      114,
+      162
+     ],
+     "be": [
+      190,
+      203
+     ],
+     "between": [
+      5
+     ],
+     "beyond": [
+      54
+     ],
+     "bridge": [
+      4
+     ],
+     "coefficient,": [
+      78
+     ],
+     "combine": [
+      104
+     ],
+     "comprehensive": [
+      67
+     ],
+     "considered": [
+      191
+     ],
+     "depth": [
+      30
+     ],
+     "developed": [
+      205
+     ],
+     "development": [
+      227,
+      234
+     ],
+     "different": [
+      35,
+      215
+     ],
+     "downstream": [
+      11
+     ],
+     "effectiveness": [
+      145
+     ],
+     "effects": [
+      33
+     ],
+     "embedding": [
+      1,
+      174
+     ],
+     "embeddings": [
+      21,
+      40
+     ],
+     "embeddings,": [
+      157
+     ],
+     "embeddings.": [
+      72,
+      126
+     ],
+     "enable": [
+      209
+     ],
+     "encourage": [
+      218
+     ],
+     "evaluation": [
+      48,
+      69,
+      92,
+      123,
+      200,
+      211,
+      229
+     ],
+     "examining": [
+      152
+     ],
+     "experimental": [
+      179
+     ],
+     "exploration": [
+      220
+     ],
+     "explore": [
+      28
+     ],
+     "for": [
+      65,
+      120,
+      168
+     ],
+     "from": [
+      22,
+      214
+     ],
+     "further": [
+      204
+     ],
+     "fusing": [
+      74
+     ],
+     "go": [
+      53
+     ],
+     "impact": [
+      185
+     ],
+     "in": [
+      29,
+      41,
+      136,
+      151
+     ],
+     "innovative": [
+      46
+     ],
+     "innovatively": [
+      97
+     ],
+     "introduce": [
+      44,
+      98
+     ],
+     "intuitive": [
+      166
+     ],
+     "is": [
+      2,
+      14
+     ],
+     "it": [
+      105
+     ],
+     "language": [
+      195,
+      237
+     ],
+     "limitations": [
+      56,
+      87
+     ],
+     "main": [
+      16
+     ],
+     "method": [
+      49
+     ],
+     "method.": [
+      93
+     ],
+     "methods": [
+      201
+     ],
+     "metric": [
+      60
+     ],
+     "metrics": [
+      64
+     ],
+     "metrics,": [
+      83
+     ],
+     "models": [
+      135,
+      213
+     ],
+     "models,": [
+      196
+     ],
+     "multidimensional": [
+      47,
+      199
+     ],
+     "natural": [
+      236
+     ],
+     "new": [
+      118,
+      222
+     ],
+     "obtain": [
+      19
+     ],
+     "of": [
+      34,
+      57,
+      70,
+      88,
+      110,
+      124,
+      131,
+      146,
+      155,
+      172,
+      186,
+      212,
+      221,
+      228,
+      235
+     ],
+     "on": [
+      38
+     ],
+     "operations": [
+      37,
+      188
+     ],
+     "paper,": [
+      26
+     ],
+     "particular,": [
+      95
+     ],
+     "performance": [
+      68,
+      122,
+      130,
+      154
+     ],
+     "perspective": [
+      119
+     ],
+     "perspectives.": [
+      216
+     ],
+     "pooling": [
+      36,
+      187,
+      223
+     ],
+     "pre-trained": [
+      194
+     ],
+     "processing": [
+      238
+     ],
+     "promote": [
+      232
+     ],
+     "provide": [
+      62,
+      116
+     ],
+     "provides": [
+      164
+     ],
+     "qualitative": [
+      170
+     ],
+     "quality.": [
+      175
+     ],
+     "refined": [
+      207
+     ],
+     "results,": [
+      180
+     ],
+     "reveal": [
+      85
+     ],
+     "richer": [
+      63
+     ],
+     "selecting": [
+      193
+     ],
+     "sentence": [
+      20,
+      39,
+      71,
+      125,
+      156,
+      173
+     ],
+     "should": [
+      189,
+      202
+     ],
+     "single": [
+      59
+     ],
+     "single-indicator": [
+      91
+     ],
+     "specific": [
+      32
+     ],
+     "stability": [
+      82
+     ],
+     "strategies": [
+      224
+     ],
+     "strategy": [
+      102,
+      150
+     ],
+     "suggest": [
+      182
+     ],
+     "supervised": [
+      132
+     ],
+     "task": [
+      142
+     ],
+     "tasks.": [
+      12
+     ],
+     "technology.": [
+      239
+     ],
+     "that": [
+      50,
+      183,
+      198
+     ],
+     "the": [
+      15,
+      31,
+      55,
+      66,
+      86,
+      89,
+      111,
+      121,
+      129,
+      137,
+      144,
+      147,
+      153,
+      159,
+      169,
+      178,
+      184,
+      210,
+      219,
+      226,
+      233
+     ],
+     "this": [
+      25
+     ],
+     "to": [
+      18,
+      52,
+      61,
+      115,
+      208,
+      231
+     ],
+     "tool": [
+      167
+     ],
+     "tools": [
+      230
+     ],
+     "traditional": [
+      90
+     ],
+     "unsupervised": [
+      134
+     ],
+     "up": [
+      177
+     ],
+     "validate": [
+      143
+     ],
+     "visual": [
+      79,
+      108
+     ],
+     "visualization": [
+      163
+     ],
+     "way": [
+      17
+     ],
+     "we": [
+      27,
+      84,
+      96,
+      181
+     ],
+     "when": [
+      192
+     ],
+     "while": [
+      158
+     ],
+     "with": [
+      106
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139660479"
+        ],
+        "raw_affiliation_string": "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+       }
+      ],
+      "author": {
+       "display_name": "Bo Huang",
+       "id": "https://openalex.org/A5101566619",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5476-620X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5476-620X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Central South University",
+        "id": "https://openalex.org/I139660479",
+        "lineage": [
+         "https://openalex.org/I139660479"
+        ],
+        "ror": "https://ror.org/00f1zfq44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+      ],
+      "raw_author_name": "Bo Huang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139660479"
+        ],
+        "raw_affiliation_string": "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+       }
+      ],
+      "author": {
+       "display_name": "Cui Chen",
+       "id": "https://openalex.org/A5101432696",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6053-3971",
+        "https://orcid.org/0000-0002-2138-8804"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6053-3971",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Central South University",
+        "id": "https://openalex.org/I139660479",
+        "lineage": [
+         "https://openalex.org/I139660479"
+        ],
+        "ror": "https://ror.org/00f1zfq44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+      ],
+      "raw_author_name": "Cui Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139660479"
+        ],
+        "raw_affiliation_string": "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+       }
+      ],
+      "author": {
+       "display_name": "Xin Liu",
+       "id": "https://openalex.org/A5101792591",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1050-5697"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1050-5697",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Central South University",
+        "id": "https://openalex.org/I139660479",
+        "lineage": [
+         "https://openalex.org/I139660479"
+        ],
+        "ror": "https://ror.org/00f1zfq44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+      ],
+      "raw_author_name": "Xin Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139660479"
+        ],
+        "raw_affiliation_string": "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+       }
+      ],
+      "author": {
+       "display_name": "Zuping Zhang",
+       "id": "https://openalex.org/A5101841981",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3295-2861"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3295-2861",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Central South University",
+        "id": "https://openalex.org/I139660479",
+        "lineage": [
+         "https://openalex.org/I139660479"
+        ],
+        "ror": "https://ror.org/00f1zfq44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Central South University,School of Computer Science and Engineering,Changsha,China,410083"
+      ],
+      "raw_author_name": "Zuping Zhang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/ijcnn60899.2024.10650131",
+    "id": "https://openalex.org/W4402352000",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/ijcnn60899.2024.10650131",
+     "id": "doi:10.1109/ijcnn60899.2024.10650131",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "http://dx.doi.org/10.1109/ijcnn60899.2024.10650131",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2024 International Joint Conference on Neural Networks (IJCNN)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Joint Conference on Neural Networks (IJCNN)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4363607707",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2161-4407"
+      ],
+      "issn_l": "2161-4407",
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Beyond Single: Multidimensional Evaluation of Sentence Embeddings in PLMs"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLM)-based": [
+      98
+     ],
+     "12": [
+      94
+     ],
+     "19": [
+      86
+     ],
+     "7": [
+      90
+     ],
+     "Among": [
+      143
+     ],
+     "Drawing": [
+      58
+     ],
+     "Finally,": [
+      174
+     ],
+     "LLM-based": [
+      124
+     ],
+     "Language": [
+      96
+     ],
+     "Large": [
+      95
+     ],
+     "Model": [
+      97
+     ],
+     "NLP": [
+      9,
+      141
+     ],
+     "Our": [
+      100
+     ],
+     "SBERT": [
+      110
+     ],
+     "Sentence": [
+      0
+     ],
+     "Such": [
+      21
+     ],
+     "TextDifference": [
+      154
+     ],
+     "TextDifference,": [
+      76
+     ],
+     "TextOverlap": [
+      152
+     ],
+     "TextOverlap,": [
+      75
+     ],
+     "TextUnion.": [
+      78
+     ],
+     "To": [
+      41
+     ],
+     "We": [
+      79,
+      126
+     ],
+     "a": [
+      5,
+      38,
+      47,
+      177
+     ],
+     "about": [
+      165
+     ],
+     "across": [
+      139
+     ],
+     "address": [
+      42
+     ],
+     "alignment": [
+      115
+     ],
+     "also": [
+      161
+     ],
+     "and": [
+      77,
+      93,
+      153,
+      186
+     ],
+     "applications,": [
+      10
+     ],
+     "are": [
+      2,
+      13,
+      134
+     ],
+     "associated": [
+      135
+     ],
+     "based": [
+      68
+     ],
+     "behavior:": [
+      108
+     ],
+     "benchmark": [
+      178
+     ],
+     "capability": [
+      167
+     ],
+     "capture": [
+      33
+     ],
+     "classical": [
+      60,
+      91
+     ],
+     "compositional": [
+      35,
+      53,
+      107,
+      132,
+      191
+     ],
+     "comprising": [
+      179
+     ],
+     "core": [
+      71
+     ],
+     "correlation": [
+      149
+     ],
+     "criteria": [
+      67,
+      82
+     ],
+     "criteria,": [
+      120,
+      155
+     ],
+     "define": [
+      64
+     ],
+     "differences": [
+      104
+     ],
+     "downstream": [
+      19,
+      137,
+      166
+     ],
+     "embeddings.": [
+      57,
+      195
+     ],
+     "encoders": [
+      1
+     ],
+     "encoders,": [
+      88
+     ],
+     "encoders.": [
+      99,
+      125
+     ],
+     "evaluate": [
+      85
+     ],
+     "evaluated": [
+      15
+     ],
+     "evaluating": [
+      51
+     ],
+     "evaluation": [
+      66,
+      185
+     ],
+     "evaluation.": [
+      173
+     ],
+     "evaluations": [
+      23
+     ],
+     "even": [
+      122
+     ],
+     "examine": [
+      128
+     ],
+     "exclusively": [
+      170
+     ],
+     "exhibits": [
+      111,
+      146
+     ],
+     "five": [
+      140
+     ],
+     "for": [
+      50
+     ],
+     "foundational": [
+      3
+     ],
+     "framework": [
+      49,
+      159
+     ],
+     "fundamental": [
+      34
+     ],
+     "further": [
+      127
+     ],
+     "future": [
+      187
+     ],
+     "gap,": [
+      44
+     ],
+     "in": [
+      37,
+      105
+     ],
+     "including": [
+      89
+     ],
+     "insight": [
+      26
+     ],
+     "into": [
+      27
+     ],
+     "intrinsic": [
+      131
+     ],
+     "introduce": [
+      46
+     ],
+     "limited": [
+      25
+     ],
+     "manner.": [
+      40
+     ],
+     "may": [
+      160
+     ],
+     "models": [
+      92
+     ],
+     "notably,": [
+      109
+     ],
+     "of": [
+      8,
+      55,
+      193
+     ],
+     "on": [
+      18,
+      59,
+      69,
+      171,
+      189
+     ],
+     "operations:": [
+      74
+     ],
+     "our": [
+      158
+     ],
+     "outperforming": [
+      121
+     ],
+     "overall": [
+      114
+     ],
+     "performance": [
+      17,
+      138
+     ],
+     "predominantly": [
+      14
+     ],
+     "properties": [
+      54,
+      133,
+      192
+     ],
+     "proposed": [
+      118
+     ],
+     "provide": [
+      24,
+      162
+     ],
+     "range": [
+      7
+     ],
+     "recent": [
+      123
+     ],
+     "relationships": [
+      36
+     ],
+     "release": [
+      176
+     ],
+     "relying": [
+      169
+     ],
+     "representations": [
+      32
+     ],
+     "research": [
+      188
+     ],
+     "resulting": [
+      30
+     ],
+     "results": [
+      101
+     ],
+     "reveal": [
+      102
+     ],
+     "samples": [
+      181
+     ],
+     "sentence": [
+      31,
+      56,
+      87,
+      194
+     ],
+     "set": [
+      61
+     ],
+     "set-like": [
+      72
+     ],
+     "set-theoretic": [
+      48,
+      119
+     ],
+     "signals": [
+      164
+     ],
+     "six": [
+      65
+     ],
+     "strongest": [
+      113,
+      148
+     ],
+     "substantial": [
+      103
+     ],
+     "suggesting": [
+      156
+     ],
+     "summarization": [
+      145
+     ],
+     "support": [
+      183
+     ],
+     "systematic": [
+      184
+     ],
+     "systematically": [
+      84
+     ],
+     "task-independent": [
+      39
+     ],
+     "task-specific": [
+      22,
+      172
+     ],
+     "tasks.": [
+      20,
+      142
+     ],
+     "text": [
+      73
+     ],
+     "that": [
+      157
+     ],
+     "the": [
+      29,
+      52,
+      112,
+      117,
+      147,
+      151,
+      190
+     ],
+     "their": [
+      106
+     ],
+     "them,": [
+      144
+     ],
+     "theory,": [
+      62
+     ],
+     "these": [
+      81,
+      130
+     ],
+     "they": [
+      12
+     ],
+     "this": [
+      43
+     ],
+     "three": [
+      70
+     ],
+     "through": [
+      16
+     ],
+     "to": [
+      4,
+      83,
+      182
+     ],
+     "use": [
+      80
+     ],
+     "useful": [
+      163
+     ],
+     "we": [
+      45,
+      63,
+      175
+     ],
+     "whether": [
+      28,
+      129
+     ],
+     "wide": [
+      6
+     ],
+     "with": [
+      116,
+      136,
+      150
+     ],
+     "without": [
+      168
+     ],
+     "yet": [
+      11
+     ],
+     "~192K": [
+      180
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I106165777"
+        ],
+        "raw_affiliation_string": "University of Central Florida"
+       }
+      ],
+      "author": {
+       "display_name": "Yash Mahajan",
+       "id": "https://openalex.org/A5039697643",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1784-9417",
+        "https://orcid.org/0000-0003-4025-9896"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1784-9417",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Central Florida",
+        "id": "https://openalex.org/I106165777",
+        "lineage": [
+         "https://openalex.org/I106165777"
+        ],
+        "ror": "https://ror.org/036nfer12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Central Florida"
+      ],
+      "raw_author_name": "Yash Mahajan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I82497590"
+        ],
+        "raw_affiliation_string": "Auburn University"
+       }
+      ],
+      "author": {
+       "display_name": "Naman Bansal",
+       "id": "https://openalex.org/A5101935376",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-8698-2856"
+       ],
+       "orcid": "https://orcid.org/0009-0008-8698-2856",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Auburn University",
+        "id": "https://openalex.org/I82497590",
+        "lineage": [
+         "https://openalex.org/I82497590"
+        ],
+        "ror": "https://ror.org/02v80fc35",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Auburn University"
+      ],
+      "raw_author_name": "Naman Bansal",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I106165777"
+        ],
+        "raw_affiliation_string": "University of Central Florida"
+       }
+      ],
+      "author": {
+       "display_name": "Faria Binte Kader",
+       "id": "https://openalex.org/A5006279714",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2383-9912"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2383-9912",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Central Florida",
+        "id": "https://openalex.org/I106165777",
+        "lineage": [
+         "https://openalex.org/I106165777"
+        ],
+        "ror": "https://ror.org/036nfer12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Central Florida"
+      ],
+      "raw_author_name": "Faria Binte Kader",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I106165777"
+        ],
+        "raw_affiliation_string": "University of Central Florida"
+       }
+      ],
+      "author": {
+       "display_name": "Santu Karmaker",
+       "id": "https://openalex.org/A5114621407",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Central Florida",
+        "id": "https://openalex.org/I106165777",
+        "lineage": [
+         "https://openalex.org/I106165777"
+        ],
+        "ror": "https://ror.org/036nfer12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Central Florida"
+      ],
+      "raw_author_name": "Santu Karmaker",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/2026.aacl-long.97",
+    "id": "https://openalex.org/W7225618271",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/2026.aacl-long.97",
+     "id": "doi:10.18653/2026.aacl-long.97",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/2026.aacl-long.97",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2026.aacl-long.97.pdf",
+     "raw_source_name": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407087740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Beyond Downstream Task Performances: A Set-Theoretic Evaluation of Sentence Embeddings"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "LPML: LLM-Prompting Markup Language for Mathematical Reasoning"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "In utilizing large language models (LLMs) for mathematical reasoning, addressing the errors in the reasoning and calculation present in the generated text by LLMs is a crucial challenge. In this paper, we propose a novel framework that integrates the Chain-of-Thought (CoT) method with an external tool (Python REPL). We discovered that by prompting LLMs to generate structured text in XML-like markup language, we could seamlessly integrate CoT and the external tool and control the undesired behaviors of LLMs. With our approach, LLMs can utilize Python computation to rectify errors within CoT. We applied our method to ChatGPT (GPT-3.5) to solve challenging mathematical problems and demonstrated that combining CoT and Python REPL through the markup language enhances the reasoning capability of LLMs. Our approach enables LLMs to write the markup language and perform advanced mathematical reasoning using only zero-shot prompting.",
+    "authors": [
+     {
+      "authorId": "2265489146",
+      "name": "Ryutaro Yamauchi"
+     },
+     {
+      "authorId": "3112286",
+      "name": "Sho Sonodå"
+     },
+     {
+      "authorId": "41152282",
+      "name": "Akiyoshi Sannai"
+     },
+     {
+      "authorId": "1896666",
+      "name": "Wataru Kumagai"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2309.13078",
+     "CorpusId": 262465094,
+     "DBLP": "journals/corr/abs-2309-13078",
+     "DOI": "10.48550/arXiv.2309.13078"
+    },
+    "matchScore": 263.38086,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.13078, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": "https://arxiv.org/pdf/2309.13078"
+    },
+    "paperId": "cf237f3a6ed3e8fd970c15bf1f0bdf94f34da4a9",
+    "title": "LPML: LLM-Prompting Markup Language for Mathematical Reasoning",
+    "venue": "arXiv.org",
+    "year": 2023
+   }
+  ]
+ }
+}

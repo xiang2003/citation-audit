@@ -1,0 +1,297 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "The Hallucination Problem in Generative Models Y. Gal",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.6354339",
+     "abstract": "<jats:p>This study develops and systematically evaluates quantitative metrics for detecting hallucinations in generative models, including large language models (LLMs) and multi-modal AI systems. While generative systems demonstrate remarkable fluency and contextual reasoning, they frequently produce hallucinations-outputs that are syntactically coherent yet factually inaccurate or semantically distorted. To address the absence of standardized and scalable detection methods, we comparatively evaluate four quantitative metrics: Factual Consistency Score (FCS), Semantic Divergence (SD), Multi-Modal Coherence (MMC), and confidence-based uncertainty indicators. Experiments are conducted across heterogeneous datasets comprising scientific summaries, news articles, structured reports, and image-text outputs. Results show that metric effectiveness varies by domain and modality. FCS demonstrates strong alignment with expert human judgment in text-centric tasks (r = 0.87), whereas MMC substantially improves detection in multi-modal contexts, reducing misclassification by 18%. Semantic Divergence captures nuanced distortions not identified by surface-level fact matching, while confidence-based indicators reveal calibration-related limitations. A hybrid framework integrating complementary metrics achieves the highest agreement with human evaluators (r = 0.92) and the lowest false positive rate (8%). The findings provide a robust quantitative foundation for reproducible hallucination assessment and reliability benchmarking in generative AI systems.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-9180-8562",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Kevin",
+       "given": "Jason",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "&lt;p&gt;Quantitative Metrics for Hallucination Detection in Generative Models&lt;/p&gt;"
+     ]
+    },
+    {
+     "DOI": "10.52202/079017-0982",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Jesson",
+       "given": "Andrew",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Beltran-Velez",
+       "given": "Nicolas",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Chu",
+       "given": "Quentin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Karlekar",
+       "given": "Sweta",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Kossen",
+       "given": "Jannik",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Gal",
+       "given": "Yarin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Cunningham",
+       "given": "John",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Blei",
+       "given": "David",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Advances in Neural Information Processing Systems 37"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Estimating the Hallucination Rate of Generative AI"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5118420",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Gwon",
+       "given": "Hyeon Jeong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Yoo",
+       "given": "Youngjae",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Lee",
+       "given": "Jee Yeon",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "title": [
+      "Improving Generative Ai Reliability: A Qualitative Study of Hallucination in Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.26434/chemrxiv-2025-nl9gl",
+     "abstract": "<jats:p>Inverse problems, where we seek the values of inputs to a model that lead to a desired set of outputs, are a challenges subset of problems in science and engineering. In this work we demonstrate the use of two generative AI methods to solve inverse problems. We compare this approach to two more conventional approaches that use a forward model with nonlinear programming, and the use of a backward model. We illustrate each method on a dataset obtained from a simple remote instrument that has three inputs: the setting of the red, green and blue channels of an RGB LED. We focus on several outputs from a light sensor that measures intensity at 445 nm, 515 nm, 590 nm, and 630 nm. The specific problem we solve is identifying inputs that lead to a specific intensity in three of those channels. We show that generative models can be used to solve this kind of inverse problem, and they have some advantages over the conventional approaches.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-2625-9232",
+       "affiliation": [
+        {
+         "id": [
+          {
+           "asserted-by": "publisher",
+           "id": "https://ror.org/05x2bcf33",
+           "id-type": "ROR"
+          }
+         ],
+         "name": "Carnegie Mellon University",
+         "place": [
+          "United States"
+         ]
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Kitchin",
+       "given": "John",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        7
+       ]
+      ]
+     },
+     "title": [
+      "Solving an inverse problem with generative models"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.7219578",
+     "abstract": "<jats:p>Hallucination in generative AI is often understood as a model-level failure involving inaccurate, unsupported, or fabricated outputs. While this view remains important, it is insufficient to explain why such outputs acquire institutional consequences when used in professional advice, evaluation, organizational decision-making, or other contexts in which justification, verification, judgment, and responsibility are required. This paper proposes the Hallucination-Institutional Nexus (HIN) as a conceptual framework for analyzing this transition. It first introduces the YMCK framework, which understands AI-mediated output as emerging through the interaction of Yardstick, Metacognition, Cognition, and Knowledge under specific contextual conditions. On this basis, HIN is defined as the structural interface at which AI-generated outputs become institutionally significant by entering regimes of evaluation, verification, judgment, and responsibility. This paper complements, rather than replaces, technical research on hallucination. The paper argues that, in institutional contexts, hallucination should not be understood solely as a model-level error, but as an evaluative and institutional misalignment between AI-generated output and the institutional structures in which that output is used as grounds for action or judgment. Mitigation therefore requires not only model-level improvement, but also institutional calibration: the adjustment of evaluation criteria, verification procedures, stopping conditions, responsibility boundaries, and recordable processes before AI-generated output is connected to institutional judgment. The paper concludes that hallucination should be understood as a structural signal indicating the need to calibrate the institutional conditions under which generative AI is evaluated and used.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-3853-6593",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Takata",
+       "given": "Hayato",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Hallucination in Generative AI as Evaluative and Institutional Misalignment: The Hallucination-Institutional Nexus and Institutional Calibration"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 1991481
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

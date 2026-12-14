@@ -1,0 +1,220 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Parameter-efficient fine-tuning of large language models (LLMs) Jiaqing Li",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1515/9781501520587-007",
+     "container-title": [
+      "Large Language Models"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        14
+       ]
+      ]
+     },
+     "title": [
+      "Chapter 6: LLMs and Fine-Tuning"
+     ]
+    },
+    {
+     "DOI": "10.21275/sr24228092614",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Vangalapat",
+       "given": "Tharakesavulu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "International Journal of Science and Research (IJSR)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        1
+       ]
+      ]
+     },
+     "title": [
+      "Fine-Tuning Large Language Models with Domain-Specific Data: A Comprehensive Analysis of Parameter-Efficient Methods and Performance Optimization"
+     ]
+    },
+    {
+     "DOI": "10.66693/mathai.1009",
+     "abstract": "<jats:p>Parameter-Efficient Fine-Tuning (PEFT) is essential for adapting Large Language Models (LLMs) under resource constraints, yet existing methods often treat initialization and optimization as separate concerns. This paper introduces OLoRA+, a novel hybrid approach that synergistically combines the structural stability of Orthonormal Low-Rank Adaptation (OLoRA) with the accelerated convergence of LoRA+. By initializing adapter matrices via QR decomposition of pre-trained weights and applying differential learning rates to the upstream and downstream projection matrices, OLoRA+ aims to enhance both stability and feature learning speed. We evaluated the method on the LLMs models using a subset of the Alpaca instruction-following dataset. Empirical results demonstrate that OLoRA+ consistently outperforms the standard OLoRA baseline across Evaluation Loss, BLEU, and ROUGE metrics without incurring additional computational costs. Crucially important that our analysis uncovers two distinct effective learning regimes: a ”Refinement” strategy (learning rate ratio λ &lt; 1) that optimizes the initial orthonormal basis, and an ”Exploration” strategy (λ&gt;1) that seeks new parameter directions. These findings suggest that OLoRA+ offers a more versatile and robust framework for efficient LLM adaptation than its predecessors.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Samariddin",
+       "given": "Samariddin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Mathematics &amp; AI"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        22
+       ]
+      ]
+     },
+     "title": [
+      "OLORA+: A HYBRID APPROACH TO PARAMETER- EFFICIENT FINE-TUNING OF LARGE LANGUAGE MODELS"
+     ]
+    },
+    {
+     "DOI": "10.59628/jast.v4i1.2248",
+     "abstract": "<jats:p>Recent advancements in Natural Language Processing (NLP) and Text-to-SQL systems have enabled easier interaction with relational databases. However, most solutions focus on English, leaving Arabic underrepresented. This study addresses that gap by fine-tuning the Llama-3-SQLCoder model to convert Arabic text into correct and executable SQL, enabling non-technical users to work with databases without learning SQL syntax. We enhanced the model using Low-Rank Adaptation (LoRA) and Unsloth, training it on Arabic questions paired with SQL queries from the Northwind database. To support low-resource environments, the model was converted to the GGUF format, reducing computational requirements while preserving performance. Evaluation results showed an execution accuracy of 90.24% and a validity rate of 97.56%, outperforming the zero-shot baseline (44% and 80%). The model also achieved an Exact Match score of 32% and an F1 score of 0.83, compared to 12% and 0.61 for the baseline. These findings demonstrate that LoRA and Unsloth are effective for adapting SQL-specialized models to Arabic. Despite these improvements, the system still struggles with complex nested queries and dialectal variations, indicating areas for future work. Overall, this study contributes to narrowing the gap between Arabic and other languages in Text-to-SQL research and improves database accessibility for non-technical users.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Taj",
+       "given": "Mohammed",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Zayed",
+       "given": "Mohammed",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Alhetar",
+       "given": "Abdulwahid",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Rajeh",
+       "given": "Mohammed",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Al-Sharafi",
+       "given": "Mohammed Abbas",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Munassar",
+       "given": "Basem Abdulrhman",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "مجلة جامعة صنعاء للعلوم التطبيقية والتكنولوجيا"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        29
+       ]
+      ]
+     },
+     "title": [
+      "Enabling Arabic Database Querying via Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.1515/9781501520938-007",
+     "container-title": [
+      "Large Language Models for Developers"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        16
+       ]
+      ]
+     },
+     "title": [
+      "Chapter 5: Fine-Tuning LLMs (1)"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 385984
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,2818 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Efficient Adaptation of Pretrained Transformers for Abstractive Summarization",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 27339,
+   "db_response_time_ms": 155,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Efficient Adaptation of Pretrained Transformers for Abstractive Summarization) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Efficient Adaptation of Pretrained Transformers for Abstractive Summarization"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Efficient Adaptation of Pretrained Transformers for Abstractive Summarization&per_page=5",
+    "x_new_oql": "get works with (Efficient Adaptation of Pretrained Transformers for Abstractive Summarization) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Finally,": [
+      86
+     ],
+     "In": [
+      44
+     ],
+     "Large-scale": [
+      0
+     ],
+     "We": [
+      66
+     ],
+     "Whether": [
+      17
+     ],
+     "a": [
+      10
+     ],
+     "abstractive": [
+      72,
+      111
+     ],
+     "achieved": [
+      93
+     ],
+     "achieving": [
+      75
+     ],
+     "adapted": [
+      22
+     ],
+     "adapting": [
+      53
+     ],
+     "and": [
+      63,
+      102
+     ],
+     "architectures.": [
+      43
+     ],
+     "are": [
+      34,
+      92,
+      106
+     ],
+     "art": [
+      80
+     ],
+     "as": [
+      30,
+      58
+     ],
+     "be": [
+      20
+     ],
+     "been": [
+      27
+     ],
+     "by": [
+      94
+     ],
+     "can": [
+      19
+     ],
+     "datasets,": [
+      74
+     ],
+     "datasets.": [
+      112
+     ],
+     "domain-adaptive": [
+      64
+     ],
+     "effectively": [
+      21
+     ],
+     "efficiently": [
+      52
+     ],
+     "embeddings": [
+      62
+     ],
+     "existing": [
+      39
+     ],
+     "explored,": [
+      29
+     ],
+     "fewer": [
+      100
+     ],
+     "focused": [
+      97
+     ],
+     "for": [
+      23,
+      51
+     ],
+     "has": [
+      6,
+      26
+     ],
+     "however,": [
+      25
+     ],
+     "improvements": [
+      8,
+      91,
+      105
+     ],
+     "integrated": [
+      37
+     ],
+     "into": [
+      38
+     ],
+     "language": [
+      4,
+      14,
+      56
+     ],
+     "learned": [
+      32
+     ],
+     "learning": [
+      1
+     ],
+     "less": [
+      28,
+      35
+     ],
+     "models": [
+      5,
+      57
+     ],
+     "more": [
+      96,
+      107,
+      110
+     ],
+     "natural": [
+      13
+     ],
+     "neural": [
+      40
+     ],
+     "new": [
+      76
+     ],
+     "of": [
+      2,
+      12,
+      78,
+      84
+     ],
+     "on": [
+      9,
+      70,
+      82,
+      109
+     ],
+     "performance": [
+      81,
+      104
+     ],
+     "pretrained": [
+      54
+     ],
+     "producing": [
+      95
+     ],
+     "production": [
+      42
+     ],
+     "pronounced": [
+      108
+     ],
+     "propose": [
+      48
+     ],
+     "representations": [
+      33
+     ],
+     "seamlessly": [
+      36
+     ],
+     "show": [
+      88
+     ],
+     "solutions": [
+      50,
+      69
+     ],
+     "source": [
+      61
+     ],
+     "state": [
+      77
+     ],
+     "summaries": [
+      98
+     ],
+     "summarization": [
+      73
+     ],
+     "summarization,": [
+      24
+     ],
+     "summarizers:": [
+      60
+     ],
+     "superfluous": [
+      101
+     ],
+     "tasks.": [
+      16
+     ],
+     "test": [
+      67
+     ],
+     "text": [
+      41,
+      59
+     ],
+     "that": [
+      89,
+      103
+     ],
+     "the": [
+      31,
+      79
+     ],
+     "them.": [
+      85
+     ],
+     "these": [
+      68,
+      90
+     ],
+     "they": [
+      18
+     ],
+     "this": [
+      45
+     ],
+     "three": [
+      71
+     ],
+     "training.": [
+      65
+     ],
+     "transformer": [
+      3,
+      55
+     ],
+     "two": [
+      49,
+      83
+     ],
+     "understanding": [
+      15
+     ],
+     "variety": [
+      11
+     ],
+     "we": [
+      47,
+      87
+     ],
+     "with": [
+      99
+     ],
+     "work,": [
+      46
+     ],
+     "yielded": [
+      7
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "Allen School of Computer Science & Engineering, University of Washington, Seattle, WA"
+       }
+      ],
+      "author": {
+       "display_name": "Andrew Hoang",
+       "id": "https://openalex.org/A5165972960",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen School of Computer Science & Engineering, University of Washington, Seattle, WA"
+      ],
+      "raw_author_name": "Hoang, Andrew",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for Artificial Intelligence , Seattle , WA"
+       }
+      ],
+      "author": {
+       "display_name": "Antoine Bosselut",
+       "id": "https://openalex.org/A5088410008",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8968-9649"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8968-9649",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for Artificial Intelligence , Seattle , WA"
+      ],
+      "raw_author_name": "Bosselut, Antoine",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research, Redmond, WA"
+       }
+      ],
+      "author": {
+       "display_name": "Aslı Çelikyılmaz",
+       "id": "https://openalex.org/A5030468199",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, Redmond, WA"
+      ],
+      "raw_author_name": "Celikyilmaz, Asli",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for Artificial Intelligence , Seattle , WA"
+       }
+      ],
+      "author": {
+       "display_name": "Yejin Choi",
+       "id": "https://openalex.org/A5102992157",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3032-5378"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3032-5378",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for Artificial Intelligence , Seattle , WA"
+      ],
+      "raw_author_name": "Choi, Yejin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1906.00138",
+    "id": "https://openalex.org/W2947686949",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1906.00138",
+     "id": "pmh:oai:arXiv.org:1906.00138",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1906.00138",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1906.00138",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Efficient Adaptation of Pretrained Transformers for Abstractive Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(QFTS)": [
+      4
+     ],
+     "A": [
+      23
+     ],
+     "Extensive": [
+      115
+     ],
+     "For": [
+      92
+     ],
+     "Given": [
+      57
+     ],
+     "In": [
+      42
+     ],
+     "QFTS": [
+      84,
+      134
+     ],
+     "Query-Focused": [
+      1
+     ],
+     "Summarization": [
+      3
+     ],
+     "Text": [
+      2
+     ],
+     "The": [
+      0
+     ],
+     "a": [
+      51,
+      66,
+      97,
+      138,
+      146
+     ],
+     "abstractive": [
+      80,
+      130
+     ],
+     "across": [
+      145
+     ],
+     "adaptation": [
+      55
+     ],
+     "adaptation,": [
+      94
+     ],
+     "address": [
+      46
+     ],
+     "addressing": [
+      27
+     ],
+     "aims": [
+      6
+     ],
+     "and": [
+      89,
+      112,
+      150
+     ],
+     "apply": [
+      96
+     ],
+     "approach": [
+      124
+     ],
+     "article,": [
+      44
+     ],
+     "at": [
+      7
+     ],
+     "automatic": [
+      149
+     ],
+     "based": [
+      18
+     ],
+     "both": [
+      87
+     ],
+     "building": [
+      8
+     ],
+     "by": [
+      49
+     ],
+     "challenge": [
+      25,
+      48
+     ],
+     "data": [
+      36
+     ],
+     "datasets": [
+      119,
+      144
+     ],
+     "distant": [
+      113
+     ],
+     "document(s)": [
+      17
+     ],
+     "domain": [
+      54,
+      93
+     ],
+     "effective": [
+      127
+     ],
+     "evaluation": [
+      152
+     ],
+     "experiments": [
+      116
+     ],
+     "exploring": [
+      50
+     ],
+     "for": [
+      37,
+      82,
+      86,
+      132
+     ],
+     "generate": [
+      11,
+      79
+     ],
+     "generating": [
+      129
+     ],
+     "given": [
+      21
+     ],
+     "human": [
+      151
+     ],
+     "in": [
+      26,
+      65,
+      128,
+      142
+     ],
+     "including": [
+      106
+     ],
+     "is": [
+      30,
+      125
+     ],
+     "key": [
+      24
+     ],
+     "labeled": [
+      35
+     ],
+     "lack": [
+      32
+     ],
+     "language": [
+      71
+     ],
+     "large": [
+      34
+     ],
+     "learning,": [
+      108,
+      111
+     ],
+     "metrics.": [
+      153
+     ],
+     "model.": [
+      41
+     ],
+     "models": [
+      64,
+      77,
+      105
+     ],
+     "multi-document": [
+      90
+     ],
+     "natural": [
+      70
+     ],
+     "new": [
+      139
+     ],
+     "of": [
+      14,
+      33,
+      53,
+      61,
+      69,
+      99,
+      148
+     ],
+     "on": [
+      19,
+      117
+     ],
+     "our": [
+      122
+     ],
+     "pre-trained": [
+      62,
+      102
+     ],
+     "processing": [
+      72
+     ],
+     "proposed": [
+      123
+     ],
+     "query.": [
+      22
+     ],
+     "range": [
+      68
+     ],
+     "recent": [
+      59
+     ],
+     "result": [
+      141
+     ],
+     "scenarios.": [
+      91
+     ],
+     "series": [
+      52
+     ],
+     "set": [
+      147
+     ],
+     "setting": [
+      137
+     ],
+     "several": [
+      143
+     ],
+     "show": [
+      120
+     ],
+     "single-document": [
+      88
+     ],
+     "six": [
+      118
+     ],
+     "state-of-the-art": [
+      140
+     ],
+     "success": [
+      60
+     ],
+     "such": [
+      76
+     ],
+     "summaries": [
+      81,
+      131
+     ],
+     "summarization": [
+      40,
+      104
+     ],
+     "summary": [
+      13
+     ],
+     "supervised": [
+      110
+     ],
+     "supervision.": [
+      114
+     ],
+     "systems": [
+      9
+     ],
+     "task": [
+      5,
+      29,
+      85,
+      135
+     ],
+     "tasks,": [
+      73
+     ],
+     "techniques": [
+      100
+     ],
+     "techniques.": [
+      56
+     ],
+     "text": [
+      16
+     ],
+     "that": [
+      10,
+      121
+     ],
+     "the": [
+      12,
+      15,
+      20,
+      31,
+      39,
+      58,
+      83,
+      133
+     ],
+     "this": [
+      28,
+      43,
+      47
+     ],
+     "to": [
+      78
+     ],
+     "training": [
+      38
+     ],
+     "transfer": [
+      107
+     ],
+     "transformer": [
+      63
+     ],
+     "transformer-based": [
+      103
+     ],
+     "using": [
+      101
+     ],
+     "utilize": [
+      75
+     ],
+     "variety": [
+      98
+     ],
+     "very": [
+      126
+     ],
+     "we": [
+      45,
+      74,
+      95
+     ],
+     "weakly": [
+      109
+     ],
+     "while": [
+      136
+     ],
+     "wide": [
+      67
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I192455969"
+        ],
+        "raw_affiliation_string": "Dialpad Canada Inc., Information Retrieval and Knowledge Management Research Lab, York University. tahmedge@cse.yorku.ca"
+       }
+      ],
+      "author": {
+       "display_name": "Md Tahmid Rahman Laskar",
+       "id": "https://openalex.org/A5069546450",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-7880-299X"
+       ],
+       "orcid": "https://orcid.org/0009-0001-7880-299X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "York University",
+        "id": "https://openalex.org/I192455969",
+        "lineage": [
+         "https://openalex.org/I192455969"
+        ],
+        "ror": "https://ror.org/05fq50484",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Dialpad Canada Inc., Information Retrieval and Knowledge Management Research Lab, York University. tahmedge@cse.yorku.ca"
+      ],
+      "raw_author_name": "Md Tahmid Rahman Laskar",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I192455969"
+        ],
+        "raw_affiliation_string": "School of Information Technology, York University. enamulh@yorku.ca"
+       }
+      ],
+      "author": {
+       "display_name": "Enamul Hoque",
+       "id": "https://openalex.org/A5067722075",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9789-6645"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9789-6645",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "York University",
+        "id": "https://openalex.org/I192455969",
+        "lineage": [
+         "https://openalex.org/I192455969"
+        ],
+        "ror": "https://ror.org/05fq50484",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Technology, York University. enamulh@yorku.ca"
+      ],
+      "raw_author_name": "Enamul Hoque",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I192455969"
+        ],
+        "raw_affiliation_string": "Information Retrieval and Knowledge Management Research Lab, York University. jhuang@yorku.ca"
+       }
+      ],
+      "author": {
+       "display_name": "Jimmy Xiangji Huang",
+       "id": "https://openalex.org/A5000409439",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1292-1491"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1292-1491",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "York University",
+        "id": "https://openalex.org/I192455969",
+        "lineage": [
+         "https://openalex.org/I192455969"
+        ],
+        "ror": "https://ror.org/05fq50484",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Information Retrieval and Knowledge Management Research Lab, York University. jhuang@yorku.ca"
+      ],
+      "raw_author_name": "Jimmy Xiangji Huang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1162/coli_a_00434",
+    "id": "https://openalex.org/W4220732108",
+    "primary_location": {
+     "doi": "https://doi.org/10.1162/coli_a_00434",
+     "id": "doi:10.1162/coli_a_00434",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1162/coli_a_00434",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": "https://direct.mit.edu/coli/article-pdf/48/2/279/2029099/coli_a_00434.pdf",
+     "raw_source_name": "Computational Linguistics",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Computational Linguistics",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S155526855",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0891-2017",
+       "1530-9312"
+      ],
+      "issn_l": "0891-2017",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "ccf-b",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Domain Adaptation with Pre-trained Transformers for Query-Focused Abstractive Text Summarization"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I151746483"
+        ],
+        "raw_affiliation_string": "University of Waterloo, Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210109712",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam and Max Planck Institute for Informatics SYNTHESIS LECTURES ON HUMAN LANGUAGE TECHNOLOGIES"
+       }
+      ],
+      "author": {
+       "display_name": "Jimmy Lin",
+       "id": "https://openalex.org/A5082997975",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0661-7189"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0661-7189",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA",
+       "DE",
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Waterloo",
+        "id": "https://openalex.org/I151746483",
+        "lineage": [
+         "https://openalex.org/I151746483"
+        ],
+        "ror": "https://ror.org/01aff2v68",
+        "type": "education"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Max Planck Institute for Informatics",
+        "id": "https://openalex.org/I4210109712",
+        "lineage": [
+         "https://openalex.org/I149899117",
+         "https://openalex.org/I4210109712"
+        ],
+        "ror": "https://ror.org/01w19ak89",
+        "type": "facility"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Waterloo, Canada",
+       "University of Amsterdam and Max Planck Institute for Informatics SYNTHESIS LECTURES ON HUMAN LANGUAGE TECHNOLOGIES"
+      ],
+      "raw_author_name": "Jimmy Lin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I151746483"
+        ],
+        "raw_affiliation_string": "University of Waterloo, Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210109712",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam and Max Planck Institute for Informatics SYNTHESIS LECTURES ON HUMAN LANGUAGE TECHNOLOGIES"
+       }
+      ],
+      "author": {
+       "display_name": "Rodrigo Frassetto Nogueira",
+       "id": "https://openalex.org/A5030647281",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2600-6035"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2600-6035",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA",
+       "DE",
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Waterloo",
+        "id": "https://openalex.org/I151746483",
+        "lineage": [
+         "https://openalex.org/I151746483"
+        ],
+        "ror": "https://ror.org/01aff2v68",
+        "type": "education"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Max Planck Institute for Informatics",
+        "id": "https://openalex.org/I4210109712",
+        "lineage": [
+         "https://openalex.org/I149899117",
+         "https://openalex.org/I4210109712"
+        ],
+        "ror": "https://ror.org/01w19ak89",
+        "type": "facility"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Waterloo, Canada",
+       "University of Amsterdam and Max Planck Institute for Informatics SYNTHESIS LECTURES ON HUMAN LANGUAGE TECHNOLOGIES"
+      ],
+      "raw_author_name": "Rodrigo Nogueira",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210109712",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam and Max Planck Institute for Informatics, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210109712",
+         "https://openalex.org/I887064364"
+        ],
+        "raw_affiliation_string": "University of Amsterdam and Max Planck Institute for Informatics SYNTHESIS LECTURES ON HUMAN LANGUAGE TECHNOLOGIES"
+       }
+      ],
+      "author": {
+       "display_name": "Andrew Yates",
+       "id": "https://openalex.org/A5059489981",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5970-880X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5970-880X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE",
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Max Planck Institute for Informatics",
+        "id": "https://openalex.org/I4210109712",
+        "lineage": [
+         "https://openalex.org/I149899117",
+         "https://openalex.org/I4210109712"
+        ],
+        "ror": "https://ror.org/01w19ak89",
+        "type": "facility"
+       },
+       {
+        "country_code": "NL",
+        "display_name": "University of Amsterdam",
+        "id": "https://openalex.org/I887064364",
+        "lineage": [
+         "https://openalex.org/I887064364"
+        ],
+        "ror": "https://ror.org/04dkp9463",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Amsterdam and Max Planck Institute for Informatics, USA",
+       "University of Amsterdam and Max Planck Institute for Informatics SYNTHESIS LECTURES ON HUMAN LANGUAGE TECHNOLOGIES"
+      ],
+      "raw_author_name": "Andrew Yates",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/978-3-031-02181-7",
+    "id": "https://openalex.org/W3208821253",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/978-3-031-02181-7",
+     "id": "doi:10.1007/978-3-031-02181-7",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/978-3-031-02181-7",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Synthesis Lectures on Human Language Technologies",
+     "raw_type": "book",
+     "source": {
+      "display_name": "Synthesis lectures on human language technologies",
+      "host_organization": "https://openalex.org/P4310322570",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310322570"
+      ],
+      "host_organization_lineage_names": [
+       "Morgan & Claypool Publishers"
+      ],
+      "host_organization_name": "Morgan & Claypool Publishers",
+      "id": "https://openalex.org/S4210203380",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1947-4040",
+       "1947-4059"
+      ],
+      "issn_l": "1947-4040",
+      "listed_in": [
+       "cwts-core"
+      ],
+      "type": "book series"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Pretrained Transformers for Text Ranking: BERT and Beyond"
+   },
+   {
+    "abstract_inverted_index": {
+     "(MAG).": [
+      98
+     ],
+     "(a": [
+      57
+     ],
+     "(applications": [
+      45
+     ],
+     "Adaptation": [
+      96
+     ],
+     "BERT": [
+      6,
+      91,
+      101,
+      122,
+      171
+     ],
+     "CMU-MOSEI": [
+      146
+     ],
+     "CMU-MOSI": [
+      144,
+      176
+     ],
+     "Fine-tuning": [
+      18,
+      152
+     ],
+     "Gate": [
+      97
+     ],
+     "In": [
+      83,
+      136
+     ],
+     "It": [
+      111
+     ],
+     "MAG": [
+      99
+     ],
+     "MAG-BERT": [
+      153
+     ],
+     "MAG-XLNet": [
+      155,
+      178
+     ],
+     "Multimodal": [
+      95
+     ],
+     "NLP": [
+      61,
+      191
+     ],
+     "NLP.": [
+      17
+     ],
+     "On": [
+      174
+     ],
+     "Pre-trained": [
+      67
+     ],
+     "Recent": [
+      0
+     ],
+     "Transformer-based": [
+      1
+     ],
+     "While": [
+      35
+     ],
+     "XLNet": [
+      93,
+      103
+     ],
+     "XLNet,": [
+      8
+     ],
+     "XLNet.": [
+      173
+     ],
+     "XLNet;": [
+      124
+     ],
+     "a": [
+      116,
+      125
+     ],
+     "accept": [
+      75,
+      105
+     ],
+     "achieves": [
+      179
+     ],
+     "achieving": [
+      31
+     ],
+     "acoustic": [
+      134
+     ],
+     "acoustic.": [
+      82
+     ],
+     "allows": [
+      100
+     ],
+     "an": [
+      88
+     ],
+     "analysis": [
+      160,
+      183
+     ],
+     "analysis.": [
+      151
+     ],
+     "and": [
+      7,
+      81,
+      92,
+      102,
+      123,
+      133,
+      145,
+      154,
+      172
+     ],
+     "applications": [
+      44
+     ],
+     "area": [
+      59
+     ],
+     "as": [
+      165,
+      167
+     ],
+     "attachment": [
+      89
+     ],
+     "baselines": [
+      164
+     ],
+     "been": [
+      27
+     ],
+     "boosts": [
+      157
+     ],
+     "by": [
+      114
+     ],
+     "called": [
+      94
+     ],
+     "commonly": [
+      142
+     ],
+     "communication).": [
+      66
+     ],
+     "community.": [
+      192
+     ],
+     "components": [
+      73
+     ],
+     "conditioned": [
+      129
+     ],
+     "contextual": [
+      2,
+      21
+     ],
+     "data": [
+      108
+     ],
+     "dataset,": [
+      177
+     ],
+     "datasets": [
+      25,
+      147
+     ],
+     "disciplines": [
+      15
+     ],
+     "does": [
+      112
+     ],
+     "don't": [
+      69
+     ],
+     "downstream.": [
+      34
+     ],
+     "during": [
+      109
+     ],
+     "experiments,": [
+      138
+     ],
+     "extra": [
+      77
+     ],
+     "face-to-face": [
+      65
+     ],
+     "fine-tuning": [
+      36,
+      169
+     ],
+     "fine-tuning.": [
+      110
+     ],
+     "first": [
+      187
+     ],
+     "focused": [
+      62
+     ],
+     "for": [
+      42,
+      54,
+      148,
+      185
+     ],
+     "generating": [
+      115
+     ],
+     "growing": [
+      58
+     ],
+     "has": [
+      26
+     ],
+     "have": [
+      9,
+      70
+     ],
+     "human-level": [
+      180
+     ],
+     "in": [
+      13,
+      60,
+      189
+     ],
+     "including": [
+      5
+     ],
+     "internal": [
+      119
+     ],
+     "is": [
+      40,
+      51,
+      128
+     ],
+     "it": [
+      50
+     ],
+     "key": [
+      29
+     ],
+     "language": [
+      48,
+      56
+     ],
+     "language-only": [
+      168
+     ],
+     "lexical": [
+      43
+     ],
+     "modalities": [
+      78
+     ],
+     "modalities.": [
+      135
+     ],
+     "modality),": [
+      49
+     ],
+     "modeling": [
+      64
+     ],
+     "models": [
+      22,
+      39,
+      68
+     ],
+     "multimodal": [
+      55,
+      106,
+      149,
+      181
+     ],
+     "multiple": [
+      14
+     ],
+     "necessary": [
+      72
+     ],
+     "nonverbal": [
+      107
+     ],
+     "not": [
+      52
+     ],
+     "of": [
+      79,
+      121,
+      170
+     ],
+     "on": [
+      23,
+      63,
+      130
+     ],
+     "only": [
+      47
+     ],
+     "our": [
+      137
+     ],
+     "over": [
+      162
+     ],
+     "paper,": [
+      85
+     ],
+     "performance": [
+      12,
+      33,
+      161,
+      184
+     ],
+     "pre-trained": [
+      38
+     ],
+     "previous": [
+      163
+     ],
+     "proposed": [
+      87
+     ],
+     "representation": [
+      120
+     ],
+     "representations,": [
+      4
+     ],
+     "sentiment": [
+      150,
+      159,
+      182
+     ],
+     "shift": [
+      117,
+      126
+     ],
+     "shown": [
+      10
+     ],
+     "significantly": [
+      156
+     ],
+     "so": [
+      113
+     ],
+     "state-of-the-art": [
+      11
+     ],
+     "straight-forward": [
+      41
+     ],
+     "study": [
+      140
+     ],
+     "superior": [
+      32
+     ],
+     "task-specific": [
+      24
+     ],
+     "that": [
+      127
+     ],
+     "the": [
+      19,
+      28,
+      71,
+      131,
+      141,
+      158,
+      175,
+      186,
+      190
+     ],
+     "these": [
+      37
+     ],
+     "this": [
+      84
+     ],
+     "time": [
+      188
+     ],
+     "to": [
+      30,
+      74,
+      90,
+      104,
+      118
+     ],
+     "trained": [
+      20
+     ],
+     "trivial": [
+      53
+     ],
+     "two": [
+      76
+     ],
+     "used": [
+      143
+     ],
+     "vision": [
+      80
+     ],
+     "visual": [
+      132
+     ],
+     "we": [
+      86,
+      139
+     ],
+     "well": [
+      166
+     ],
+     "with": [
+      46
+     ],
+     "within": [
+      16
+     ],
+     "word": [
+      3
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5388228"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University of Rochester, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Wasifur Rahman",
+       "id": "https://openalex.org/A5007498361",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9736-442X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9736-442X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Rochester",
+        "id": "https://openalex.org/I5388228",
+        "lineage": [
+         "https://openalex.org/I5388228"
+        ],
+        "ror": "https://ror.org/022kthw22",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Rochester, USA"
+      ],
+      "raw_author_name": "Wasifur Rahman",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5388228"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University of Rochester, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Md Kamrul Hasan",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Rochester",
+        "id": "https://openalex.org/I5388228",
+        "lineage": [
+         "https://openalex.org/I5388228"
+        ],
+        "ror": "https://ror.org/022kthw22",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Rochester, USA"
+      ],
+      "raw_author_name": "Md Kamrul Hasan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5388228"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University of Rochester, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Sangwu Lee",
+       "id": "https://openalex.org/A5040815133",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3930-3079"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3930-3079",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Rochester",
+        "id": "https://openalex.org/I5388228",
+        "lineage": [
+         "https://openalex.org/I5388228"
+        ],
+        "ror": "https://ror.org/022kthw22",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Rochester, USA"
+      ],
+      "raw_author_name": "Sangwu Lee",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, SCS, CMU, USA"
+       }
+      ],
+      "author": {
+       "display_name": "AmirAli Bagher Zadeh",
+       "id": "https://openalex.org/A5071618613",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, SCS, CMU, USA"
+      ],
+      "raw_author_name": "AmirAli Bagher Zadeh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, SCS, CMU, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Chengfeng Mao",
+       "id": "https://openalex.org/A5055221257",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-6679-7764"
+       ],
+       "orcid": "https://orcid.org/0009-0002-6679-7764",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, SCS, CMU, USA"
+      ],
+      "raw_author_name": "Chengfeng Mao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, SCS, CMU, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Louis‐Philippe Morency",
+       "id": "https://openalex.org/A5081398601",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6376-7696"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6376-7696",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, SCS, CMU, USA"
+      ],
+      "raw_author_name": "Louis-Philippe Morency",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I5388228"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University of Rochester, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Mohammed Ehsan Hoque",
+       "id": "https://openalex.org/A5106184792",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4781-4733"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4781-4733",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Rochester",
+        "id": "https://openalex.org/I5388228",
+        "lineage": [
+         "https://openalex.org/I5388228"
+        ],
+        "ror": "https://ror.org/022kthw22",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Rochester, USA"
+      ],
+      "raw_author_name": "Ehsan Hoque",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.acl-main.214",
+    "id": "https://openalex.org/W3034266838",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.acl-main.214",
+     "id": "doi:10.18653/v1/2020.acl-main.214",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.acl-main.214",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://www.aclweb.org/anthology/2020.acl-main.214.pdf",
+     "raw_source_name": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Integrating Multimodal Information in Large Pretrained Transformers"
+   },
+   {
+    "abstract_inverted_index": {
+     "(BCI).": [
+      16
+     ],
+     "(EEG)": [
+      1
+     ],
+     "(SNR),": [
+      24
+     ],
+     "10-million-parameter": [
+      44
+     ],
+     "AI": [
+      187
+     ],
+     "Additionally,": [
+      119
+     ],
+     "BCI": [
+      138
+     ],
+     "By": [
+      140
+     ],
+     "Compared": [
+      68
+     ],
+     "Consequently,": [
+      103
+     ],
+     "EEG": [
+      37,
+      51,
+      88,
+      147,
+      177
+     ],
+     "EEGPT": [
+      75
+     ],
+     "EEGPT's": [
+      120,
+      152
+     ],
+     "EEGPT,": [
+      41,
+      55,
+      162
+     ],
+     "Electroencephalography": [
+      0
+     ],
+     "However,": [
+      17
+     ],
+     "In": [
+      54
+     ],
+     "Our": [
+      174
+     ],
+     "SNR": [
+      93,
+      117
+     ],
+     "The": [
+      154,
+      189
+     ],
+     "This": [
+      80
+     ],
+     "We": [
+      39
+     ],
+     "a": [
+      42,
+      56,
+      83,
+      143,
+      167
+     ],
+     "achieving": [
+      163
+     ],
+     "activity,": [
+      7
+     ],
+     "adaptability": [
+      136
+     ],
+     "advances": [
+      176
+     ],
+     "alignment.": [
+      79
+     ],
+     "and": [
+      13,
+      28,
+      94,
+      125,
+      135,
+      159,
+      186
+     ],
+     "applications": [
+      9
+     ],
+     "applications.": [
+      139,
+      188
+     ],
+     "approach": [
+      105
+     ],
+     "as": [
+      20
+     ],
+     "at:": [
+      196
+     ],
+     "available": [
+      195
+     ],
+     "based": [
+      86
+     ],
+     "bio-signal": [
+      184
+     ],
+     "brain": [
+      6
+     ],
+     "brain-computer": [
+      14
+     ],
+     "capabilities.": [
+      153
+     ],
+     "challenges": [
+      18
+     ],
+     "channel": [
+      29
+     ],
+     "code": [
+      190
+     ],
+     "complexity": [
+      131
+     ],
+     "complicate": [
+      31
+     ],
+     "computational": [
+      130
+     ],
+     "constructing": [
+      82
+     ],
+     "crucial": [
+      3
+     ],
+     "dataset,": [
+      148
+     ],
+     "designed": [
+      48
+     ],
+     "designed.": [
+      67
+     ],
+     "downstream": [
+      170
+     ],
+     "dual": [
+      58
+     ],
+     "efficacy": [
+      158
+     ],
+     "efficient": [
+      63
+     ],
+     "experiment": [
+      155
+     ],
+     "exploit": [
+      151
+     ],
+     "extracted": [
+      114
+     ],
+     "extraction": [
+      33,
+      65
+     ],
+     "extraction.": [
+      53
+     ],
+     "feature": [
+      52,
+      64,
+      111
+     ],
+     "flexibility": [
+      134
+     ],
+     "for": [
+      4,
+      49,
+      62,
+      137,
+      183,
+      191
+     ],
+     "from": [
+      115
+     ],
+     "fully": [
+      150
+     ],
+     "hierarchical": [
+      121
+     ],
+     "high": [
+      25,
+      92
+     ],
+     "https://github.com/BINE022/EEGPT": [
+      197
+     ],
+     "in": [
+      10
+     ],
+     "increasing": [
+      133
+     ],
+     "information": [
+      127
+     ],
+     "information,": [
+      97
+     ],
+     "innovative": [
+      181
+     ],
+     "inter-subject": [
+      26
+     ],
+     "interfaces": [
+      15
+     ],
+     "introduces": [
+      76
+     ],
+     "involves": [
+      81
+     ],
+     "is": [
+      2,
+      66,
+      194
+     ],
+     "issue": [
+      108
+     ],
+     "large": [
+      144
+     ],
+     "learning": [
+      60,
+      73
+     ],
+     "learning,": [
+      179
+     ],
+     "linear-probing.": [
+      173
+     ],
+     "low": [
+      21,
+      116
+     ],
+     "mask-based": [
+      57,
+      71
+     ],
+     "medicine,": [
+      11
+     ],
+     "method": [
+      61
+     ],
+     "methods,": [
+      74
+     ],
+     "mismatch": [
+      30
+     ],
+     "mitigates": [
+      106
+     ],
+     "mixed": [
+      145
+     ],
+     "model": [
+      47
+     ],
+     "multi-task": [
+      146
+     ],
+     "neuroscience,": [
+      12
+     ],
+     "novel": [
+      43
+     ],
+     "of": [
+      34,
+      109,
+      161,
+      169
+     ],
+     "offering": [
+      180
+     ],
+     "on": [
+      87,
+      100,
+      142,
+      166
+     ],
+     "other": [
+      70
+     ],
+     "paper": [
+      193
+     ],
+     "performance": [
+      165
+     ],
+     "poor": [
+      110
+     ],
+     "possess": [
+      91
+     ],
+     "pretrained": [
+      45
+     ],
+     "processes": [
+      123
+     ],
+     "processing": [
+      185
+     ],
+     "propose": [
+      40
+     ],
+     "quality": [
+      112
+     ],
+     "range": [
+      168
+     ],
+     "rather": [
+      98
+     ],
+     "ratio": [
+      23
+     ],
+     "raw": [
+      101
+     ],
+     "recording": [
+      5
+     ],
+     "reducing": [
+      129
+     ],
+     "representation": [
+      78,
+      178
+     ],
+     "representations": [
+      89
+     ],
+     "representations.": [
+      38
+     ],
+     "research": [
+      175
+     ],
+     "rich": [
+      95
+     ],
+     "robust,": [
+      35
+     ],
+     "scalability": [
+      160
+     ],
+     "self-supervised": [
+      59,
+      72,
+      84
+     ],
+     "semantic": [
+      96
+     ],
+     "separately,": [
+      128
+     ],
+     "signal-to-noise": [
+      22
+     ],
+     "signals.": [
+      102,
+      118
+     ],
+     "solutions": [
+      182
+     ],
+     "spatial": [
+      124
+     ],
+     "spatio-temporal": [
+      77
+     ],
+     "state-of-the-art": [
+      164
+     ],
+     "structure": [
+      122
+     ],
+     "such": [
+      19
+     ],
+     "task": [
+      85
+     ],
+     "tasks": [
+      171
+     ],
+     "temporal": [
+      126
+     ],
+     "than": [
+      99
+     ],
+     "that": [
+      90
+     ],
+     "the": [
+      32,
+      107,
+      157
+     ],
+     "this": [
+      104,
+      192
+     ],
+     "to": [
+      69
+     ],
+     "training": [
+      141
+     ],
+     "transformer": [
+      46
+     ],
+     "typically": [
+      113
+     ],
+     "universal": [
+      36,
+      50
+     ],
+     "validates": [
+      156
+     ],
+     "variability,": [
+      27
+     ],
+     "we": [
+      149
+     ],
+     "while": [
+      132
+     ],
+     "with": [
+      8,
+      172
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Guagnyu Wang",
+       "id": "https://openalex.org/A5061435280",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Guagnyu Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Wenchao Liu",
+       "id": "https://openalex.org/A5100381744",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2250-0842"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2250-0842",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Wenchao Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Yuhong He",
+       "id": "https://openalex.org/A5100569001",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8132-4581"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8132-4581",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Yuhong He",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Cong Xu",
+       "id": "https://openalex.org/A5044546081",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9273-5992",
+        "https://orcid.org/0009-0007-3062-5692"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9273-5992",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Cong Xu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Lin Ma",
+       "id": "https://openalex.org/A5163783198",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Lin Ma",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Haifeng Li",
+       "id": "https://openalex.org/A5100398343",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2534-2299"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2534-2299",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Haifeng Li",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/079017-1239",
+    "id": "https://openalex.org/W4415797794",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/079017-1239",
+     "id": "doi:10.52202/079017-1239",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/079017-1239",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 37",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "EEGPT: Pretrained Transformer for Universal and Reliable Representation of EEG Signals"
+   }
+  ]
+ }
+}

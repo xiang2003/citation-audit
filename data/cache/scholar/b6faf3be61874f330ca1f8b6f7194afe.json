@@ -1,0 +1,2526 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Few-Shot Learning with Contrastive Learning",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 431128,
+   "db_response_time_ms": 223,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Few-Shot Learning with Contrastive Learning) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Few-Shot Learning with Contrastive Learning"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Few-Shot Learning with Contrastive Learning&per_page=5",
+    "x_new_oql": "get works with (Few-Shot Learning with Contrastive Learning) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "4th": [
+      100
+     ],
+     "By": [
+      137
+     ],
+     "In": [
+      48
+     ],
+     "Our": [
+      96
+     ],
+     "Subsequently,": [
+      86
+     ],
+     "The": [
+      111
+     ],
+     "This": [
+      27
+     ],
+     "We": [
+      0,
+      73
+     ],
+     "a": [
+      2,
+      59,
+      124
+     ],
+     "able": [
+      144
+     ],
+     "achieved": [
+      98
+     ],
+     "additional": [
+      75
+     ],
+     "address": [
+      14
+     ],
+     "addressing": [
+      129
+     ],
+     "analyzing": [
+      24,
+      134,
+      152
+     ],
+     "and": [
+      39,
+      91,
+      121
+     ],
+     "approach": [
+      4,
+      127
+     ],
+     "are": [
+      143
+     ],
+     "as": [
+      61,
+      70,
+      115
+     ],
+     "associated": [
+      150
+     ],
+     "augmentation": [
+      8
+     ],
+     "based": [
+      9
+     ],
+     "batch": [
+      60
+     ],
+     "better": [
+      35
+     ],
+     "between": [
+      37
+     ],
+     "capabilities": [
+      82
+     ],
+     "challenges": [
+      149
+     ],
+     "classification.": [
+      95
+     ],
+     "compelling": [
+      116
+     ],
+     "conduct": [
+      74
+     ],
+     "considering": [
+      65
+     ],
+     "contrastive": [
+      11,
+      125
+     ],
+     "cryptocurrency": [
+      25,
+      135,
+      153
+     ],
+     "data.": [
+      158
+     ],
+     "dataset": [
+      107
+     ],
+     "different": [
+      68
+     ],
+     "dissimilar": [
+      40
+     ],
+     "distinguish": [
+      36
+     ],
+     "effectively": [
+      146
+     ],
+     "effectiveness": [
+      120
+     ],
+     "embedding": [
+      7,
+      80
+     ],
+     "employing": [
+      138
+     ],
+     "enables": [
+      31
+     ],
+     "encoder.": [
+      85
+     ],
+     "enhance": [
+      78
+     ],
+     "enhancing": [
+      43
+     ],
+     "evaluation.": [
+      110
+     ],
+     "evidence": [
+      117
+     ],
+     "experimental": [
+      112
+     ],
+     "few-shot": [
+      18,
+      46,
+      131
+     ],
+     "fine-tuned": [
+      88
+     ],
+     "for": [
+      94,
+      108
+     ],
+     "generalization": [
+      44
+     ],
+     "in": [
+      20,
+      45,
+      128,
+      133
+     ],
+     "influencers": [
+      154
+     ],
+     "influencers.": [
+      26,
+      136
+     ],
+     "innovative": [
+      140
+     ],
+     "issue": [
+      16
+     ],
+     "it": [
+      93
+     ],
+     "label": [
+      57
+     ],
+     "labelled": [
+      157
+     ],
+     "labels": [
+      69
+     ],
+     "learning": [
+      12,
+      19,
+      29
+     ],
+     "learning-based": [
+      126
+     ],
+     "leverages": [
+      6
+     ],
+     "limited": [
+      156
+     ],
+     "method": [
+      97
+     ],
+     "method,": [
+      50,
+      141
+     ],
+     "model": [
+      33,
+      90
+     ],
+     "negative": [
+      71
+     ],
+     "novel": [
+      3
+     ],
+     "of": [
+      17,
+      23,
+      83,
+      118,
+      123
+     ],
+     "official": [
+      101,
+      105
+     ],
+     "on": [
+      10,
+      103
+     ],
+     "our": [
+      49
+     ],
+     "positive": [
+      62
+     ],
+     "pre-training": [
+      76
+     ],
+     "problem": [
+      132
+     ],
+     "proposed": [
+      1
+     ],
+     "ranking": [
+      102
+     ],
+     "representation": [
+      28,
+      81
+     ],
+     "results": [
+      113
+     ],
+     "same": [
+      56
+     ],
+     "samples": [
+      63
+     ],
+     "samples,": [
+      41
+     ],
+     "samples.": [
+      72
+     ],
+     "sentences": [
+      53,
+      66
+     ],
+     "serve": [
+      114
+     ],
+     "similar": [
+      38
+     ],
+     "tackle": [
+      147
+     ],
+     "task": [
+      22
+     ],
+     "tasks.": [
+      47
+     ],
+     "technique": [
+      30
+     ],
+     "test": [
+      106
+     ],
+     "that": [
+      5
+     ],
+     "the": [
+      15,
+      21,
+      32,
+      55,
+      79,
+      84,
+      89,
+      99,
+      104,
+      119,
+      130,
+      148
+     ],
+     "thereby": [
+      42
+     ],
+     "this": [
+      109,
+      139
+     ],
+     "to": [
+      13,
+      34,
+      77,
+      145
+     ],
+     "treat": [
+      52
+     ],
+     "used": [
+      92
+     ],
+     "utility": [
+      122
+     ],
+     "we": [
+      51,
+      87,
+      142
+     ],
+     "while": [
+      64
+     ],
+     "with": [
+      54,
+      67,
+      151,
+      155
+     ],
+     "within": [
+      58
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14894300"
+        ],
+        "raw_affiliation_string": "Foshan University , Foshan , China"
+       }
+      ],
+      "author": {
+       "display_name": "Zengyao Li",
+       "id": "https://openalex.org/A5164084825",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Foshan University",
+        "id": "https://openalex.org/I14894300",
+        "lineage": [
+         "https://openalex.org/I14894300"
+        ],
+        "ror": "https://ror.org/02xvvvp28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Foshan University , Foshan , China"
+      ],
+      "raw_author_name": "Zengyao Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14894300"
+        ],
+        "raw_affiliation_string": "Foshan University , Foshan , China"
+       }
+      ],
+      "author": {
+       "display_name": "Han Zhongyuan",
+       "id": "https://openalex.org/A5026980633",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Foshan University",
+        "id": "https://openalex.org/I14894300",
+        "lineage": [
+         "https://openalex.org/I14894300"
+        ],
+        "ror": "https://ror.org/02xvvvp28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Foshan University , Foshan , China"
+      ],
+      "raw_author_name": "Zhongyuan Han",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14894300"
+        ],
+        "raw_affiliation_string": "Foshan University , Foshan , China"
+       }
+      ],
+      "author": {
+       "display_name": "Jiyin Cai",
+       "id": "https://openalex.org/A5164143534",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Foshan University",
+        "id": "https://openalex.org/I14894300",
+        "lineage": [
+         "https://openalex.org/I14894300"
+        ],
+        "ror": "https://ror.org/02xvvvp28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Foshan University , Foshan , China"
+      ],
+      "raw_author_name": "Jiyin Cai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14894300"
+        ],
+        "raw_affiliation_string": "Foshan University , Foshan , China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhijian Huang",
+       "id": "https://openalex.org/A5164160573",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Foshan University",
+        "id": "https://openalex.org/I14894300",
+        "lineage": [
+         "https://openalex.org/I14894300"
+        ],
+        "ror": "https://ror.org/02xvvvp28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Foshan University , Foshan , China"
+      ],
+      "raw_author_name": "Zhijian Huang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14894300"
+        ],
+        "raw_affiliation_string": "Foshan University , Foshan , China"
+       }
+      ],
+      "author": {
+       "display_name": "Shaohua Huang",
+       "id": "https://openalex.org/A5164128934",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Foshan University",
+        "id": "https://openalex.org/I14894300",
+        "lineage": [
+         "https://openalex.org/I14894300"
+        ],
+        "ror": "https://ror.org/02xvvvp28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Foshan University , Foshan , China"
+      ],
+      "raw_author_name": "Shaohua Huang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14894300"
+        ],
+        "raw_affiliation_string": "Foshan University , Foshan , China"
+       }
+      ],
+      "author": {
+       "display_name": "Leilei Kong",
+       "id": "https://openalex.org/A5090227237",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4636-3507"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4636-3507",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Foshan University",
+        "id": "https://openalex.org/I14894300",
+        "lineage": [
+         "https://openalex.org/I14894300"
+        ],
+        "ror": "https://ror.org/02xvvvp28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Foshan University , Foshan , China"
+      ],
+      "raw_author_name": "Leilei Kong",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W7239584034",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:ceur-ws.org:Vol-3497/paper-222",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://ceur-ws.org/Vol-3497/paper-222.pdf",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ceur-ws.org/Vol-3497/paper-222.pdf",
+     "raw_source_name": "CEUR Workshop Proceedings",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "CEUR Workshop Proceedings",
+      "host_organization": "https://openalex.org/I4210134436",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210134436"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "German Informatics Society",
+      "id": "https://openalex.org/S4210204615",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1613-0073"
+      ],
+      "issn_l": "1613-0073",
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Profiling Cryptocurrency Influencers With Few-shot Learning via Contrastive Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(FSIC)": [
+      3
+     ],
+     "(FSL)": [
+      13
+     ],
+     "1-shot": [
+      129
+     ],
+     "5-shot": [
+      127
+     ],
+     "Contrastive": [
+      82
+     ],
+     "FSIC": [
+      52,
+      155,
+      169
+     ],
+     "FSIC.": [
+      81
+     ],
+     "FSL": [
+      134
+     ],
+     "Few-shot": [
+      0
+     ],
+     "It": [
+      29
+     ],
+     "Mini-ImageNet": [
+      139
+     ],
+     "On": [
+      98
+     ],
+     "The": [
+      120,
+      142
+     ],
+     "This": [
+      47,
+      61
+     ],
+     "a": [
+      5,
+      25,
+      117
+     ],
+     "ability": [
+      87
+     ],
+     "accuracy": [
+      166
+     ],
+     "adversarial": [
+      45,
+      76,
+      151,
+      178,
+      183
+     ],
+     "an": [
+      177
+     ],
+     "and": [
+      69,
+      128,
+      136
+     ],
+     "and,": [
+      171
+     ],
+     "approach": [
+      122
+     ],
+     "are": [
+      42
+     ],
+     "away": [
+      95
+     ],
+     "been": [
+      31,
+      105
+     ],
+     "benchmark": [
+      140
+     ],
+     "boosts": [
+      181
+     ],
+     "both": [
+      126
+     ],
+     "bring": [
+      89
+     ],
+     "by": [
+      112
+     ],
+     "category": [
+      14
+     ],
+     "classification": [
+      2
+     ],
+     "classify": [
+      21
+     ],
+     "computer": [
+      6
+     ],
+     "conjunction": [
+      175
+     ],
+     "contrastive": [
+      71,
+      147
+     ],
+     "contributes": [
+      84
+     ],
+     "cosine": [
+      161
+     ],
+     "data.": [
+      60
+     ],
+     "dataset.": [
+      141
+     ],
+     "datasets": [
+      41
+     ],
+     "defense": [
+      179
+     ],
+     "demonstrated": [
+      32
+     ],
+     "dissimilar": [
+      96
+     ],
+     "distance": [
+      162
+     ],
+     "due": [
+      53
+     ],
+     "embedding": [
+      68,
+      103,
+      159
+     ],
+     "embeddings": [
+      115
+     ],
+     "evaluated": [
+      124
+     ],
+     "evaluation": [
+      143
+     ],
+     "even": [
+      34
+     ],
+     "few": [
+      26
+     ],
+     "few-shot": [
+      11
+     ],
+     "from": [
+      9
+     ],
+     "hand,": [
+      101
+     ],
+     "has": [
+      30,
+      104
+     ],
+     "hypersphere": [
+      67,
+      102,
+      118,
+      158
+     ],
+     "image": [
+      1
+     ],
+     "images": [
+      22
+     ],
+     "improve": [
+      74
+     ],
+     "improves": [
+      164
+     ],
+     "in": [
+      15,
+      51,
+      107,
+      174
+     ],
+     "inherent": [
+      150
+     ],
+     "is": [
+      4,
+      49
+     ],
+     "its": [
+      86
+     ],
+     "large": [
+      39
+     ],
+     "learning": [
+      12,
+      72,
+      83,
+      110,
+      130
+     ],
+     "learning-based": [
+      80
+     ],
+     "learns": [
+      19
+     ],
+     "low": [
+      56
+     ],
+     "magnified": [
+      50
+     ],
+     "manifold.": [
+      119
+     ],
+     "mechanism,": [
+      180
+     ],
+     "metrics": [
+      163
+     ],
+     "model": [
+      18,
+      156,
+      170
+     ],
+     "networks": [
+      36,
+      135
+     ],
+     "neural": [
+      35
+     ],
+     "of": [
+      58,
+      66,
+      78,
+      167
+     ],
+     "on": [
+      38,
+      125
+     ],
+     "ones.": [
+      97
+     ],
+     "only": [
+      24
+     ],
+     "other": [
+      100
+     ],
+     "paper": [
+      62
+     ],
+     "performance.": [
+      184
+     ],
+     "proposed": [
+      121
+     ],
+     "proposes": [
+      63
+     ],
+     "provides": [
+      149
+     ],
+     "pushing": [
+      94
+     ],
+     "representation": [
+      79,
+      109
+     ],
+     "restricting": [
+      113
+     ],
+     "robustness": [
+      77,
+      152
+     ],
+     "samples": [
+      92
+     ],
+     "samples.": [
+      28,
+      46
+     ],
+     "scale": [
+      40
+     ],
+     "shows": [
+      144
+     ],
+     "similar": [
+      91
+     ],
+     "standard": [
+      133,
+      138
+     ],
+     "successful": [
+      106
+     ],
+     "supervised": [
+      70,
+      146
+     ],
+     "task": [
+      8
+     ],
+     "tasks": [
+      111
+     ],
+     "that": [
+      33,
+      145
+     ],
+     "the": [
+      10,
+      17,
+      55,
+      64,
+      75,
+      99,
+      108,
+      114,
+      137,
+      154,
+      165,
+      168,
+      182
+     ],
+     "through": [
+      85
+     ],
+     "to": [
+      20,
+      44,
+      54,
+      73,
+      88,
+      116,
+      153
+     ],
+     "together": [
+      90
+     ],
+     "trained": [
+      37
+     ],
+     "training": [
+      27,
+      59,
+      148
+     ],
+     "two": [
+      132
+     ],
+     "use": [
+      65
+     ],
+     "used": [
+      173
+     ],
+     "using": [
+      23,
+      131
+     ],
+     "vision": [
+      7
+     ],
+     "volume": [
+      57
+     ],
+     "vulnerability": [
+      48
+     ],
+     "vulnerable": [
+      43
+     ],
+     "was": [
+      123
+     ],
+     "when": [
+      172
+     ],
+     "which": [
+      16
+     ],
+     "while": [
+      93,
+      157
+     ],
+     "with": [
+      160,
+      176
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Madhushan Buwaneswaran",
+       "id": "https://openalex.org/A5094188790",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Western University",
+        "id": "https://openalex.org/I125749732",
+        "lineage": [
+         "https://openalex.org/I125749732"
+        ],
+        "ror": "https://ror.org/02grkyz14",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada",
+       "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+      ],
+      "raw_author_name": "Madhushan Buwaneswaran",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Tehara Fonseka",
+       "id": "https://openalex.org/A5094188791",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Western University",
+        "id": "https://openalex.org/I125749732",
+        "lineage": [
+         "https://openalex.org/I125749732"
+        ],
+        "ror": "https://ror.org/02grkyz14",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada",
+       "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+      ],
+      "raw_author_name": "Tehara Fonseka",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Western University, London, Ontario, Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Apurva Narayan",
+       "id": "https://openalex.org/A5000267964",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7203-8698",
+        "https://orcid.org/0009-0005-3360-5254"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7203-8698",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Western University",
+        "id": "https://openalex.org/I125749732",
+        "lineage": [
+         "https://openalex.org/I125749732"
+        ],
+        "ror": "https://ror.org/02grkyz14",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Western University, London, Ontario, Canada",
+       "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada",
+       "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+      ],
+      "raw_author_name": "Apurva Narayan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I125749732"
+        ],
+        "raw_affiliation_string": "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Katarina Grolinger",
+       "id": "https://openalex.org/A5012962681",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0062-8212"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0062-8212",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Western University",
+        "id": "https://openalex.org/I125749732",
+        "lineage": [
+         "https://openalex.org/I125749732"
+        ],
+        "ror": "https://ror.org/02grkyz14",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Western University,Department of Electrical and Computer Engineering,London,Ontario,Canada",
+       "Department of Electrical and Computer Engineering, Western University, London, Ontario, Canada"
+      ],
+      "raw_author_name": "Katarina Grolinger",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icmla58977.2023.00041",
+    "id": "https://openalex.org/W4392942841",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icmla58977.2023.00041",
+     "id": "doi:10.1109/icmla58977.2023.00041",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "http://dx.doi.org/10.1109/icmla58977.2023.00041",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2023 International Conference on Machine Learning and Applications (ICMLA)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Machine Learning and Applications",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4306419645",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Improving Adversarial Robustness of Few-Shot Learning with Contrastive Learning and Hypersphere Embedding"
+   },
+   {
+    "abstract_inverted_index": {
+     "(FC-100).": [
+      140
+     ],
+     "(FSL)": [
+      2
+     ],
+     "(NCE)": [
+      73
+     ],
+     "(i)": [
+      63
+     ],
+     "(ii)": [
+      84
+     ],
+     "(iii)": [
+      104
+     ],
+     "(iv)": [
+      118
+     ],
+     "Contrastive": [
+      71
+     ],
+     "Estimation": [
+      72
+     ],
+     "Few-shot": [
+      0
+     ],
+     "Fewshot-CIFAR100": [
+      139
+     ],
+     "Noise": [
+      70
+     ],
+     "Our": [
+      119
+     ],
+     "Such": [
+      17
+     ],
+     "The": [
+      38
+     ],
+     "We": [
+      58,
+      64,
+      85,
+      105
+     ],
+     "a": [
+      22,
+      27,
+      54,
+      75,
+      80,
+      87
+     ],
+     "adapting": [
+      9
+     ],
+     "aims": [
+      3
+     ],
+     "and": [
+      34,
+      128,
+      134
+     ],
+     "appealing": [
+      135
+     ],
+     "by": [
+      8,
+      111
+     ],
+     "classes": [
+      7
+     ],
+     "classes.": [
+      16
+     ],
+     "contrastive": [
+      47,
+      67,
+      89
+     ],
+     "contributions:": [
+      62
+     ],
+     "deep": [
+      23
+     ],
+     "demonstrates": [
+      129
+     ],
+     "dubbed": [
+      92
+     ],
+     "effective;": [
+      117
+     ],
+     "embedding": [
+      24,
+      56,
+      82,
+      109
+     ],
+     "evaluated": [
+      123
+     ],
+     "exploiting": [
+      94
+     ],
+     "few-shot": [
+      55,
+      81,
+      125
+     ],
+     "following": [
+      61
+     ],
+     "for": [
+      26,
+      49,
+      78
+     ],
+     "from": [
+      14
+     ],
+     "general": [
+      28
+     ],
+     "image": [
+      36
+     ],
+     "improve": [
+      100
+     ],
+     "in": [
+      21,
+      74
+     ],
+     "infoNCE;": [
+      103
+     ],
+     "infoPatch": [
+      114
+     ],
+     "infoPatch,": [
+      93
+     ],
+     "investigate": [
+      65
+     ],
+     "is": [
+      43,
+      115,
+      121
+     ],
+     "knowledge": [
+      12,
+      18
+     ],
+     "learn": [
+      53
+     ],
+     "learned": [
+      13,
+      110
+     ],
+     "learning": [
+      1,
+      48,
+      68
+     ],
+     "make": [
+      59
+     ],
+     "manner": [
+      77
+     ],
+     "matching": [
+      29,
+      51
+     ],
+     "miniImageNet": [
+      133
+     ],
+     "model": [
+      25,
+      120
+     ],
+     "model.": [
+      57
+     ],
+     "model;": [
+      83
+     ],
+     "more": [
+      116
+     ],
+     "novel": [
+      88
+     ],
+     "objective": [
+      39
+     ],
+     "of": [
+      31,
+      40
+     ],
+     "on": [
+      124,
+      132,
+      137
+     ],
+     "pairs.": [
+      37
+     ],
+     "paper": [
+      42
+     ],
+     "patch-wise": [
+      96
+     ],
+     "performance": [
+      136
+     ],
+     "popular": [
+      102
+     ],
+     "prior": [
+      11
+     ],
+     "propose": [
+      86
+     ],
+     "proposed": [
+      113
+     ],
+     "purpose": [
+      30
+     ],
+     "query": [
+      35
+     ],
+     "recognition": [
+      126
+     ],
+     "recognize": [
+      5
+     ],
+     "relationship": [
+      97
+     ],
+     "repurpose": [
+      45
+     ],
+     "resides": [
+      20
+     ],
+     "results": [
+      131
+     ],
+     "scheme": [
+      91
+     ],
+     "show": [
+      106
+     ],
+     "source": [
+      15
+     ],
+     "state-of-the-art": [
+      130
+     ],
+     "substantially": [
+      99
+     ],
+     "such": [
+      50
+     ],
+     "supervised": [
+      76
+     ],
+     "support": [
+      33
+     ],
+     "target": [
+      6
+     ],
+     "task;": [
+      127
+     ],
+     "that": [
+      107
+     ],
+     "the": [
+      10,
+      32,
+      46,
+      60,
+      66,
+      95,
+      101,
+      108,
+      112
+     ],
+     "this": [
+      41
+     ],
+     "thoroughly": [
+      122
+     ],
+     "tieredImageNet,": [
+      138
+     ],
+     "to": [
+      4,
+      44,
+      52,
+      98
+     ],
+     "training": [
+      79,
+      90
+     ],
+     "usually": [
+      19
+     ],
+     "with": [
+      69
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I24943067"
+        ],
+        "raw_affiliation_string": "Fudan University"
+       }
+      ],
+      "author": {
+       "display_name": "Chen Liu",
+       "id": "https://openalex.org/A5100322179",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9585-3991",
+        "https://orcid.org/0000-0002-8641-3097"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9585-3991",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Fudan University",
+        "id": "https://openalex.org/I24943067",
+        "lineage": [
+         "https://openalex.org/I24943067"
+        ],
+        "ror": "https://ror.org/013q1eq08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Fudan University"
+      ],
+      "raw_author_name": "Chen Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I24943067"
+        ],
+        "raw_affiliation_string": "Fudan University"
+       }
+      ],
+      "author": {
+       "display_name": "Yanwei Fu",
+       "id": "https://openalex.org/A5084959430",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6595-6893"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6595-6893",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Fudan University",
+        "id": "https://openalex.org/I24943067",
+        "lineage": [
+         "https://openalex.org/I24943067"
+        ],
+        "ror": "https://ror.org/013q1eq08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Fudan University"
+      ],
+      "raw_author_name": "Yanwei Fu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I24943067"
+        ],
+        "raw_affiliation_string": "Fudan University"
+       }
+      ],
+      "author": {
+       "display_name": "Chengming Xu",
+       "id": "https://openalex.org/A5101908952",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3891-2227"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3891-2227",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Fudan University",
+        "id": "https://openalex.org/I24943067",
+        "lineage": [
+         "https://openalex.org/I24943067"
+        ],
+        "ror": "https://ror.org/013q1eq08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Fudan University"
+      ],
+      "raw_author_name": "Chengming Xu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent"
+       }
+      ],
+      "author": {
+       "display_name": "Siqian Yang",
+       "id": "https://openalex.org/A5032912558",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6100-3414"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6100-3414",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent"
+      ],
+      "raw_author_name": "Siqian Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent"
+       }
+      ],
+      "author": {
+       "display_name": "Jilin Li",
+       "id": "https://openalex.org/A5101540189",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0638-0492"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0638-0492",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent"
+      ],
+      "raw_author_name": "Jilin Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent"
+       }
+      ],
+      "author": {
+       "display_name": "Chengjie Wang",
+       "id": "https://openalex.org/A5023834700",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4216-8090"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4216-8090",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent"
+      ],
+      "raw_author_name": "Chengjie Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I24943067"
+        ],
+        "raw_affiliation_string": "Fudan University"
+       }
+      ],
+      "author": {
+       "display_name": "Li Zhang",
+       "id": "https://openalex.org/A5100425703",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1031-5420"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1031-5420",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Fudan University",
+        "id": "https://openalex.org/I24943067",
+        "lineage": [
+         "https://openalex.org/I24943067"
+        ],
+        "ror": "https://ror.org/013q1eq08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Fudan University"
+      ],
+      "raw_author_name": "Li Zhang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1609/aaai.v35i10.17047",
+    "id": "https://openalex.org/W3174159092",
+    "primary_location": {
+     "doi": "https://doi.org/10.1609/aaai.v35i10.17047",
+     "id": "doi:10.1609/aaai.v35i10.17047",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1609/aaai.v35i10.17047",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "host_organization": "https://openalex.org/P4310320058",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320058"
+      ],
+      "host_organization_lineage_names": [
+       "Association for the Advancement of Artificial Intelligence"
+      ],
+      "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+      "id": "https://openalex.org/S4210191458",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2159-5399",
+       "2374-3468"
+      ],
+      "issn_l": "2159-5399",
+      "listed_in": [
+       "jufo-2",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Learning a Few-shot Embedding Model with Contrastive Learning"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I180726961"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhanyuan Yang",
+       "id": "https://openalex.org/A5033528500",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6449-7667"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6449-7667",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shenzhen University",
+        "id": "https://openalex.org/I180726961",
+        "lineage": [
+         "https://openalex.org/I180726961"
+        ],
+        "ror": "https://ror.org/01vy4gh70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, China"
+      ],
+      "raw_author_name": "Zhanyuan Yang",
+      "raw_orcid": "https://orcid.org/0000-0001-6449-7667"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jinghua Wang",
+       "id": "https://openalex.org/A5045867920",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2629-1198"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2629-1198",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
+      ],
+      "raw_author_name": "Jinghua Wang",
+      "raw_orcid": "https://orcid.org/0000-0002-2629-1198"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I180726961"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yingying Zhu",
+       "id": "https://openalex.org/A5068185303",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3475-6186"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3475-6186",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shenzhen University",
+        "id": "https://openalex.org/I180726961",
+        "lineage": [
+         "https://openalex.org/I180726961"
+        ],
+        "ror": "https://ror.org/01vy4gh70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, China"
+      ],
+      "raw_author_name": "Yingying Zhu",
+      "raw_orcid": "https://orcid.org/0000-0002-3475-6186"
+     }
+    ],
+    "doi": "https://doi.org/10.1007/978-3-031-20044-1_17",
+    "id": "https://openalex.org/W4313034431",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/978-3-031-20044-1_17",
+     "id": "doi:10.1007/978-3-031-20044-1_17",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/978-3-031-20044-1_17",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Lecture Notes in Computer Science",
+     "raw_type": "book-chapter",
+     "source": {
+      "display_name": "Lecture notes in computer science",
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Science+Business Media",
+      "id": "https://openalex.org/S106296714",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0302-9743",
+       "1611-3349"
+      ],
+      "issn_l": "0302-9743",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "vabb-shw"
+      ],
+      "type": "book series"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Few-Shot Classification with Contrastive Learning"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "raw_affiliation_string": "Université Paris-Saclay, CentraleSupélec, MICS, Gif-sur-Yvette, France"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I216852786"
+        ],
+        "raw_affiliation_string": "ECOLE CENTRALE PARIS"
+       }
+      ],
+      "author": {
+       "display_name": "Yassine Ouali",
+       "id": "https://openalex.org/A5081481632",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9227-4487"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9227-4487",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "École Centrale Paris",
+        "id": "https://openalex.org/I216852786",
+        "lineage": [
+         "https://openalex.org/I216852786",
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "ror": "https://ror.org/00v0y5771",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Université Paris-Saclay",
+        "id": "https://openalex.org/I277688954",
+        "lineage": [
+         "https://openalex.org/I277688954"
+        ],
+        "ror": "https://ror.org/03xjwb503",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "CentraleSupélec",
+        "id": "https://openalex.org/I4210107720",
+        "lineage": [
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "ror": "https://ror.org/019tcpt25",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Université Paris-Saclay, CentraleSupélec, MICS, Gif-sur-Yvette, France",
+       "ECOLE CENTRALE PARIS"
+      ],
+      "raw_author_name": "Yassine Ouali",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "raw_affiliation_string": "Université Paris-Saclay, CentraleSupélec, MICS, Gif-sur-Yvette, France"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I216852786"
+        ],
+        "raw_affiliation_string": "ECOLE CENTRALE PARIS"
+       }
+      ],
+      "author": {
+       "display_name": "Céline Hudelot",
+       "id": "https://openalex.org/A5070164335",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3849-4133"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3849-4133",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "École Centrale Paris",
+        "id": "https://openalex.org/I216852786",
+        "lineage": [
+         "https://openalex.org/I216852786",
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "ror": "https://ror.org/00v0y5771",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Université Paris-Saclay",
+        "id": "https://openalex.org/I277688954",
+        "lineage": [
+         "https://openalex.org/I277688954"
+        ],
+        "ror": "https://ror.org/03xjwb503",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "CentraleSupélec",
+        "id": "https://openalex.org/I4210107720",
+        "lineage": [
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "ror": "https://ror.org/019tcpt25",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Université Paris-Saclay, CentraleSupélec, MICS, Gif-sur-Yvette, France",
+       "ECOLE CENTRALE PARIS"
+      ],
+      "raw_author_name": "Céline Hudelot",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "raw_affiliation_string": "Université Paris-Saclay, CentraleSupélec, MICS, Gif-sur-Yvette, France"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I216852786"
+        ],
+        "raw_affiliation_string": "ECOLE CENTRALE PARIS"
+       }
+      ],
+      "author": {
+       "display_name": "Myriam Tami",
+       "id": "https://openalex.org/A5108728667",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "École Centrale Paris",
+        "id": "https://openalex.org/I216852786",
+        "lineage": [
+         "https://openalex.org/I216852786",
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "ror": "https://ror.org/00v0y5771",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Université Paris-Saclay",
+        "id": "https://openalex.org/I277688954",
+        "lineage": [
+         "https://openalex.org/I277688954"
+        ],
+        "ror": "https://ror.org/03xjwb503",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "CentraleSupélec",
+        "id": "https://openalex.org/I4210107720",
+        "lineage": [
+         "https://openalex.org/I277688954",
+         "https://openalex.org/I4210107720"
+        ],
+        "ror": "https://ror.org/019tcpt25",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Université Paris-Saclay, CentraleSupélec, MICS, Gif-sur-Yvette, France",
+       "ECOLE CENTRALE PARIS"
+      ],
+      "raw_author_name": "Myriam Tami",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/978-3-030-86486-6_41",
+    "id": "https://openalex.org/W3115673813",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/978-3-030-86486-6_41",
+     "id": "doi:10.1007/978-3-030-86486-6_41",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/978-3-030-86486-6_41",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Lecture Notes in Computer Science",
+     "raw_type": "book-chapter",
+     "source": {
+      "display_name": "Lecture notes in computer science",
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Science+Business Media",
+      "id": "https://openalex.org/S106296714",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0302-9743",
+       "1611-3349"
+      ],
+      "issn_l": "0302-9743",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "vabb-shw"
+      ],
+      "type": "book series"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Spatial Contrastive Learning for Few-Shot Classification"
+   }
+  ]
+ }
+}

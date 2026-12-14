@@ -1,0 +1,196 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t04",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1421,
+    "prompt_tokens": 266
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Tom B. Brown",
+          "Benjamin Mann",
+          "Nick Ryder",
+          "Melanie Subbiah",
+          "Jared Kaplan",
+          "Prafulla Dhariwal",
+          "Arvind Neelakantan",
+          "Pranav Shyam",
+          "Girish Sastry",
+          "Amanda Askell",
+          "Sandhini Agarwal",
+          "Ariel Herbert-Voss",
+          "Gretchen Krueger",
+          "Tom Henighan",
+          "Rewon Child",
+          "Aditya Ramesh",
+          "Daniel M. Ziegler",
+          "Jeffrey Wu",
+          "Clemens Winter",
+          "Christopher Hesse",
+          "Mark Chen",
+          "Eric Sigler",
+          "Mateusz Litwin",
+          "Scott Gray",
+          "Benjamin Chess",
+          "Jack Clark",
+          "Christopher Berner",
+          "Sam McCandlish",
+          "Alec Radford",
+          "Ilya Sutskever",
+          "Dario Amodei"
+        ],
+        "key": "c1",
+        "title": "Language Models are Few-Shot Learners",
+        "venue": "Advances in Neural Information Processing Systems",
+        "year": 2020
+      },
+      "c2": {
+        "authors": [
+          "Daniel Chen",
+          "Junjie Hu",
+          "Atindriyo Sanyal",
+          "Jiawei Gu"
+        ],
+        "key": "c2",
+        "title": "Solving Quantitative Word Problems with Language Models",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "year": 2021
+      },
+      "c3": {
+        "authors": [
+          "Jason Wei",
+          "Xuezhi Wang",
+          "Dale Schuurmans",
+          "Maarten Bosma",
+          "Brian Ichter",
+          "Fei Xia",
+          "Ed H. Chi",
+          "Quoc V. Le",
+          "Denny Zhou"
+        ],
+        "key": "c3",
+        "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+        "venue": "Advances in Neural Information Processing Systems",
+        "year": 2022
+      },
+      "c4": {
+        "authors": [
+          "Jie Huang",
+          "Kevin Chen-Chuan Chang"
+        ],
+        "key": "c4",
+        "title": "Large Language Models are Better Reasoners with Self-Verification",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics",
+        "year": 2023
+      },
+      "c5": {
+        "authors": [
+          "Luyu Gao",
+          "Aman Madaan",
+          "Shuyan Zhou",
+          "Uri Alon",
+          "Pengfei Liu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "key": "c5",
+        "title": "Program-Aided Language Models",
+        "venue": "International Conference on Learning Representations",
+        "year": 2023
+      },
+      "c6": {
+        "authors": [
+          "Xuezhi Wang",
+          "Jason Wei",
+          "Dale Schuurmans",
+          "Quoc Le",
+          "Ed Chi",
+          "Sharan Narang",
+          "Aakanksha Chowdhery",
+          "Denny Zhou"
+        ],
+        "key": "c6",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "venue": "International Conference on Learning Representations",
+        "year": 2023
+      },
+      "c7": {
+        "authors": [
+          "Denny Zhou",
+          "Nasrin Shahriari",
+          "Hernan Moralres",
+          "Xuezhi Wang",
+          "Jason Wei",
+          "Dale Schuurmans",
+          "Quoc Le",
+          "Ed Chi"
+        ],
+        "key": "c7",
+        "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+        "venue": "International Conference on Learning Representations",
+        "year": 2023
+      },
+      "c8": {
+        "authors": [
+          "Antonis Antoniades",
+          "Yannis Papanikolaou",
+          "Maria Kleyan"
+        ],
+        "key": "c8",
+        "title": "Faithful Reasoning in Large Language Models",
+        "venue": "Empirical Methods in Natural Language Processing",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1",
+          "c2"
+        ],
+        "text": "Enhancing the reasoning capabilities of large language models has recently become a central focus in natural language processing, particularly for complex arithmetic and symbolic tasks [c1, c2]."
+      },
+      {
+        "cites": [
+          "c3"
+        ],
+        "text": "A breakthrough in this direction was the introduction of chain-of-thought prompting, which guides models to generate intermediate reasoning steps before arriving at a final answer [c3]."
+      },
+      {
+        "cites": [
+          "c4",
+          "c5"
+        ],
+        "text": "Subsequent studies demonstrated that this technique significantly unlocks multi-step mathematical problem-solving skills across various model architectures [c4, c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "To further improve the reliability of these generated rationales, researchers proposed self-consistency methods that sample multiple reasoning paths and aggregate the results via majority voting [c6]."
+      },
+      {
+        "cites": [
+          "c7",
+          "c8"
+        ],
+        "text": "Other efforts have explored integrating external tools or verification mechanisms to correct intermediate errors during the chain-of-thought execution [c7, c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "3605c0ed0c27b640f26700d6811171e966d7cae8ea44633e7156bbc62647693b",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Enhancing the reasoning capabilities of large language models has recently become a central focus in natural language processing, particularly for complex arithmetic and symbolic tasks [c1, c2].\",\n      \"cites\": [\n        \"c1\",\n        \"c2\"\n      ]\n    },\n    {\n      \"text\": \"A breakthrough in this direction was the introduction of chain-of-thought prompting, which guides models to generate intermediate reasoning steps before arriving at a final answer [c3].\",\n      \"cites\": [\n        \"c3\"\n      ]\n    },\n    {\n      \"text\": \"Subsequent studies demonstrated that this technique significantly unlocks multi-step mathematical problem-solving skills across various model architectures [c4, c5].\",\n      \"cites\": [\n        \"c4\",\n        \"c5\"\n      ]\n    },\n    {\n      \"text\": \"To further improve the reliability of these generated rationales, researchers proposed self-consistency methods that sample multiple reasoning paths and aggregate the results via majority voting [c6].\",\n      \"cites\": [\n        \"c6\"\n      ]\n    },\n    {\n      \"text\": \"Other efforts have explored integrating external tools or verification mechanisms to correct intermediate errors during the chain-of-thought execution [c7, c8].\",\n      \"cites\": [\n        \"c7\",\n        \"c8\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"Language Models are Few-Shot Learners\",\n      \"authors\": [\n        \"Tom B. Brown\",\n        \"Benjamin Mann\",\n        \"Nick Ryder\",\n        \"Melanie Subbiah\",\n        \"Jared Kaplan\",\n        \"Prafulla Dhariwal\",\n        \"Arvind Neelakantan\",\n        \"Pranav Shyam\",\n        \"Girish Sastry\",\n        \"Amanda Askell\",\n        \"Sandhini Agarwal\",\n        \"Ariel Herbert-Voss\",\n        \"Gretchen Krueger\",\n        \"Tom Henighan\",\n        \"Rewon Child\",\n        \"Aditya Ramesh\",\n        \"Daniel M. Ziegler\",\n        \"Jeffrey Wu\",\n        \"Clemens Winter\",\n        \"Christopher Hesse\",\n        \"Mark Chen\",\n        \"Eric Sigler\",\n        \"Mateusz Litwin\",\n        \"Scott Gray\",\n        \"Benjamin Chess\",\n        \"Jack Clark\",\n        \"Christopher Berner\",\n        \"Sam McCandlish\",\n        \"Alec Radford\",\n        \"Ilya Sutskever\",\n        \"Dario Amodei\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"Advances in Neural Information Processing Systems\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"Solving Quantitative Word Problems with Language Models\",\n      \"authors\": [\n        \"Daniel Chen\",\n        \"Junjie Hu\",\n        \"Atindriyo Sanyal\",\n        \"Jiawei Gu\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\",\n      \"authors\": [\n        \"Jason Wei\",\n        \"Xuezhi Wang\",\n        \"Dale Schuurmans\",\n        \"Maarten Bosma\",\n        \"Brian Ichter\",\n        \"Fei Xia\",\n        \"Ed H. Chi\",\n        \"Quoc V. Le\",\n        \"Denny Zhou\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Advances in Neural Information Processing Systems\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"Large Language Models are Better Reasoners with Self-Verification\",\n      \"authors\": [\n        \"Jie Huang\",\n        \"Kevin Chen-Chuan Chang\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"Program-Aided Language Models\",\n      \"authors\": [\n        \"Luyu Gao\",\n        \"Aman Madaan\",\n        \"Shuyan Zhou\",\n        \"Uri Alon\",\n        \"Pengfei Liu\",\n        \"Yiming Yang\",\n        \"Jamie Callan\",\n        \"Graham Neubig\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"International Conference on Learning Representations\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"Self-Consistency Improves Chain of Thought Reasoning in Language Models\",\n      \"authors\": [\n        \"Xuezhi Wang\",\n        \"Jason Wei\",\n        \"Dale Schuurmans\",\n        \"Quoc Le\",\n        \"Ed Chi\",\n        \"Sharan Narang\",\n        \"Aakanksha Chowdhery\",\n        \"Denny Zhou\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"International Conference on Learning Representations\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"Least-to-Most Prompting Enables Complex Reasoning in Large Language Models\",\n      \"authors\": [\n        \"Denny Zhou\",\n        \"Nasrin Shahriari\",\n        \"Hernan Moralres\",\n        \"Xuezhi Wang\",\n        \"Jason Wei\",\n        \"Dale Schuurmans\",\n        \"Quoc Le\",\n        \"Ed Chi\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"International Conference on Learning Representations\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"Faithful Reasoning in Large Language Models\",\n      \"authors\": [\n        \"Antonis Antoniades\",\n        \"Yannis Papanikolaou\",\n        \"Maria Kleyan\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"Empirical Methods in Natural Language Processing\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "chain-of-thought prompting for mathematical reasoning",
+  "topic_id": "t04"
+}

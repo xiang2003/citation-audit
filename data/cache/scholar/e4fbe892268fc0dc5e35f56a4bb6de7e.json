@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Chain-of-Thought (CoT) prompting has achieved remarkable success in unlocking the reasoning capabilities of Large Language Models (LLMs). Although CoT prompting enhances reasoning, its verbosity imposes substantial computational overhead. Recent works often focus exclusively on outcome alignment and lack supervision on the intermediate reasoning process. These deficiencies obscure the analyzability of the latent reasoning chain. To address these challenges, we introduce Render-of-Thought (RoT), the first framework to reify the reasoning chain by rendering textual steps into images, making the latent rationale explicit and traceable. Specifically, we leverage the vision encoders of existing Vision Language Models (VLMs) as semantic anchors to align the vision embeddings with the textual space. This design ensures plug-and-play implementation without incurring additional pre-training overhead. Extensive experiments on mathematical and logical reasoning benchmarks demonstrate that our method achieves 3-4x token compression and substantial inference acceleration compared to explicit CoT. Furthermore, it maintains competitive performance against other methods, validating the feasibility of this paradigm. Our code is available at https://github.com/TencentBAC/RoT",
+    "authors": [
+     {
+      "authorId": "2376085348",
+      "name": "Yi-Fan Wang"
+     },
+     {
+      "authorId": "2204598574",
+      "name": "Shi-Yu Li"
+     },
+     {
+      "authorId": "2383376917",
+      "name": "Pei-Ming Li"
+     },
+     {
+      "authorId": "2400056358",
+      "name": "Xiao-Chen Yang"
+     },
+     {
+      "authorId": "2404411294",
+      "name": "Zheng Wei"
+     },
+     {
+      "authorId": "145515783",
+      "name": "Yang Tang"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2601.14750",
+     "CorpusId": 284917315,
+     "DBLP": "conf/acl/WangLLYWT26",
+     "DOI": "10.48550/arXiv.2601.14750"
+    },
+    "matchScore": 324.11383,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.14750, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "7604a584dd19d3a23dac0bfd638841801e761758",
+    "title": "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2026
+   }
+  ]
+ }
+}

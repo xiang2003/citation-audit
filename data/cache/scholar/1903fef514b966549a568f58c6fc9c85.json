@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Recent studies have discovered that Chain-of-Thought prompting (CoT) can dramatically improve the performance of Large Language Models (LLMs), particularly when dealing with complex tasks involving mathematics or reasoning. Despite the enormous empirical success, the underlying mechanisms behind CoT and how it unlocks the potential of LLMs remain elusive. In this paper, we take a first step towards theoretically answering these questions. Specifically, we examine the expressivity of LLMs with CoT in solving fundamental mathematical and decision-making problems. We start by giving an impossibility result showing that bounded-depth Transformers are unable to directly produce correct answers for basic arithmetic/equation tasks unless the model size grows super-polynomially with respect to the input length. In contrast, we then prove by construction that autoregressive Transformers of constant size suffice to solve both tasks by generating CoT derivations using a commonly-used math language format. Moreover, we show LLMs with CoT are capable of solving a general class of decision-making problems known as Dynamic Programming, thus justifying its power in tackling complex real-world tasks. Finally, extensive experiments on four tasks show that, while Transformers always fail to predict the answers directly, they can consistently learn to generate correct solutions step-by-step given sufficient CoT demonstrations.",
+    "authors": [
+     {
+      "authorId": "2205796820",
+      "name": "Guhao Feng"
+     },
+     {
+      "authorId": "1988294358",
+      "name": "Bohang Zhang"
+     },
+     {
+      "authorId": "2171999927",
+      "name": "Yun-Tian Gu"
+     },
+     {
+      "authorId": "2284300618",
+      "name": "Haotian Ye"
+     },
+     {
+      "authorId": "1391126980",
+      "name": "Di He"
+     },
+     {
+      "authorId": "39060743",
+      "name": "Liwei Wang"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2305.15408",
+     "CorpusId": 258865989,
+     "DBLP": "conf/nips/FengZGY0W23",
+     "DOI": "10.48550/arXiv.2305.15408"
+    },
+    "matchScore": 271.47577,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.15408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/2305.15408"
+    },
+    "paperId": "c2260403fd5cb2de73491323433e48b6ec36872c",
+    "title": "Towards Revealing the Mystery behind Chain of Thought: a Theoretical Perspective",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023
+   }
+  ]
+ }
+}

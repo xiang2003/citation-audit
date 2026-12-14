@@ -1,0 +1,3144 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Heuristics for Chain-of-Thought Prompting",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 24783,
+   "db_response_time_ms": 141,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Heuristics for Chain-of-Thought Prompting) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Heuristics for Chain-of-Thought Prompting"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Heuristics for Chain-of-Thought Prompting&per_page=5",
+    "x_new_oql": "get works with (Heuristics for Chain-of-Thought Prompting) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "(examples": [
+      12
+     ],
+     "Existing": [
+      17
+     ],
+     "GPT-3": [
+      107
+     ],
+     "However,": [
+      33,
+      131
+     ],
+     "InstructGPT": [
+      105
+     ],
+     "LLMs": [
+      110
+     ],
+     "LLMs,": [
+      64
+     ],
+     "Large": [
+      0
+     ],
+     "Our": [
+      102
+     ],
+     "PrOntoQA,": [
+      73
+     ],
+     "This": [
+      88
+     ],
+     "To": [
+      55
+     ],
+     "When": [
+      138
+     ],
+     "a": [
+      67,
+      80
+     ],
+     "ability": [
+      21,
+      62
+     ],
+     "able": [
+      148
+     ],
+     "accuracy": [
+      25
+     ],
+     "allows": [
+      89
+     ],
+     "analysis": [
+      103
+     ],
+     "analysis.": [
+      101
+     ],
+     "and": [
+      43,
+      106,
+      120
+     ],
+     "answers": [
+      42
+     ],
+     "are": [
+      111,
+      122,
+      143,
+      146
+     ],
+     "as": [
+      30
+     ],
+     "available,": [
+      144
+     ],
+     "benchmarks": [
+      18
+     ],
+     "by": [
+      23
+     ],
+     "called": [
+      72
+     ],
+     "capabilities": [
+      8
+     ],
+     "capable": [
+      113,
+      124
+     ],
+     "chain-of-thought": [
+      10,
+      95
+     ],
+     "chain-of-thought.": [
+      54
+     ],
+     "contexts.": [
+      130
+     ],
+     "correct": [
+      116
+     ],
+     "dataset": [
+      71
+     ],
+     "deduction": [
+      118,
+      141
+     ],
+     "different": [
+      153
+     ],
+     "difficulty": [
+      134
+     ],
+     "downstream": [
+      27
+     ],
+     "each": [
+      75
+     ],
+     "enable": [
+      56
+     ],
+     "evaluating": [
+      24
+     ],
+     "even": [
+      127
+     ],
+     "example": [
+      76
+     ],
+     "exploration": [
+      58
+     ],
+     "explore": [
+      151
+     ],
+     "fictional": [
+      129
+     ],
+     "first-order": [
+      86
+     ],
+     "for": [
+      99
+     ],
+     "formal": [
+      100
+     ],
+     "from": [
+      79
+     ],
+     "generally": [
+      123
+     ],
+     "generated": [
+      53,
+      78,
+      94
+     ],
+     "given": [
+      9
+     ],
+     "have": [
+      4,
+      133
+     ],
+     "heuristics": [
+      49
+     ],
+     "how": [
+      37
+     ],
+     "in": [
+      85,
+      128
+     ],
+     "indirectly,": [
+      22
+     ],
+     "individual": [
+      117
+     ],
+     "intermediate": [
+      14
+     ],
+     "into": [
+      96
+     ],
+     "is": [
+      35,
+      77
+     ],
+     "it": [
+      34
+     ],
+     "language": [
+      1
+     ],
+     "logic.": [
+      87
+     ],
+     "making": [
+      115
+     ],
+     "mathematical": [
+      31
+     ],
+     "measure": [
+      19
+     ],
+     "model": [
+      83
+     ],
+     "models": [
+      2,
+      39
+     ],
+     "multiple": [
+      139
+     ],
+     "new": [
+      68
+     ],
+     "not": [
+      147
+     ],
+     "obtain": [
+      40
+     ],
+     "of": [
+      59,
+      63,
+      114,
+      125
+     ],
+     "on": [
+      26,
+      47,
+      104
+     ],
+     "options.": [
+      154
+     ],
+     "parse": [
+      92
+     ],
+     "planning:": [
+      137
+     ],
+     "present": [
+      66
+     ],
+     "prompts": [
+      11
+     ],
+     "proof": [
+      136
+     ],
+     "proofs": [
+      98
+     ],
+     "question-answering": [
+      70
+     ],
+     "quite": [
+      112
+     ],
+     "rather": [
+      50
+     ],
+     "reasoning": [
+      7,
+      15,
+      20,
+      61
+     ],
+     "reasoning,": [
+      126
+     ],
+     "reasoning.": [
+      32
+     ],
+     "rely": [
+      46
+     ],
+     "remarkable": [
+      6
+     ],
+     "represented": [
+      84
+     ],
+     "shown": [
+      5
+     ],
+     "shows": [
+      108
+     ],
+     "simple": [
+      48
+     ],
+     "so": [
+      121
+     ],
+     "steps": [
+      142
+     ],
+     "steps).": [
+      16
+     ],
+     "steps,": [
+      119
+     ],
+     "such": [
+      29
+     ],
+     "symbolic": [
+      97
+     ],
+     "synthetic": [
+      69,
+      81
+     ],
+     "systematic": [
+      57
+     ],
+     "systematically": [
+      150
+     ],
+     "tasks": [
+      28
+     ],
+     "than": [
+      51
+     ],
+     "that": [
+      109
+     ],
+     "the": [
+      41,
+      52,
+      60,
+      93,
+      152
+     ],
+     "these": [
+      38
+     ],
+     "they": [
+      45,
+      132,
+      145
+     ],
+     "to": [
+      91,
+      149
+     ],
+     "unclear": [
+      36
+     ],
+     "us": [
+      90
+     ],
+     "valid": [
+      140
+     ],
+     "we": [
+      65
+     ],
+     "where": [
+      74
+     ],
+     "whether": [
+      44
+     ],
+     "with": [
+      13,
+      135
+     ],
+     "world": [
+      82
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I57206974"
+        ],
+        "raw_affiliation_string": "Center for Data Science , New York University , New York , NY 10011 , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Abulhair Saparov",
+       "id": "https://openalex.org/A5062813195",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0450-9125"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0450-9125",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "New York University",
+        "id": "https://openalex.org/I57206974",
+        "lineage": [
+         "https://openalex.org/I57206974"
+        ],
+        "ror": "https://ror.org/0190ak572",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Center for Data Science , New York University , New York , NY 10011 , USA"
+      ],
+      "raw_author_name": "Saparov, Abulhair",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I57206974"
+        ],
+        "raw_affiliation_string": "Center for Data Science , New York University , New York , NY 10011 , USA"
+       }
+      ],
+      "author": {
+       "display_name": "He He",
+       "id": "https://openalex.org/A5100775952",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-7805-3780"
+       ],
+       "orcid": "https://orcid.org/0009-0005-7805-3780",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "New York University",
+        "id": "https://openalex.org/I57206974",
+        "lineage": [
+         "https://openalex.org/I57206974"
+        ],
+        "ror": "https://ror.org/0190ak572",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Center for Data Science , New York University , New York , NY 10011 , USA"
+      ],
+      "raw_author_name": "He, He",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2210.01240",
+    "id": "https://openalex.org/W4302305823",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2023/qFVVBzXxR2V",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=qFVVBzXxR2V",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2023",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Language Models Are Greedy Reasoners: A Systematic Formal Analysis of Chain-of-Thought"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"Let's": [
+      36,
+      104
+     ],
+     "(CoT)": [
+      22
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "Auto-CoT": [
+      184
+     ],
+     "Auto-CoT.": [
+      163
+     ],
+     "CoT": [
+      24,
+      160,
+      193
+     ],
+     "Code": [
+      201
+     ],
+     "GPT-3,": [
+      183
+     ],
+     "However,": [
+      132
+     ],
+     "It": [
+      164
+     ],
+     "LLMs": [
+      101
+     ],
+     "Large": [
+      0
+     ],
+     "On": [
+      176
+     ],
+     "One": [
+      30
+     ],
+     "Providing": [
+      13
+     ],
+     "The": [
+      49,
+      73
+     ],
+     "To": [
+      140
+     ],
+     "We": [
+      90,
+      156
+     ],
+     "a": [
+      32,
+      47,
+      52,
+      62,
+      65
+     ],
+     "also": [
+      128
+     ],
+     "an": [
+      71,
+      158
+     ],
+     "and": [
+      64,
+      169
+     ],
+     "answer.": [
+      72
+     ],
+     "answering": [
+      46
+     ],
+     "at": [
+      204
+     ],
+     "automatic": [
+      159
+     ],
+     "automatically": [
+      153
+     ],
+     "available": [
+      203
+     ],
+     "be": [
+      97
+     ],
+     "before": [
+      45
+     ],
+     "benchmark": [
+      179
+     ],
+     "but": [
+      127
+     ],
+     "by": [
+      8,
+      39,
+      57,
+      88,
+      99,
+      107,
+      117,
+      125,
+      130
+     ],
+     "called": [
+      20
+     ],
+     "can": [
+      4
+     ],
+     "chain": [
+      67
+     ],
+     "chain-of-thought": [
+      21
+     ],
+     "chains": [
+      113,
+      135,
+      172
+     ],
+     "come": [
+      137
+     ],
+     "complex": [
+      6
+     ],
+     "composed": [
+      60
+     ],
+     "consistently": [
+      185
+     ],
+     "construct": [
+      174
+     ],
+     "constructing": [
+      154
+     ],
+     "demonstrations": [
+      18,
+      55,
+      86,
+      115
+     ],
+     "demonstrations.": [
+      155,
+      175,
+      200
+     ],
+     "designs": [
+      198
+     ],
+     "diversity": [
+      150,
+      168
+     ],
+     "each": [
+      59
+     ],
+     "effect": [
+      143
+     ],
+     "efforts": [
+      95
+     ],
+     "eliminated": [
+      98
+     ],
+     "exceeds": [
+      188
+     ],
+     "facilitate": [
+      42
+     ],
+     "few": [
+      53
+     ],
+     "find": [
+      148
+     ],
+     "for": [
+      16,
+      114,
+      152
+     ],
+     "generate": [
+      111
+     ],
+     "generated": [
+      134
+     ],
+     "generates": [
+      170
+     ],
+     "generating": [
+      9
+     ],
+     "hand-crafting": [
+      83
+     ],
+     "has": [
+      26
+     ],
+     "hinges": [
+      80
+     ],
+     "https://github.com/amazon-research/auto-cot": [
+      205
+     ],
+     "i.e.,": [
+      119
+     ],
+     "intermediate": [
+      10
+     ],
+     "is": [
+      19,
+      202
+     ],
+     "just": [
+      123
+     ],
+     "language": [
+      1
+     ],
+     "leads": [
+      69
+     ],
+     "let's": [
+      120
+     ],
+     "leverages": [
+      31
+     ],
+     "leveraging": [
+      100
+     ],
+     "like": [
+      35
+     ],
+     "major": [
+      28
+     ],
+     "manual": [
+      54,
+      94,
+      197
+     ],
+     "matches": [
+      186
+     ],
+     "matters": [
+      151
+     ],
+     "may": [
+      96
+     ],
+     "method:": [
+      162
+     ],
+     "mistakes,": [
+      146
+     ],
+     "mistakes.": [
+      139
+     ],
+     "mitigate": [
+      141
+     ],
+     "models": [
+      2
+     ],
+     "not": [
+      122
+     ],
+     "of": [
+      61,
+      76,
+      84,
+      144,
+      191,
+      199
+     ],
+     "often": [
+      136
+     ],
+     "on": [
+      81
+     ],
+     "one": [
+      56,
+      87,
+      116,
+      129
+     ],
+     "one,": [
+      58,
+      118
+     ],
+     "one.": [
+      89,
+      131
+     ],
+     "or": [
+      187
+     ],
+     "other": [
+      50
+     ],
+     "paradigm": [
+      79,
+      194
+     ],
+     "paradigms.": [
+      29
+     ],
+     "perform": [
+      5
+     ],
+     "performance": [
+      75,
+      190
+     ],
+     "prompt": [
+      34,
+      109
+     ],
+     "prompting": [
+      17,
+      25,
+      161
+     ],
+     "prompting.": [
+      23
+     ],
+     "propose": [
+      157
+     ],
+     "public": [
+      178
+     ],
+     "question": [
+      63
+     ],
+     "question.": [
+      48
+     ],
+     "questions": [
+      166
+     ],
+     "reasoning": [
+      7,
+      11,
+      66,
+      112,
+      171,
+      180
+     ],
+     "requires": [
+      196
+     ],
+     "samples": [
+      165
+     ],
+     "second": [
+      78
+     ],
+     "show": [
+      91
+     ],
+     "simple": [
+      33
+     ],
+     "step": [
+      38,
+      106,
+      124
+     ],
+     "step\"": [
+      40,
+      108
+     ],
+     "step,": [
+      126
+     ],
+     "step-by-step": [
+      43
+     ],
+     "steps": [
+      15
+     ],
+     "steps.": [
+      12
+     ],
+     "such": [
+      93,
+      145
+     ],
+     "superior": [
+      74
+     ],
+     "task-specific": [
+      85
+     ],
+     "tasks": [
+      181
+     ],
+     "ten": [
+      177
+     ],
+     "that": [
+      68,
+      92,
+      149,
+      195
+     ],
+     "the": [
+      77,
+      82,
+      103,
+      142,
+      189,
+      192
+     ],
+     "these": [
+      14,
+      133
+     ],
+     "think": [
+      37,
+      105,
+      121
+     ],
+     "thinking": [
+      44
+     ],
+     "to": [
+      41,
+      70,
+      110,
+      173
+     ],
+     "two": [
+      27
+     ],
+     "uses": [
+      51
+     ],
+     "we": [
+      147
+     ],
+     "with": [
+      102,
+      138,
+      167,
+      182
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I183067930"
+        ],
+        "raw_affiliation_string": "Shanghai Jiao Tong University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhuosheng Zhang",
+       "id": "https://openalex.org/A5070962435",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4183-3645",
+        "https://orcid.org/0000-0002-2710-5115"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4183-3645",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shanghai Jiao Tong University",
+        "id": "https://openalex.org/I183067930",
+        "lineage": [
+         "https://openalex.org/I183067930"
+        ],
+        "ror": "https://ror.org/0220qvk04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Shanghai Jiao Tong University"
+      ],
+      "raw_author_name": "Zhang, Zhuosheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "University , Amazon Web Services"
+       }
+      ],
+      "author": {
+       "display_name": "Aston Zhang",
+       "id": "https://openalex.org/A5049841140",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University , Amazon Web Services"
+      ],
+      "raw_author_name": "Zhang, Aston",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "University , Amazon Web Services"
+       }
+      ],
+      "author": {
+       "display_name": "Mu Li",
+       "id": "https://openalex.org/A5100399461",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4433-2301"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4433-2301",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University , Amazon Web Services"
+      ],
+      "raw_author_name": "Li, Mu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "University , Amazon Web Services"
+       }
+      ],
+      "author": {
+       "display_name": "Alex J. Smola",
+       "id": "https://openalex.org/A5090351022",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University , Amazon Web Services"
+      ],
+      "raw_author_name": "Smola, Alex",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2210.03493",
+    "id": "https://openalex.org/W4304194220",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2023/5NTt8GFjUHkr",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=5NTt8GFjUHkr",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2023",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Automatic Chain of Thought Prompting in Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CoT)": [
+      24
+     ],
+     "(LLMs),": [
+      9
+     ],
+     "Can": [
+      44
+     ],
+     "CoT": [
+      55,
+      83,
+      119,
+      140
+     ],
+     "CoT-decoding": [
+      155
+     ],
+     "Extensive": [
+      144
+     ],
+     "In": [
+      0
+     ],
+     "LLMs": [
+      45,
+      63
+     ],
+     "LLMs'": [
+      107
+     ],
+     "Moreover,": [
+      111
+     ],
+     "Our": [
+      36,
+      50
+     ],
+     "Rather": [
+      70
+     ],
+     "These": [
+      26
+     ],
+     "This": [
+      91,
+      134
+     ],
+     "\\textit{decoding}": [
+      68
+     ],
+     "\\textit{intrinsic}": [
+      108
+     ],
+     "a": [
+      39,
+      118,
+      126
+     ],
+     "abilities.": [
+      110
+     ],
+     "allows": [
+      102
+     ],
+     "also": [
+      101
+     ],
+     "altering": [
+      66
+     ],
+     "alternative": [
+      79
+     ],
+     "and": [
+      141
+     ],
+     "answer.": [
+      133
+     ],
+     "approach": [
+      41,
+      92
+     ],
+     "are": [
+      85
+     ],
+     "as": [
+      19
+     ],
+     "asking:": [
+      43
+     ],
+     "assess": [
+      105
+     ],
+     "be": [
+      59
+     ],
+     "benchmarks": [
+      150
+     ],
+     "between": [
+      139
+     ],
+     "but": [
+      100
+     ],
+     "by": [
+      42,
+      64,
+      167
+     ],
+     "bypasses": [
+      95
+     ],
+     "can": [
+      58
+     ],
+     "capabilities": [
+      4,
+      159
+     ],
+     "chain-of-thought": [
+      23
+     ],
+     "confidence": [
+      128,
+      135
+     ],
+     "confounders": [
+      97
+     ],
+     "conventional": [
+      72
+     ],
+     "correlates": [
+      124
+     ],
+     "decoded": [
+      132
+     ],
+     "decoding": [
+      122
+     ],
+     "decoding,": [
+      74
+     ],
+     "decoding.": [
+      170
+     ],
+     "differentiates": [
+      138
+     ],
+     "effective,": [
+      29
+     ],
+     "effectively": [
+      47,
+      137,
+      156
+     ],
+     "elicited": [
+      60
+     ],
+     "elicits": [
+      157
+     ],
+     "empirical": [
+      145
+     ],
+     "engineering.": [
+      35
+     ],
+     "enhancing": [
+      1
+     ],
+     "few-shot": [
+      20
+     ],
+     "findings": [
+      51
+     ],
+     "focuses": [
+      13
+     ],
+     "frequently": [
+      86
+     ],
+     "from": [
+      61,
+      160
+     ],
+     "greedy": [
+      73,
+      169
+     ],
+     "higher": [
+      127
+     ],
+     "in": [
+      88,
+      120,
+      129
+     ],
+     "inherent": [
+      87
+     ],
+     "intensive": [
+      33
+     ],
+     "intriguingly,": [
+      54
+     ],
+     "investigate": [
+      76
+     ],
+     "involve": [
+      31
+     ],
+     "language": [
+      7,
+      161
+     ],
+     "large": [
+      6
+     ],
+     "manually": [
+      32
+     ],
+     "methods,": [
+      27
+     ],
+     "metric": [
+      136
+     ],
+     "model's": [
+      131
+     ],
+     "models": [
+      8
+     ],
+     "models,": [
+      162
+     ],
+     "non-CoT": [
+      142
+     ],
+     "not": [
+      93
+     ],
+     "novel": [
+      40
+     ],
+     "obscured": [
+      166
+     ],
+     "observe": [
+      113
+     ],
+     "of": [
+      5,
+      98,
+      117
+     ],
+     "often": [
+      30
+     ],
+     "on": [
+      14,
+      147
+     ],
+     "only": [
+      94
+     ],
+     "or": [
+      21
+     ],
+     "path": [
+      123
+     ],
+     "paths": [
+      57,
+      84
+     ],
+     "paths.": [
+      143
+     ],
+     "pre-trained": [
+      62
+     ],
+     "presence": [
+      116
+     ],
+     "previously": [
+      165
+     ],
+     "primarily": [
+      12
+     ],
+     "prior": [
+      10
+     ],
+     "process.": [
+      69
+     ],
+     "prompt": [
+      34
+     ],
+     "prompting": [
+      16,
+      99
+     ],
+     "prompting.": [
+      25
+     ],
+     "prompting?": [
+      49
+     ],
+     "proposed": [
+      154
+     ],
+     "reason": [
+      46
+     ],
+     "reasoning": [
+      3,
+      56,
+      109,
+      149,
+      158
+     ],
+     "research": [
+      11
+     ],
+     "reveal": [
+      52
+     ],
+     "sequences.": [
+      90
+     ],
+     "show": [
+      151
+     ],
+     "simply": [
+      65
+     ],
+     "specific": [
+      15
+     ],
+     "standard": [
+      168
+     ],
+     "studies": [
+      146
+     ],
+     "study": [
+      37
+     ],
+     "such": [
+      18
+     ],
+     "takes": [
+      38
+     ],
+     "techniques": [
+      17
+     ],
+     "than": [
+      71
+     ],
+     "that": [
+      82,
+      114,
+      152
+     ],
+     "that,": [
+      53
+     ],
+     "the": [
+      2,
+      67,
+      77,
+      96,
+      106,
+      115,
+      121,
+      130,
+      153
+     ],
+     "these": [
+      89
+     ],
+     "to": [
+      104
+     ],
+     "tokens,": [
+      80
+     ],
+     "top-$k$": [
+      78
+     ],
+     "uncovering": [
+      81
+     ],
+     "us": [
+      103
+     ],
+     "various": [
+      148
+     ],
+     "we": [
+      75,
+      112
+     ],
+     "were": [
+      164
+     ],
+     "which": [
+      163
+     ],
+     "while": [
+      28
+     ],
+     "with": [
+      125
+     ],
+     "without": [
+      48
+     ],
+     "zero-shot": [
+      22
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Xuezhi Wang",
+       "id": "https://openalex.org/A5024842018",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7592-2358"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7592-2358",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Xuezhi Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Denny Zhou",
+       "id": "https://openalex.org/A5061512999",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Denny Zhou",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/079017-2123",
+    "id": "https://openalex.org/W4415797312",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/079017-2123",
+     "id": "doi:10.52202/079017-2123",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/079017-2123",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 37",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Chain-of-Thought Reasoning Without Prompting"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"(A)\"--which": [
+      101
+     ],
+     "(CoT).": [
+      26
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "1.0": [
+      152
+     ],
+     "13": [
+      139
+     ],
+     "36%": [
+      134
+     ],
+     "Anthropic.": [
+      154
+     ],
+     "BIG-Bench": [
+      142
+     ],
+     "Building": [
+      198
+     ],
+     "Claude": [
+      151
+     ],
+     "CoT": [
+      33,
+      59,
+      74,
+      120,
+      180,
+      208,
+      215
+     ],
+     "GPT-3.5": [
+      147
+     ],
+     "Hard,": [
+      143
+     ],
+     "However,": [
+      55
+     ],
+     "It": [
+      27
+     ],
+     "LLM's": [
+      37
+     ],
+     "LLMs": [
+      193
+     ],
+     "LLMs'": [
+      48
+     ],
+     "Language": [
+      1
+     ],
+     "Large": [
+      0
+     ],
+     "Models": [
+      2
+     ],
+     "On": [
+      155
+     ],
+     "OpenAI": [
+      149
+     ],
+     "Our": [
+      176
+     ],
+     "This": [
+      43,
+      125
+     ],
+     "We": [
+      71
+     ],
+     "When": [
+      110
+     ],
+     "a": [
+      17,
+      41,
+      68,
+      93,
+      136,
+      156
+     ],
+     "abandoning": [
+      214
+     ],
+     "accuracy": [
+      127
+     ],
+     "achieve": [
+      5
+     ],
+     "adding": [
+      81
+     ],
+     "alternative": [
+      219
+     ],
+     "always": [
+      100
+     ],
+     "and": [
+      150,
+      201
+     ],
+     "answer": [
+      99
+     ],
+     "answers": [
+      163
+     ],
+     "answers,": [
+      116
+     ],
+     "answers.": [
+      124
+     ],
+     "as": [
+      23,
+      35,
+      131,
+      133
+     ],
+     "be": [
+      77,
+      183
+     ],
+     "before": [
+      15
+     ],
+     "benefits.": [
+      54
+     ],
+     "bias": [
+      112
+     ],
+     "biases.": [
+      175
+     ],
+     "biasing": [
+      82
+     ],
+     "by": [
+      11,
+      80,
+      87,
+      130
+     ],
+     "can": [
+      4,
+      61,
+      76,
+      182
+     ],
+     "causes": [
+      126
+     ],
+     "chain-of-thought": [
+      24
+     ],
+     "demonstrate": [
+      72
+     ],
+     "drop": [
+      129
+     ],
+     "efforts": [
+      212
+     ],
+     "either": [
+      206
+     ],
+     "explainable": [
+      202
+     ],
+     "explanations": [
+      34,
+      60,
+      75,
+      121,
+      160,
+      181
+     ],
+     "explanations.": [
+      109
+     ],
+     "fail": [
+      104
+     ],
+     "faithfulness": [
+      209
+     ],
+     "favor": [
+      217
+     ],
+     "features": [
+      83
+     ],
+     "few-shot": [
+      94
+     ],
+     "final": [
+      18
+     ],
+     "find": [
+      57
+     ],
+     "findings": [
+      177
+     ],
+     "for": [
+      39,
+      67
+     ],
+     "frequently": [
+      118
+     ],
+     "from": [
+      141,
+      148,
+      153
+     ],
+     "generate": [
+      119
+     ],
+     "giving": [
+      16,
+      162
+     ],
+     "guaranteeing": [
+      195
+     ],
+     "heavily": [
+      78
+     ],
+     "improving": [
+      207
+     ],
+     "in": [
+      92,
+      107,
+      164,
+      192,
+      216
+     ],
+     "incorrect": [
+      115
+     ],
+     "increasing": [
+      189
+     ],
+     "indicate": [
+      178
+     ],
+     "influence": [
+      171
+     ],
+     "influenced": [
+      79
+     ],
+     "inputs--e.g.,": [
+      86
+     ],
+     "interpret": [
+      31
+     ],
+     "into": [
+      47
+     ],
+     "is": [
+      28
+     ],
+     "justify": [
+      161
+     ],
+     "level": [
+      44
+     ],
+     "line": [
+      165
+     ],
+     "make": [
+      97
+     ],
+     "many": [
+      9
+     ],
+     "mention": [
+      106
+     ],
+     "mentioning": [
+      169
+     ],
+     "methods.": [
+      220
+     ],
+     "misleading,": [
+      186
+     ],
+     "misrepresent": [
+      63
+     ],
+     "model": [
+      85,
+      159
+     ],
+     "model's": [
+      69
+     ],
+     "models": [
+      102,
+      113
+     ],
+     "more": [
+      199
+     ],
+     "much": [
+      132
+     ],
+     "multiple-choice": [
+      90
+     ],
+     "of": [
+      45,
+      138,
+      172,
+      218
+     ],
+     "often": [
+      20
+     ],
+     "on": [
+      8,
+      135
+     ],
+     "options": [
+      91
+     ],
+     "or": [
+      213
+     ],
+     "our": [
+      190
+     ],
+     "output,": [
+      19
+     ],
+     "performance": [
+      7
+     ],
+     "plausible": [
+      184
+     ],
+     "prediction.": [
+      70
+     ],
+     "predictions": [
+      49
+     ],
+     "process": [
+      38
+     ],
+     "producing": [
+      12
+     ],
+     "prompt": [
+      95
+     ],
+     "rationalizing": [
+      122
+     ],
+     "reason": [
+      66
+     ],
+     "reasoning": [
+      14,
+      25
+     ],
+     "referred": [
+      21
+     ],
+     "reordering": [
+      88
+     ],
+     "require": [
+      205
+     ],
+     "risks": [
+      188
+     ],
+     "safety": [
+      53
+     ],
+     "safety.": [
+      197
+     ],
+     "significant": [
+      52
+     ],
+     "social": [
+      174
+     ],
+     "social-bias": [
+      157
+     ],
+     "solving": [
+      40
+     ],
+     "step-by-step": [
+      13
+     ],
+     "stereotypes": [
+      167
+     ],
+     "strong": [
+      6
+     ],
+     "suite": [
+      137
+     ],
+     "systematically": [
+      62,
+      103
+     ],
+     "systems": [
+      203
+     ],
+     "targeted": [
+      211
+     ],
+     "task,": [
+      158
+     ],
+     "task.": [
+      42
+     ],
+     "tasks": [
+      10,
+      140
+     ],
+     "tempting": [
+      29
+     ],
+     "testing": [
+      145
+     ],
+     "that": [
+      58,
+      73,
+      179
+     ],
+     "the": [
+      36,
+      64,
+      89,
+      98,
+      170
+     ],
+     "their": [
+      108,
+      196
+     ],
+     "these": [
+      32,
+      173
+     ],
+     "they": [
+      117
+     ],
+     "those": [
+      123
+     ],
+     "through": [
+      210
+     ],
+     "to": [
+      22,
+      30,
+      84,
+      96,
+      105,
+      128
+     ],
+     "toward": [
+      114
+     ],
+     "transparency": [
+      46
+     ],
+     "transparent": [
+      200
+     ],
+     "true": [
+      65
+     ],
+     "trust": [
+      191
+     ],
+     "we": [
+      56,
+      111
+     ],
+     "when": [
+      144
+     ],
+     "which": [
+      187
+     ],
+     "will": [
+      204
+     ],
+     "with": [
+      146,
+      166
+     ],
+     "without": [
+      168,
+      194
+     ],
+     "would": [
+      50
+     ],
+     "yet": [
+      185
+     ],
+     "yield": [
+      51
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Miles Turpin",
+       "id": "https://openalex.org/A5113139169",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Miles Turpin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Julian Michael",
+       "id": "https://openalex.org/A5072681909",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Julian Michael",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Ethan Perez",
+       "id": "https://openalex.org/A5091112967",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ethan Perez",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Samuel R. Bowman",
+       "id": "https://openalex.org/A5112713734",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6737-4603"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6737-4603",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Samuel Bowman",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/075280-3275",
+    "id": "https://openalex.org/W7133228402",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/075280-3275",
+     "id": "doi:10.52202/075280-3275",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/075280-3275",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 36",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CCoT),": [
+      136
+     ],
+     "(LLM)": [
+      10
+     ],
+     "(LMMs)": [
+      18
+     ],
+     "(SGs)-a": [
+      67
+     ],
+     "(VL)": [
+      31,
+      197
+     ],
+     "CCoT": [
+      185
+     ],
+     "Chain-of-Thought": [
+      135,
+      140
+     ],
+     "Code:": [
+      222
+     ],
+     "Compositional": [
+      134
+     ],
+     "However,": [
+      33
+     ],
+     "LMM": [
+      111,
+      190
+     ],
+     "LMM,": [
+      164
+     ],
+     "LMM.": [
+      155
+     ],
+     "LMMs": [
+      43,
+      208
+     ],
+     "Language": [
+      8
+     ],
+     "Large": [
+      7,
+      15
+     ],
+     "Model": [
+      9
+     ],
+     "Models": [
+      17
+     ],
+     "Moreover,": [
+      108
+     ],
+     "Multimodal": [
+      16
+     ],
+     "One": [
+      60
+     ],
+     "SG": [
+      114,
+      145,
+      161,
+      169
+     ],
+     "SGs.": [
+      221
+     ],
+     "Specifically,": [
+      156
+     ],
+     "The": [
+      0
+     ],
+     "Through": [
+      177
+     ],
+     "To": [
+      125
+     ],
+     "Yet,": [
+      90
+     ],
+     "a": [
+      24,
+      82,
+      137,
+      175
+     ],
+     "advanced": [
+      42
+     ],
+     "also": [
+      201
+     ],
+     "an": [
+      110,
+      154,
+      160
+     ],
+     "and": [
+      6,
+      29,
+      56,
+      71,
+      74,
+      87,
+      103,
+      165,
+      195
+     ],
+     "annotated": [
+      219
+     ],
+     "annotations,": [
+      97
+     ],
+     "approach": [
+      186
+     ],
+     "are": [
+      99
+     ],
+     "as": [
+      54,
+      81
+     ],
+     "aspects": [
+      48
+     ],
+     "attributes": [
+      55,
+      75
+     ],
+     "backbones": [
+      5
+     ],
+     "based": [
+      112
+     ],
+     "becoming": [
+      19
+     ],
+     "been": [
+      78
+     ],
+     "benchmarks": [
+      199
+     ],
+     "benchmarks,": [
+      212
+     ],
+     "between": [
+      58,
+      84
+     ],
+     "bridge": [
+      83
+     ],
+     "but": [
+      200
+     ],
+     "by": [
+      129
+     ],
+     "can": [
+      116
+     ],
+     "capture": [
+      47
+     ],
+     "catastrophic": [
+      119
+     ],
+     "chain-of-thought": [
+      130
+     ],
+     "collect": [
+      102
+     ],
+     "combination": [
+      1
+     ],
+     "compositional": [
+      50,
+      151,
+      198
+     ],
+     "current": [
+      21
+     ],
+     "data": [
+      93,
+      115
+     ],
+     "domains.": [
+      89
+     ],
+     "easily": [
+      106
+     ],
+     "even": [
+      39
+     ],
+     "expensive": [
+      100
+     ],
+     "experiments,": [
+      179
+     ],
+     "extensive": [
+      178
+     ],
+     "extensively": [
+      79
+     ],
+     "extract": [
+      150
+     ],
+     "find": [
+      181
+     ],
+     "fine-tuning": [
+      217
+     ],
+     "finetuning": [
+      109
+     ],
+     "first": [
+      158
+     ],
+     "for": [
+      23,
+      216
+     ],
+     "forgetting": [
+      120
+     ],
+     "formalization": [
+      68
+     ],
+     "from": [
+      153
+     ],
+     "general": [
+      210
+     ],
+     "generate": [
+      159
+     ],
+     "graph": [
+      92,
+      96
+     ],
+     "graphs": [
+      66
+     ],
+     "ground-truth": [
+      220
+     ],
+     "has": [
+      12,
+      36,
+      77
+     ],
+     "https://github.com/chancharikmitra/CCoT.": [
+      223
+     ],
+     "improves": [
+      189,
+      202
+     ],
+     "in": [
+      147,
+      170
+     ],
+     "inspired": [
+      128
+     ],
+     "is": [
+      62
+     ],
+     "knowledge": [
+      152
+     ],
+     "language": [
+      30,
+      196
+     ],
+     "lead": [
+      117
+     ],
+     "led": [
+      13
+     ],
+     "method": [
+      142
+     ],
+     "methods,": [
+      131
+     ],
+     "most": [
+      41
+     ],
+     "multimodal": [
+      211
+     ],
+     "need": [
+      215
+     ],
+     "not": [
+      105,
+      187
+     ],
+     "novel": [
+      138
+     ],
+     "objective.": [
+      124
+     ],
+     "objects": [
+      70
+     ],
+     "objects.": [
+      59
+     ],
+     "of": [
+      2,
+      27,
+      49,
+      69,
+      121,
+      205
+     ],
+     "on": [
+      113,
+      192,
+      209
+     ],
+     "only": [
+      188
+     ],
+     "or": [
+      218
+     ],
+     "order": [
+      148
+     ],
+     "overcome": [
+      126
+     ],
+     "performance": [
+      191,
+      204
+     ],
+     "popular": [
+      207
+     ],
+     "pretraining": [
+      123
+     ],
+     "produce": [
+      174
+     ],
+     "prompt": [
+      172
+     ],
+     "prompting": [
+      141
+     ],
+     "propose": [
+      133
+     ],
+     "proposed": [
+      184
+     ],
+     "range": [
+      26
+     ],
+     "reasoning": [
+      11
+     ],
+     "reasoning,": [
+      52
+     ],
+     "recent": [
+      34
+     ],
+     "relations": [
+      73
+     ],
+     "relationships": [
+      57
+     ],
+     "representations": [
+      146
+     ],
+     "requires": [
+      94
+     ],
+     "research": [
+      35
+     ],
+     "response.": [
+      176
+     ],
+     "scalable.": [
+      107
+     ],
+     "scene": [
+      65,
+      91,
+      95
+     ],
+     "several": [
+      193,
+      206
+     ],
+     "shown": [
+      37
+     ],
+     "solution": [
+      61
+     ],
+     "standard": [
+      22
+     ],
+     "still": [
+      44
+     ],
+     "strong": [
+      3
+     ],
+     "struggle": [
+      45
+     ],
+     "such": [
+      53
+     ],
+     "tasks.": [
+      32
+     ],
+     "textual": [
+      88
+     ],
+     "that": [
+      38,
+      76,
+      143,
+      168,
+      182
+     ],
+     "the": [
+      20,
+      40,
+      85,
+      122,
+      163,
+      171,
+      183,
+      203,
+      214
+     ],
+     "their": [
+      72
+     ],
+     "then": [
+      166
+     ],
+     "this,": [
+      127
+     ],
+     "thus": [
+      104
+     ],
+     "to": [
+      14,
+      46,
+      63,
+      101,
+      118,
+      149,
+      173
+     ],
+     "use": [
+      167
+     ],
+     "used": [
+      80
+     ],
+     "using": [
+      162
+     ],
+     "utilize": [
+      64
+     ],
+     "utilizes": [
+      144
+     ],
+     "vision": [
+      28,
+      194
+     ],
+     "visual": [
+      4,
+      51,
+      86
+     ],
+     "we": [
+      132,
+      157,
+      180
+     ],
+     "which": [
+      98
+     ],
+     "wide": [
+      25
+     ],
+     "without": [
+      213
+     ],
+     "zero-shot": [
+      139
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "University of California,Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Chancharik Mitra",
+       "id": "https://openalex.org/A5089380757",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-9826-7534"
+       ],
+       "orcid": "https://orcid.org/0009-0008-9826-7534",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of California,Berkeley"
+      ],
+      "raw_author_name": "Chancharik Mitra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "University of California,Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Brandon Huang",
+       "id": "https://openalex.org/A5111084088",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of California,Berkeley"
+      ],
+      "raw_author_name": "Brandon Huang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "University of California,Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Trevor Darrell",
+       "id": "https://openalex.org/A5029105520",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5453-8533"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5453-8533",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of California,Berkeley"
+      ],
+      "raw_author_name": "Trevor Darrell",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "University of California,Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Roei Herzig",
+       "id": "https://openalex.org/A5066997569",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5451-6059"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5451-6059",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of California,Berkeley"
+      ],
+      "raw_author_name": "Roei Herzig",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/cvpr52733.2024.01367",
+    "id": "https://openalex.org/W4402727624",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/cvpr52733.2024.01367",
+     "id": "doi:10.1109/cvpr52733.2024.01367",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/cvpr52733.2024.01367",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210176548",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1063-6919",
+       "2332-564X",
+       "2575-7075"
+      ],
+      "issn_l": "1063-6919",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Compositional Chain-of-Thought Prompting for Large Multimodal Models"
+   }
+  ]
+ }
+}

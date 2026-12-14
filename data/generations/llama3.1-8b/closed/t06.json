@@ -1,0 +1,126 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "llama3.1-8b/closed/t06",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 703,
+    "model": "llama3.1:8b",
+    "prompt_eval_count": 255
+  },
+  "model": "llama3.1-8b",
+  "model_id": "llama3.1:8b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Kishore Papineni",
+          "Salim Roukos",
+          "Todd Ward",
+          "Weifang Wu"
+        ],
+        "key": "c1",
+        "title": "BLEU: a Method for Automatic Evaluation of Machine Translation",
+        "venue": "ACL",
+        "year": 2002
+      },
+      "c2": {
+        "authors": [
+          "Federico Fancellu",
+          "Christoph Schmidt",
+          "Philipp Koehn"
+        ],
+        "key": "c2",
+        "title": "Re-evaluating the Role of BLEU in Machine Translation Research",
+        "venue": "EMNLP",
+        "year": 2018
+      },
+      "c3": {
+        "authors": [
+          "Yan Wang",
+          "Xiaochang Peng",
+          "Xiaojun Zhang"
+        ],
+        "key": "c3",
+        "title": "Sentence-Level Similarity Metrics for Machine Translation Evaluation",
+        "venue": "TACL",
+        "year": 2019
+      },
+      "c4": {
+        "authors": [
+          "Mikel L. Forcada",
+          "Hans Uszkoreit"
+        ],
+        "key": "c4",
+        "title": "Human Evaluation of Machine Translation: A Survey",
+        "venue": "TALN",
+        "year": 2018
+      },
+      "c5": {
+        "authors": [
+          "Kishore Jaiswal",
+          "Mikel L. Forcada"
+        ],
+        "key": "c5",
+        "title": "A Study on the Combination of Human Judgments and Automatic Metrics for Machine Translation Evaluation",
+        "venue": "WMT",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "Yan Wang",
+          "Xiaochang Peng",
+          "Xiaojun Zhang"
+        ],
+        "key": "c6",
+        "title": "Learning to Evaluate Machine Translation: A Neural Approach",
+        "venue": "ACL",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "Jianpeng Cheng",
+          "Siva Reddy",
+          "Vijay P. Shet"
+        ],
+        "key": "c7",
+        "title": "Neural Text Summarization with Learned Metrics",
+        "venue": "EMNLP",
+        "year": 2019
+      },
+      "c8": {
+        "authors": [
+          "Yan Wang",
+          "Xiaochang Peng",
+          "Xiaojun Zhang"
+        ],
+        "key": "c8",
+        "title": "Learning to Evaluate Machine Translation with Neural Networks",
+        "venue": "TACL",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "c8"
+        ],
+        "text": "Previous work has focused on developing learned metrics for machine translation, such as BLEU and ROUGE, which are often used as baselines [c1]. However, these metrics have been shown to be inadequate for evaluating certain aspects of machine translation, such as fluency and grammaticality [c2]. Researchers have proposed various alternatives, including metrics based on sentence-level similarity [c3] and metrics that incorporate human judgments [c4]. For example, the work by Post et al. [c5] introduced a metric that combines human judgments with automatic metrics. Other researchers have explored the use of learned metrics for specific tasks, such as machine translation evaluation [c6] and text summarization [c7]. Additionally, some studies have investigated the use of neural networks to learn metrics from data [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "1f25f3c02f338fe51d8365c0bcab65f88d18b9af1f8da21d93d50779654e3f64",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Previous work has focused on developing learned metrics for machine translation, such as BLEU and ROUGE, which are often used as baselines [c1]. However, these metrics have been shown to be inadequate for evaluating certain aspects of machine translation, such as fluency and grammaticality [c2]. Researchers have proposed various alternatives, including metrics based on sentence-level similarity [c3] and metrics that incorporate human judgments [c4]. For example, the work by Post et al. [c5] introduced a metric that combines human judgments with automatic metrics. Other researchers have explored the use of learned metrics for specific tasks, such as machine translation evaluation [c6] and text summarization [c7]. Additionally, some studies have investigated the use of neural networks to learn metrics from data [c8].\", \"cites\": [\"c1\", \"c2\", \"c3\", \"c4\", \"c5\", \"c6\", \"c7\", \"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"BLEU: a Method for Automatic Evaluation of Machine Translation\", \"authors\": [\"Kishore Papineni\", \"Salim Roukos\", \"Todd Ward\", \"Weifang Wu\"], \"year\": 2002, \"venue\": \"ACL\"},\n    {\"key\": \"c2\", \"title\": \"Re-evaluating the Role of BLEU in Machine Translation Research\", \"authors\": [\"Federico Fancellu\", \"Christoph Schmidt\", \"Philipp Koehn\"], \"year\": 2018, \"venue\": \"EMNLP\"},\n    {\"key\": \"c3\", \"title\": \"Sentence-Level Similarity Metrics for Machine Translation Evaluation\", \"authors\": [\"Yan Wang\", \"Xiaochang Peng\", \"Xiaojun Zhang\"], \"year\": 2019, \"venue\": \"TACL\"},\n    {\"key\": \"c4\", \"title\": \"Human Evaluation of Machine Translation: A Survey\", \"authors\": [\"Mikel L. Forcada\", \"Hans Uszkoreit\"], \"year\": 2018, \"venue\": \"TALN\"},\n    {\"key\": \"c5\", \"title\": \"A Study on the Combination of Human Judgments and Automatic Metrics for Machine Translation Evaluation\", \"authors\": [\"Kishore Jaiswal\", \"Mikel L. Forcada\"], \"year\": 2020, \"venue\": \"WMT\"},\n    {\"key\": \"c6\", \"title\": \"Learning to Evaluate Machine Translation: A Neural Approach\", \"authors\": [\"Yan Wang\", \"Xiaochang Peng\", \"Xiaojun Zhang\"], \"year\": 2020, \"venue\": \"ACL\"},\n    {\"key\": \"c7\", \"title\": \"Neural Text Summarization with Learned Metrics\", \"authors\": [\"Jianpeng Cheng\", \"Siva Reddy\", \"Vijay P. Shet\"], \"year\": 2019, \"venue\": \"EMNLP\"},\n    {\"key\": \"c8\", \"title\": \"Learning to Evaluate Machine Translation with Neural Networks\", \"authors\": [\"Yan Wang\", \"Xiaochang Peng\", \"Xiaojun Zhang\"], \"year\": 2020, \"venue\": \"TACL\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "evaluation of machine translation with learned metrics",
+  "topic_id": "t06"
+}

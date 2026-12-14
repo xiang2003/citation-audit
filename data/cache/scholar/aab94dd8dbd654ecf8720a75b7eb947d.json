@@ -1,0 +1,291 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Improving Question Answering with External Knowledge using a Retrieval-Augmented Generation Framework Y. Zhang",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.6530458",
+     "abstract": "<jats:p>This study examines the use of Retrieval-Augmented Generation (RAG) for question answering (QA) in the construction domain. The purpose of the study is to analyze a RAG architecture and compare its retrieval quality with previously reported results for earlier retrieval-based QA approaches. Methodologically, the study first reviews earlier retrieval-based QA approaches used in the construction field. A RAG-based prototype was then implemented and evaluated on 86 construction-related questions. Retrieval quality was measured with Mean Reciprocal Rank (MRR), while answer correctness was evaluated manually using answer accuracy. The system combines vector-based passage retrieval with answer generation by a GPT model. The findings show that the prototype achieved an MRR of 0.65 for passage retrieval, which is slightly higher than previously reported values of about 0.55 for earlier retrieval-based QA in the same domain. The answer accuracy was 0.79. These results indicate that even a simple RAG architecture can provide useful answers in a specialized domain. The originality of the study lies in a methodological comparison between RAG-based and earlier retrieval-based QA results in the construction domain. In practical terms, the results highlight the value of RAG for professional information systems and digital libraries by enabling users to obtain direct answers instead of full documents. At the same time, expert verification remains important because generated answers may include unsupported details.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Busch",
+       "given": "Dimitri",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Question Answering in the Construction Domain Using Retrieval-Augmented Generation"
+     ]
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-6288322/v1",
+     "abstract": "<title>Abstract</title>\n        <p>Geomorphology is a discipline dedicated to the study of the morphological characteristics, genesis, distribution, and evolutionary patterns of the Earth's surface. Its intrinsic disciplinary attributes and research domains underscore its pivotal foundational role within the field of geography. However, general-purpose large language models lack training in vertical domains, resulting in suboptimal performance in the field of geomorphology-related question answering. By leveraging knowledge graph retrieval-augmented generation technology, we construct knowledge graphs and knowledge graph communities. Through the integration of graph structures and external knowledge bases, we enhance the responses of large language models, achieving a deep fusion between large language models and knowledge graphs. Using karst landform knowledge as an experimental case for validation, we employed a comparative analysis approach to evaluate the question-answering performance of large language models based on knowledge graphs from both subjective and objective dimensions. The results indicate that, compared to traditional retrieval-augmented generation, knowledge graph retrieval-augmented generation technology demonstrates improvements in the logicality, depth of knowledge, and interpretability of responses. This advancement provides a novel tool for knowledge discovery and reasoning in geomorphological research.</p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Nanjing Normal University"
+        }
+       ],
+       "family": "Zhang",
+       "given": "Xueying",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Nanjing Normal University"
+        }
+       ],
+       "family": "Du",
+       "given": "Junxi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Nanjing Normal University"
+        }
+       ],
+       "family": "Guo",
+       "given": "Bohang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Nanjing Normal University"
+        }
+       ],
+       "family": "Xiang",
+       "given": "Maosen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        16
+       ]
+      ]
+     },
+     "title": [
+      "Intelligent Question-Answering on Geomorphology Knowledge Based on Knowledge Graph Retrieval-Augmented Generation Technology"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5390467",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Tura",
+       "given": "Zinawork  Assefa",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "title": [
+      "Improving Amharic Legal Question Answering with Retrieval-Augmented Generation and Locally-Sourced Data"
+     ]
+    },
+    {
+     "DOI": "10.22541/au.177499050.00368942/v1",
+     "abstract": "<jats:p>Multi-hop question answering in high-stakes professional domains presents significant challenges, as Large Language Models (LLMs) often suffer from hallucinations and lack specific domain knowledge. Existing Retrieval-Augmented Generation (RAG) frameworks, while grounding LLM responses, often struggle with multi-hop reasoning due to static retrieval, inadequate contextual fusion, and lack of self-correction. To address these limitations, we propose Dynamic Multi-Hop RAG (DMH-RAG), built upon the LLaMA model. DMH-RAG integrates iterative query refinement with dynamic retrieval, a Contextual Belief Graph (CBG) for knowledge structuring, and a belief-driven self-correction for factual consistency. Experiments on financial QA benchmarks demonstrate DMH-RAG's superior performance in retrieval and answer generation, surpassing state-of-the-art baselines. Ablation studies and human evaluations further validate the critical contribution of each component to enhanced factuality, coherence, and completeness. While incurring increased computational overhead, DMH-RAG offers a significant step towards reliable and precise multi-hop QA in critically sensitive professional applications.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-8106-3675",
+       "affiliation": [
+        {
+         "name": "Xihua University"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhu",
+       "given": "Jingxuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Xihua University"
+        }
+       ],
+       "family": "Tong",
+       "given": "Yunxi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        31
+       ]
+      ]
+     },
+     "title": [
+      "Dynamic Multi-Hop Retrieval-Augmented Generation Framework for Professional Domain Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.6794971",
+     "abstract": "<jats:p>Large language models (LLMs) have shown strong performance in natural lan-guage understanding and generation. However, their knowledge is mainly derived from pre-training corpora, making it difficult to capture emerging domain knowledge in a timely man-ner, and they are prone to hallucinations when evidence is insufficient. Retrieval-augmentedgeneration (RAG) mitigates this issue by leveraging the updatable and auditable structuredfacts in knowledge graphs, thereby improving faithfulness and interpretability. However,existing knowledge graph retrieval methods often underutilize graph-structured informationand lack adaptive control over subgraph expansion during retrieval. To address these issues,we propose an entropy-aware retrieval-augmented generation method for knowledge graphquestion answering. Our framework consists of two stages. In the retrieval stage, we designa GNN-based retriever with an entropy-aware mechanism over edge attention distributionsto adaptively control subgraph expansion, reducing subgraph size while improving the qual-ity of candidate answers and reasoning paths. In the generation stage, we fuse graph-siderepresentations with structured prompts by encoding the retrieved subgraph into a structure-aware graph vector and injecting it into the LLM as a soft prompt to support final answergeneration. Experiments on WebQSP and CWQ show that EntropyRAG achieves com-petitive performance against representative LLM-based and graph-based retrieval baselines,with clearer gains over representative GNN-based retrieval methods on the multi-hop CWQbenchmark.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Qi",
+       "given": "Donglin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Cheng",
+       "given": "Long",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wang",
+       "given": "Haofei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhang",
+       "given": "Yan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wan",
+       "given": "Dayan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "EntropyRAG: Entropy-Aware Retrieval-Augmented Generation for Knowledge Graph Question Answering"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 670274
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "While pretrained encoders have achieved success in various natural language understanding (NLU) tasks, there is a gap between these pretrained encoders and natural language generation (NLG). NLG tasks are often based on the encoder-decoder framework, where the pretrained encoders can only benefit part of it. To reduce this gap, we introduce DeltaLM, a pretrained multilingual encoder-decoder model that regards the decoder as the task layer of off-the-shelf pretrained encoders. Specifically, we augment the pretrained multilingual encoder with a decoder and pre-train it in a self-supervised way. To take advantage of both the large-scale monolingual data and bilingual data, we adopt the span corruption and translation span corruption as the pre-training tasks. Experiments show that DeltaLM outperforms various strong baselines on both natural language generation and translation tasks, including machine translation, abstractive text summarization, data-to-text, and question generation. The code and pretrained models are available at \\url{https://aka.ms/deltalm}.",
+    "authors": [
+     {
+      "authorId": "2118866998",
+      "name": "Shu-Ming Ma"
+     },
+     {
+      "authorId": "145307652",
+      "name": "Li Dong"
+     },
+     {
+      "authorId": "3110003",
+      "name": "Shao-Han Huang"
+     },
+     {
+      "authorId": "40232931",
+      "name": "Dong-Dong Zhang"
+     },
+     {
+      "authorId": "9329228",
+      "name": "Alexandre Muzio"
+     },
+     {
+      "authorId": "14839052",
+      "name": "Saksham Singhal"
+     },
+     {
+      "authorId": "3032929",
+      "name": "H. Awadalla"
+     },
+     {
+      "authorId": "50706785",
+      "name": "Xia Song"
+     },
+     {
+      "authorId": "49807919",
+      "name": "Furu Wei"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2106.13736",
+     "CorpusId": 235651933,
+     "DBLP": "journals/corr/abs-2106-13736",
+     "DOI": "10.48550/arXiv.2106.13736"
+    },
+    "matchScore": 335.58417,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2106.13736, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "0a03d2c46ba4c3160e4e011eb52cb5a13cde1fbd",
+    "title": "DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders",
+    "venue": "arXiv.org",
+    "year": 2021
+   }
+  ]
+ }
+}

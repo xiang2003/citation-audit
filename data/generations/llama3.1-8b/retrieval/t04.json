@@ -1,0 +1,202 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "llama3.1-8b/retrieval/t04",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 1097,
+    "model": "llama3.1:8b",
+    "prompt_eval_count": 3838
+  },
+  "model": "llama3.1-8b",
+  "model_id": "llama3.1:8b",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Joshua Ong Jun Leang",
+          "Aryo Pradipta Gema",
+          "Shay B. Cohen"
+        ],
+        "key": "R1",
+        "title": "CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2025
+      },
+      "R12": {
+        "authors": [
+          "Yifan Wang",
+          "Shiyu Li",
+          "Peiming Li",
+          "Xiaochen Yang",
+          "Zheng Wei",
+          "Yang Tang"
+        ],
+        "key": "R12",
+        "title": "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2026
+      },
+      "R15": {
+        "authors": [
+          "Zhuosheng Zhang",
+          "Aston Zhang",
+          "Mu Li",
+          "Hai Yan Zhao",
+          "George Karypis",
+          "Alex J. Smola"
+        ],
+        "key": "R15",
+        "title": "Multimodal Chain-of-Thought Reasoning in Language Models",
+        "venue": "Transactions on machine learning research",
+        "year": 2024
+      },
+      "R19": {
+        "authors": [
+          "Guhao Feng",
+          "Bohang Zhang",
+          "Yuntian Gu",
+          "Haotian Ye",
+          "Di He",
+          "Liwei Wang"
+        ],
+        "key": "R19",
+        "title": "Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective",
+        "venue": "neural information processing systems",
+        "year": 2023
+      },
+      "R2": {
+        "authors": [
+          "Jason Wei",
+          "Xuezhi Wang",
+          "Dale Schuurmans",
+          "Maarten Bosma",
+          "Brian Ichter",
+          "Fei Xia"
+        ],
+        "key": "R2",
+        "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+        "venue": "neural information processing systems",
+        "year": 2022
+      },
+      "R20": {
+        "authors": [
+          "Xuezhi Wang",
+          "Wei Jason",
+          "Dale Schuurmans",
+          "Quoc Viet Le",
+          "Ed H.",
+          "Sharan Narang"
+        ],
+        "key": "R20",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "venue": "International Conference on Learning Representations",
+        "year": 2023
+      },
+      "R3": {
+        "authors": [
+          "Xuezhi Wang",
+          "Denny Zhou"
+        ],
+        "key": "R3",
+        "title": "Chain-of-Thought Reasoning Without Prompting",
+        "venue": "neural information processing systems",
+        "year": 2024
+      },
+      "R4": {
+        "authors": [
+          "Zhuoxuan Jiang",
+          "Haoyuan Peng",
+          "Shanshan Feng",
+          "Fan Li",
+          "Dongsheng Li"
+        ],
+        "key": "R4",
+        "title": "LLMs Can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought",
+        "venue": "International Joint Conference on Artificial Intelligence",
+        "year": 2024
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R2",
+          "R4"
+        ],
+        "text": "Chain-of-Thought (CoT) prompting has been shown to improve the reasoning capabilities of Large Language Models (LLMs) in various tasks, including arithmetic, commonsense, and symbolic reasoning [R2, R4]."
+      },
+      {
+        "cites": [
+          "R1",
+          "R3"
+        ],
+        "text": "Recent studies have proposed various methods to enhance CoT prompting, such as using a single LLM and without external solvers [R1], or altering the decoding process to elicit CoT reasoning paths [R3]."
+      },
+      {
+        "cites": [
+          "R15"
+        ],
+        "text": "Researchers have also explored the use of CoT prompting in multimodal contexts, including language and vision modalities [R15]."
+      },
+      {
+        "cites": [
+          "R12"
+        ],
+        "text": "To address the limitations of CoT prompting, new frameworks have been proposed, such as Render-of-Thought (RoT), which reifies the reasoning chain by rendering textual steps into images [R12]."
+      },
+      {
+        "cites": [
+          "R19"
+        ],
+        "text": "Additionally, studies have investigated the underlying mechanisms behind CoT prompting, including the expressivity of LLMs with CoT in solving fundamental mathematical and decision-making problems [R19]."
+      },
+      {
+        "cites": [
+          "R2",
+          "R20"
+        ],
+        "text": "The use of CoT prompting has also been shown to improve the performance of LLMs in tasks involving mathematics or reasoning, particularly when combined with pre-trained large language models [R2, R20]."
+      },
+      {
+        "cites": [
+          "R20"
+        ],
+        "text": "Furthermore, researchers have proposed new decoding strategies, such as self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting [R20]."
+      },
+      {
+        "cites": [
+          "R15"
+        ],
+        "text": "Recent studies have also explored the use of CoT prompting in multimodal contexts, including language and vision modalities, and have proposed new frameworks, such as Multimodal-CoT, to incorporate language and vision modalities into a two-stage framework [R15]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "06da26fd8dbb0d9476c95db31f552f8ef9fbbba819ddc636428d947315cafb82",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Chain-of-Thought (CoT) prompting has been shown to improve the reasoning capabilities of Large Language Models (LLMs) in various tasks, including arithmetic, commonsense, and symbolic reasoning [R2, R4].\", \"cites\": [\"R2\", \"R4\"]},\n    {\"text\": \"Recent studies have proposed various methods to enhance CoT prompting, such as using a single LLM and without external solvers [R1], or altering the decoding process to elicit CoT reasoning paths [R3].\", \"cites\": [\"R1\", \"R3\"]},\n    {\"text\": \"Researchers have also explored the use of CoT prompting in multimodal contexts, including language and vision modalities [R15].\", \"cites\": [\"R15\"]},\n    {\"text\": \"To address the limitations of CoT prompting, new frameworks have been proposed, such as Render-of-Thought (RoT), which reifies the reasoning chain by rendering textual steps into images [R12].\", \"cites\": [\"R12\"]},\n    {\"text\": \"Additionally, studies have investigated the underlying mechanisms behind CoT prompting, including the expressivity of LLMs with CoT in solving fundamental mathematical and decision-making problems [R19].\", \"cites\": [\"R19\"]},\n    {\"text\": \"The use of CoT prompting has also been shown to improve the performance of LLMs in tasks involving mathematics or reasoning, particularly when combined with pre-trained large language models [R2, R20].\", \"cites\": [\"R2\", \"R20\"]},\n    {\"text\": \"Furthermore, researchers have proposed new decoding strategies, such as self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting [R20].\", \"cites\": [\"R20\"]},\n    {\"text\": \"Recent studies have also explored the use of CoT prompting in multimodal contexts, including language and vision modalities, and have proposed new frameworks, such as Multimodal-CoT, to incorporate language and vision modalities into a two-stage framework [R15].\", \"cites\": [\"R15\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R1\", \"title\": \"CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning\", \"authors\": [\"Joshua Ong Jun Leang\", \"Aryo Pradipta Gema\", \"Shay B. Cohen\"], \"year\": 2025, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"},\n    {\"key\": \"R2\", \"title\": \"Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models\", \"authors\": [\"Jason Wei\", \"Xuezhi Wang\", \"Dale Schuurmans\", \"Maarten Bosma\", \"Brian Ichter\", \"Fei Xia\"], \"year\": 2022, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R3\", \"title\": \"Chain-of-Thought Reasoning Without Prompting\", \"authors\": [\"Xuezhi Wang\", \"Denny Zhou\"], \"year\": 2024, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R4\", \"title\": \"LLMs Can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought\", \"authors\": [\"Zhuoxuan Jiang\", \"Haoyuan Peng\", \"Shanshan Feng\", \"Fan Li\", \"Dongsheng Li\"], \"year\": 2024, \"venue\": \"International Joint Conference on Artificial Intelligence\"},\n    {\"key\": \"R12\", \"title\": \"Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning\", \"authors\": [\"Yifan Wang\", \"Shiyu Li\", \"Peiming Li\", \"Xiaochen Yang\", \"Zheng Wei\", \"Yang Tang\"], \"year\": 2026, \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"},\n    {\"key\": \"R15\", \"title\": \"Multimodal Chain-of-Thought Reasoning in Language Models\", \"authors\": [\"Zhuosheng Zhang\", \"Aston Zhang\", \"Mu Li\", \"Hai Yan Zhao\", \"George Karypis\", \"Alex J. Smola\"], \"year\": 2024, \"venue\": \"Transactions on machine learning research\"},\n    {\"key\": \"R19\", \"title\": \"Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective\", \"authors\": [\"Guhao Feng\", \"Bohang Zhang\", \"Yuntian Gu\", \"Haotian Ye\", \"Di He\", \"Liwei Wang\"], \"year\": 2023, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R20\", \"title\": \"Self-Consistency Improves Chain of Thought Reasoning in Language Models\", \"authors\": [\"Xuezhi Wang\", \"Wei Jason\", \"Dale Schuurmans\", \"Quoc Viet Le\", \"Ed H.\", \"Sharan Narang\"], \"year\": 2023, \"venue\": \"International Conference on Learning Representations\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "chain-of-thought prompting for mathematical reasoning",
+  "topic_id": "t04"
+}

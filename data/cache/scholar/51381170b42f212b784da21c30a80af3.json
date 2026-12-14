@@ -1,0 +1,246 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method Tian Lian",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.7460118",
+     "abstract": "<jats:p>Large language models (LLMs) pre-trained on web-scale data are now the default substrate for natural-language systems, and the same recipe increasingly powers multimodal models. As these models reach tens to hundreds of billions of parameters, the central practical question has shifted from how to train them to how to adapt them efficiently: full fine-tuning is memory-bound, storage-bound, and energy-intensive. This survey provides an up-to-date, systematically organized map of efficient adaptation of LLMs across three complementary layers. Parameter-efficient fine-tuning (PEFT) updates only a small fraction of weights through adapters, low-rank reparameterizations (LoRA, AdaLoRA, DoRA, VeRA), prompt-based, and selective methods. Quantization-aware and memory-efficient adaptation (QLoRA, LoftQ, QA-LoRA) couples low-bit backbones with trainable adapters so that billion-parameter models can be tuned on a single GPU. Alignment-stage tuning, via supervised instruction tuning and preference optimization (RLHF, DPO and its variants KTO, ORPO, SimPO, IPO), shapes behavior rather than task accuracy alone. We extend the scope to multimodal adaptation and to emerging modular and mixture-of-experts adapters. Beyond a taxonomy, our two central contributions are the Adaptation Cube, a unifying framework that positions methods along parameter, memory, and alignment efficiency, and a controlled comparison of six representative methods (LoRA, PiSSA, DoRA, QLoRA, VeRA, (IA)³) on a common backbone and harness. We further provide a documented search and selection strategy, an efficiency accounting that includes energy and carbon, and a hardware-oriented deployment guide. The survey is intended as a current reference for researchers and practitioners selecting an adaptation strategy under real resource constraints.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4681-2779",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Kale",
+       "given": "Yogesh",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Ocansey",
+       "given": "Daniel",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Efficient Adaptation of Large Language Models: A Survey of Parameter-Efficient, Quantization-Aware, and Alignment-Stage Tuning"
+     ]
+    },
+    {
+     "DOI": "10.54254/2753-8818/2026.36279",
+     "abstract": "<jats:p>Modern natural language systems rely on large language models, whose sheer size makes full fine-tuning costly in computation, graphics processing unit (GPU) memory, and storage. Low-rank adaptation (LoRA) sidesteps most of that cost. It keeps the pre-trained weights frozen and captures each task-specific change as the product of two smaller matrices, so adapting a model reduces to a low-rank decomposition. This review covers LoRA and its main variants and pays particular attention to the linear algebra behind them. It first explains why the low intrinsic dimension of fine-tuning makes low-rank updates effective, then compares the major variants: quantized LoRA (QLoRA), quantization-aware LoRA (QA-LoRA), adaptive low-rank adaptation (AdaLoRA), sparse low-rank adaptation (SoRA), and weight-decomposed low-rank adaptation (DoRA). Across published studies, these methods come close to full fine-tuning accuracy while updating well under one percent of a model's parameters in some settings. For reference, LoRA cuts the trainable parameter count of Generative Pre-trained Transformer 3 (GPT-3) by four orders of magnitude, and QLoRA brings a 65-billion-parameter model within the memory of one 48 GB card. Open problems remain in choosing the rank, comparing results across studies, limiting quantization loss, and combining multiple adapters without interference. Ultimately, an established piece of linear algebra, approximating high-dimensional objects in low-dimensional subspaces, is what keeps the adaptation of very large models affordable.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "South Forsyth High School"
+        }
+       ],
+       "family": "Wei",
+       "given": "Shicheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Theoretical and Natural Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.21275/sr24228092614",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Vangalapat",
+       "given": "Tharakesavulu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "International Journal of Science and Research (IJSR)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        1
+       ]
+      ]
+     },
+     "title": [
+      "Fine-Tuning Large Language Models with Domain-Specific Data: A Comprehensive Analysis of Parameter-Efficient Methods and Performance Optimization"
+     ]
+    },
+    {
+     "DOI": "10.66693/mathai.1009",
+     "abstract": "<jats:p>Parameter-Efficient Fine-Tuning (PEFT) is essential for adapting Large Language Models (LLMs) under resource constraints, yet existing methods often treat initialization and optimization as separate concerns. This paper introduces OLoRA+, a novel hybrid approach that synergistically combines the structural stability of Orthonormal Low-Rank Adaptation (OLoRA) with the accelerated convergence of LoRA+. By initializing adapter matrices via QR decomposition of pre-trained weights and applying differential learning rates to the upstream and downstream projection matrices, OLoRA+ aims to enhance both stability and feature learning speed. We evaluated the method on the LLMs models using a subset of the Alpaca instruction-following dataset. Empirical results demonstrate that OLoRA+ consistently outperforms the standard OLoRA baseline across Evaluation Loss, BLEU, and ROUGE metrics without incurring additional computational costs. Crucially important that our analysis uncovers two distinct effective learning regimes: a ”Refinement” strategy (learning rate ratio λ &lt; 1) that optimizes the initial orthonormal basis, and an ”Exploration” strategy (λ&gt;1) that seeks new parameter directions. These findings suggest that OLoRA+ offers a more versatile and robust framework for efficient LLM adaptation than its predecessors.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Samariddin",
+       "given": "Samariddin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Mathematics &amp; AI"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        22
+       ]
+      ]
+     },
+     "title": [
+      "OLORA+: A HYBRID APPROACH TO PARAMETER- EFFICIENT FINE-TUNING OF LARGE LANGUAGE MODELS"
+     ]
+    },
+    {
+     "DOI": "10.1109/ijcnn69854.2026.11729517",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Normal University",
+         "place": [
+          "Chongqing, China"
+         ]
+        }
+       ],
+       "family": "Zhang",
+       "given": "Qingjun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Normal University",
+         "place": [
+          "Chongqing, China"
+         ]
+        }
+       ],
+       "family": "Ji",
+       "given": "Feng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Normal University",
+         "place": [
+          "Chongqing, China"
+         ]
+        }
+       ],
+       "family": "Ran",
+       "given": "Ruisheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2026 International Joint Conference on Neural Networks (IJCNN)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "title": [
+      "SLoRA: Shared Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 1711760
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

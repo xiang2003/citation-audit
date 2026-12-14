@@ -1,0 +1,3572 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Improving Abstractive Summarization with Pre-trained Language Models",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 269389,
+   "db_response_time_ms": 262,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Improving Abstractive Summarization with Pre-trained Language Models) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Improving Abstractive Summarization with Pre-trained Language Models"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Improving Abstractive Summarization with Pre-trained Language Models&per_page=5",
+    "x_new_oql": "get works with (Improving Abstractive Summarization with Pre-trained Language Models) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "13": [
+      112
+     ],
+     "200x": [
+      136
+     ],
+     "5": [
+      117
+     ],
+     "600x": [
+      128
+     ],
+     "9": [
+      110
+     ],
+     "First,": [
+      24
+     ],
+     "GPT3175B": [
+      138
+     ],
+     "In": [
+      141
+     ],
+     "Our": [
+      119
+     ],
+     "PaLM540B": [
+      130
+     ],
+     "SAMSum.": [
+      140
+     ],
+     "Second,": [
+      61
+     ],
+     "The": [
+      14,
+      39
+     ],
+     "Third,": [
+      88
+     ],
+     "This": [
+      0
+     ],
+     "XSum,": [
+      132
+     ],
+     "Z-Code++": [
+      105
+     ],
+     "Z-Code++,": [
+      3
+     ],
+     "a": [
+      4,
+      27,
+      92,
+      102
+     ],
+     "abstractive": [
+      11
+     ],
+     "across": [
+      116
+     ],
+     "and": [
+      85,
+      133,
+      143
+     ],
+     "attention": [
+      71
+     ],
+     "competing": [
+      151
+     ],
+     "content": [
+      84
+     ],
+     "continually": [
+      52
+     ],
+     "corpora": [
+      46,
+      56
+     ],
+     "createsa": [
+      106
+     ],
+     "disentangled": [
+      70
+     ],
+     "each": [
+      74
+     ],
+     "effective": [
+      95
+     ],
+     "encode": [
+      82
+     ],
+     "encoder": [
+      68
+     ],
+     "encoder-decoder": [
+      19
+     ],
+     "encoding": [
+      98
+     ],
+     "extends": [
+      16
+     ],
+     "few-shot": [
+      144
+     ],
+     "finetuned": [
+      135
+     ],
+     "first": [
+      42
+     ],
+     "for": [
+      10,
+      47,
+      57
+     ],
+     "fusion-in-encoder,": [
+      91
+     ],
+     "generation.": [
+      60
+     ],
+     "grounded": [
+      58
+     ],
+     "hierarchical": [
+      103
+     ],
+     "improve": [
+      31
+     ],
+     "in": [
+      66,
+      101,
+      123
+     ],
+     "is": [
+      41,
+      51,
+      76,
+      121
+     ],
+     "it": [
+      125
+     ],
+     "its": [
+      83
+     ],
+     "language": [
+      7,
+      48
+     ],
+     "languages.": [
+      118
+     ],
+     "larger": [
+      129,
+      137
+     ],
+     "layers": [
+      65
+     ],
+     "layers,": [
+      72
+     ],
+     "long": [
+      99
+     ],
+     "low-resource": [
+      36
+     ],
+     "manner.": [
+      104
+     ],
+     "method": [
+      96
+     ],
+     "model": [
+      8,
+      15,
+      20,
+      40,
+      120,
+      147
+     ],
+     "models.": [
+      152
+     ],
+     "model’s": [
+      33
+     ],
+     "new": [
+      5,
+      107
+     ],
+     "of": [
+      97,
+      111
+     ],
+     "on": [
+      35,
+      54,
+      109,
+      131,
+      139
+     ],
+     "optimized": [
+      9
+     ],
+     "our": [
+      146
+     ],
+     "outperforms": [
+      126,
+      149
+     ],
+     "paper": [
+      1
+     ],
+     "parameter-efficient": [
+      122
+     ],
+     "performance": [
+      34
+     ],
+     "position,": [
+      86
+     ],
+     "pre-trained": [
+      6,
+      43,
+      53
+     ],
+     "pre-training": [
+      29
+     ],
+     "presents": [
+      2
+     ],
+     "replace": [
+      63
+     ],
+     "represented": [
+      77
+     ],
+     "respectively.": [
+      87
+     ],
+     "self-attention": [
+      64
+     ],
+     "sequences": [
+      100
+     ],
+     "settings,": [
+      145
+     ],
+     "simple": [
+      93
+     ],
+     "state-of-the-art": [
+      18,
+      108
+     ],
+     "substantially": [
+      148
+     ],
+     "summarization": [
+      37,
+      55,
+      114
+     ],
+     "summarization.": [
+      13
+     ],
+     "tasks": [
+      115
+     ],
+     "tasks.": [
+      38
+     ],
+     "techniques.": [
+      23
+     ],
+     "text": [
+      12,
+      45,
+      59,
+      113
+     ],
+     "that": [
+      81,
+      124
+     ],
+     "the": [
+      17,
+      32,
+      67,
+      127,
+      134,
+      150
+     ],
+     "then": [
+      50
+     ],
+     "three": [
+      22
+     ],
+     "to": [
+      30
+     ],
+     "two": [
+      79
+     ],
+     "two-phase": [
+      28
+     ],
+     "understanding,": [
+      49
+     ],
+     "use": [
+      26,
+      90
+     ],
+     "using": [
+      21,
+      44,
+      78
+     ],
+     "vectors": [
+      80
+     ],
+     "we": [
+      25,
+      62,
+      89
+     ],
+     "where": [
+      73
+     ],
+     "with": [
+      69
+     ],
+     "word": [
+      75
+     ],
+     "yet": [
+      94
+     ],
+     "zero-shot": [
+      142
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Pengcheng He",
+       "id": "https://openalex.org/A5019259019",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7860-503X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7860-503X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Pengcheng He",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Baolin Peng",
+       "id": "https://openalex.org/A5066404470",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-3255-8735"
+       ],
+       "orcid": "https://orcid.org/0009-0004-3255-8735",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Baolin Peng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Song Wang",
+       "id": "https://openalex.org/A5100326210",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8224-0424"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8224-0424",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Song Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Yang Liu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Yang Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ruochen Xu",
+       "id": "https://openalex.org/A5102323363",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-5750-8848"
+       ],
+       "orcid": "https://orcid.org/0009-0008-5750-8848",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Ruochen Xu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Hany Hassan",
+       "id": "https://openalex.org/A5109522253",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Hany Hassan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Yu Shi",
+       "id": "https://openalex.org/A5100328458",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1940-0074",
+        "https://orcid.org/0009-0002-8208-7025",
+        "https://orcid.org/0009-0006-9678-0938"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1940-0074",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Yu Shi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Chenguang Zhu",
+       "id": "https://openalex.org/A5034687114",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6955-8924"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6955-8924",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Chenguang Zhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Wayne Xiong",
+       "id": "https://openalex.org/A5102020361",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2854-1143"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2854-1143",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Wayne Xiong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Michael Zeng",
+       "id": "https://openalex.org/A5089195158",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5302-5883"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5302-5883",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Michael Zeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Jianfeng Gao",
+       "id": "https://openalex.org/A5114910293",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5702-6143"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5702-6143",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Jianfeng Gao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       }
+      ],
+      "author": {
+       "display_name": "Xuedong Huang",
+       "id": "https://openalex.org/A5103158343",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4550-7908"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4550-7908",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research"
+      ],
+      "raw_author_name": "Xuedong Huang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.acl-long.279",
+    "id": "https://openalex.org/W4385569799",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.acl-long.279",
+     "id": "doi:10.18653/v1/2023.acl-long.279",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.acl-long.279",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.acl-long.279.pdf",
+     "raw_source_name": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Z-Code++: A Pre-trained Language Model Optimized for Abstractive Summarization"
+   },
+   {
+    "abstract_inverted_index": {
+     "(seq-to-seq)": [
+      2
+     ],
+     "1.33": [
+      162
+     ],
+     "Although": [
+      17
+     ],
+     "CNN/DM": [
+      133,
+      150
+     ],
+     "Experimental": [
+      115
+     ],
+     "In": [
+      53
+     ],
+     "Moreover,": [
+      147
+     ],
+     "Pre-trained": [
+      0
+     ],
+     "ROUGE-L.": [
+      165
+     ],
+     "We": [
+      81
+     ],
+     "XSum": [
+      135
+     ],
+     "a": [
+      84,
+      90,
+      95,
+      99,
+      103,
+      125
+     ],
+     "abstractive": [
+      15,
+      21
+     ],
+     "accuracy": [
+      8
+     ],
+     "additional": [
+      112
+     ],
+     "also": [
+      38,
+      82
+     ],
+     "an": [
+      111
+     ],
+     "and": [
+      102,
+      134
+     ],
+     "as": [
+      110
+     ],
+     "be": [
+      48
+     ],
+     "been": [
+      24
+     ],
+     "best-performed": [
+      159
+     ],
+     "both": [
+      131
+     ],
+     "by": [
+      27,
+      161
+     ],
+     "can": [
+      37
+     ],
+     "clear": [
+      34
+     ],
+     "combination": [
+      86,
+      122,
+      154
+     ],
+     "combining": [
+      61
+     ],
+     "consisting": [
+      88
+     ],
+     "corpora.": [
+      146
+     ],
+     "dataset,": [
+      151
+     ],
+     "datasets": [
+      136
+     ],
+     "effectiveness": [
+      59
+     ],
+     "even": [
+      137
+     ],
+     "exceeded": [
+      156
+     ],
+     "experiments.": [
+      80
+     ],
+     "extensive": [
+      79
+     ],
+     "extracts": [
+      94
+     ],
+     "fine-tuned": [
+      127
+     ],
+     "fine-tuning": [
+      28
+     ],
+     "fluency": [
+      19
+     ],
+     "for": [
+      148
+     ],
+     "from": [
+      98
+     ],
+     "generation": [
+      12
+     ],
+     "greatly": [
+      25
+     ],
+     "has": [
+      23
+     ],
+     "have": [
+      4
+     ],
+     "identify": [
+      39,
+      65
+     ],
+     "if": [
+      138
+     ],
+     "important": [
+      41,
+      67
+     ],
+     "improved": [
+      6,
+      26
+     ],
+     "in": [
+      50
+     ],
+     "included": [
+      49
+     ],
+     "including": [
+      14
+     ],
+     "input": [
+      113
+     ],
+     "investigated": [
+      57
+     ],
+     "is": [
+      32,
+      142
+     ],
+     "it": [
+      31
+     ],
+     "language": [
+      11
+     ],
+     "large-scale": [
+      145
+     ],
+     "model": [
+      87,
+      92,
+      105,
+      129,
+      141,
+      155,
+      160
+     ],
+     "models": [
+      3,
+      63,
+      77,
+      123
+     ],
+     "models,": [
+      30
+     ],
+     "most": [
+      119
+     ],
+     "new": [
+      85
+     ],
+     "not": [
+      33
+     ],
+     "of": [
+      9,
+      20,
+      43,
+      60,
+      69,
+      89,
+      120
+     ],
+     "on": [
+      130,
+      144,
+      164
+     ],
+     "outperformed": [
+      124
+     ],
+     "parts": [
+      42,
+      68
+     ],
+     "points": [
+      163
+     ],
+     "pre-trained": [
+      75,
+      143
+     ],
+     "previous": [
+      158
+     ],
+     "proposed": [
+      83,
+      153
+     ],
+     "results": [
+      116
+     ],
+     "saliency": [
+      62,
+      91
+     ],
+     "seq-to-seq": [
+      76,
+      104,
+      128,
+      140
+     ],
+     "sequence": [
+      97,
+      109
+     ],
+     "sequence-to-sequence": [
+      1
+     ],
+     "several": [
+      10
+     ],
+     "showed": [
+      117
+     ],
+     "significantly": [
+      5
+     ],
+     "simple": [
+      126
+     ],
+     "source": [
+      45,
+      71,
+      100
+     ],
+     "study,": [
+      55
+     ],
+     "summarization": [
+      22
+     ],
+     "summarization.": [
+      16
+     ],
+     "summary.": [
+      52
+     ],
+     "takes": [
+      107
+     ],
+     "tasks,": [
+      13
+     ],
+     "text": [
+      46,
+      72,
+      101
+     ],
+     "text.": [
+      114
+     ],
+     "that": [
+      64,
+      93,
+      106,
+      118
+     ],
+     "the": [
+      7,
+      18,
+      40,
+      44,
+      51,
+      58,
+      66,
+      70,
+      74,
+      108,
+      121,
+      132,
+      139,
+      149,
+      152,
+      157
+     ],
+     "these": [
+      29
+     ],
+     "they": [
+      36
+     ],
+     "this": [
+      54
+     ],
+     "through": [
+      78
+     ],
+     "to": [
+      47
+     ],
+     "token": [
+      96
+     ],
+     "we": [
+      56
+     ],
+     "whether": [
+      35
+     ],
+     "with": [
+      73
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Itsumi Saito",
+       "id": "https://openalex.org/A5008842415",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Saito, Itsumi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Kyosuke Nishida",
+       "id": "https://openalex.org/A5110780218",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8443-0651"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8443-0651",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Nishida, Kyosuke",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Kosuke Nishida",
+       "id": "https://openalex.org/A5053698849",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Nishida, Kosuke",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2251713219"
+        ],
+        "raw_affiliation_string": "NTT Media Intelligence Laboratory , NTT Corporation"
+       }
+      ],
+      "author": {
+       "display_name": "Junji Tomita",
+       "id": "https://openalex.org/A5011964003",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "JP",
+        "display_name": "NTT (Japan)",
+        "id": "https://openalex.org/I2251713219",
+        "lineage": [
+         "https://openalex.org/I2251713219"
+        ],
+        "ror": "https://ror.org/00berct97",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "NTT Media Intelligence Laboratory , NTT Corporation"
+      ],
+      "raw_author_name": "Tomita, Junji",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2003.13028",
+    "id": "https://openalex.org/W3013444301",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2003.13028",
+     "id": "pmh:oai:arXiv.org:2003.13028",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2003.13028",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2003.13028",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Abstractive Summarization with Combination of Pre-trained Sequence-to-Sequence and Saliency Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "Automatic": [
+      0
+     ],
+     "BERT": [
+      39,
+      48
+     ],
+     "English": [
+      65
+     ],
+     "Indonesian": [
+      17,
+      43,
+      74,
+      84,
+      136
+     ],
+     "Our": [
+      60
+     ],
+     "ROUGE": [
+      58
+     ],
+     "Since": [
+      16
+     ],
+     "The": [
+      87
+     ],
+     "This": [
+      35,
+      124
+     ],
+     "We": [
+      111
+     ],
+     "a": [
+      70,
+      114,
+      130
+     ],
+     "abstractive": [
+      33,
+      94,
+      137
+     ],
+     "advance.": [
+      110
+     ],
+     "advantage": [
+      26
+     ],
+     "also": [
+      112
+     ],
+     "an": [
+      21,
+      64
+     ],
+     "and": [
+      51
+     ],
+     "are": [
+      4
+     ],
+     "article": [
+      44
+     ],
+     "based": [
+      55
+     ],
+     "be": [
+      107
+     ],
+     "better": [
+      97
+     ],
+     "but": [
+      76
+     ],
+     "by": [
+      13,
+      45
+     ],
+     "can": [
+      68
+     ],
+     "caused": [
+      12
+     ],
+     "comparing": [
+      46
+     ],
+     "considered": [
+      20
+     ],
+     "construction.": [
+      123
+     ],
+     "default": [
+      88
+     ],
+     "effective": [
+      80
+     ],
+     "encounter": [
+      8
+     ],
+     "evaluated": [
+      52
+     ],
+     "experiment": [
+      61
+     ],
+     "explosion": [
+      11
+     ],
+     "extractive": [
+      104
+     ],
+     "finding": [
+      125
+     ],
+     "fine-tuning,": [
+      101
+     ],
+     "for": [
+      81
+     ],
+     "found": [
+      113
+     ],
+     "given": [
+      41,
+      73
+     ],
+     "good": [
+      71
+     ],
+     "growth.": [
+      15
+     ],
+     "improve": [
+      134
+     ],
+     "in": [
+      109,
+      119
+     ],
+     "increasingly": [
+      5
+     ],
+     "information": [
+      10
+     ],
+     "internet": [
+      14
+     ],
+     "investigates": [
+      37
+     ],
+     "is": [
+      18,
+      78,
+      96,
+      126
+     ],
+     "it": [
+      77
+     ],
+     "language": [
+      29
+     ],
+     "language,": [
+      23
+     ],
+     "lot": [
+      115
+     ],
+     "meaningless": [
+      117
+     ],
+     "model": [
+      67,
+      90,
+      105
+     ],
+     "model.": [
+      86,
+      139
+     ],
+     "models": [
+      30,
+      50
+     ],
+     "more": [
+      79
+     ],
+     "must": [
+      106
+     ],
+     "needed": [
+      6
+     ],
+     "objective": [
+      95
+     ],
+     "of": [
+      27,
+      116,
+      129
+     ],
+     "on": [
+      56
+     ],
+     "only": [
+      91
+     ],
+     "paper": [
+      36
+     ],
+     "perform": [
+      32
+     ],
+     "performance": [
+      40
+     ],
+     "pre-trained": [
+      28,
+      49,
+      66,
+      85
+     ],
+     "preliminary": [
+      131
+     ],
+     "produce": [
+      69
+     ],
+     "result": [
+      128
+     ],
+     "results": [
+      54
+     ],
+     "several": [
+      47
+     ],
+     "shows": [
+      62
+     ],
+     "still": [
+      19
+     ],
+     "study": [
+      132
+     ],
+     "summarization": [
+      2,
+      138
+     ],
+     "summarization.": [
+      34
+     ],
+     "summary": [
+      72,
+      121
+     ],
+     "systems": [
+      3
+     ],
+     "take": [
+      25
+     ],
+     "text": [
+      1
+     ],
+     "text,": [
+      75
+     ],
+     "than": [
+      98
+     ],
+     "that": [
+      63
+     ],
+     "the": [
+      9,
+      38,
+      42,
+      53,
+      57,
+      83,
+      93,
+      103,
+      120,
+      127,
+      135
+     ],
+     "to": [
+      7,
+      31,
+      133
+     ],
+     "trained": [
+      108
+     ],
+     "training": [
+      89
+     ],
+     "two-stage": [
+      100
+     ],
+     "under-resourced": [
+      22
+     ],
+     "using": [
+      82,
+      99
+     ],
+     "values.": [
+      59
+     ],
+     "we": [
+      24
+     ],
+     "where": [
+      102
+     ],
+     "with": [
+      92
+     ],
+     "words": [
+      118,
+      122
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I134635517"
+        ],
+        "raw_affiliation_string": "School of Electrical Engineering and Informatics, U-CoE AI-VLB Institut Teknologi Bandung, Bandung, Indonesia"
+       }
+      ],
+      "author": {
+       "display_name": "Rini Wijayanti",
+       "id": "https://openalex.org/A5026524349",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6525-0313"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6525-0313",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "ID"
+      ],
+      "institutions": [
+       {
+        "country_code": "ID",
+        "display_name": "Bandung Institute of Technology",
+        "id": "https://openalex.org/I134635517",
+        "lineage": [
+         "https://openalex.org/I134635517"
+        ],
+        "ror": "https://ror.org/00apj8t60",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Electrical Engineering and Informatics, U-CoE AI-VLB Institut Teknologi Bandung, Bandung, Indonesia"
+      ],
+      "raw_author_name": "Rini Wijayanti",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I134635517"
+        ],
+        "raw_affiliation_string": "School of Electrical Engineering and Informatics, U-CoE AI-VLB Institut Teknologi Bandung, Bandung, Indonesia"
+       }
+      ],
+      "author": {
+       "display_name": "Masayu Leylia Khodra",
+       "id": "https://openalex.org/A5031833654",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8765-8109"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8765-8109",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "ID"
+      ],
+      "institutions": [
+       {
+        "country_code": "ID",
+        "display_name": "Bandung Institute of Technology",
+        "id": "https://openalex.org/I134635517",
+        "lineage": [
+         "https://openalex.org/I134635517"
+        ],
+        "ror": "https://ror.org/00apj8t60",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Electrical Engineering and Informatics, U-CoE AI-VLB Institut Teknologi Bandung, Bandung, Indonesia"
+      ],
+      "raw_author_name": "Masayu L. Khodra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I134635517"
+        ],
+        "raw_affiliation_string": "School of Electrical Engineering and Informatics, U-CoE AI-VLB Institut Teknologi Bandung, Bandung, Indonesia"
+       }
+      ],
+      "author": {
+       "display_name": "Dwi Hendratmo Widyantoro",
+       "id": "https://openalex.org/A5010847400",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8718-5604"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8718-5604",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "ID"
+      ],
+      "institutions": [
+       {
+        "country_code": "ID",
+        "display_name": "Bandung Institute of Technology",
+        "id": "https://openalex.org/I134635517",
+        "lineage": [
+         "https://openalex.org/I134635517"
+        ],
+        "ror": "https://ror.org/00apj8t60",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Electrical Engineering and Informatics, U-CoE AI-VLB Institut Teknologi Bandung, Bandung, Indonesia"
+      ],
+      "raw_author_name": "Dwi H. Widyantoro",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/eiconcit50028.2021.9431880",
+    "id": "https://openalex.org/W3161590189",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/eiconcit50028.2021.9431880",
+     "id": "doi:10.1109/eiconcit50028.2021.9431880",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/eiconcit50028.2021.9431880",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2021 3rd East Indonesia Conference on Computer and Information Technology (EIConCIT)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "East Indonesia Conference on Computer and Information Technology (EIConCIT)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S7407088248",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Indonesian Abstractive Summarization using Pre-trained Model"
+   },
+   {
+    "abstract_inverted_index": {
+     "(0.86": [
+      111
+     ],
+     "(2.04": [
+      101
+     ],
+     "(3.75": [
+      133
+     ],
+     "(37.1": [
+      123
+     ],
+     "(UniLM)": [
+      9
+     ],
+     "(human": [
+      146
+     ],
+     "2.0": [
+      74
+     ],
+     "2.65).": [
+      149
+     ],
+     "2.67": [
+      145
+     ],
+     "22.12": [
+      132
+     ],
+     "35.75": [
+      110
+     ],
+     "40.51": [
+      100
+     ],
+     "82.5": [
+      122
+     ],
+     "BERT": [
+      66
+     ],
+     "BLEU-4": [
+      130
+     ],
+     "CNN/DailyMail": [
+      95
+     ],
+     "CoQA": [
+      76,
+      115
+     ],
+     "DSTC7": [
+      138
+     ],
+     "F1": [
+      119
+     ],
+     "GLUE": [
+      69
+     ],
+     "Gigaword": [
+      105
+     ],
+     "Language": [
+      7
+     ],
+     "Model": [
+      8
+     ],
+     "Moreover,": [
+      80
+     ],
+     "NIST-4": [
+      143
+     ],
+     "ROUGE-L": [
+      98,
+      108
+     ],
+     "SQuAD": [
+      73,
+      127
+     ],
+     "The": [
+      22,
+      38,
+      150
+     ],
+     "This": [
+      0
+     ],
+     "Transformer": [
+      47
+     ],
+     "UniLM": [
+      62,
+      81
+     ],
+     "Unified": [
+      5
+     ],
+     "a": [
+      3,
+      45
+     ],
+     "absolute": [
+      102,
+      112,
+      124,
+      134
+     ],
+     "abstractive": [
+      96,
+      106
+     ],
+     "achieved": [
+      42
+     ],
+     "achieves": [
+      82
+     ],
+     "and": [
+      19,
+      35,
+      49,
+      71,
+      75,
+      136,
+      152
+     ],
+     "answering": [
+      78,
+      118
+     ],
+     "are": [
+      155
+     ],
+     "at": [
+      157
+     ],
+     "available": [
+      156
+     ],
+     "be": [
+      12
+     ],
+     "benchmark,": [
+      70
+     ],
+     "bidirectional,": [
+      34
+     ],
+     "both": [
+      15
+     ],
+     "by": [
+      43
+     ],
+     "can": [
+      11
+     ],
+     "code": [
+      151
+     ],
+     "compares": [
+      63
+     ],
+     "conditions": [
+      60
+     ],
+     "context": [
+      57
+     ],
+     "control": [
+      55
+     ],
+     "datasets,": [
+      91
+     ],
+     "dialog": [
+      140
+     ],
+     "document-grounded": [
+      139
+     ],
+     "employing": [
+      44
+     ],
+     "favorably": [
+      64
+     ],
+     "fine-tuned": [
+      13
+     ],
+     "five": [
+      87
+     ],
+     "for": [
+      14
+     ],
+     "generation": [
+      20,
+      90,
+      129,
+      142
+     ],
+     "generative": [
+      116
+     ],
+     "https://github.com/microsoft/unilm.": [
+      158
+     ],
+     "improvement),": [
+      103,
+      113,
+      125,
+      135
+     ],
+     "improving": [
+      93
+     ],
+     "including": [
+      92
+     ],
+     "is": [
+      24,
+      41,
+      148
+     ],
+     "language": [
+      17,
+      30,
+      89
+     ],
+     "masks": [
+      53
+     ],
+     "model": [
+      23
+     ],
+     "modeling": [
+      31,
+      40
+     ],
+     "models": [
+      154
+     ],
+     "natural": [
+      16,
+      88
+     ],
+     "network": [
+      48
+     ],
+     "new": [
+      4,
+      83
+     ],
+     "of": [
+      29
+     ],
+     "on": [
+      67,
+      86
+     ],
+     "on.": [
+      61
+     ],
+     "paper": [
+      1
+     ],
+     "performance": [
+      147
+     ],
+     "pre-trained": [
+      6,
+      25,
+      153
+     ],
+     "prediction": [
+      59
+     ],
+     "prediction.": [
+      37
+     ],
+     "presents": [
+      2
+     ],
+     "question": [
+      77,
+      117,
+      128
+     ],
+     "response": [
+      141
+     ],
+     "results": [
+      85
+     ],
+     "score": [
+      120
+     ],
+     "self-attention": [
+      52
+     ],
+     "sequence-to-sequence": [
+      36
+     ],
+     "shared": [
+      46
+     ],
+     "specific": [
+      51
+     ],
+     "state-of-the-art": [
+      84
+     ],
+     "summarization": [
+      97,
+      107
+     ],
+     "tasks.": [
+      21,
+      79
+     ],
+     "tasks:": [
+      32
+     ],
+     "that": [
+      10
+     ],
+     "the": [
+      58,
+      68,
+      72,
+      94,
+      104,
+      114,
+      126,
+      137
+     ],
+     "three": [
+      27
+     ],
+     "to": [
+      54,
+      99,
+      109,
+      121,
+      131,
+      144
+     ],
+     "types": [
+      28
+     ],
+     "understanding": [
+      18
+     ],
+     "unidirectional,": [
+      33
+     ],
+     "unified": [
+      39
+     ],
+     "using": [
+      26
+     ],
+     "utilizing": [
+      50
+     ],
+     "what": [
+      56
+     ],
+     "with": [
+      65
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Li Dong",
+       "id": "https://openalex.org/A5101751776",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2036-1009"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2036-1009",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Dong, Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Nan Yang",
+       "id": "https://openalex.org/A5072808499",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2621-8927"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2621-8927",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Yang, Nan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Wenhui Wang",
+       "id": "https://openalex.org/A5100370074",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3434-5002"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3434-5002",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Wang, Wenhui",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Furu Wei",
+       "id": "https://openalex.org/A5014662947",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7810-5852"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7810-5852",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Wei, Furu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaodong Liu",
+       "id": "https://openalex.org/A5100374810",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-6648-2302"
+       ],
+       "orcid": "https://orcid.org/0009-0004-6648-2302",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Liu, Xiaodong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Wang, Yu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Wang, Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Jianfeng Gao",
+       "id": "https://openalex.org/A5114910293",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5702-6143"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5702-6143",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Gao, Jianfeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Zhou",
+       "id": "https://openalex.org/A5100701572",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2551-2964"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2551-2964",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Zhou, Ming",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Hsiao-Wuen Hon",
+       "id": "https://openalex.org/A5109215896",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Hon, Hsiao-Wuen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1905.03197",
+    "id": "https://openalex.org/W2945260553",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.neurips.cc:2019/c20bb2d9a50d5ac1f713f8b34d9aac5a",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/c20bb2d9a50d5ac1f713f8b34d9aac5a-Abstract.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/c20bb2d9a50d5ac1f713f8b34d9aac5a-Paper.pdf",
+     "raw_source_name": "Advances in Neural Information Processing Systems 32",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Unified Language Model Pre-training for Natural Language Understanding and Generation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(MDS)": [
+      32
+     ],
+     "Empirical": [
+      121
+     ],
+     "Furthermore,": [
+      103
+     ],
+     "Graphs": [
+      0
+     ],
+     "In": [
+      22
+     ],
+     "MultiNews": [
+      127
+     ],
+     "Our": [
+      60,
+      80
+     ],
+     "WikiSum": [
+      125
+     ],
+     "a": [
+      27
+     ],
+     "abstractive": [
+      29,
+      58
+     ],
+     "advantage": [
+      85
+     ],
+     "also": [
+      83
+     ],
+     "and": [
+      17,
+      46,
+      56,
+      100,
+      126
+     ],
+     "architecture": [
+      133
+     ],
+     "as": [
+      43
+     ],
+     "baselines.": [
+      140
+     ],
+     "be": [
+      108
+     ],
+     "beneficial": [
+      96
+     ],
+     "benefits": [
+      9
+     ],
+     "between": [
+      4
+     ],
+     "brings": [
+      134
+     ],
+     "can": [
+      35,
+      82,
+      107
+     ],
+     "capture": [
+      2,
+      70
+     ],
+     "coherent": [
+      20,
+      99
+     ],
+     "combined": [
+      110
+     ],
+     "concise": [
+      101
+     ],
+     "cross-document": [
+      71
+     ],
+     "crucial": [
+      75
+     ],
+     "dataset": [
+      128
+     ],
+     "detecting": [
+      11
+     ],
+     "develop": [
+      26
+     ],
+     "discourse": [
+      47
+     ],
+     "documents": [
+      16,
+      41,
+      55,
+      66
+     ],
+     "documents.": [
+      79
+     ],
+     "easily": [
+      109
+     ],
+     "effectively": [
+      51
+     ],
+     "encode": [
+      65
+     ],
+     "for": [
+      10,
+      97
+     ],
+     "from": [
+      14
+     ],
+     "further": [
+      115
+     ],
+     "generating": [
+      18,
+      98
+     ],
+     "generation": [
+      92
+     ],
+     "graph": [
+      38,
+      45
+     ],
+     "graph,": [
+      48
+     ],
+     "graphs": [
+      63,
+      87
+     ],
+     "great": [
+      8
+     ],
+     "guide": [
+      89
+     ],
+     "have": [
+      7
+     ],
+     "improve": [
+      116
+     ],
+     "improvements": [
+      136
+     ],
+     "in": [
+      67
+     ],
+     "information": [
+      13
+     ],
+     "input": [
+      54
+     ],
+     "is": [
+      74,
+      95
+     ],
+     "language": [
+      105
+     ],
+     "leverage": [
+      36
+     ],
+     "long": [
+      78
+     ],
+     "model": [
+      33,
+      61,
+      81
+     ],
+     "model,": [
+      113
+     ],
+     "models": [
+      106
+     ],
+     "more": [
+      50
+     ],
+     "multi-document": [
+      30
+     ],
+     "multiple": [
+      15,
+      53
+     ],
+     "neural": [
+      28
+     ],
+     "of": [
+      40,
+      86
+     ],
+     "on": [
+      123
+     ],
+     "order": [
+      68
+     ],
+     "our": [
+      112
+     ],
+     "over": [
+      137
+     ],
+     "overall": [
+      19
+     ],
+     "paper,": [
+      24
+     ],
+     "performance": [
+      119
+     ],
+     "pre-trained": [
+      104
+     ],
+     "process": [
+      52
+     ],
+     "process,": [
+      93
+     ],
+     "produce": [
+      57
+     ],
+     "proposed": [
+      132
+     ],
+     "relations": [
+      3
+     ],
+     "relations,": [
+      72
+     ],
+     "representations": [
+      39
+     ],
+     "results": [
+      122
+     ],
+     "salient": [
+      12
+     ],
+     "several": [
+      138
+     ],
+     "show": [
+      129
+     ],
+     "significantly.": [
+      120
+     ],
+     "similarity": [
+      44
+     ],
+     "strong": [
+      139
+     ],
+     "substantial": [
+      135
+     ],
+     "such": [
+      42
+     ],
+     "summaries.": [
+      21,
+      59,
+      102
+     ],
+     "summarization": [
+      31,
+      118
+     ],
+     "summarizing": [
+      77
+     ],
+     "summary": [
+      91
+     ],
+     "take": [
+      84
+     ],
+     "textual": [
+      5
+     ],
+     "that": [
+      1,
+      130
+     ],
+     "the": [
+      90,
+      117,
+      124,
+      131
+     ],
+     "this": [
+      23
+     ],
+     "to": [
+      49,
+      64,
+      69,
+      76,
+      88
+     ],
+     "units": [
+      6
+     ],
+     "utilizes": [
+      62
+     ],
+     "we": [
+      25
+     ],
+     "well-known": [
+      37
+     ],
+     "which": [
+      34,
+      73,
+      94,
+      114
+     ],
+     "with": [
+      111
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu Inc., Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Li",
+       "id": "https://openalex.org/A5100318438",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4036-467X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4036-467X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu Inc., Beijing, China"
+      ],
+      "raw_author_name": "Wei Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu Inc., Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xinyan Xiao",
+       "id": "https://openalex.org/A5112673776",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu Inc., Beijing, China"
+      ],
+      "raw_author_name": "Xinyan Xiao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu Inc., Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jiachen Liu",
+       "id": "https://openalex.org/A5100737835",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2317-1956"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2317-1956",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu Inc., Beijing, China"
+      ],
+      "raw_author_name": "Jiachen Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu Inc., Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Hua Ren Wu",
+       "id": "https://openalex.org/A5100677198",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5687-7800"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5687-7800",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu Inc., Beijing, China"
+      ],
+      "raw_author_name": "Hua Wu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu Inc., Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Haifeng Wang",
+       "id": "https://openalex.org/A5100386394",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0672-7468"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0672-7468",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu Inc., Beijing, China"
+      ],
+      "raw_author_name": "Haifeng Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications {liwei85 , xiaoxinyan ,"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications"
+       }
+      ],
+      "author": {
+       "display_name": "Junping Du",
+       "id": "https://openalex.org/A5100663187",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8590-3767",
+        "https://orcid.org/0000-0002-9402-3806"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8590-3767",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications {liwei85 , xiaoxinyan ,",
+       "Beijing University of Posts and Telecommunications"
+      ],
+      "raw_author_name": "Junping Du",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.acl-main.555",
+    "id": "https://openalex.org/W3035620455",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.acl-main.555",
+     "id": "doi:10.18653/v1/2020.acl-main.555",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.acl-main.555",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://www.aclweb.org/anthology/2020.acl-main.555.pdf",
+     "raw_source_name": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Leveraging Graph to Improve Abstractive Multi-Document Summarization"
+   }
+  ]
+ }
+}

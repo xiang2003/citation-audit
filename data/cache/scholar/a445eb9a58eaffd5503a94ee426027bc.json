@@ -1,0 +1,37 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Knowledge Distillation for Efficient Fine-Tuning of Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models (LLMs) have achieved strong performance across diverse natural language processing tasks, yet their practical deployment remains constrained by the high computational cost of full-parameter fine-tuning. Parameter-efficient fine-tuning (PEFT) methods alleviate this issue, but most existing approaches rely on static or uniform update strategies and do not sufficiently account for the uneven importance of model representations. In addition, knowledge distillation and selective parameter updating are often studied independently, limiting their combined effectiveness in improving both efficiency and stability. This study proposes an efficient fine-tuning framework that integrates adaptive masking with knowledge distillation. The method introduces a sensitivity-aware masking mechanism to selectively control parameter updates and employs a joint optimization objective that combines supervised learning, distillation loss, and sparsity regularization. This design enables the model to focus on task-relevant features while maintaining stable optimization. Experiments on SST-2, AG News, and an instruction-following dataset show that the proposed method reduces trainable parameters by 72.4% and GPU memory usage by 34.8% compared with full fine-tuning, while improving the average task score by 1.9 percentage points over LoRA. In addition, cross-seed variability is reduced by 18.6%, indicating improved training stability. These results suggest that combining adaptive feature selection with distillation provides a practical approach for efficient and stable LLM fine-tuning, with potential benefits for resource-constrained deployment and improved model interpretability.",
+    "authors": [
+     {
+      "authorId": "2389549609",
+      "name": "Zhi-Yuan Kong"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 295756852,
+     "DOI": "10.1109/ICICR69256.2026.00112"
+    },
+    "matchScore": 152.49603,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICR69256.2026.00112?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICR69256.2026.00112, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "987f1a0f64244805a24e833f34893a9fd8020e8a",
+    "title": "Efficient Fine-Tuning of Large Language Models via Adaptive Masking and Knowledge Distillation",
+    "venue": "2026 3rd International Conference on Intelligent Computing and Robotics (ICICR)",
+    "year": 2026
+   }
+  ]
+ }
+}

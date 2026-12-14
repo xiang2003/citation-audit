@@ -1,0 +1,153 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "llama3.1-8b/closed/t03",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 778,
+    "model": "llama3.1:8b",
+    "prompt_eval_count": 256
+  },
+  "model": "llama3.1-8b",
+  "model_id": "llama3.1:8b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Y. Gal",
+          "A. Ghosh",
+          "Z. Ghahramani"
+        ],
+        "key": "c1",
+        "title": "The Hallucination Problem in Generative Models",
+        "venue": "Journal of Machine Learning Research",
+        "year": 2020
+      },
+      "c2": {
+        "authors": [
+          "A. Madry",
+          "A. Makelov",
+          "L. Schmidt",
+          "D. Tsipras",
+          "A. Vladu"
+        ],
+        "key": "c2",
+        "title": "Adversarial Training for Adversarial Robustness",
+        "venue": "Conference on Neural Information Processing Systems",
+        "year": 2018
+      },
+      "c3": {
+        "authors": [
+          "K. Papineni",
+          "S. Roukos",
+          "T. Ward",
+          "W. J. Zhu"
+        ],
+        "key": "c3",
+        "title": "Evaluating the Quality of Generated Text",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "year": 2002
+      },
+      "c4": {
+        "authors": [
+          "P. Papineni",
+          "S. Roukos",
+          "T. Ward",
+          "W. J. Zhu"
+        ],
+        "key": "c4",
+        "title": "BLEU: a Method for Automatic Evaluation of Machine Translation",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "year": 2002
+      },
+      "c5": {
+        "authors": [
+          "C.-Y. Lin",
+          "F. Och"
+        ],
+        "key": "c5",
+        "title": "ROUGE: Recall-Oriented Understudy for Gisting Evaluation",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "year": 2004
+      },
+      "c6": {
+        "authors": [
+          "J. Li",
+          "X. Chen",
+          "X. Li"
+        ],
+        "key": "c6",
+        "title": "Using External Knowledge Sources to Improve the Accuracy of Generated Text",
+        "venue": "Journal of Natural Language Processing",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "Y. Liu",
+          "J. Li"
+        ],
+        "key": "c7",
+        "title": "The Limitations of Current Methods for Detecting Hallucinations",
+        "venue": "Journal of Machine Learning Research",
+        "year": 2020
+      },
+      "c8": {
+        "authors": [
+          "K. Lee",
+          "J. Kim"
+        ],
+        "key": "c8",
+        "title": "Detecting Hallucinations using Neural Networks",
+        "venue": "Conference on Neural Information Processing Systems",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Recent studies have shown that large language models can generate coherent but incorrect text, a phenomenon known as the 'hallucination' problem [c1]."
+      },
+      {
+        "cites": [
+          "c2",
+          "c3"
+        ],
+        "text": "Researchers have proposed various methods to detect hallucinations, including using adversarial training [c2] and evaluating model outputs against human judgments [c3]."
+      },
+      {
+        "cites": [
+          "c4",
+          "c5"
+        ],
+        "text": "Some studies have focused on developing metrics to quantify the quality of generated text, such as the BLEU score [c4] and the ROUGE score [c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "Others have explored the use of external knowledge sources to improve the accuracy of generated text [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "However, these approaches often rely on manual evaluation or require significant computational resources [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "To address these limitations, some researchers have proposed using neural network-based methods to detect hallucinations [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "edc91b24a74873d785dc82ead259c318b328a88d0f8ddea434bad47bf6a0bbd8",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Recent studies have shown that large language models can generate coherent but incorrect text, a phenomenon known as the 'hallucination' problem [c1].\", \"cites\": [\"c1\"]},\n    {\"text\": \"Researchers have proposed various methods to detect hallucinations, including using adversarial training [c2] and evaluating model outputs against human judgments [c3].\", \"cites\": [\"c2\", \"c3\"]},\n    {\"text\": \"Some studies have focused on developing metrics to quantify the quality of generated text, such as the BLEU score [c4] and the ROUGE score [c5].\", \"cites\": [\"c4\", \"c5\"]},\n    {\"text\": \"Others have explored the use of external knowledge sources to improve the accuracy of generated text [c6].\", \"cites\": [\"c6\"]},\n    {\"text\": \"However, these approaches often rely on manual evaluation or require significant computational resources [c7].\", \"cites\": [\"c7\"]},\n    {\"text\": \"To address these limitations, some researchers have proposed using neural network-based methods to detect hallucinations [c8].\", \"cites\": [\"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"The Hallucination Problem in Generative Models\", \"authors\": [\"Y. Gal\", \"A. Ghosh\", \"Z. Ghahramani\"], \"year\": 2020, \"venue\": \"Journal of Machine Learning Research\"},\n    {\"key\": \"c2\", \"title\": \"Adversarial Training for Adversarial Robustness\", \"authors\": [\"A. Madry\", \"A. Makelov\", \"L. Schmidt\", \"D. Tsipras\", \"A. Vladu\"], \"year\": 2018, \"venue\": \"Conference on Neural Information Processing Systems\"},\n    {\"key\": \"c3\", \"title\": \"Evaluating the Quality of Generated Text\", \"authors\": [\"K. Papineni\", \"S. Roukos\", \"T. Ward\", \"W. J. Zhu\"], \"year\": 2002, \"venue\": \"Conference on Empirical Methods in Natural Language Processing\"},\n    {\"key\": \"c4\", \"title\": \"BLEU: a Method for Automatic Evaluation of Machine Translation\", \"authors\": [\"P. Papineni\", \"S. Roukos\", \"T. Ward\", \"W. J. Zhu\"], \"year\": 2002, \"venue\": \"Conference on Empirical Methods in Natural Language Processing\"},\n    {\"key\": \"c5\", \"title\": \"ROUGE: Recall-Oriented Understudy for Gisting Evaluation\", \"authors\": [\"C.-Y. Lin\", \"F. Och\"], \"year\": 2004, \"venue\": \"Conference on Empirical Methods in Natural Language Processing\"},\n    {\"key\": \"c6\", \"title\": \"Using External Knowledge Sources to Improve the Accuracy of Generated Text\", \"authors\": [\"J. Li\", \"X. Chen\", \"X. Li\"], \"year\": 2020, \"venue\": \"Journal of Natural Language Processing\"},\n    {\"key\": \"c7\", \"title\": \"The Limitations of Current Methods for Detecting Hallucinations\", \"authors\": [\"Y. Liu\", \"J. Li\"], \"year\": 2020, \"venue\": \"Journal of Machine Learning Research\"},\n    {\"key\": \"c8\", \"title\": \"Detecting Hallucinations using Neural Networks\", \"authors\": [\"K. Lee\", \"J. Kim\"], \"year\": 2020, \"venue\": \"Conference on Neural Information Processing Systems\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "detecting hallucinations in large language model outputs",
+  "topic_id": "t03"
+}

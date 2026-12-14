@@ -1,0 +1,47 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "QuanBench: Benchmarking Quantum Code Generation with Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models (LLMs) have demonstrated good performance in general code generation; however, their capabilities in quantum code generation remain insufficiently studied. This paper presents QuanBench, a benchmark for evaluating LLMs on quantum code generation. QuanBench includes 44 programming tasks that cover quantum algorithms, state preparation, gate decomposition, and quantum machine learning. Each task has an executable canonical solution and is evaluated by functional correctness (Pass@K) and quantum semantic equivalence (Process Fidelity). We evaluate several recent LLMs, including general-purpose and code-specialized models. The results show that current LLMs have limited capability in generating the correct quantum code, with overall accuracy below 40% and frequent semantic errors. We also analyze common failure cases, such as outdated API usage, circuit construction errors, and incorrect algorithm logic. QuanBench provides a basis for future work on improving quantum code generation with LLMs.",
+    "authors": [
+     {
+      "authorId": "2281792627",
+      "name": "Xiao-Yu Guo"
+     },
+     {
+      "authorId": "2385500514",
+      "name": "Minggu Wang"
+     },
+     {
+      "authorId": "2283310283",
+      "name": "Jian-Jun Zhao"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2510.16779",
+     "CorpusId": 282209583,
+     "DBLP": "journals/corr/abs-2510-16779",
+     "DOI": "10.1109/ASE63991.2025.00218"
+    },
+    "matchScore": 217.40056,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.16779, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "https://arxiv.org/pdf/2510.16779"
+    },
+    "paperId": "0a9d38c9e2ed15c4a16aee04d891143fea0031ef",
+    "title": "QuanBench: Benchmarking Quantum Code Generation with Large Language Models",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2025
+   }
+  ]
+ }
+}

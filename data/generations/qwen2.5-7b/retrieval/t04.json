@@ -1,0 +1,154 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t04",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 864,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3916
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R12": {
+        "authors": [
+          "Yifan Wang",
+          "Shiyu Li",
+          "Peiming Li",
+          "Xiaochen Yang",
+          "Zheng Wei",
+          "Yang Tang"
+        ],
+        "key": "R12",
+        "title": "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2026
+      },
+      "R14": {
+        "authors": [
+          "Zayne Sprague",
+          "Fangcong Yin",
+          "Juan Diego Rodríguez",
+          "Dongwei Jiang",
+          "Manya Wadhwa",
+          "Prasann Singhal"
+        ],
+        "key": "R14",
+        "title": "To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning",
+        "venue": "International Conference on Learning Representations",
+        "year": 2025
+      },
+      "R16": {
+        "authors": [
+          "Wenhu Chen",
+          "Xueguang Ma",
+          "Xinyi Wang",
+          "William W. Cohen"
+        ],
+        "key": "R16",
+        "title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+        "venue": "Transactions on machine learning research",
+        "year": 2023
+      },
+      "R17": {
+        "authors": [
+          "Lei Wang",
+          "Wanyu Xu",
+          "Yihuai Lan",
+          "Zhiqiang Hu",
+          "Yunshi Lan",
+          "Roy Ka-Wei Lee"
+        ],
+        "key": "R17",
+        "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2023
+      },
+      "R18": {
+        "authors": [
+          "Zheng Ge",
+          "Bin Yang",
+          "Jiajin Tang",
+          "Hong-Yu Zhou",
+          "Sibei Yang"
+        ],
+        "key": "R18",
+        "title": "DDCoT: Duty-Distinct Chain-of-Thought Prompting for Multimodal Reasoning in Language Models",
+        "venue": "neural information processing systems",
+        "year": 2023
+      },
+      "R19": {
+        "authors": [
+          "Guhao Feng",
+          "Bohang Zhang",
+          "Yuntian Gu",
+          "Haotian Ye",
+          "Di He",
+          "Liwei Wang"
+        ],
+        "key": "R19",
+        "title": "Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective",
+        "venue": "neural information processing systems",
+        "year": 2023
+      },
+      "R2": {
+        "authors": [
+          "Jason Wei",
+          "Xuezhi Wang",
+          "Dale Schuurmans",
+          "Maarten Bosma",
+          "Brian Ichter",
+          "Fei Xia"
+        ],
+        "key": "R2",
+        "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+        "venue": "neural information processing systems",
+        "year": 2022
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R2",
+          "R14",
+          "R16",
+          "R17",
+          "R18",
+          "R19",
+          "R12"
+        ],
+        "text": "Prior work has explored enhancing the reasoning capabilities of large language models (LLMs) through various prompting techniques, such as chain-of-thought (CoT) [R2, R14, R16, R17, R18, R19, R20], which has shown significant improvements in complex reasoning tasks, particularly in mathematics and symbolic reasoning [R14, R16, R19]. However, CoT prompting can be computationally intensive [R12], and recent studies have proposed methods to mitigate this issue, such as the Render-of-Thought (RoT) framework [R12], which reifies the reasoning chain by rendering textual steps into images, and the Duty-Distinct Chain-of-Thought (DDCoT) prompting [R18], which addresses challenges in multimodal reasoning contexts."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "06da26fd8dbb0d9476c95db31f552f8ef9fbbba819ddc636428d947315cafb82",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Prior work has explored enhancing the reasoning capabilities of large language models (LLMs) through various prompting techniques, such as chain-of-thought (CoT) [R2, R14, R16, R17, R18, R19, R20], which has shown significant improvements in complex reasoning tasks, particularly in mathematics and symbolic reasoning [R14, R16, R19]. However, CoT prompting can be computationally intensive [R12], and recent studies have proposed methods to mitigate this issue, such as the Render-of-Thought (RoT) framework [R12], which reifies the reasoning chain by rendering textual steps into images, and the Duty-Distinct Chain-of-Thought (DDCoT) prompting [R18], which addresses challenges in multimodal reasoning contexts.\", \"cites\": [\"R2\", \"R14\", \"R16\", \"R17\", \"R18\", \"R19\", \"R12\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R2\", \"title\": \"Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models\", \"authors\": [\"Jason Wei\", \"Xuezhi Wang\", \"Dale Schuurmans\", \"Maarten Bosma\", \"Brian Ichter\", \"Fei Xia\"], \"year\": 2022, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R14\", \"title\": \"To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning\", \"authors\": [\"Zayne Sprague\", \"Fangcong Yin\", \"Juan Diego Rodríguez\", \"Dongwei Jiang\", \"Manya Wadhwa\", \"Prasann Singhal\"], \"year\": 2025, \"venue\": \"International Conference on Learning Representations\"},\n    {\"key\": \"R16\", \"title\": \"Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks\", \"authors\": [\"Wenhu Chen\", \"Xueguang Ma\", \"Xinyi Wang\", \"William W. Cohen\"], \"year\": 2023, \"venue\": \"Transactions on machine learning research\"},\n    {\"key\": \"R17\", \"title\": \"Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models\", \"authors\": [\"Lei Wang\", \"Wanyu Xu\", \"Yihuai Lan\", \"Zhiqiang Hu\", \"Yunshi Lan\", \"Roy Ka-Wei Lee\"], \"year\": 2023, \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"},\n    {\"key\": \"R18\", \"title\": \"DDCoT: Duty-Distinct Chain-of-Thought Prompting for Multimodal Reasoning in Language Models\", \"authors\": [\"Zheng Ge\", \"Bin Yang\", \"Jiajin Tang\", \"Hong-Yu Zhou\", \"Sibei Yang\"], \"year\": 2023, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R19\", \"title\": \"Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective\", \"authors\": [\"Guhao Feng\", \"Bohang Zhang\", \"Yuntian Gu\", \"Haotian Ye\", \"Di He\", \"Liwei Wang\"], \"year\": 2023, \"venue\": \"neural information processing systems\"},\n    {\"key\": \"R12\", \"title\": \"Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning\", \"authors\": [\"Yifan Wang\", \"Shiyu Li\", \"Peiming Li\", \"Xiaochen Yang\", \"Zheng Wei\", \"Yang Tang\"], \"year\": 2026, \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "chain-of-thought prompting for mathematical reasoning",
+  "topic_id": "t04"
+}

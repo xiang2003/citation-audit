@@ -1,0 +1,44 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Prefix-Tuning: Optimizing Continuous Prompts for Generation"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Fine-tuning is the de facto way of leveraging large pretrained language models for downstream tasks. However, fine-tuning modifies all the language model parameters and therefore necessitates storing a full copy for each task. In this paper, we propose prefix-tuning, a lightweight alternative to fine-tuning for natural language generation tasks, which keeps language model parameters frozen and instead optimizes a sequence of continuous task-specific vectors, which we call the prefix. Prefix-tuning draws inspiration from prompting for language models, allowing subsequent tokens to attend to this prefix as if it were “virtual tokens”. We apply prefix-tuning to GPT-2 for table-to-text generation and to BART for summarization. We show that by learning only 0.1% of the parameters, prefix-tuning obtains comparable performance in the full data setting, outperforms fine-tuning in low-data settings, and extrapolates better to examples with topics that are unseen during training.",
+    "authors": [
+     {
+      "authorId": "32551341",
+      "name": "Xiang Lisa Li"
+     },
+     {
+      "authorId": "145419642",
+      "name": "Percy Liang"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2021.acl-long.353",
+     "ArXiv": "2101.00190",
+     "CorpusId": 230433941,
+     "DBLP": "conf/acl/LiL20",
+     "DOI": "10.18653/v1/2021.acl-long.353"
+    },
+    "matchScore": 219.68185,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2101.00190, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://aclanthology.org/2021.acl-long.353.pdf"
+    },
+    "paperId": "53d8b356551a2361020a948f64454a6d599af69f",
+    "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2021
+   }
+  ]
+ }
+}

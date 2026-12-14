@@ -1,0 +1,649 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.1145/3351095.3372843",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 11,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.1145/3351095.3372843",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.1145/3351095.3372843"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.1145%2F3351095.3372843",
+    "x_new_oql": "get works where DOI is https://doi.org/10.1145/3351095.3372843"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Finally,": [
+      131
+     ],
+     "Given": [
+      153
+     ],
+     "In": [
+      51
+     ],
+     "Recent": [
+      33
+     ],
+     "These": [
+      20
+     ],
+     "We": [
+      64,
+      92,
+      108
+     ],
+     "Wikipedia": [
+      85
+     ],
+     "Word": [
+      0
+     ],
+     "a": [
+      3,
+      56,
+      66
+     ],
+     "actions": [
+      169
+     ],
+     "algorithmic": [
+      172
+     ],
+     "amplify": [
+      41
+     ],
+     "and": [
+      30,
+      40,
+      49,
+      75,
+      86,
+      96,
+      115,
+      137,
+      167,
+      174
+     ],
+     "applications.": [
+      175
+     ],
+     "are": [
+      2,
+      22,
+      101,
+      157
+     ],
+     "as": [
+      47
+     ],
+     "at": [
+      125
+     ],
+     "be": [
+      142
+     ],
+     "bias": [
+      60,
+      70,
+      80,
+      94,
+      113
+     ],
+     "biased": [
+      134
+     ],
+     "biases": [
+      42,
+      100,
+      149
+     ],
+     "by": [
+      160
+     ],
+     "can": [
+      141
+     ],
+     "challenges": [
+      166
+     ],
+     "commercial": [
+      161
+     ],
+     "companies,": [
+      162
+     ],
+     "compare": [
+      79
+     ],
+     "complete": [
+      57
+     ],
+     "contain": [
+      39
+     ],
+     "data,": [
+      45
+     ],
+     "data.": [
+      91,
+      152
+     ],
+     "debiasing": [
+      123
+     ],
+     "demonstrate": [
+      35
+     ],
+     "detection": [
+      71,
+      146
+     ],
+     "develop": [
+      65
+     ],
+     "diffusion": [
+      95
+     ],
+     "discuss": [
+      164
+     ],
+     "embeddings": [
+      1,
+      38,
+      82,
+      127,
+      136,
+      156
+     ],
+     "embeddings.": [
+      63
+     ],
+     "employ": [
+      133
+     ],
+     "existing": [
+      99
+     ],
+     "fair": [
+      171
+     ],
+     "for": [
+      69,
+      72,
+      112,
+      122,
+      144
+     ],
+     "further": [
+      104
+     ],
+     "gendered": [
+      73
+     ],
+     "generally": [
+      119
+     ],
+     "generative": [
+      29
+     ],
+     "illustrate": [
+      138
+     ],
+     "implementations": [
+      173
+     ],
+     "improve": [
+      25
+     ],
+     "in": [
+      44,
+      61,
+      81,
+      150
+     ],
+     "insufficient.": [
+      130
+     ],
+     "investigate": [
+      93
+     ],
+     "is": [
+      129
+     ],
+     "it": [
+      77
+     ],
+     "language": [
+      9
+     ],
+     "languages": [
+      74
+     ],
+     "learning": [
+      106
+     ],
+     "level": [
+      128
+     ],
+     "machine": [
+      105
+     ],
+     "map": [
+      13
+     ],
+     "media": [
+      90
+     ],
+     "methodology": [
+      121
+     ],
+     "mitigation": [
+      114
+     ],
+     "models": [
+      124
+     ],
+     "models.": [
+      32,
+      107
+     ],
+     "natural": [
+      8
+     ],
+     "new": [
+      67,
+      151
+     ],
+     "numbers.": [
+      19
+     ],
+     "of": [
+      7,
+      17,
+      28,
+      59,
+      147
+     ],
+     "on": [
+      84,
+      87
+     ],
+     "overview": [
+      58
+     ],
+     "political": [
+      88
+     ],
+     "predictive": [
+      31
+     ],
+     "prejudice.": [
+      50
+     ],
+     "present": [
+      43
+     ],
+     "processing": [
+      10
+     ],
+     "proposed": [
+      120
+     ],
+     "prove": [
+      97
+     ],
+     "provide": [
+      55
+     ],
+     "quality": [
+      27
+     ],
+     "real": [
+      18
+     ],
+     "required": [
+      168
+     ],
+     "set": [
+      6
+     ],
+     "show": [
+      116
+     ],
+     "similar": [
+      148
+     ],
+     "social": [
+      89
+     ],
+     "stereotypes": [
+      48
+     ],
+     "studies": [
+      34
+     ],
+     "study,": [
+      53
+     ],
+     "such": [
+      46
+     ],
+     "technique": [
+      68
+     ],
+     "techniques": [
+      11,
+      111
+     ],
+     "test": [
+      109
+     ],
+     "that": [
+      12,
+      36,
+      98,
+      117,
+      139,
+      154
+     ],
+     "the": [
+      26,
+      118,
+      126,
+      145,
+      165
+     ],
+     "they": [
+      140
+     ],
+     "this": [
+      52
+     ],
+     "to": [
+      15,
+      24,
+      78,
+      103
+     ],
+     "towards": [
+      170
+     ],
+     "trained": [
+      83
+     ],
+     "transferred": [
+      102
+     ],
+     "two": [
+      110
+     ],
+     "use": [
+      76
+     ],
+     "used": [
+      5,
+      23,
+      143,
+      159
+     ],
+     "vectors": [
+      16,
+      21
+     ],
+     "we": [
+      54,
+      132,
+      163
+     ],
+     "widely": [
+      4,
+      158
+     ],
+     "word": [
+      37,
+      62,
+      135,
+      155
+     ],
+     "words": [
+      14
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "Technical University of Munich, Munich, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Orestis Papakyriakopoulos",
+       "id": "https://openalex.org/A5061502731",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4680-0022"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4680-0022",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technical University of Munich, Munich, Germany"
+      ],
+      "raw_author_name": "Orestis Papakyriakopoulos",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "Technical University of Munich, Munich, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Simon Hegelich",
+       "id": "https://openalex.org/A5061226410",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1245-3782"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1245-3782",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technical University of Munich, Munich, Germany"
+      ],
+      "raw_author_name": "Simon Hegelich",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "Technical University of Munich, Munich, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Juan Carlos Medina Serrano",
+       "id": "https://openalex.org/A5102975764",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8589-3180"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8589-3180",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technical University of Munich, Munich, Germany"
+      ],
+      "raw_author_name": "Juan Carlos Medina Serrano",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "Technical University of Munich, Munich, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Fabienne Marco",
+       "id": "https://openalex.org/A5043134332",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technical University of Munich, Munich, Germany"
+      ],
+      "raw_author_name": "Fabienne Marco",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3351095.3372843",
+    "id": "https://openalex.org/W3013854004",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3351095.3372843",
+     "id": "doi:10.1145/3351095.3372843",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3351095.3372843",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3351095.3372843",
+     "raw_source_name": "Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608463",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Bias in word embeddings"
+   }
+  ]
+ }
+}

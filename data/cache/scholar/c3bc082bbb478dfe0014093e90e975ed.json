@@ -1,0 +1,729 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.18653/v1/2020.emnlp-main.733",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 16,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.18653/v1/2020.emnlp-main.733",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.18653/v1/2020.emnlp-main.733"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.18653%2Fv1%2F2020.emnlp-main.733",
+    "x_new_oql": "get works where DOI is https://doi.org/10.18653/v1/2020.emnlp-main.733"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     ".": [
+      159
+     ],
+     "BERT": [
+      4,
+      45,
+      74,
+      81
+     ],
+     "BERT-flow": [
+      134
+     ],
+     "Experimental": [
+      128
+     ],
+     "Gaussian": [
+      116
+     ],
+     "However,": [
+      13
+     ],
+     "In": [
+      34
+     ],
+     "Pre-trained": [
+      0
+     ],
+     "The": [
+      153
+     ],
+     "To": [
+      98
+     ],
+     "We": [
+      51,
+      78
+     ],
+     "a": [
+      84,
+      112,
+      146
+     ],
+     "achieved": [
+      6
+     ],
+     "address": [
+      99
+     ],
+     "always": [
+      82
+     ],
+     "an": [
+      125
+     ],
+     "analyze": [
+      72
+     ],
+     "and": [
+      64,
+      70,
+      114
+     ],
+     "anisotropic": [
+      86,
+      107
+     ],
+     "are": [
+      122
+     ],
+     "argue": [
+      38
+     ],
+     "at": [
+      157
+     ],
+     "available": [
+      156
+     ],
+     "been": [
+      25
+     ],
+     "between": [
+      57
+     ],
+     "capture": [
+      29
+     ],
+     "code": [
+      154
+     ],
+     "connection": [
+      56
+     ],
+     "contextual": [
+      1
+     ],
+     "distribution": [
+      110,
+      117
+     ],
+     "embedding": [
+      109
+     ],
+     "embeddings": [
+      16,
+      46,
+      76,
+      144
+     ],
+     "empirically.": [
+      77
+     ],
+     "exploited.": [
+      50
+     ],
+     "find": [
+      79
+     ],
+     "fine-tuning": [
+      23
+     ],
+     "first": [
+      52
+     ],
+     "flows": [
+      120
+     ],
+     "found": [
+      26
+     ],
+     "from": [
+      17
+     ],
+     "fully": [
+      49
+     ],
+     "gains": [
+      139
+     ],
+     "great": [
+      7
+     ],
+     "harms": [
+      92
+     ],
+     "have": [
+      5,
+      24
+     ],
+     "https://github.com/bohanli/BERT-flow": [
+      158
+     ],
+     "in": [
+      9,
+      43
+     ],
+     "induces": [
+      83
+     ],
+     "information": [
+      42
+     ],
+     "is": [
+      47,
+      155
+     ],
+     "isotropic": [
+      115
+     ],
+     "issue,": [
+      101
+     ],
+     "its": [
+      93
+     ],
+     "language": [
+      11,
+      20,
+      60
+     ],
+     "learned": [
+      123
+     ],
+     "like": [
+      3
+     ],
+     "masked": [
+      59
+     ],
+     "meaning": [
+      31
+     ],
+     "method": [
+      135
+     ],
+     "model": [
+      61
+     ],
+     "models": [
+      21
+     ],
+     "natural": [
+      10
+     ],
+     "non-smooth": [
+      85
+     ],
+     "normalizing": [
+      119
+     ],
+     "not": [
+      48
+     ],
+     "objective": [
+      63
+     ],
+     "objective.": [
+      127
+     ],
+     "obtains": [
+      136
+     ],
+     "of": [
+      32,
+      89,
+      95,
+      148
+     ],
+     "on": [
+      145
+     ],
+     "our": [
+      132
+     ],
+     "over": [
+      140
+     ],
+     "paper,": [
+      36
+     ],
+     "performance": [
+      94,
+      138
+     ],
+     "poorly": [
+      28
+     ],
+     "pre-trained": [
+      19
+     ],
+     "pre-training": [
+      62
+     ],
+     "processing.": [
+      12
+     ],
+     "propose": [
+      103
+     ],
+     "proposed": [
+      133
+     ],
+     "representations": [
+      2
+     ],
+     "results": [
+      129
+     ],
+     "reveal": [
+      53
+     ],
+     "semantic": [
+      30,
+      41,
+      66,
+      87,
+      96,
+      149
+     ],
+     "sentence": [
+      15,
+      75,
+      108,
+      143
+     ],
+     "sentences,": [
+      90
+     ],
+     "sentences.": [
+      33
+     ],
+     "show": [
+      130
+     ],
+     "significant": [
+      137
+     ],
+     "similarity": [
+      67,
+      151
+     ],
+     "similarity.": [
+      97
+     ],
+     "smooth": [
+      113
+     ],
+     "space": [
+      88
+     ],
+     "state-of-the-art": [
+      142
+     ],
+     "success": [
+      8
+     ],
+     "task": [
+      68
+     ],
+     "tasks.": [
+      152
+     ],
+     "textual": [
+      150
+     ],
+     "that": [
+      39,
+      80,
+      121,
+      131
+     ],
+     "the": [
+      14,
+      18,
+      40,
+      44,
+      54,
+      58,
+      65,
+      73,
+      106,
+      141
+     ],
+     "then": [
+      71
+     ],
+     "theoretical": [
+      55
+     ],
+     "theoretically,": [
+      69
+     ],
+     "this": [
+      35,
+      100
+     ],
+     "through": [
+      118
+     ],
+     "to": [
+      27,
+      104,
+      111
+     ],
+     "transform": [
+      105
+     ],
+     "unsupervised": [
+      126
+     ],
+     "variety": [
+      147
+     ],
+     "we": [
+      37,
+      102
+     ],
+     "which": [
+      91
+     ],
+     "with": [
+      124
+     ],
+     "without": [
+      22
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Bohan Li",
+       "id": "https://openalex.org/A5100443974",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3408-9037",
+        "https://orcid.org/0000-0003-4876-2197"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3408-9037",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Bohan Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Hao Zhou",
+       "id": "https://openalex.org/A5022574607",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0173-0393"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0173-0393",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Hao Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Junxian He",
+       "id": "https://openalex.org/A5015879697",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-9559-6941"
+       ],
+       "orcid": "https://orcid.org/0009-0007-9559-6941",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Junxian He",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Mingxuan Wang",
+       "id": "https://openalex.org/A5101693713",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-3376-6762"
+       ],
+       "orcid": "https://orcid.org/0009-0008-3376-6762",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Mingxuan Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Yiming Yang",
+       "id": "https://openalex.org/A5106542734",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-5844-7085",
+        "https://orcid.org/0009-0001-2569-2539"
+       ],
+       "orcid": "https://orcid.org/0009-0006-5844-7085",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Yiming Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Lei Li",
+       "id": "https://openalex.org/A5100440407",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3095-9776"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3095-9776",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Lei Li",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.733",
+    "id": "https://openalex.org/W3105816068",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.733",
+     "id": "doi:10.18653/v1/2020.emnlp-main.733",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.emnlp-main.733",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/2020.emnlp-main.733.pdf",
+     "raw_source_name": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "On the Sentence Embeddings from Pre-trained Language Models"
+   }
+  ]
+ }
+}

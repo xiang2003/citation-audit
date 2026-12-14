@@ -1,0 +1,70 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "EffiCoder: Enhancing Code Generation in Large Language Models through Efficiency-Aware Fine-tuning"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "As large language models (LLMs) play an increasingly important role in code generation, enhancing both correctness and efficiency has become crucial. Current methods primarily focus on correctness, often overlooking efficiency. To address this gap, we introduce EffiCoder to improve both aspects by fine-tuning LLMs on a high-quality dataset comprising correct and efficient code samples. Our methodology involves leveraging multiple LLMs to generate diverse candidate code solutions for various tasks across different programming languages. We then evaluate these solutions by measuring their execution time and memory usage through local execution. The code solution with the lowest execution time and memory consumption is selected as the final output for each task. Experimental results demonstrate significant improvements when fine-tuning with Effi-Instruct. For instance, Qwen2.5-Coder-7B-Instruct's pass@1 score increases from 44.8\\% to 57.7\\%, while the average execution time for correct tasks decreases by 48.4\\%. EffiCoder offers a scalable and effective solution for advancing AI-driven code generation, benefiting software development and computational problem-solving. The source code of Effi-Code was released at https://github.com/huangd1999/EffiCoder.",
+    "authors": [
+     {
+      "authorId": "2148911355",
+      "name": "Dong Huang"
+     },
+     {
+      "authorId": "2325903094",
+      "name": "Guang-Tao Zeng"
+     },
+     {
+      "authorId": "2302368830",
+      "name": "Jianbo Dai"
+     },
+     {
+      "authorId": "2326030798",
+      "name": "Meng Luo"
+     },
+     {
+      "authorId": "2303256169",
+      "name": "Han Weng"
+     },
+     {
+      "authorId": "2066367605",
+      "name": "Yuhao Qing"
+     },
+     {
+      "authorId": "2275279817",
+      "name": "He-Ming Cui"
+     },
+     {
+      "authorId": "2681038",
+      "name": "Zhijiang Guo"
+     },
+     {
+      "authorId": "2279698986",
+      "name": "Jie M. Zhang"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2410.10209",
+     "CorpusId": 273345361,
+     "DBLP": "conf/icml/0005ZDLWQCG025"
+    },
+    "matchScore": 278.85907,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.10209, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "68d88c8e8318d441ad3e00cef5ff59d966c06de6",
+    "title": "EffiCoder: Enhancing Code Generation in Large Language Models through Efficiency-Aware Fine-tuning",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024
+   }
+  ]
+ }
+}

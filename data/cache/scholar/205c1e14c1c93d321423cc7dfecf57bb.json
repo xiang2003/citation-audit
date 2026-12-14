@@ -1,0 +1,2536 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Contrastive Learning with Hard Negative Samples for Sentence Embeddings",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 111589,
+   "db_response_time_ms": 249,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Contrastive Learning with Hard Negative Samples for Sentence Embeddings) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Contrastive Learning with Hard Negative Samples for Sentence Embeddings"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Contrastive Learning with Hard Negative Samples for Sentence Embeddings&per_page=5",
+    "x_new_oql": "get works with (Contrastive Learning with Hard Negative Samples for Sentence Embeddings) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wenxiao Liu",
+       "id": "https://openalex.org/A5058259429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4909-512X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4909-512X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Wenxiao Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zihong Yang",
+       "id": "https://openalex.org/A5006118234",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-7941-2410"
+       ],
+       "orcid": "https://orcid.org/0009-0003-7941-2410",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Zihong Yang",
+      "raw_orcid": "https://orcid.org/0009-0003-7941-2410"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Chaozhuo Li",
+       "id": "https://openalex.org/A5037831162",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9867-1712",
+        "https://orcid.org/0009-0009-1958-4644"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9867-1712",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Chaozhuo Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ],
+        "raw_affiliation_string": "The Hong Kong Polytechnic University, Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Zijin Hong",
+       "id": "https://openalex.org/A5101383081",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-2283-255X"
+       ],
+       "orcid": "https://orcid.org/0009-0008-2283-255X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Polytechnic University",
+        "id": "https://openalex.org/I14243506",
+        "lineage": [
+         "https://openalex.org/I14243506"
+        ],
+        "ror": "https://ror.org/0030zas98",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Hong Kong Polytechnic University, Hong Kong"
+      ],
+      "raw_author_name": "Zijin Hong",
+      "raw_orcid": "https://orcid.org/0009-0008-2283-255X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I149594827"
+        ],
+        "raw_affiliation_string": "Xidian University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jianfeng Ma",
+       "id": "https://openalex.org/A5012016098",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4251-1143"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4251-1143",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Xidian University",
+        "id": "https://openalex.org/I149594827",
+        "lineage": [
+         "https://openalex.org/I149594827"
+        ],
+        "ror": "https://ror.org/05s92vm98",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Xidian University, China"
+      ],
+      "raw_author_name": "Jianfeng Ma",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhiquan Liu",
+       "id": "https://openalex.org/A5062494507",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3934-2177"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3934-2177",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Zhiquan Liu",
+      "raw_orcid": "https://orcid.org/0000-0002-3934-2177"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Litian Zhang",
+       "id": "https://openalex.org/A5101599254",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6981-3873",
+        "https://orcid.org/0009-0000-1834-1143"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6981-3873",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Litian Zhang",
+      "raw_orcid": "https://orcid.org/0000-0002-6981-3873"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I159948400"
+        ],
+        "raw_affiliation_string": "Jinan University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Feiran Huang",
+       "id": "https://openalex.org/A5033233243",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4294-0212"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4294-0212",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jinan University",
+        "id": "https://openalex.org/I159948400",
+        "lineage": [
+         "https://openalex.org/I159948400"
+        ],
+        "ror": "https://ror.org/02xe5ns62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jinan University, China"
+      ],
+      "raw_author_name": "Feiran Huang",
+      "raw_orcid": "https://orcid.org/0000-0003-4294-0212"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.asoc.2025.113685",
+    "id": "https://openalex.org/W4413324454",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.asoc.2025.113685",
+     "id": "doi:10.1016/j.asoc.2025.113685",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.asoc.2025.113685",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Applied Soft Computing",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Applied Soft Computing",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S140556538",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1568-4946",
+       "1872-9681"
+      ],
+      "issn_l": "1568-4946",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Contrastive learning with hard negatives for sentence embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(i.e.,": [
+      26
+     ],
+     "A": [
+      88
+     ],
+     "How": [
+      0
+     ],
+     "In": [
+      65
+     ],
+     "The": [
+      37,
+      112
+     ],
+     "We": [
+      10
+     ],
+     "a": [
+      69,
+      96
+     ],
+     "across": [
+      118
+     ],
+     "additional": [
+      124
+     ],
+     "adopt": [
+      55
+     ],
+     "an": [
+      34
+     ],
+     "anchor": [
+      35
+     ],
+     "and": [
+      103,
+      130
+     ],
+     "apart": [
+      109
+     ],
+     "are": [
+      29
+     ],
+     "argue": [
+      11
+     ],
+     "as": [
+      13,
+      107,
+      110
+     ],
+     "benefits": [
+      21
+     ],
+     "can": [
+      1,
+      84
+     ],
+     "case": [
+      90
+     ],
+     "challenge": [
+      39
+     ],
+     "class,": [
+      102
+     ],
+     "classes": [
+      106
+     ],
+     "clusters": [
+      100
+     ],
+     "code": [
+      127
+     ],
+     "computational": [
+      133
+     ],
+     "contrastive": [
+      8,
+      17,
+      46
+     ],
+     "control": [
+      85
+     ],
+     "develop": [
+      68
+     ],
+     "different": [
+      105
+     ],
+     "difficult": [
+      30
+     ],
+     "distinguish": [
+      32
+     ],
+     "downstream": [
+      116
+     ],
+     "each": [
+      101
+     ],
+     "examples": [
+      6
+     ],
+     "existing": [
+      56
+     ],
+     "family": [
+      71
+     ],
+     "far": [
+      108
+     ],
+     "few": [
+      123
+     ],
+     "for": [
+      7,
+      76
+     ],
+     "from": [
+      22,
+      33
+     ],
+     "good": [
+      4
+     ],
+     "hard": [
+      23,
+      42,
+      78
+     ],
+     "hardness.": [
+      87
+     ],
+     "implement,": [
+      129
+     ],
+     "improves": [
+      115
+     ],
+     "in": [
+      95
+     ],
+     "infeasible": [
+      53
+     ],
+     "information.": [
+      64
+     ],
+     "introduces": [
+      131
+     ],
+     "is": [
+      44
+     ],
+     "it": [
+      52
+     ],
+     "key": [
+      38
+     ],
+     "learning": [
+      18
+     ],
+     "learning,": [
+      16
+     ],
+     "learning?": [
+      9
+     ],
+     "limiting": [
+      89
+     ],
+     "lines": [
+      125
+     ],
+     "making": [
+      51
+     ],
+     "method": [
+      114
+     ],
+     "methods": [
+      47,
+      75
+     ],
+     "metric": [
+      15
+     ],
+     "modalities,": [
+      120
+     ],
+     "multiple": [
+      119
+     ],
+     "must": [
+      48
+     ],
+     "negative": [
+      5,
+      24,
+      57,
+      79
+     ],
+     "negatives": [
+      43
+     ],
+     "new": [
+      70
+     ],
+     "no": [
+      132
+     ],
+     "of": [
+      19,
+      72,
+      91,
+      126
+     ],
+     "only": [
+      122
+     ],
+     "overhead.": [
+      134
+     ],
+     "performance": [
+      117
+     ],
+     "point).": [
+      36
+     ],
+     "points": [
+      27
+     ],
+     "possible.": [
+      111
+     ],
+     "proposed": [
+      113
+     ],
+     "pushes": [
+      104
+     ],
+     "remain": [
+      49
+     ],
+     "representation": [
+      97
+     ],
+     "representations": [
+      20
+     ],
+     "requires": [
+      121
+     ],
+     "response,": [
+      66
+     ],
+     "results": [
+      94
+     ],
+     "sample": [
+      3
+     ],
+     "samples": [
+      25,
+      80
+     ],
+     "sampling": [
+      58,
+      74,
+      93
+     ],
+     "selecting": [
+      77
+     ],
+     "similarity": [
+      63
+     ],
+     "strategies": [
+      59
+     ],
+     "that": [
+      28,
+      45,
+      60,
+      98
+     ],
+     "that,": [
+      12
+     ],
+     "the": [
+      82,
+      86
+     ],
+     "this": [
+      92
+     ],
+     "tightly": [
+      99
+     ],
+     "to": [
+      31,
+      54,
+      128
+     ],
+     "toward": [
+      40
+     ],
+     "true": [
+      62
+     ],
+     "unsupervised": [
+      73
+     ],
+     "unsupervised,": [
+      50
+     ],
+     "use": [
+      61
+     ],
+     "user": [
+      83
+     ],
+     "using": [
+      41
+     ],
+     "we": [
+      67
+     ],
+     "where": [
+      81
+     ],
+     "with": [
+      14
+     ],
+     "you": [
+      2
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute of Technology Cambridge , MA , USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute Of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Joshua Robinson",
+       "id": "https://openalex.org/A5086797144",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1038-5517"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1038-5517",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Massachusetts Institute of Technology Cambridge , MA , USA",
+       "Massachusetts Institute Of Technology"
+      ],
+      "raw_author_name": "Robinson, Joshua",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute of Technology Cambridge , MA , USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute Of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Ching-Yao Chuang",
+       "id": "https://openalex.org/A5008612202",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Massachusetts Institute of Technology Cambridge , MA , USA",
+       "Massachusetts Institute Of Technology"
+      ],
+      "raw_author_name": "Chuang, Ching-Yao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute Of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Suvrit Sra",
+       "id": "https://openalex.org/A5058767558",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8516-4925"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8516-4925",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Massachusetts Institute of Technology, Cambridge, MA, USA",
+       "Massachusetts Institute Of Technology"
+      ],
+      "raw_author_name": "Sra, Suvrit",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute Of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Stefanie Jegelka",
+       "id": "https://openalex.org/A5085699861",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6121-9474"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6121-9474",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Massachusetts Institute of Technology, Cambridge, MA, USA",
+       "Massachusetts Institute Of Technology"
+      ],
+      "raw_author_name": "Jegelka, Stefanie",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2010.04592",
+    "id": "https://openalex.org/W3091940082",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2021/CR1XOQ0UTh-",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=CR1XOQ0UTh-",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2021",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Contrastive Learning with Hard Negative Samples"
+   },
+   {
+    "abstract_inverted_index": {
+     "(STS)": [
+      111
+     ],
+     "2.2%": [
+      135
+     ],
+     "4.2%": [
+      133
+     ],
+     "76.3%": [
+      126
+     ],
+     "81.6%": [
+      128
+     ],
+     "BERT": [
+      120
+     ],
+     "SimCSE": [
+      105
+     ],
+     "SimCSE,": [
+      3
+     ],
+     "Spearman’s": [
+      129
+     ],
+     "Then,": [
+      71
+     ],
+     "This": [
+      0,
+      41
+     ],
+     "We": [
+      16,
+      54,
+      103,
+      142
+     ],
+     "a": [
+      4,
+      31,
+      68,
+      74,
+      132
+     ],
+     "achieve": [
+      122
+     ],
+     "acts": [
+      58
+     ],
+     "advances": [
+      11
+     ],
+     "aligns": [
+      163
+     ],
+     "also": [
+      143
+     ],
+     "an": [
+      19,
+      24,
+      123
+     ],
+     "and": [
+      27,
+      63,
+      97,
+      113,
+      116,
+      127,
+      134,
+      146,
+      160
+     ],
+     "anisotropic": [
+      154
+     ],
+     "annotated": [
+      79
+     ],
+     "approach,": [
+      21,
+      76
+     ],
+     "are": [
+      169
+     ],
+     "as": [
+      39,
+      59,
+      95,
+      100
+     ],
+     "augmentation": [
+      62
+     ],
+     "available.": [
+      170
+     ],
+     "average": [
+      124
+     ],
+     "base": [
+      121
+     ],
+     "be": [
+      157
+     ],
+     "best": [
+      140
+     ],
+     "better": [
+      162
+     ],
+     "by": [
+      91
+     ],
+     "collapse.": [
+      70
+     ],
+     "compared": [
+      137
+     ],
+     "contrastive": [
+      6,
+      32,
+      88,
+      148
+     ],
+     "correlation": [
+      130
+     ],
+     "counterparts.": [
+      53
+     ],
+     "data": [
+      61
+     ],
+     "datasets": [
+      85
+     ],
+     "describe": [
+      18
+     ],
+     "dropout": [
+      37,
+      57
+     ],
+     "embeddings.": [
+      15
+     ],
+     "embeddings’": [
+      153
+     ],
+     "empirically—that": [
+      147
+     ],
+     "evaluate": [
+      104
+     ],
+     "find": [
+      55
+     ],
+     "first": [
+      17
+     ],
+     "framework": [
+      8
+     ],
+     "framework,": [
+      90
+     ],
+     "from": [
+      81
+     ],
+     "greatly": [
+      10
+     ],
+     "hard": [
+      101
+     ],
+     "improvement": [
+      136
+     ],
+     "in": [
+      30
+     ],
+     "incorporates": [
+      78
+     ],
+     "inference": [
+      84
+     ],
+     "input": [
+      25
+     ],
+     "into": [
+      86
+     ],
+     "it": [
+      65,
+      161
+     ],
+     "itself": [
+      29
+     ],
+     "language": [
+      83
+     ],
+     "leads": [
+      66
+     ],
+     "learning": [
+      7,
+      89,
+      149
+     ],
+     "method": [
+      43
+     ],
+     "minimal": [
+      60
+     ],
+     "models": [
+      118
+     ],
+     "more": [
+      158
+     ],
+     "natural": [
+      82
+     ],
+     "negatives.": [
+      102
+     ],
+     "noise.": [
+      40
+     ],
+     "objective": [
+      150
+     ],
+     "objective,": [
+      33
+     ],
+     "of": [
+      125
+     ],
+     "on": [
+      48,
+      106
+     ],
+     "only": [
+      35
+     ],
+     "our": [
+      87,
+      114
+     ],
+     "pairs": [
+      80,
+      94,
+      99,
+      165
+     ],
+     "paper": [
+      1
+     ],
+     "par": [
+      49
+     ],
+     "performing": [
+      47
+     ],
+     "positive": [
+      164
+     ],
+     "positives": [
+      96
+     ],
+     "pre-trained": [
+      152
+     ],
+     "predicts": [
+      28
+     ],
+     "presents": [
+      2
+     ],
+     "previous": [
+      51,
+      139
+     ],
+     "propose": [
+      73
+     ],
+     "regularizes": [
+      151
+     ],
+     "removing": [
+      64
+     ],
+     "representation": [
+      69
+     ],
+     "respectively,": [
+      131
+     ],
+     "results.": [
+      141
+     ],
+     "semantic": [
+      108
+     ],
+     "sentence": [
+      14,
+      26
+     ],
+     "show—both": [
+      144
+     ],
+     "signals": [
+      168
+     ],
+     "similarity": [
+      110
+     ],
+     "simple": [
+      5,
+      42
+     ],
+     "space": [
+      155
+     ],
+     "standard": [
+      36,
+      107
+     ],
+     "state-of-the-art": [
+      13
+     ],
+     "supervised": [
+      52,
+      75,
+      117,
+      167
+     ],
+     "surprisingly": [
+      45
+     ],
+     "takes": [
+      23
+     ],
+     "tasks,": [
+      112
+     ],
+     "textual": [
+      109
+     ],
+     "that": [
+      9,
+      56
+     ],
+     "the": [
+      12
+     ],
+     "theoretically": [
+      145
+     ],
+     "to": [
+      67,
+      138,
+      156
+     ],
+     "uniform,": [
+      159
+     ],
+     "unsupervised": [
+      20,
+      115
+     ],
+     "used": [
+      38
+     ],
+     "using": [
+      92,
+      119
+     ],
+     "we": [
+      72
+     ],
+     "well,": [
+      46
+     ],
+     "when": [
+      166
+     ],
+     "which": [
+      22,
+      77
+     ],
+     "with": [
+      34,
+      50
+     ],
+     "works": [
+      44
+     ],
+     "“contradiction”": [
+      98
+     ],
+     "“entailment”": [
+      93
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Institute for Interdisciplinary Information Sciences , Tsinghua University"
+       }
+      ],
+      "author": {
+       "display_name": "Tianyu Gao",
+       "id": "https://openalex.org/A5006863331",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5178-0866"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5178-0866",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute for Interdisciplinary Information Sciences , Tsinghua University"
+      ],
+      "raw_author_name": "Tianyu Gao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Department of Computer Science , Princeton University"
+       }
+      ],
+      "author": {
+       "display_name": "Xingcheng Yao",
+       "id": "https://openalex.org/A5065739587",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5065-3016"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5065-3016",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science , Princeton University"
+      ],
+      "raw_author_name": "Xingcheng Yao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Institute for Interdisciplinary Information Sciences , Tsinghua University"
+       }
+      ],
+      "author": {
+       "display_name": "Danqi Chen",
+       "id": "https://openalex.org/A5051064208",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6226-6838"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6226-6838",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute for Interdisciplinary Information Sciences , Tsinghua University"
+      ],
+      "raw_author_name": "Danqi Chen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.552",
+    "id": "https://openalex.org/W3156636935",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.552",
+     "id": "doi:10.18653/v1/2021.emnlp-main.552",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.emnlp-main.552",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2021.emnlp-main.552.pdf",
+     "raw_source_name": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CARDS)": [
+      121
+     ],
+     "(SOTA)": [
+      10
+     ],
+     "Augmented": [
+      114
+     ],
+     "Combining": [
+      102
+     ],
+     "Contrastive": [
+      111
+     ],
+     "Data": [
+      117
+     ],
+     "Following": [
+      0
+     ],
+     "For": [
+      85
+     ],
+     "However,": [
+      16
+     ],
+     "Retrieved": [
+      116
+     ],
+     "SOTA": [
+      127
+     ],
+     "STS": [
+      129
+     ],
+     "Sentence": [
+      119
+     ],
+     "SimCSE,": [
+      1,
+      108
+     ],
+     "Specifically,": [
+      45
+     ],
+     "This": [
+      68
+     ],
+     "We": [
+      29
+     ],
+     "a": [
+      66,
+      98
+     ],
+     "above": [
+      104
+     ],
+     "achieved": [
+      7
+     ],
+     "aim": [
+      41
+     ],
+     "and": [
+      37,
+      40,
+      83,
+      115
+     ],
+     "attribute": [
+      30
+     ],
+     "augmentation": [
+      52
+     ],
+     "based": [
+      4,
+      96
+     ],
+     "behind": [
+      25
+     ],
+     "benchmarks": [
+      130
+     ],
+     "bias": [
+      74
+     ],
+     "both.": [
+      44
+     ],
+     "case": [
+      56
+     ],
+     "cases": [
+      82
+     ],
+     "contrastive": [
+      2,
+      19
+     ],
+     "counteract": [
+      71
+     ],
+     "counterparts.": [
+      28
+     ],
+     "current": [
+      126
+     ],
+     "dataset": [
+      95
+     ],
+     "embedding": [
+      120
+     ],
+     "embeddings": [
+      78
+     ],
+     "embeddings.": [
+      15
+     ],
+     "far": [
+      24
+     ],
+     "first": [
+      59
+     ],
+     "flip": [
+      54
+     ],
+     "for": [
+      46,
+      118
+     ],
+     "frequency,": [
+      80
+     ],
+     "from": [
+      92
+     ],
+     "hard": [
+      90
+     ],
+     "have": [
+      6
+     ],
+     "improve": [
+      43
+     ],
+     "in": [
+      12,
+      65,
+      131
+     ],
+     "intrinsic": [
+      73
+     ],
+     "is": [
+      69
+     ],
+     "lag": [
+      23
+     ],
+     "language": [
+      100
+     ],
+     "learning": [
+      3,
+      13,
+      20,
+      112
+     ],
+     "letter": [
+      60
+     ],
+     "method": [
+      122
+     ],
+     "methods": [
+      5,
+      21,
+      106
+     ],
+     "model.": [
+      101
+     ],
+     "negative": [
+      38,
+      86
+     ],
+     "negatives": [
+      91
+     ],
+     "of": [
+      35,
+      57,
+      61,
+      75
+     ],
+     "on": [
+      97,
+      128
+     ],
+     "our": [
+      109
+     ],
+     "performance": [
+      11
+     ],
+     "positive": [
+      36,
+      47
+     ],
+     "pre-trained": [
+      76,
+      99
+     ],
+     "propose": [
+      50
+     ],
+     "proposed": [
+      110
+     ],
+     "quality": [
+      34
+     ],
+     "randomly": [
+      62
+     ],
+     "sample": [
+      89
+     ],
+     "samples,": [
+      39,
+      48,
+      87
+     ],
+     "selected": [
+      63
+     ],
+     "sentence": [
+      14
+     ],
+     "sentence.": [
+      67
+     ],
+     "setting.": [
+      134
+     ],
+     "significantly": [
+      123
+     ],
+     "state-of-the-art": [
+      9
+     ],
+     "still": [
+      22
+     ],
+     "subwords.": [
+      84
+     ],
+     "supervised": [
+      27
+     ],
+     "surpasses": [
+      124
+     ],
+     "switch-case": [
+      51
+     ],
+     "the": [
+      8,
+      17,
+      26,
+      33,
+      55,
+      58,
+      72,
+      93,
+      103,
+      125,
+      132
+     ],
+     "this": [
+      31
+     ],
+     "to": [
+      32,
+      42,
+      53,
+      70,
+      79
+     ],
+     "token": [
+      77
+     ],
+     "two": [
+      105
+     ],
+     "unsupervised": [
+      18,
+      133
+     ],
+     "we": [
+      49,
+      88
+     ],
+     "whole": [
+      94
+     ],
+     "with": [
+      107,
+      113
+     ],
+     "word": [
+      81
+     ],
+     "words": [
+      64
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group, Hangzhou, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Wang",
+       "id": "https://openalex.org/A5100777576",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5974-1589"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5974-1589",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group, Hangzhou, China"
+      ],
+      "raw_author_name": "Wei Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group, Hangzhou, China"
+       }
+      ],
+      "author": {
+       "display_name": "Liangzhu Ge",
+       "id": "https://openalex.org/A5038603271",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9572-4084"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9572-4084",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group, Hangzhou, China"
+      ],
+      "raw_author_name": "Liangzhu Ge",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group, Hangzhou, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jingqiao Zhang",
+       "id": "https://openalex.org/A5022518029",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group, Hangzhou, China"
+      ],
+      "raw_author_name": "Jingqiao Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group, Hangzhou, China"
+       }
+      ],
+      "author": {
+       "display_name": "Cheng Zhong Yang",
+       "id": "https://openalex.org/A5030179962",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3873-6411"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3873-6411",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group, Hangzhou, China"
+      ],
+      "raw_author_name": "Cheng Yang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3477495.3531823",
+    "id": "https://openalex.org/W4281743053",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3477495.3531823",
+     "id": "doi:10.1145/3477495.3531823",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3477495.3531823",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608773",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Improving Contrastive Learning of Sentence Embeddings with Case-Augmented Positives and Retrieved Negatives"
+   },
+   {
+    "abstract_inverted_index": {
+     "Experimentation": [
+      80
+     ],
+     "However,": [
+      11
+     ],
+     "STS": [
+      83
+     ],
+     "SimCSE": [
+      4,
+      16,
+      40
+     ],
+     "Spearman’s": [
+      95
+     ],
+     "The": [
+      0,
+      53
+     ],
+     "This": [
+      30
+     ],
+     "advanced": [
+      7
+     ],
+     "aiming": [
+      45
+     ],
+     "alignment": [
+      99
+     ],
+     "an": [
+      33
+     ],
+     "and": [
+      72,
+      97,
+      100
+     ],
+     "associated": [
+      68
+     ],
+     "benchmarks": [
+      84
+     ],
+     "combines": [
+      39
+     ],
+     "contrastive": [
+      28,
+      35,
+      63
+     ],
+     "correlation": [
+      96
+     ],
+     "does": [
+      17
+     ],
+     "downweighting": [
+      65
+     ],
+     "easy": [
+      70
+     ],
+     "embeddings": [
+      91
+     ],
+     "embeddings.": [
+      52
+     ],
+     "encouraging": [
+      73
+     ],
+     "enhance": [
+      47
+     ],
+     "exploit": [
+      20
+     ],
+     "focal-InfoNCE": [
+      55
+     ],
+     "focusing": [
+      76
+     ],
+     "formulation": [
+      14
+     ],
+     "framework": [
+      37
+     ],
+     "fully": [
+      19
+     ],
+     "function": [
+      56
+     ],
+     "greatly": [
+      6
+     ],
+     "hard": [
+      24,
+      42,
+      78
+     ],
+     "has": [
+      5
+     ],
+     "improves": [
+      89
+     ],
+     "in": [
+      27,
+      61,
+      92
+     ],
+     "introduces": [
+      32,
+      57
+     ],
+     "learning": [
+      36
+     ],
+     "learning.": [
+      29
+     ],
+     "loss": [
+      67
+     ],
+     "method": [
+      88
+     ],
+     "mining,": [
+      44
+     ],
+     "model": [
+      75
+     ],
+     "modulation": [
+      59
+     ],
+     "negative": [
+      25,
+      43
+     ],
+     "negatives": [
+      71
+     ],
+     "negatives.": [
+      79
+     ],
+     "not": [
+      18
+     ],
+     "objective,": [
+      64
+     ],
+     "of": [
+      3,
+      15,
+      23,
+      50,
+      94
+     ],
+     "on": [
+      77,
+      81
+     ],
+     "original": [
+      13
+     ],
+     "our": [
+      87
+     ],
+     "potential": [
+      22
+     ],
+     "proposed": [
+      54
+     ],
+     "quality": [
+      49
+     ],
+     "recent": [
+      1
+     ],
+     "representation": [
+      98
+     ],
+     "representations.": [
+      10
+     ],
+     "samples": [
+      26
+     ],
+     "self-paced": [
+      58
+     ],
+     "sentence": [
+      9,
+      51,
+      90
+     ],
+     "shows": [
+      85
+     ],
+     "state-of-the-art": [
+      8
+     ],
+     "study": [
+      31
+     ],
+     "success": [
+      2
+     ],
+     "terms": [
+      60,
+      93
+     ],
+     "that": [
+      38,
+      86
+     ],
+     "the": [
+      12,
+      21,
+      48,
+      62,
+      66,
+      74
+     ],
+     "to": [
+      46
+     ],
+     "uniformity.": [
+      101
+     ],
+     "unsupervised": [
+      34
+     ],
+     "various": [
+      82
+     ],
+     "with": [
+      41,
+      69
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154425047"
+        ],
+        "raw_affiliation_string": "University of Alberta"
+       }
+      ],
+      "author": {
+       "display_name": "Pengyue Hou",
+       "id": "https://openalex.org/A5078960500",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Alberta",
+        "id": "https://openalex.org/I154425047",
+        "lineage": [
+         "https://openalex.org/I154425047"
+        ],
+        "ror": "https://ror.org/0160cpw27",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Alberta"
+      ],
+      "raw_author_name": "Pengyue Hou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154425047"
+        ],
+        "raw_affiliation_string": "University of Alberta"
+       }
+      ],
+      "author": {
+       "display_name": "Xingyu Li",
+       "id": "https://openalex.org/A5100328575",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0043-316X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0043-316X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Alberta",
+        "id": "https://openalex.org/I154425047",
+        "lineage": [
+         "https://openalex.org/I154425047"
+        ],
+        "ror": "https://ror.org/0160cpw27",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Alberta"
+      ],
+      "raw_author_name": "Xingyu Li",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.315",
+    "id": "https://openalex.org/W4389518973",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.315",
+     "id": "doi:10.18653/v1/2023.findings-emnlp.315",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.findings-emnlp.315",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.findings-emnlp.315.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407096085",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Improving Contrastive Learning of Sentence Embeddings with Focal InfoNCE"
+   }
+  ]
+ }
+}

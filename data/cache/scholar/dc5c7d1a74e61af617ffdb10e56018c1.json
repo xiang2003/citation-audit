@@ -1,0 +1,55 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Exploring Parameter-Efficient Fine-Tuning Techniques for Code Generation with Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models (LLMs) demonstrate impressive capabilities to generate accurate code snippets given natural language intents in a zero-shot manner, i.e., without the need for specific fine-tuning. While prior studies have highlighted the advantages of fine-tuning LLMs, this process incurs high computational costs, making it impractical in resource-scarce environments, particularly for models with billions of parameters. To address these challenges, previous research explored in-context learning (ICL) and retrieval-augmented generation (RAG) as strategies to guide the LLM generative process with task-specific prompt examples. However, ICL and RAG introduce inconveniences, such as the need for designing contextually relevant prompts and the absence of learning task-specific parameters, thereby limiting downstream task performance. In this context, we foresee parameter-efficient fine-tuning (PEFT) as a promising approach to efficiently specialize LLMs to task-specific data while maintaining reasonable resource consumption. In this article, we deliver a comprehensive study of PEFT techniques for LLMs in the context of automated code generation. Our comprehensive investigation of PEFT techniques for LLMs reveals their superiority and potential over ICL and RAG across a diverse set of LLMs and three representative Python code generation datasets: Conala, CodeAlpacaPy, and APPS. Furthermore, our study highlights the potential for tuning larger LLMs and significant reductions in memory usage by combining PEFT with quantization. Therefore, this study opens opportunities for broader applications of PEFT in software engineering scenarios.",
+    "authors": [
+     {
+      "authorId": "1820831988",
+      "name": "Martin Weyssow"
+     },
+     {
+      "authorId": "2148928671",
+      "name": "Xin Zhou"
+     },
+     {
+      "authorId": "35276441",
+      "name": "Kisub Kim"
+     },
+     {
+      "authorId": "2150912791",
+      "name": "David Lo"
+     },
+     {
+      "authorId": "9460712",
+      "name": "H. Sahraoui"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2308.10462",
+     "CorpusId": 261048999,
+     "DBLP": "journals/tosem/WeyssowZKLS25",
+     "DOI": "10.1145/3714461"
+    },
+    "matchScore": 240.16171,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.10462, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GREEN",
+     "url": "https://arxiv.org/pdf/2308.10462"
+    },
+    "paperId": "9a7b9515b66bf83c9c808626206eabe9a8837c22",
+    "title": "Exploring Parameter-Efficient Fine-Tuning Techniques for Code Generation with Large Language Models",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023
+   }
+  ]
+ }
+}

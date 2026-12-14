@@ -1,0 +1,53 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Patient Knowledge Distillation for BERT Model Compression"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Pre-trained language models such as BERT have proven to be highly effective for natural language processing (NLP) tasks. However, the high demand for computing resources in training such models hinders their application in practice. In order to alleviate this resource hunger in large-scale model training, we propose a Patient Knowledge Distillation approach to compress an original large model (teacher) into an equally-effective lightweight shallow network (student). Different from previous knowledge distillation methods, which only use the output from the last layer of the teacher network for distillation, our student model patiently learns from multiple intermediate layers of the teacher model for incremental knowledge extraction, following two strategies: (i) PKD-Last: learning from the last k layers; and (ii) PKD-Skip: learning from every k layers. These two patient distillation schemes enable the exploitation of rich information in the teacher’s hidden layers, and encourage the student model to patiently learn from and imitate the teacher through a multi-layer distillation process. Empirically, this translates into improved results on multiple NLP tasks with a significant gain in training efficiency, without sacrificing model accuracy.",
+    "authors": [
+     {
+      "authorId": "2419809",
+      "name": "S. Sun"
+     },
+     {
+      "authorId": "145215470",
+      "name": "Yu Cheng"
+     },
+     {
+      "authorId": "144702900",
+      "name": "Zhe Gan"
+     },
+     {
+      "authorId": "46700348",
+      "name": "Jing-Jing Liu"
+     }
+    ],
+    "externalIds": {
+     "ACL": "D19-1441",
+     "ArXiv": "1908.09355",
+     "CorpusId": 201670719,
+     "DBLP": "conf/emnlp/SunCGL19",
+     "DOI": "10.18653/v1/D19-1441",
+     "MAG": "2970454332"
+    },
+    "matchScore": 198.6694,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1908.09355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://www.aclweb.org/anthology/D19-1441.pdf"
+    },
+    "paperId": "80cf2a6af4200ecfca1c18fc89de16148f1cd4bf",
+    "title": "Patient Knowledge Distillation for BERT Model Compression",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2019
+   }
+  ]
+ }
+}

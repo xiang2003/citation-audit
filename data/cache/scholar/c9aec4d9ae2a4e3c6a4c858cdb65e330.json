@@ -1,0 +1,3579 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 9648,
+   "db_response_time_ms": 230,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (DistilBERT a distilled version of BERT: smaller faster cheaper \"and\" lighter) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "DistilBERT a distilled version of BERT: smaller faster cheaper and lighter"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:DistilBERT a distilled version of BERT: smaller faster cheaper and lighter&per_page=5",
+    "x_new_oql": "get works with (DistilBERT a distilled version of BERT: smaller faster cheaper \"and\" lighter) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(NLP),": [
+      14
+     ],
+     "40%,": [
+      102
+     ],
+     "60%": [
+      113
+     ],
+     "97%": [
+      105
+     ],
+     "As": [
+      0
+     ],
+     "BERT": [
+      99
+     ],
+     "DistilBERT,": [
+      47
+     ],
+     "In": [
+      31
+     ],
+     "Language": [
+      12
+     ],
+     "Learning": [
+      2
+     ],
+     "Natural": [
+      11
+     ],
+     "Our": [
+      138
+     ],
+     "Processing": [
+      13
+     ],
+     "To": [
+      115
+     ],
+     "Transfer": [
+      1
+     ],
+     "While": [
+      66
+     ],
+     "a": [
+      36,
+      40,
+      57,
+      98,
+      128,
+      157,
+      161
+     ],
+     "and": [
+      87,
+      111,
+      135,
+      141,
+      148,
+      160
+     ],
+     "and/or": [
+      21
+     ],
+     "be": [
+      51
+     ],
+     "becomes": [
+      7
+     ],
+     "being": [
+      112
+     ],
+     "biases": [
+      119
+     ],
+     "budgets": [
+      28
+     ],
+     "building": [
+      76
+     ],
+     "by": [
+      101,
+      121
+     ],
+     "called": [
+      46
+     ],
+     "can": [
+      49
+     ],
+     "capabilities": [
+      110,
+      152
+     ],
+     "challenging.": [
+      30
+     ],
+     "cheaper": [
+      145
+     ],
+     "combining": [
+      131
+     ],
+     "comparative": [
+      162
+     ],
+     "computational": [
+      24
+     ],
+     "computations": [
+      155
+     ],
+     "constrained": [
+      23
+     ],
+     "cosine-distance": [
+      136
+     ],
+     "counterparts.": [
+      65
+     ],
+     "demonstrate": [
+      150
+     ],
+     "distillation": [
+      74,
+      82,
+      134
+     ],
+     "during": [
+      83,
+      124
+     ],
+     "experiment": [
+      159
+     ],
+     "faster": [
+      140
+     ],
+     "faster.": [
+      114
+     ],
+     "fine-tuned": [
+      52
+     ],
+     "for": [
+      75,
+      153
+     ],
+     "from": [
+      3
+     ],
+     "general-purpose": [
+      42
+     ],
+     "good": [
+      54
+     ],
+     "in": [
+      10,
+      19,
+      156
+     ],
+     "inductive": [
+      118
+     ],
+     "inference": [
+      27
+     ],
+     "introduce": [
+      127
+     ],
+     "investigated": [
+      70
+     ],
+     "is": [
+      91,
+      144
+     ],
+     "it": [
+      90
+     ],
+     "its": [
+      63,
+      107,
+      151
+     ],
+     "knowledge": [
+      81
+     ],
+     "language": [
+      43,
+      108,
+      132
+     ],
+     "large": [
+      17
+     ],
+     "large-scale": [
+      4
+     ],
+     "larger": [
+      64,
+      122
+     ],
+     "learned": [
+      120
+     ],
+     "leverage": [
+      80,
+      116
+     ],
+     "lighter": [
+      142
+     ],
+     "like": [
+      62
+     ],
+     "loss": [
+      130
+     ],
+     "losses.": [
+      137
+     ],
+     "method": [
+      37
+     ],
+     "model": [
+      100,
+      143
+     ],
+     "model,": [
+      45
+     ],
+     "modeling,": [
+      133
+     ],
+     "models": [
+      6,
+      18,
+      123
+     ],
+     "models,": [
+      78
+     ],
+     "more": [
+      8
+     ],
+     "most": [
+      67
+     ],
+     "of": [
+      60,
+      73,
+      97,
+      106
+     ],
+     "on": [
+      56
+     ],
+     "on-device": [
+      154,
+      163
+     ],
+     "on-the-edge": [
+      20
+     ],
+     "operating": [
+      15
+     ],
+     "or": [
+      26
+     ],
+     "performances": [
+      55
+     ],
+     "phase": [
+      86
+     ],
+     "possible": [
+      92
+     ],
+     "pre-train": [
+      39,
+      147
+     ],
+     "pre-trained": [
+      5
+     ],
+     "pre-training": [
+      85
+     ],
+     "pre-training,": [
+      125
+     ],
+     "prevalent": [
+      9
+     ],
+     "prior": [
+      68
+     ],
+     "proof-of-concept": [
+      158
+     ],
+     "propose": [
+      35
+     ],
+     "range": [
+      59
+     ],
+     "reduce": [
+      94
+     ],
+     "remains": [
+      29
+     ],
+     "representation": [
+      44
+     ],
+     "retaining": [
+      104
+     ],
+     "show": [
+      88
+     ],
+     "size": [
+      96
+     ],
+     "smaller": [
+      41
+     ],
+     "smaller,": [
+      139
+     ],
+     "study.": [
+      164
+     ],
+     "task-specific": [
+      77
+     ],
+     "tasks": [
+      61
+     ],
+     "that": [
+      89
+     ],
+     "the": [
+      71,
+      84,
+      95,
+      117
+     ],
+     "then": [
+      50
+     ],
+     "these": [
+      16
+     ],
+     "this": [
+      32
+     ],
+     "to": [
+      38,
+      93,
+      146
+     ],
+     "training": [
+      25
+     ],
+     "triple": [
+      129
+     ],
+     "under": [
+      22
+     ],
+     "understanding": [
+      109
+     ],
+     "use": [
+      72
+     ],
+     "we": [
+      34,
+      79,
+      126,
+      149
+     ],
+     "which": [
+      48
+     ],
+     "while": [
+      103
+     ],
+     "wide": [
+      58
+     ],
+     "with": [
+      53
+     ],
+     "work": [
+      69
+     ],
+     "work,": [
+      33
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Victor Sanh",
+       "id": "https://openalex.org/A5049805631",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Freie Universität Berlin",
+        "id": "https://openalex.org/I75951250",
+        "lineage": [
+         "https://openalex.org/I75951250"
+        ],
+        "ror": "https://ror.org/046ak2485",
+        "type": "education"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Robert Bosch (Germany)",
+        "id": "https://openalex.org/I889804353",
+        "lineage": [
+         "https://openalex.org/I889804353"
+        ],
+        "ror": "https://ror.org/01fe0jt45",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Sanh, Victor",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Lysandre Debut",
+       "id": "https://openalex.org/A5069696966",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Robert Bosch (Germany)",
+        "id": "https://openalex.org/I889804353",
+        "lineage": [
+         "https://openalex.org/I889804353"
+        ],
+        "ror": "https://ror.org/01fe0jt45",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Debut, Lysandre",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Julien Chaumond",
+       "id": "https://openalex.org/A5038505596",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3188-1616"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3188-1616",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Fraunhofer Institute for Open Communication Systems",
+        "id": "https://openalex.org/I2800804238",
+        "lineage": [
+         "https://openalex.org/I2800804238",
+         "https://openalex.org/I4923324"
+        ],
+        "ror": "https://ror.org/00px80p03",
+        "type": "facility"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Freie Universität Berlin",
+        "id": "https://openalex.org/I75951250",
+        "lineage": [
+         "https://openalex.org/I75951250"
+        ],
+        "ror": "https://ror.org/046ak2485",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Chaumond, Julien",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Thomas Wolf",
+       "id": "https://openalex.org/A5159820626",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Robert Bosch (Germany)",
+        "id": "https://openalex.org/I889804353",
+        "lineage": [
+         "https://openalex.org/I889804353"
+        ],
+        "ror": "https://ror.org/01fe0jt45",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Wolf, Thomas",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1910.01108",
+    "id": "https://openalex.org/W2978017171",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1910.01108",
+     "id": "pmh:oai:arXiv.org:1910.01108",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1910.01108",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1910.01108",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2019,
+    "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter"
+   },
+   {
+    "abstract_inverted_index": {
+     "(.33),": [
+      86
+     ],
+     "(.46).": [
+      109
+     ],
+     "(.48),": [
+      103,
+      105
+     ],
+     "(.49),": [
+      99
+     ],
+     "(BERT,": [
+      30
+     ],
+     "(Natural": [
+      15
+     ],
+     "(f1-score)": [
+      71
+     ],
+     "28": [
+      42
+     ],
+     "Affective": [
+      20
+     ],
+     "BERT": [
+      108
+     ],
+     "Computing.": [
+      21
+     ],
+     "DistilBERT,": [
+      31
+     ],
+     "DistillBERT": [
+      102
+     ],
+     "DistillBERT,": [
+      128
+     ],
+     "ELECTRA": [
+      79
+     ],
+     "ELECTRA)": [
+      35
+     ],
+     "Emotion": [
+      10
+     ],
+     "Except": [
+      76
+     ],
+     "F1-score": [
+      85,
+      98
+     ],
+     "However,": [
+      110
+     ],
+     "Language": [
+      16
+     ],
+     "Models": [
+      8
+     ],
+     "NLU": [
+      14
+     ],
+     "Our": [
+      45
+     ],
+     "Recognition,": [
+      11
+     ],
+     "RoBERTa": [
+      94
+     ],
+     "RoBERTa,": [
+      32
+     ],
+     "This": [
+      0
+     ],
+     "Transformers": [
+      7
+     ],
+     "Understanding)": [
+      17
+     ],
+     "We": [
+      22,
+      60
+     ],
+     "XLNet": [
+      104
+     ],
+     "XLNet,": [
+      33
+     ],
+     "a": [
+      12,
+      37,
+      131
+     ],
+     "achieved": [
+      95
+     ],
+     "all": [
+      64
+     ],
+     "and": [
+      24,
+      34,
+      62,
+      72,
+      106,
+      120
+     ],
+     "argue": [
+      125
+     ],
+     "at": [
+      114
+     ],
+     "best": [
+      97
+     ],
+     "by": [
+      101
+     ],
+     "classes": [
+      44
+     ],
+     "compared": [
+      63
+     ],
+     "complete,": [
+      123
+     ],
+     "complete.": [
+      75
+     ],
+     "computational": [
+      118
+     ],
+     "cost": [
+      119
+     ],
+     "dataset": [
+      40
+     ],
+     "different": [
+      6,
+      26
+     ],
+     "efficient": [
+      137
+     ],
+     "emotion": [
+      39
+     ],
+     "emotions": [
+      43
+     ],
+     "evaluated": [
+      61
+     ],
+     "fine-grained": [
+      38
+     ],
+     "finetuned": [
+      25
+     ],
+     "followed": [
+      100
+     ],
+     "for": [
+      9,
+      77,
+      138
+     ],
+     "had": [
+      82,
+      90
+     ],
+     "hypothesis": [
+      47
+     ],
+     "impact": [
+      56
+     ],
+     "implemented": [
+      23
+     ],
+     "in": [
+      19,
+      67
+     ],
+     "initial": [
+      46
+     ],
+     "investigates": [
+      2
+     ],
+     "is": [
+      130,
+      134
+     ],
+     "language": [
+      28
+     ],
+     "look": [
+      113
+     ],
+     "metric": [
+      116
+     ],
+     "model": [
+      51
+     ],
+     "model,": [
+      80,
+      133
+     ],
+     "models": [
+      29,
+      66,
+      89
+     ],
+     "more": [
+      91
+     ],
+     "most": [
+      136
+     ],
+     "not": [
+      54
+     ],
+     "of": [
+      5,
+      69,
+      117,
+      141
+     ],
+     "other": [
+      88
+     ],
+     "paper": [
+      1
+     ],
+     "performance": [
+      4,
+      70
+     ],
+     "results.": [
+      93
+     ],
+     "significantly": [
+      55
+     ],
+     "similar": [
+      92
+     ],
+     "size": [
+      52
+     ],
+     "smaller": [
+      132
+     ],
+     "specific": [
+      13,
+      58
+     ],
+     "task": [
+      18
+     ],
+     "task.": [
+      59,
+      142
+     ],
+     "terms": [
+      68
+     ],
+     "that": [
+      49,
+      126
+     ],
+     "the": [
+      3,
+      50,
+      78,
+      83,
+      87,
+      96,
+      115,
+      127,
+      135
+     ],
+     "then": [
+      107
+     ],
+     "this": [
+      57,
+      139
+     ],
+     "those": [
+      65
+     ],
+     "time": [
+      73,
+      121
+     ],
+     "to": [
+      74,
+      122
+     ],
+     "transformers": [
+      27
+     ],
+     "type": [
+      140
+     ],
+     "using": [
+      36
+     ],
+     "was": [
+      48
+     ],
+     "we": [
+      112,
+      124
+     ],
+     "when": [
+      111
+     ],
+     "which": [
+      81,
+      129
+     ],
+     "with": [
+      41
+     ],
+     "worst": [
+      84
+     ],
+     "would": [
+      53
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210162039",
+         "https://openalex.org/I98466806"
+        ],
+        "raw_affiliation_string": "Brazilian Network Information Center (NIC.br), Brazil and \rPontifical Catholic University of São Paulo – PUC-SP, Brazil"
+       }
+      ],
+      "author": {
+       "display_name": "Diogo Cortiz",
+       "id": "https://openalex.org/A5021210669",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5875-8602"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5875-8602",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "BR"
+      ],
+      "institutions": [
+       {
+        "country_code": "BR",
+        "display_name": "Brazilian Network Information Center",
+        "id": "https://openalex.org/I4210162039",
+        "lineage": [
+         "https://openalex.org/I4210162039"
+        ],
+        "ror": "https://ror.org/04yh9yy49",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "BR",
+        "display_name": "Pontifícia Universidade Católica de São Paulo",
+        "id": "https://openalex.org/I98466806",
+        "lineage": [
+         "https://openalex.org/I98466806"
+        ],
+        "ror": "https://ror.org/00sfmx060",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Brazilian Network Information Center (NIC.br), Brazil and \rPontifical Catholic University of São Paulo – PUC-SP, Brazil"
+      ],
+      "raw_author_name": "Diogo Cortiz",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3562007.3562051",
+    "id": "https://openalex.org/W4304755986",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3562007.3562051",
+     "id": "doi:10.1145/3562007.3562051",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3562007.3562051",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2022 3rd International Conference on Control, Robotics and Intelligent System",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Control, Robotics and Intelligent System (CCRIS)",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S7407086942",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Exploring Transformers models for Emotion Recognition: a comparision of BERT, DistilBERT, RoBERTa, XLNET and ELECTRA"
+   },
+   {
+    "abstract_inverted_index": {
+     "(DPAL-BERT),": [
+      69
+     ],
+     "0.25%": [
+      144
+     ],
+     "DPAL-BERT-Bi": [
+      87
+     ],
+     "DPAL-BERT-C.": [
+      89
+     ],
+     "Distillation": [
+      65
+     ],
+     "However,": [
+      17
+     ],
+     "In": [
+      122
+     ],
+     "It": [
+      60
+     ],
+     "PAL-BERT": [
+      68,
+      76
+     ],
+     "PAL-BERT,": [
+      136
+     ],
+     "Recent": [
+      0
+     ],
+     "The": [
+      108
+     ],
+     "This": [
+      45,
+      90,
+      148
+     ],
+     "a": [
+      63,
+      129
+     ],
+     "addition,": [
+      123
+     ],
+     "advancements": [
+      1
+     ],
+     "aims": [
+      47
+     ],
+     "algorithms,": [
+      23
+     ],
+     "also": [
+      61
+     ],
+     "although": [
+      124
+     ],
+     "and": [
+      25,
+      31,
+      42,
+      88,
+      101,
+      160
+     ],
+     "approach": [
+      155
+     ],
+     "as": [
+      78,
+      98
+     ],
+     "balancing": [
+      157
+     ],
+     "compared": [
+      134
+     ],
+     "complexity": [
+      32
+     ],
+     "computational": [
+      58
+     ],
+     "computing": [
+      26
+     ],
+     "constant": [
+      20
+     ],
+     "costs": [
+      41
+     ],
+     "data,": [
+      24
+     ],
+     "dataset": [
+      94
+     ],
+     "decrease": [
+      131
+     ],
+     "demonstrates": [
+      149
+     ],
+     "distillation,": [
+      73
+     ],
+     "distilled": [
+      114,
+      126
+     ],
+     "effectiveness": [
+      151
+     ],
+     "efficiency.": [
+      44,
+      161
+     ],
+     "employs": [
+      71
+     ],
+     "enhances": [
+      92
+     ],
+     "evolution": [
+      21
+     ],
+     "exhibit": [
+      128
+     ],
+     "experimental": [
+      109
+     ],
+     "for": [
+      67
+     ],
+     "from": [
+      120
+     ],
+     "given": [
+      7
+     ],
+     "greatly": [
+      116
+     ],
+     "have": [
+      6,
+      36
+     ],
+     "in": [
+      2,
+      14,
+      132,
+      156
+     ],
+     "increased": [
+      39
+     ],
+     "increasing": [
+      29
+     ],
+     "inference": [
+      51,
+      140
+     ],
+     "just": [
+      143
+     ],
+     "knowledge": [
+      72,
+      106
+     ],
+     "language": [
+      4,
+      12
+     ],
+     "led": [
+      37
+     ],
+     "maintaining": [
+      57
+     ],
+     "masking,": [
+      99
+     ],
+     "minimize": [
+      49
+     ],
+     "model": [
+      66,
+      77,
+      81,
+      158
+     ],
+     "models": [
+      13,
+      35,
+      55,
+      115,
+      118,
+      127
+     ],
+     "models:": [
+      86
+     ],
+     "n-gram": [
+      102
+     ],
+     "natural": [
+      3
+     ],
+     "novel": [
+      64
+     ],
+     "numerous": [
+      10
+     ],
+     "of": [
+      22,
+      33,
+      53,
+      145,
+      152
+     ],
+     "optimize": [
+      105
+     ],
+     "original.": [
+      147
+     ],
+     "outperform": [
+      117
+     ],
+     "performance": [
+      133,
+      159
+     ],
+     "performance.": [
+      59
+     ],
+     "power,": [
+      27
+     ],
+     "pre-training": [
+      11
+     ],
+     "processing": [
+      5
+     ],
+     "proposed": [
+      154
+     ],
+     "proposes": [
+      62
+     ],
+     "question-answering": [
+      15
+     ],
+     "reduce": [
+      139
+     ],
+     "reduced": [
+      43
+     ],
+     "replacement,": [
+      100
+     ],
+     "research": [
+      91
+     ],
+     "results": [
+      110
+     ],
+     "rise": [
+      8
+     ],
+     "sampling": [
+      103
+     ],
+     "scratch.": [
+      121
+     ],
+     "showed": [
+      111
+     ],
+     "significantly": [
+      138
+     ],
+     "size": [
+      30
+     ],
+     "slight": [
+      130
+     ],
+     "specifically,": [
+      70
+     ],
+     "student": [
+      85
+     ],
+     "study": [
+      46
+     ],
+     "such": [
+      54,
+      97
+     ],
+     "systems.": [
+      16
+     ],
+     "teacher": [
+      80
+     ],
+     "techniques": [
+      96
+     ],
+     "that": [
+      112
+     ],
+     "the": [
+      19,
+      28,
+      50,
+      75,
+      79,
+      93,
+      113,
+      125,
+      146,
+      150,
+      153
+     ],
+     "these": [
+      34
+     ],
+     "they": [
+      137
+     ],
+     "through": [
+      95
+     ],
+     "time": [
+      52,
+      141
+     ],
+     "to": [
+      9,
+      38,
+      48,
+      82,
+      104,
+      135,
+      142
+     ],
+     "train": [
+      83
+     ],
+     "trained": [
+      119
+     ],
+     "training": [
+      40
+     ],
+     "transfer.": [
+      107
+     ],
+     "two": [
+      84
+     ],
+     "using": [
+      74
+     ],
+     "while": [
+      56
+     ],
+     "with": [
+      18
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I121820613"
+        ],
+        "raw_affiliation_string": "Department of Geography and Anthropology, Louisiana State University, Baton Rouge, LA 70803, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Lirong Yin",
+       "id": "https://openalex.org/A5023971713",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5022-610X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5022-610X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Louisiana State University",
+        "id": "https://openalex.org/I121820613",
+        "lineage": [
+         "https://openalex.org/I121820613"
+        ],
+        "ror": "https://ror.org/05ect4e57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Geography and Anthropology, Louisiana State University, Baton Rouge, LA 70803, USA"
+      ],
+      "raw_author_name": "Lirong Yin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I121820613"
+        ],
+        "raw_affiliation_string": "Department of Geography and Anthropology, Louisiana State University, Baton Rouge, LA 70803, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Lei Wang",
+       "id": "https://openalex.org/A5100435738",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5990-896X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5990-896X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Louisiana State University",
+        "id": "https://openalex.org/I121820613",
+        "lineage": [
+         "https://openalex.org/I121820613"
+        ],
+        "ror": "https://ror.org/05ect4e57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Geography and Anthropology, Louisiana State University, Baton Rouge, LA 70803, USA"
+      ],
+      "raw_author_name": "Lei Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I150229711"
+        ],
+        "raw_affiliation_string": "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhuohang Cai",
+       "id": "https://openalex.org/A5111266539",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "University of Electronic Science and Technology of China",
+        "id": "https://openalex.org/I150229711",
+        "lineage": [
+         "https://openalex.org/I150229711"
+        ],
+        "ror": "https://ror.org/04qr3zq92",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+      ],
+      "raw_author_name": "Zhuohang Cai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I150229711"
+        ],
+        "raw_affiliation_string": "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+       }
+      ],
+      "author": {
+       "display_name": "Siyu Lu",
+       "id": "https://openalex.org/A5102893051",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-7983-9608"
+       ],
+       "orcid": "https://orcid.org/0009-0007-7983-9608",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "University of Electronic Science and Technology of China",
+        "id": "https://openalex.org/I150229711",
+        "lineage": [
+         "https://openalex.org/I150229711"
+        ],
+        "ror": "https://ror.org/04qr3zq92",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+      ],
+      "raw_author_name": "Siyu Lu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I150229711"
+        ],
+        "raw_affiliation_string": "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+       }
+      ],
+      "author": {
+       "display_name": "Ruiyang Wang",
+       "id": "https://openalex.org/A5115591953",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4661-1574"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4661-1574",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "University of Electronic Science and Technology of China",
+        "id": "https://openalex.org/I150229711",
+        "lineage": [
+         "https://openalex.org/I150229711"
+        ],
+        "ror": "https://ror.org/04qr3zq92",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+      ],
+      "raw_author_name": "Ruiyang Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28022161"
+        ],
+        "raw_affiliation_string": "College of Computer and Information Sciences, King Saud University, Riyadh, 11574, Saudi Arabia"
+       }
+      ],
+      "author": {
+       "display_name": "Ahmed Alsanad",
+       "id": "https://openalex.org/A5015615046",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1702-8643"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1702-8643",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       }
+      ],
+      "countries": [
+       "SA"
+      ],
+      "institutions": [
+       {
+        "country_code": "SA",
+        "display_name": "King Saud University",
+        "id": "https://openalex.org/I28022161",
+        "lineage": [
+         "https://openalex.org/I28022161"
+        ],
+        "ror": "https://ror.org/02f81g417",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer and Information Sciences, King Saud University, Riyadh, 11574, Saudi Arabia"
+      ],
+      "raw_author_name": "Ahmed AlSanad",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28022161"
+        ],
+        "raw_affiliation_string": "College of Computer and Information Sciences, King Saud University, Riyadh, 11574, Saudi Arabia"
+       }
+      ],
+      "author": {
+       "display_name": "Salman A. AlQahtani",
+       "id": "https://openalex.org/A5104990671",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1233-1774"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1233-1774",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       }
+      ],
+      "countries": [
+       "SA"
+      ],
+      "institutions": [
+       {
+        "country_code": "SA",
+        "display_name": "King Saud University",
+        "id": "https://openalex.org/I28022161",
+        "lineage": [
+         "https://openalex.org/I28022161"
+        ],
+        "ror": "https://ror.org/02f81g417",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer and Information Sciences, King Saud University, Riyadh, 11574, Saudi Arabia"
+      ],
+      "raw_author_name": "Salman A. AlQahtani",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I121820613"
+        ],
+        "raw_affiliation_string": "School of Electrical and Computer Engineering, Louisiana State University, Baton Rouge, LA 70803, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaobing Chen",
+       "id": "https://openalex.org/A5100770555",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7218-4318"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7218-4318",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Louisiana State University",
+        "id": "https://openalex.org/I121820613",
+        "lineage": [
+         "https://openalex.org/I121820613"
+        ],
+        "ror": "https://ror.org/05ect4e57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Electrical and Computer Engineering, Louisiana State University, Baton Rouge, LA 70803, USA"
+      ],
+      "raw_author_name": "Xiaobing Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I178232147"
+        ],
+        "raw_affiliation_string": "College of Resources and Environmental Engineering, Guizhou University, Guiyang, 550025, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhengtong Yin",
+       "id": "https://openalex.org/A5021201289",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9818-9205"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9818-9205",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Guizhou University",
+        "id": "https://openalex.org/I178232147",
+        "lineage": [
+         "https://openalex.org/I178232147"
+        ],
+        "ror": "https://ror.org/02wmsc916",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Resources and Environmental Engineering, Guizhou University, Guiyang, 550025, China"
+      ],
+      "raw_author_name": "Zhengtong Yin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I142108993"
+        ],
+        "raw_affiliation_string": "School of Geographical Sciences, Southwest University, Chongqing, 400715, China"
+       }
+      ],
+      "author": {
+       "display_name": "LI Xiao-lu",
+       "id": "https://openalex.org/A5027298698",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Southwest University",
+        "id": "https://openalex.org/I142108993",
+        "lineage": [
+         "https://openalex.org/I142108993"
+        ],
+        "ror": "https://ror.org/01kj4z117",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Geographical Sciences, Southwest University, Chongqing, 400715, China"
+      ],
+      "raw_author_name": "Xiaolu Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28022161"
+        ],
+        "raw_affiliation_string": "College of Computer and Information Sciences, King Saud University, Riyadh, 11574, Saudi Arabia"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I150229711"
+        ],
+        "raw_affiliation_string": "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wenfeng Zheng",
+       "id": "https://openalex.org/A5062384828",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8486-1654"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8486-1654",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Funding acquisition",
+        "id": "https://openalex.org/contributor-roles/funding-acquisition"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "CN",
+       "SA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "University of Electronic Science and Technology of China",
+        "id": "https://openalex.org/I150229711",
+        "lineage": [
+         "https://openalex.org/I150229711"
+        ],
+        "ror": "https://ror.org/04qr3zq92",
+        "type": "education"
+       },
+       {
+        "country_code": "SA",
+        "display_name": "King Saud University",
+        "id": "https://openalex.org/I28022161",
+        "lineage": [
+         "https://openalex.org/I28022161"
+        ],
+        "ror": "https://ror.org/02f81g417",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "College of Computer and Information Sciences, King Saud University, Riyadh, 11574, Saudi Arabia",
+       "School of Automation, University of Electronic Science and Technology of China, Chengdu, 610054, China"
+      ],
+      "raw_author_name": "Wenfeng Zheng",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.32604/cmes.2024.052622",
+    "id": "https://openalex.org/W4400927874",
+    "primary_location": {
+     "doi": "https://doi.org/10.32604/cmes.2024.052622",
+     "id": "doi:10.32604/cmes.2024.052622",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.32604/cmes.2024.052622",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://file.techscience.com/files/CMES/2024/TSP_CMES-141-1/TSP_CMES_52622/TSP_CMES_52622.pdf",
+     "raw_source_name": "Computer Modeling in Engineering &amp; Sciences",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Computer Modeling in Engineering & Sciences",
+      "host_organization": "https://openalex.org/P4324000061",
+      "host_organization_lineage": [
+       "https://openalex.org/P4324000061"
+      ],
+      "host_organization_lineage_names": [
+       "Tech Science Press"
+      ],
+      "host_organization_name": "Tech Science Press",
+      "id": "https://openalex.org/S92199883",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1526-1492",
+       "1526-1506"
+      ],
+      "issn_l": "1526-1492",
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "DPAL-BERT: A Faster and Lighter Question Answering Model"
+   },
+   {
+    "abstract_inverted_index": {
+     "(KD)": [
+      61
+     ],
+     "4": [
+      132
+     ],
+     "4-layer": [
+      166
+     ],
+     "6": [
+      185
+     ],
+     "7.5x": [
+      153
+     ],
+     "9.4x": [
+      156
+     ],
+     "96.8%": [
+      141
+     ],
+     "BERT": [
+      81,
+      170
+     ],
+     "BERT,": [
+      5
+     ],
+     "BERT-Base": [
+      147
+     ],
+     "BERT-Base.": [
+      192
+     ],
+     "BERT.": [
+      129
+     ],
+     "By": [
+      66
+     ],
+     "GLUE": [
+      149
+     ],
+     "However,": [
+      17
+     ],
+     "KD": [
+      70
+     ],
+     "Language": [
+      0
+     ],
+     "Moreover,": [
+      182
+     ],
+     "Then,": [
+      91
+     ],
+     "This": [
+      113
+     ],
+     "TinyBERT": [
+      117
+     ],
+     "TinyBERT,": [
+      100
+     ],
+     "TinyBERT.": [
+      90
+     ],
+     "TinyBERT4": [
+      130,
+      160
+     ],
+     "TinyBERT6": [
+      183
+     ],
+     "To": [
+      36
+     ],
+     "Transformer": [
+      51,
+      103
+     ],
+     "Transformer-based": [
+      64
+     ],
+     "a": [
+      49,
+      78,
+      87,
+      94
+     ],
+     "accelerate": [
+      37
+     ],
+     "accuracy,": [
+      45
+     ],
+     "achieves": [
+      138
+     ],
+     "also": [
+      162
+     ],
+     "and": [
+      39,
+      109,
+      137,
+      155,
+      176
+     ],
+     "are": [
+      21
+     ],
+     "as": [
+      4,
+      122,
+      124
+     ],
+     "at": [
+      105
+     ],
+     "baselines": [
+      168
+     ],
+     "be": [
+      83
+     ],
+     "being": [
+      152
+     ],
+     "benchmark,": [
+      150
+     ],
+     "better": [
+      164
+     ],
+     "both": [
+      106
+     ],
+     "can": [
+      82,
+      118
+     ],
+     "capture": [
+      119
+     ],
+     "computationally": [
+      23
+     ],
+     "designed": [
+      57
+     ],
+     "devices.": [
+      35
+     ],
+     "difficult": [
+      28
+     ],
+     "distillation": [
+      52,
+      60,
+      104
+     ],
+     "distillation,": [
+      171
+     ],
+     "effective": [
+      136
+     ],
+     "effectively": [
+      84
+     ],
+     "efficiently": [
+      30
+     ],
+     "empirically": [
+      135
+     ],
+     "encoded": [
+      76
+     ],
+     "ensures": [
+      115
+     ],
+     "execute": [
+      31
+     ],
+     "expensive,": [
+      24
+     ],
+     "faster": [
+      157
+     ],
+     "first": [
+      47
+     ],
+     "for": [
+      58,
+      99
+     ],
+     "framework": [
+      98,
+      114
+     ],
+     "general-domain": [
+      121
+     ],
+     "has": [
+      6
+     ],
+     "improved": [
+      8
+     ],
+     "in": [
+      77,
+      128
+     ],
+     "inference": [
+      38,
+      178
+     ],
+     "inference.": [
+      159
+     ],
+     "introduce": [
+      93
+     ],
+     "is": [
+      27,
+      55,
+      134,
+      161
+     ],
+     "it": [
+      26
+     ],
+     "its": [
+      145,
+      190
+     ],
+     "knowledge": [
+      59,
+      75,
+      127
+     ],
+     "language": [
+      14,
+      19
+     ],
+     "large": [
+      79
+     ],
+     "layers": [
+      133,
+      186
+     ],
+     "learning": [
+      97,
+      111
+     ],
+     "leveraging": [
+      67
+     ],
+     "maintaining": [
+      44
+     ],
+     "many": [
+      12
+     ],
+     "method": [
+      53
+     ],
+     "method,": [
+      71
+     ],
+     "model": [
+      1,
+      41
+     ],
+     "models": [
+      20
+     ],
+     "models.": [
+      65
+     ],
+     "more": [
+      139
+     ],
+     "natural": [
+      13
+     ],
+     "new": [
+      69,
+      95
+     ],
+     "novel": [
+      50
+     ],
+     "of": [
+      11,
+      62,
+      74,
+      144,
+      180
+     ],
+     "on": [
+      33,
+      148,
+      158,
+      169
+     ],
+     "on-par": [
+      188
+     ],
+     "only": [
+      173
+     ],
+     "parameters": [
+      175
+     ],
+     "performance": [
+      143
+     ],
+     "performances": [
+      10
+     ],
+     "performs": [
+      102,
+      187
+     ],
+     "plenty": [
+      73
+     ],
+     "pre-trained": [
+      18
+     ],
+     "pre-training": [
+      108
+     ],
+     "pre-training,": [
+      2
+     ],
+     "processing": [
+      15
+     ],
+     "propose": [
+      48
+     ],
+     "reduce": [
+      40
+     ],
+     "resource-restricted": [
+      34
+     ],
+     "significantly": [
+      7,
+      163
+     ],
+     "size": [
+      42
+     ],
+     "small": [
+      88
+     ],
+     "smaller": [
+      154
+     ],
+     "so": [
+      25
+     ],
+     "specially": [
+      56
+     ],
+     "stages.": [
+      112
+     ],
+     "state-of-the-art": [
+      167
+     ],
+     "such": [
+      3
+     ],
+     "task-specific": [
+      110,
+      126
+     ],
+     "tasks.": [
+      16
+     ],
+     "teacher": [
+      146,
+      191
+     ],
+     "than": [
+      140,
+      165
+     ],
+     "that": [
+      54,
+      116
+     ],
+     "the": [
+      9,
+      63,
+      72,
+      107,
+      120,
+      125,
+      142
+     ],
+     "them": [
+      32
+     ],
+     "them.": [
+      181
+     ],
+     "this": [
+      68
+     ],
+     "time": [
+      179
+     ],
+     "to": [
+      29,
+      86
+     ],
+     "transferred": [
+      85
+     ],
+     "two-stage": [
+      96
+     ],
+     "usually": [
+      22
+     ],
+     "we": [
+      46,
+      92
+     ],
+     "well": [
+      123
+     ],
+     "which": [
+      101
+     ],
+     "while": [
+      43,
+      151
+     ],
+     "with": [
+      131,
+      172,
+      184,
+      189
+     ],
+     "~28%": [
+      174
+     ],
+     "~31%": [
+      177
+     ],
+     "“student”": [
+      89
+     ],
+     "“teacher”": [
+      80
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I47720641"
+        ],
+        "raw_affiliation_string": "Key Laboratory of Information Storage System , Huazhong University of Science and Technology , Wuhan"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210138186",
+         "https://openalex.org/I47720641"
+        ],
+        "raw_affiliation_string": "Key Laboratory of Information Storage System, Huazhong University of Science and Technology, Wuhan National Laboratory for Optoelectronics"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoqi Jiao",
+       "id": "https://openalex.org/A5101038769",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Wuhan National Laboratory for Optoelectronics",
+        "id": "https://openalex.org/I4210138186",
+        "lineage": [
+         "https://openalex.org/I4210138186"
+        ],
+        "ror": "https://ror.org/03c9ncn37",
+        "type": "facility"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Huazhong University of Science and Technology",
+        "id": "https://openalex.org/I47720641",
+        "lineage": [
+         "https://openalex.org/I47720641"
+        ],
+        "ror": "https://ror.org/00p991c53",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Key Laboratory of Information Storage System , Huazhong University of Science and Technology , Wuhan",
+       "Key Laboratory of Information Storage System, Huazhong University of Science and Technology, Wuhan National Laboratory for Optoelectronics"
+      ],
+      "raw_author_name": "Xiaoqi Jiao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Huawei Noah's Ark Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Yichun Yin",
+       "id": "https://openalex.org/A5043780805",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Huawei Noah's Ark Lab"
+      ],
+      "raw_author_name": "Yichun Yin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Huawei Noah's Ark Lab"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "National Laboratory for Optoelectronics"
+       }
+      ],
+      "author": {
+       "display_name": "Lifeng Shang",
+       "id": "https://openalex.org/A5046228314",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Huawei Noah's Ark Lab",
+       "National Laboratory for Optoelectronics"
+      ],
+      "raw_author_name": "Lifeng Shang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Huawei Noah's Ark Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Xin Jiang",
+       "id": "https://openalex.org/A5086603207",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9117-8247"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9117-8247",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Huawei Noah's Ark Lab"
+      ],
+      "raw_author_name": "Xin Jiang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Huawei Noah's Ark Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Xiao Chen",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Huawei Noah's Ark Lab"
+      ],
+      "raw_author_name": "Xiao Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250955327"
+        ],
+        "raw_affiliation_string": "Huawei Technologies Co., Ltd"
+       }
+      ],
+      "author": {
+       "display_name": "Linlin Li",
+       "id": "https://openalex.org/A5100318915",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6387-6013"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6387-6013",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Huawei Technologies (China)",
+        "id": "https://openalex.org/I2250955327",
+        "lineage": [
+         "https://openalex.org/I2250955327"
+        ],
+        "ror": "https://ror.org/00cmhce21",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Huawei Technologies Co., Ltd"
+      ],
+      "raw_author_name": "Linlin Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I47720641"
+        ],
+        "raw_affiliation_string": "Key Laboratory of Information Storage System , Huazhong University of Science and Technology , Wuhan"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210138186",
+         "https://openalex.org/I47720641"
+        ],
+        "raw_affiliation_string": "Key Laboratory of Information Storage System, Huazhong University of Science and Technology, Wuhan National Laboratory for Optoelectronics"
+       }
+      ],
+      "author": {
+       "display_name": "Fang Wang",
+       "id": "https://openalex.org/A5022502922",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6170-0463",
+        "https://orcid.org/0009-0008-9678-8205"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6170-0463",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Wuhan National Laboratory for Optoelectronics",
+        "id": "https://openalex.org/I4210138186",
+        "lineage": [
+         "https://openalex.org/I4210138186"
+        ],
+        "ror": "https://ror.org/03c9ncn37",
+        "type": "facility"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Huazhong University of Science and Technology",
+        "id": "https://openalex.org/I47720641",
+        "lineage": [
+         "https://openalex.org/I47720641"
+        ],
+        "ror": "https://ror.org/00p991c53",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Key Laboratory of Information Storage System , Huazhong University of Science and Technology , Wuhan",
+       "Key Laboratory of Information Storage System, Huazhong University of Science and Technology, Wuhan National Laboratory for Optoelectronics"
+      ],
+      "raw_author_name": "Fang Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Huawei Noah's Ark Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Qun Liu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Huawei Noah's Ark Lab"
+      ],
+      "raw_author_name": "Qun Liu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.372",
+    "id": "https://openalex.org/W3105966348",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.372",
+     "id": "doi:10.18653/v1/2020.findings-emnlp.372",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.findings-emnlp.372",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/2020.findings-emnlp.372.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407096085",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "TinyBERT: Distilling BERT for Natural Language Understanding"
+   },
+   {
+    "abstract_inverted_index": {
+     "(DT),": [
+      86
+     ],
+     "(ML)": [
+      63
+     ],
+     "(NB),": [
+      97
+     ],
+     "(RF)": [
+      93
+     ],
+     "(SVM),": [
+      90
+     ],
+     "(SVM,": [
+      123
+     ],
+     "60:40,": [
+      132
+     ],
+     "70:30,": [
+      131
+     ],
+     "80:20": [
+      134
+     ],
+     "BERT+DT": [
+      137
+     ],
+     "BERT+RF": [
+      144
+     ],
+     "BERT,": [
+      55,
+      116
+     ],
+     "Bayes": [
+      96
+     ],
+     "DT,": [
+      124
+     ],
+     "Decision": [
+      84
+     ],
+     "DistilBERT+NB": [
+      146
+     ],
+     "DistilBERT,": [
+      56,
+      117
+     ],
+     "Forest": [
+      92
+     ],
+     "Learning": [
+      62
+     ],
+     "ML": [
+      121
+     ],
+     "Machine": [
+      61,
+      89
+     ],
+     "NB)": [
+      126
+     ],
+     "Naïve": [
+      95
+     ],
+     "Overall,": [
+      136
+     ],
+     "PHEME": [
+      128
+     ],
+     "RF,": [
+      125
+     ],
+     "Random": [
+      91
+     ],
+     "Support": [
+      87
+     ],
+     "The": [
+      0,
+      41,
+      65,
+      81,
+      112
+     ],
+     "This": [
+      18
+     ],
+     "TinyBERT": [
+      58,
+      118
+     ],
+     "TinyBERT+SVM": [
+      139
+     ],
+     "Tree": [
+      85
+     ],
+     "Vector": [
+      88
+     ],
+     "a": [
+      11,
+      21,
+      45
+     ],
+     "across": [
+      127,
+      151
+     ],
+     "an": [
+      24
+     ],
+     "and": [
+      32,
+      57,
+      94,
+      133,
+      138,
+      145,
+      154
+     ],
+     "as": [
+      54,
+      103
+     ],
+     "based": [
+      108
+     ],
+     "become": [
+      10
+     ],
+     "better": [
+      148
+     ],
+     "by": [
+      49
+     ],
+     "can": [
+      30
+     ],
+     "capabilities": [
+      150
+     ],
+     "categorizing": [
+      101
+     ],
+     "challenge": [
+      13
+     ],
+     "classification": [
+      149
+     ],
+     "classifiers": [
+      82
+     ],
+     "combined": [
+      119
+     ],
+     "content": [
+      102
+     ],
+     "contextual": [
+      75
+     ],
+     "control": [
+      33
+     ],
+     "created": [
+      20
+     ],
+     "dataset": [
+      129
+     ],
+     "dataset.": [
+      159
+     ],
+     "demonstrating": [
+      147
+     ],
+     "detection": [
+      27,
+      47
+     ],
+     "digital": [
+      16
+     ],
+     "effective": [
+      25
+     ],
+     "either": [
+      104
+     ],
+     "evaluated": [
+      115
+     ],
+     "events": [
+      153
+     ],
+     "false": [
+      4,
+      37
+     ],
+     "fine-tuning": [
+      69
+     ],
+     "for": [
+      23
+     ],
+     "has": [
+      9,
+      19
+     ],
+     "help": [
+      99
+     ],
+     "identify": [
+      31
+     ],
+     "in": [
+      14,
+      39,
+      100
+     ],
+     "include": [
+      83
+     ],
+     "information": [
+      5,
+      38
+     ],
+     "integrating": [
+      50
+     ],
+     "introduces": [
+      44
+     ],
+     "involves": [
+      68
+     ],
+     "major": [
+      12
+     ],
+     "meaning": [
+      76
+     ],
+     "media": [
+      8,
+      79
+     ],
+     "method": [
+      67
+     ],
+     "models": [
+      52,
+      71,
+      122
+     ],
+     "need": [
+      22
+     ],
+     "non-rumor": [
+      107
+     ],
+     "of": [
+      3,
+      36,
+      77
+     ],
+     "on": [
+      6,
+      109,
+      157
+     ],
+     "or": [
+      106
+     ],
+     "patterns.": [
+      111
+     ],
+     "posts.": [
+      80
+     ],
+     "proposed": [
+      42,
+      66,
+      113
+     ],
+     "provided": [
+      140
+     ],
+     "rapid": [
+      1
+     ],
+     "ratios": [
+      156
+     ],
+     "real-time.": [
+      40
+     ],
+     "recognize": [
+      73
+     ],
+     "results,": [
+      142
+     ],
+     "rumor": [
+      26,
+      46,
+      105
+     ],
+     "significant": [
+      141
+     ],
+     "social": [
+      7,
+      78
+     ],
+     "split": [
+      155
+     ],
+     "splits.": [
+      135
+     ],
+     "spread": [
+      2,
+      35
+     ],
+     "such": [
+      53
+     ],
+     "system": [
+      28,
+      48
+     ],
+     "techniques.": [
+      64
+     ],
+     "that": [
+      29
+     ],
+     "the": [
+      34,
+      74,
+      110,
+      158
+     ],
+     "to": [
+      72
+     ],
+     "today's": [
+      15
+     ],
+     "traditional": [
+      60
+     ],
+     "transformer": [
+      70
+     ],
+     "transformer-based": [
+      51
+     ],
+     "using": [
+      130
+     ],
+     "various": [
+      152
+     ],
+     "which": [
+      98
+     ],
+     "with": [
+      59,
+      120,
+      143
+     ],
+     "work": [
+      43,
+      114
+     ],
+     "world.": [
+      17
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Artificial Intelligence and Data Science, Angadi Institute of Technology and Management, Belagavi, India"
+       }
+      ],
+      "author": {
+       "display_name": "Aijazahamed Qazi",
+       "id": "https://openalex.org/A5043083980",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0013-2877"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0013-2877",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Artificial Intelligence and Data Science, Angadi Institute of Technology and Management, Belagavi, India"
+      ],
+      "raw_author_name": "Aijazahamed Qazi",
+      "raw_orcid": "https://orcid.org/0000-0002-0013-2877"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I65674248"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Visvesvaraya Technological University, Belagavi, India"
+       }
+      ],
+      "author": {
+       "display_name": "Rayangouda H. Goudar",
+       "id": "https://openalex.org/A5070889906",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4590-7744"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4590-7744",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       }
+      ],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Visvesvaraya Technological University",
+        "id": "https://openalex.org/I65674248",
+        "lineage": [
+         "https://openalex.org/I65674248"
+        ],
+        "ror": "https://ror.org/00ha14p11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Visvesvaraya Technological University, Belagavi, India"
+      ],
+      "raw_author_name": "R. H. Goudar",
+      "raw_orcid": "https://orcid.org/0000-0002-4590-7744"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400573169"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, KLS Gogte Institute of Technology, Belagavi, India"
+       }
+      ],
+      "author": {
+       "display_name": "Rudragoud Patil",
+       "id": "https://openalex.org/A5042274980",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6374-5200"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6374-5200",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "KLS Gogte Institute of Technology",
+        "id": "https://openalex.org/I4400573169",
+        "lineage": [
+         "https://openalex.org/I4400573169"
+        ],
+        "ror": "https://ror.org/04ytecw04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, KLS Gogte Institute of Technology, Belagavi, India"
+      ],
+      "raw_author_name": "Rudragoud Patil",
+      "raw_orcid": "https://orcid.org/0000-0001-6374-5200"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I164861460"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Manipal Academy of Higher Education, Manipal Institute of Technology Bengaluru, Manipal, Karnataka, India"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I164861460"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Manipal Institute of Technology Bengaluru, Manipal Academy of Higher Education, Manipal, Karnataka, India"
+       }
+      ],
+      "author": {
+       "display_name": "Geetabai S Hukkeri",
+       "id": "https://openalex.org/A5090684997",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9511-8578"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9511-8578",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       },
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       }
+      ],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Manipal Academy of Higher Education",
+        "id": "https://openalex.org/I164861460",
+        "lineage": [
+         "https://openalex.org/I164861460"
+        ],
+        "ror": "https://ror.org/02xzytt36",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Manipal Academy of Higher Education, Manipal Institute of Technology Bengaluru, Manipal, Karnataka, India",
+       "Department of Computer Science and Engineering, Manipal Institute of Technology Bengaluru, Manipal Academy of Higher Education, Manipal, Karnataka, India"
+      ],
+      "raw_author_name": "Geetabai S. Hukkeri",
+      "raw_orcid": "https://orcid.org/0000-0001-9511-8578"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Computer Science and Engineering, Angadi Institute of Technology and Management, Belagavi, India"
+       }
+      ],
+      "author": {
+       "display_name": "Dhanashree S. Kulkarni",
+       "id": "https://openalex.org/A5068966499",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3906-3298"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3906-3298",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Engineering, Angadi Institute of Technology and Management, Belagavi, India"
+      ],
+      "raw_author_name": "Dhanashree Kulkarni",
+      "raw_orcid": "https://orcid.org/0000-0003-3906-3298"
+     }
+    ],
+    "doi": "https://doi.org/10.1109/access.2025.3563301",
+    "id": "https://openalex.org/W4409744609",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/access.2025.3563301",
+     "id": "doi:10.1109/access.2025.3563301",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/access.2025.3563301",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10973067.pdf?arnumber=10973067",
+     "raw_source_name": "IEEE Access",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "IEEE Access",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S2485537415",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2169-3536"
+      ],
+      "issn_l": "2169-3536",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Leveraging BERT, DistilBERT, and TinyBERT for Rumor Detection"
+   }
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t07",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1032,
+    "prompt_tokens": 263
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Ting Chen",
+          "Simon Kornblith",
+          "Mohammad Norouzi",
+          "Geoffrey Hinton"
+        ],
+        "key": "c1",
+        "title": "A Simple Contrastive Learning Framework for Sentence Representations",
+        "venue": "ICML",
+        "year": 2020
+      },
+      "c2": {
+        "authors": [
+          "Tianyu Gao",
+          "Danqi Chen",
+          "Danqi Chen"
+        ],
+        "key": "c2",
+        "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+        "venue": "EMNLP",
+        "year": 2021
+      },
+      "c3": {
+        "authors": [
+          "Xianming Wu",
+          "Di-Wei Tan",
+          "Chao Shen"
+        ],
+        "key": "c3",
+        "title": "Unsupervised Contrastive Learning of General Sentence Representations via Prompts",
+        "venue": "ACL",
+        "year": 2022
+      },
+      "c4": {
+        "authors": [
+          "Jianmo Ni",
+          "Chen Qu",
+          "Jing Lu",
+          "Zhuyun Dai",
+          "Abhinav Ramachandran",
+          "Kenneth H. Heafield"
+        ],
+        "key": "c4",
+        "title": "Contrastive Learning with Hard Negative Samples for Sentence Embeddings",
+        "venue": "NAACL",
+        "year": 2021
+      },
+      "c5": {
+        "authors": [
+          "Binhang Su",
+          "Jianwei Zhang",
+          "Yongliang Wang",
+          "Zhongyuan Wang"
+        ],
+        "key": "c5",
+        "title": "On the Sentence Embeddings from Pre-trained Language Models",
+        "venue": "EMNLP",
+        "year": 2021
+      },
+      "c6": {
+        "authors": [
+          "Alexis Conneau",
+          "Douwe Kiela",
+          "Holger Schwenk",
+          "Loïc Barrault",
+          "Antoine Bordes"
+        ],
+        "key": "c6",
+        "title": "InferSent: Learning Sentence Representations from Transfer Learning",
+        "venue": "EMNLP",
+        "year": 2017
+      },
+      "c7": {
+        "authors": [
+          "Yung-Sung Chuang",
+          "Ruiqi Bao",
+          "Jason Lee",
+          "James Glass"
+        ],
+        "key": "c7",
+        "title": "DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings",
+        "venue": "NAACL",
+        "year": 2022
+      },
+      "c8": {
+        "authors": [
+          "Kaitao Song",
+          "Xu Tan",
+          "Tao Qin",
+          "Tie-Yan Liu"
+        ],
+        "key": "c8",
+        "title": "An Empirical Study of Contrastive Methods for Unsupervised Sentence Embeddings",
+        "venue": "ACL",
+        "year": 2022
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Contrastive learning has emerged as a powerful paradigm for generating sentence embeddings by pulling semantically similar pairs together while pushing apart dissimilar ones [c1]."
+      },
+      {
+        "cites": [
+          "c2"
+        ],
+        "text": "Early self-supervised approaches like SimCSE demonstrated that simple dropout-based data augmentation can serve as an effective positive pair construction mechanism [c2]."
+      },
+      {
+        "cites": [
+          "c3",
+          "c4"
+        ],
+        "text": "Subsequent studies explored hard negative mining and prompt-based augmentations to further refine the granularity of the learned representations [c3, c4]."
+      },
+      {
+        "cites": [
+          "c5"
+        ],
+        "text": "To address the anisotropy problem inherent in transformer-based sentence spaces, whitening transformations and post-processing techniques were widely integrated into contrastive frameworks [c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "Other researchers leveraged natural language inference datasets to construct robust supervised contrastive objectives that capture entailment and contradiction relationships [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "More recently, unsupervised methods have incorporated generative objectives alongside contrastive losses to balance local sentence structures with broader semantic contexts [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Despite these advances, scaling contrastive sentence encoders efficiently while maintaining cross-domain generalization remains an active area of research [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "682e22e8099150274e7f587a289ba1723bd3f18421b7b7e700877e7ed08ecd89",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Contrastive learning has emerged as a powerful paradigm for generating sentence embeddings by pulling semantically similar pairs together while pushing apart dissimilar ones [c1].\",\n      \"cites\": [\"c1\"]\n    },\n    {\n      \"text\": \"Early self-supervised approaches like SimCSE demonstrated that simple dropout-based data augmentation can serve as an effective positive pair construction mechanism [c2].\",\n      \"cites\": [\"c2\"]\n    },\n    {\n      \"text\": \"Subsequent studies explored hard negative mining and prompt-based augmentations to further refine the granularity of the learned representations [c3, c4].\",\n      \"cites\": [\"c3\", \"c4\"]\n    },\n    {\n      \"text\": \"To address the anisotropy problem inherent in transformer-based sentence spaces, whitening transformations and post-processing techniques were widely integrated into contrastive frameworks [c5].\",\n      \"cites\": [\"c5\"]\n    },\n    {\n      \"text\": \"Other researchers leveraged natural language inference datasets to construct robust supervised contrastive objectives that capture entailment and contradiction relationships [c6].\",\n      \"cites\": [\"c6\"]\n    },\n    {\n      \"text\": \"More recently, unsupervised methods have incorporated generative objectives alongside contrastive losses to balance local sentence structures with broader semantic contexts [c7].\",\n      \"cites\": [\"c7\"]\n    },\n    {\n      \"text\": \"Despite these advances, scaling contrastive sentence encoders efficiently while maintaining cross-domain generalization remains an active area of research [c8].\",\n      \"cites\": [\"c8\"]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"A Simple Contrastive Learning Framework for Sentence Representations\",\n      \"authors\": [\"Ting Chen\", \"Simon Kornblith\", \"Mohammad Norouzi\", \"Geoffrey Hinton\"],\n      \"year\": 2020,\n      \"venue\": \"ICML\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"SimCSE: Simple Contrastive Learning of Sentence Embeddings\",\n      \"authors\": [\"Tianyu Gao\", \"Danqi Chen\", \"Danqi Chen\"],\n      \"year\": 2021,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"Unsupervised Contrastive Learning of General Sentence Representations via Prompts\",\n      \"authors\": [\"Xianming Wu\", \"Di-Wei Tan\", \"Chao Shen\"],\n      \"year\": 2022,\n      \"venue\": \"ACL\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"Contrastive Learning with Hard Negative Samples for Sentence Embeddings\",\n      \"authors\": [\"Jianmo Ni\", \"Chen Qu\", \"Jing Lu\", \"Zhuyun Dai\", \"Abhinav Ramachandran\", \"Kenneth H. Heafield\"],\n      \"year\": 2021,\n      \"venue\": \"NAACL\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"On the Sentence Embeddings from Pre-trained Language Models\",\n      \"authors\": [\"Binhang Su\", \"Jianwei Zhang\", \"Yongliang Wang\", \"Zhongyuan Wang\"],\n      \"year\": 2021,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"InferSent: Learning Sentence Representations from Transfer Learning\",\n      \"authors\": [\"Alexis Conneau\", \"Douwe Kiela\", \"Holger Schwenk\", \"Loïc Barrault\", \"Antoine Bordes\"],\n      \"year\": 2017,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings\",\n      \"authors\": [\"Yung-Sung Chuang\", \"Ruiqi Bao\", \"Jason Lee\", \"James Glass\"],\n      \"year\": 2022,\n      \"venue\": \"NAACL\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"An Empirical Study of Contrastive Methods for Unsupervised Sentence Embeddings\",\n      \"authors\": [\"Kaitao Song\", \"Xu Tan\", \"Tao Qin\", \"Tie-Yan Liu\"],\n      \"year\": 2022,\n      \"venue\": \"ACL\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "contrastive learning for sentence embeddings",
+  "topic_id": "t07"
+}

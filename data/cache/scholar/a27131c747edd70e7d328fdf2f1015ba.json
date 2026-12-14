@@ -1,0 +1,52 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "As Transfer Learning from large-scale pre-trained models becomes more prevalent in Natural Language Processing (NLP), operating these large models in on-the-edge and/or under constrained computational training or inference budgets remains challenging. In this work, we propose a method to pre-train a smaller general-purpose language representation model, called DistilBERT, which can then be fine-tuned with good performances on a wide range of tasks like its larger counterparts. While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster. To leverage the inductive biases learned by larger models during pre-training, we introduce a triple loss combining language modeling, distillation and cosine-distance losses. Our smaller, faster and lighter model is cheaper to pre-train and we demonstrate its capabilities for on-device computations in a proof-of-concept experiment and a comparative on-device study.",
+    "authors": [
+     {
+      "authorId": "51918868",
+      "name": "Victor Sanh"
+     },
+     {
+      "authorId": "1380459402",
+      "name": "Lysandre Debut"
+     },
+     {
+      "authorId": "40811585",
+      "name": "Julien Chaumond"
+     },
+     {
+      "authorId": "50335211",
+      "name": "Thomas Wolf"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1910.01108",
+     "CorpusId": 203626972,
+     "DBLP": "journals/corr/abs-1910-01108",
+     "DOI": "10.48550/arXiv.1910.01108",
+     "MAG": "2978017171"
+    },
+    "matchScore": 322.90744,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1910.01108, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "a54b56af24bb4873ed0163b77df63b92bd018ddc",
+    "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+    "venue": "arXiv.org",
+    "year": 2019
+   }
+  ]
+ }
+}

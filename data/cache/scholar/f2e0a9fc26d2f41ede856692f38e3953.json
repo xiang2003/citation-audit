@@ -1,0 +1,2845 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 12706,
+   "db_response_time_ms": 274,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (On the Dangers of Stochastic Parrots: Can Language Models Be Too Big) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:On the Dangers of Stochastic Parrots: Can Language Models Be Too Big&per_page=5",
+    "x_new_oql": "get works with (On the Dangers of Stochastic Parrots: Can Language Models Be Too Big) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "3": [
+      2
+     ],
+     "BERT,": [
+      24
+     ],
+     "English.": [
+      23,
+      83
+     ],
+     "GPT-2/3,": [
+      27
+     ],
+     "How": [
+      94
+     ],
+     "In": [
+      84
+     ],
+     "NLP": [
+      7
+     ],
+     "Switch-C,": [
+      32
+     ],
+     "The": [
+      0
+     ],
+     "Using": [
+      48
+     ],
+     "We": [
+      117
+     ],
+     "What": [
+      99
+     ],
+     "a": [
+      70,
+      89
+     ],
+     "and": [
+      14,
+      28,
+      44,
+      52,
+      92,
+      108,
+      124,
+      132,
+      155,
+      158,
+      162
+     ],
+     "approach": [
+      151
+     ],
+     "architectural": [
+      42
+     ],
+     "are": [
+      100,
+      111
+     ],
+     "array": [
+      72
+     ],
+     "art": [
+      68
+     ],
+     "as": [
+      75
+     ],
+     "ask:": [
+      93
+     ],
+     "associated": [
+      104
+     ],
+     "available": [
+      112
+     ],
+     "back": [
+      91
+     ],
+     "been": [
+      9
+     ],
+     "benchmarks": [
+      81
+     ],
+     "beyond": [
+      166
+     ],
+     "big": [
+      95
+     ],
+     "big?": [
+      98
+     ],
+     "both": [
+      40
+     ],
+     "boundaries": [
+      36
+     ],
+     "by": [
+      11,
+      77
+     ],
+     "carefully": [
+      133
+     ],
+     "carrying": [
+      143
+     ],
+     "characterized": [
+      10
+     ],
+     "costs": [
+      126
+     ],
+     "curating": [
+      131
+     ],
+     "datasets": [
+      135
+     ],
+     "deployment": [
+      15
+     ],
+     "development": [
+      13,
+      156
+     ],
+     "directions": [
+      165
+     ],
+     "documenting": [
+      134
+     ],
+     "encouraging": [
+      163
+     ],
+     "environmental": [
+      123
+     ],
+     "especially": [
+      21
+     ],
+     "evaluating": [
+      147
+     ],
+     "ever": [
+      17,
+      167
+     ],
+     "everything": [
+      139
+     ],
+     "exercises": [
+      146
+     ],
+     "extended": [
+      63
+     ],
+     "financial": [
+      125
+     ],
+     "fine-tuning": [
+      56
+     ],
+     "first,": [
+      127
+     ],
+     "fits": [
+      152
+     ],
+     "for": [
+      22,
+      58,
+      82,
+      113
+     ],
+     "goals": [
+      157
+     ],
+     "have": [
+      8,
+      33,
+      62
+     ],
+     "how": [
+      148
+     ],
+     "in": [
+      6
+     ],
+     "including": [
+      120
+     ],
+     "ingesting": [
+      138
+     ],
+     "innovations": [
+      43
+     ],
+     "into": [
+      130,
+      153
+     ],
+     "investing": [
+      128
+     ],
+     "is": [
+      96
+     ],
+     "its": [
+      25
+     ],
+     "language": [
+      19,
+      169
+     ],
+     "larger": [
+      18,
+      168
+     ],
+     "leaderboards": [
+      78
+     ],
+     "measured": [
+      76
+     ],
+     "methodology": [
+      54
+     ],
+     "mitigating": [
+      114
+     ],
+     "models": [
+      51
+     ],
+     "models,": [
+      20
+     ],
+     "models.": [
+      170
+     ],
+     "most": [
+      30
+     ],
+     "of": [
+      4,
+      16,
+      37,
+      55,
+      66,
+      73
+     ],
+     "on": [
+      69,
+      79,
+      140
+     ],
+     "others,": [
+      29
+     ],
+     "out": [
+      144
+     ],
+     "paper,": [
+      86
+     ],
+     "past": [
+      1
+     ],
+     "paths": [
+      110
+     ],
+     "planned": [
+      150
+     ],
+     "possible": [
+      39,
+      102
+     ],
+     "pre-development": [
+      145
+     ],
+     "pretrained": [
+      50
+     ],
+     "provide": [
+      118
+     ],
+     "pushed": [
+      34
+     ],
+     "rather": [
+      136
+     ],
+     "recently": [
+      31
+     ],
+     "recommendations": [
+      119
+     ],
+     "research": [
+      154,
+      164
+     ],
+     "researchers": [
+      61
+     ],
+     "resources": [
+      129
+     ],
+     "risks": [
+      103
+     ],
+     "risks?": [
+      116
+     ],
+     "sheer": [
+      46
+     ],
+     "size.": [
+      47
+     ],
+     "specific": [
+      59,
+      80
+     ],
+     "stakeholder": [
+      160
+     ],
+     "state": [
+      65
+     ],
+     "step": [
+      90
+     ],
+     "supports": [
+      159
+     ],
+     "take": [
+      88
+     ],
+     "tasks": [
+      74
+     ],
+     "tasks,": [
+      60
+     ],
+     "technology": [
+      107
+     ],
+     "than": [
+      137
+     ],
+     "the": [
+      12,
+      35,
+      38,
+      53,
+      64,
+      67,
+      101,
+      122,
+      141,
+      149
+     ],
+     "them": [
+      57
+     ],
+     "these": [
+      49
+     ],
+     "this": [
+      85,
+      106
+     ],
+     "those": [
+      115
+     ],
+     "through": [
+      41,
+      45
+     ],
+     "too": [
+      97
+     ],
+     "values,": [
+      161
+     ],
+     "variants,": [
+      26
+     ],
+     "we": [
+      87
+     ],
+     "web,": [
+      142
+     ],
+     "weighing": [
+      121
+     ],
+     "what": [
+      109
+     ],
+     "wide": [
+      71
+     ],
+     "with": [
+      105
+     ],
+     "work": [
+      5
+     ],
+     "years": [
+      3
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington, Seattle, WA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Emily M. Bender",
+       "id": "https://openalex.org/A5023750515",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5384-6227"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5384-6227",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington, Seattle, WA, USA"
+      ],
+      "raw_author_name": "Emily M. Bender",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Black in AI, Palo Alto, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Timnit Gebru",
+       "id": "https://openalex.org/A5089275971",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-4814-1944"
+       ],
+       "orcid": "https://orcid.org/0009-0007-4814-1944",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Black in AI, Palo Alto, CA, USA"
+      ],
+      "raw_author_name": "Timnit Gebru",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington, Seattle, WA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Angelina McMillan-Major",
+       "id": "https://openalex.org/A5063040968",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2257-9618"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2257-9618",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington, Seattle, WA, USA"
+      ],
+      "raw_author_name": "Angelina McMillan-Major",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "The Aether"
+       }
+      ],
+      "author": {
+       "display_name": "Shmargaret Shmitchell",
+       "id": "https://openalex.org/A5012552350",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Aether"
+      ],
+      "raw_author_name": "Shmargaret Shmitchell",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3442188.3445922",
+    "id": "https://openalex.org/W3133702157",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3442188.3445922",
+     "id": "doi:10.1145/3442188.3445922",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3442188.3445922",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608463",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "(ϵ=0.147,δ=10−6)-differential": [
+      179
+     ],
+     "92.7%": [
+      173
+     ],
+     "95.2%": [
+      182
+     ],
+     "APIs.": [
+      203
+     ],
+     "For": [
+      159
+     ],
+     "GPT3": [
+      162
+     ],
+     "However,": [
+      8,
+      65,
+      103
+     ],
+     "LLMs": [
+      57,
+      122,
+      148
+     ],
+     "LLMs.": [
+      44
+     ],
+     "Large": [
+      0
+     ],
+     "Our": [
+      19
+     ],
+     "The": [
+      133
+     ],
+     "Therefore,": [
+      79
+     ],
+     "Through": [
+      187
+     ],
+     "Thus,": [
+      112
+     ],
+     "To": [
+      45
+     ],
+     "We": [
+      87,
+      145
+     ],
+     "a": [
+      30,
+      115,
+      128,
+      141,
+      169
+     ],
+     "accuracy": [
+      171
+     ],
+     "achieve": [
+      168
+     ],
+     "address": [
+      46
+     ],
+     "against": [
+      38
+     ],
+     "algorithms": [
+      60,
+      153
+     ],
+     "also": [
+      191
+     ],
+     "among": [
+      118
+     ],
+     "an": [
+      119
+     ],
+     "and": [
+      53,
+      74
+     ],
+     "approach": [
+      196
+     ],
+     "are": [
+      4,
+      26
+     ],
+     "as": [
+      163
+     ],
+     "at": [
+      68
+     ],
+     "attack": [
+      37
+     ],
+     "base": [
+      165
+     ],
+     "baseline.": [
+      186
+     ],
+     "baselines.": [
+      158
+     ],
+     "be": [
+      94
+     ],
+     "but": [
+      32
+     ],
+     "by": [
+      77
+     ],
+     "can": [
+      93
+     ],
+     "case": [
+      108
+     ],
+     "closely": [
+      154
+     ],
+     "comes": [
+      67
+     ],
+     "commercial": [
+      202
+     ],
+     "concerns": [
+      25
+     ],
+     "concerns.": [
+      18
+     ],
+     "contained": [
+      13
+     ],
+     "could": [
+      50
+     ],
+     "data": [
+      12,
+      40
+     ],
+     "data.": [
+      102
+     ],
+     "dataset": [
+      177
+     ],
+     "deployed": [
+      199
+     ],
+     "descent": [
+      99
+     ],
+     "descent.": [
+      64
+     ],
+     "different": [
+      125
+     ],
+     "discrete": [
+      110
+     ],
+     "downstream": [
+      101,
+      170
+     ],
+     "easily": [
+      198
+     ],
+     "effective": [
+      34
+     ],
+     "efficiency": [
+      75
+     ],
+     "ensemble": [
+      120
+     ],
+     "example,": [
+      160
+     ],
+     "excellent": [
+      5
+     ],
+     "existing": [
+      201
+     ],
+     "expense": [
+      70
+     ],
+     "experiments,": [
+      189
+     ],
+     "fine-tuning": [
+      56
+     ],
+     "first": [
+      21,
+      88
+     ],
+     "flock": [
+      129
+     ],
+     "flock's": [
+      138
+     ],
+     "for": [
+      61,
+      109,
+      183
+     ],
+     "forego": [
+      51
+     ],
+     "gradient": [
+      63,
+      98
+     ],
+     "highly": [
+      33
+     ],
+     "i.e.,": [
+      127
+     ],
+     "in": [
+      14
+     ],
+     "in-context": [
+      6
+     ],
+     "inference": [
+      36
+     ],
+     "instantiate": [
+      29
+     ],
+     "into": [
+      140
+     ],
+     "is": [
+      105,
+      197
+     ],
+     "knowledge": [
+      139
+     ],
+     "known": [
+      59
+     ],
+     "language": [
+      1
+     ],
+     "learn": [
+      84
+     ],
+     "learners.": [
+      7
+     ],
+     "match": [
+      155
+     ],
+     "membership": [
+      35
+     ],
+     "model,": [
+      166
+     ],
+     "models": [
+      2
+     ],
+     "noisy": [
+      116
+     ],
+     "non-private": [
+      157,
+      185
+     ],
+     "not": [
+      106
+     ],
+     "obtained": [
+      95
+     ],
+     "of": [
+      11,
+      71,
+      121,
+      130,
+      172
+     ],
+     "offered": [
+      76
+     ],
+     "on": [
+      100,
+      174
+     ],
+     "one": [
+      49
+     ],
+     "orchestrate": [
+      114
+     ],
+     "our": [
+      151,
+      188,
+      194
+     ],
+     "parrots.": [
+      132
+     ],
+     "practicality": [
+      73
+     ],
+     "presented": [
+      123
+     ],
+     "privacy": [
+      17,
+      180
+     ],
+     "private": [
+      62,
+      152
+     ],
+     "privately": [
+      83,
+      96,
+      135
+     ],
+     "prompt": [
+      43
+     ],
+     "prompt-based": [
+      195
+     ],
+     "prompt.": [
+      86,
+      144
+     ],
+     "prompted": [
+      149
+     ],
+     "prompting": [
+      52
+     ],
+     "prompting.": [
+      78
+     ],
+     "prompts": [
+      15,
+      92
+     ],
+     "prompts,": [
+      126
+     ],
+     "prompts.": [
+      111
+     ],
+     "propose": [
+      81
+     ],
+     "public": [
+      143
+     ],
+     "raises": [
+      16
+     ],
+     "resort": [
+      54
+     ],
+     "sensitivity": [
+      10
+     ],
+     "show": [
+      89,
+      146,
+      192
+     ],
+     "shows": [
+      22
+     ],
+     "simple": [
+      31
+     ],
+     "single": [
+      142
+     ],
+     "soft": [
+      91
+     ],
+     "sst2": [
+      176
+     ],
+     "stochastic": [
+      131
+     ],
+     "that": [
+      23,
+      90,
+      147,
+      193
+     ],
+     "the": [
+      9,
+      39,
+      69,
+      72,
+      107,
+      137,
+      156,
+      164,
+      175,
+      184
+     ],
+     "these": [
+      24
+     ],
+     "this": [
+      47,
+      66,
+      104
+     ],
+     "through": [
+      97
+     ],
+     "to": [
+      42,
+      55,
+      82,
+      85
+     ],
+     "transfers": [
+      136
+     ],
+     "used": [
+      41
+     ],
+     "using": [
+      161
+     ],
+     "valid:": [
+      27
+     ],
+     "vote": [
+      117,
+      134
+     ],
+     "vs.": [
+      181
+     ],
+     "vulnerability,": [
+      48
+     ],
+     "we": [
+      28,
+      80,
+      113,
+      167,
+      190
+     ],
+     "with": [
+      58,
+      124,
+      150,
+      178,
+      200
+     ],
+     "work": [
+      20
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Haonan Duan",
+       "id": "https://openalex.org/A5057373696",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3608-4467"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3608-4467",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Haonan Duan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210128801"
+        ],
+        "raw_affiliation_string": "Helmholtz Center for Information Security"
+       }
+      ],
+      "author": {
+       "display_name": "Adam Dziedzic",
+       "id": "https://openalex.org/A5044067668",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9786-2296"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9786-2296",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Helmholtz Center for Information Security",
+        "id": "https://openalex.org/I4210128801",
+        "lineage": [
+         "https://openalex.org/I1305996414",
+         "https://openalex.org/I4210128801"
+        ],
+        "ror": "https://ror.org/02njgxr09",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Helmholtz Center for Information Security"
+      ],
+      "raw_author_name": "Adam Dziedzic",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Nicolas Papernot",
+       "id": "https://openalex.org/A5018809423",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5078-7233"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5078-7233",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Nicolas Papernot",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210128801"
+        ],
+        "raw_affiliation_string": "Helmholtz Center for Information Security"
+       }
+      ],
+      "author": {
+       "display_name": "Franziska Boenisch",
+       "id": "https://openalex.org/A5039583147",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2111-2234"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2111-2234",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Helmholtz Center for Information Security",
+        "id": "https://openalex.org/I4210128801",
+        "lineage": [
+         "https://openalex.org/I1305996414",
+         "https://openalex.org/I4210128801"
+        ],
+        "ror": "https://ror.org/02njgxr09",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Helmholtz Center for Information Security"
+      ],
+      "raw_author_name": "Franziska Boenisch",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/075280-3358",
+    "id": "https://openalex.org/W7133241521",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/075280-3358",
+     "id": "doi:10.52202/075280-3358",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/075280-3358",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 36",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      9
+     ],
+     "In": [
+      31
+     ],
+     "Performance": [
+      58
+     ],
+     "We": [
+      0,
+      72
+     ],
+     "a": [
+      15,
+      32,
+      67,
+      74
+     ],
+     "adapting": [
+      80
+     ],
+     "an": [
+      90
+     ],
+     "analyses,": [
+      36
+     ],
+     "analysis,": [
+      25
+     ],
+     "and": [
+      28,
+      63,
+      88
+     ],
+     "applied": [
+      13
+     ],
+     "approach": [
+      38
+     ],
+     "at": [
+      66
+     ],
+     "be": [
+      11
+     ],
+     "best": [
+      77
+     ],
+     "can": [
+      10
+     ],
+     "comparable": [
+      60
+     ],
+     "conventional": [
+      40
+     ],
+     "cost.": [
+      71
+     ],
+     "crowd-coding": [
+      64
+     ],
+     "data": [
+      49
+     ],
+     "data.": [
+      57
+     ],
+     "demonstrate": [
+      1
+     ],
+     "develop": [
+      89
+     ],
+     "document": [
+      26
+     ],
+     "effectively": [
+      12
+     ],
+     "expert": [
+      62
+     ],
+     "extensive": [
+      48
+     ],
+     "few-shot": [
+      3
+     ],
+     "for": [
+      47,
+      79,
+      94
+     ],
+     "fraction": [
+      68
+     ],
+     "how": [
+      2
+     ],
+     "in": [
+      21
+     ],
+     "is": [
+      59
+     ],
+     "labeled": [
+      55
+     ],
+     "language": [
+      7
+     ],
+     "large": [
+      6,
+      52
+     ],
+     "learning": [
+      42
+     ],
+     "measurement": [
+      86
+     ],
+     "methods": [
+      43,
+      65
+     ],
+     "modeling.": [
+      30
+     ],
+     "models": [
+      8,
+      82
+     ],
+     "need": [
+      46
+     ],
+     "of": [
+      18,
+      34,
+      54,
+      69,
+      76
+     ],
+     "open-source": [
+      91
+     ],
+     "or": [
+      51
+     ],
+     "outperforms": [
+      39
+     ],
+     "package": [
+      93
+     ],
+     "political": [
+      22
+     ],
+     "practices": [
+      78
+     ],
+     "pre-processing": [
+      50
+     ],
+     "pre-registered": [
+      35
+     ],
+     "prompts": [
+      4
+     ],
+     "propose": [
+      73
+     ],
+     "range": [
+      17
+     ],
+     "researchers.": [
+      95
+     ],
+     "scaling,": [
+      27
+     ],
+     "science": [
+      85
+     ],
+     "science—including": [
+      23
+     ],
+     "sentiment": [
+      24
+     ],
+     "series": [
+      33
+     ],
+     "set": [
+      75
+     ],
+     "sets": [
+      53
+     ],
+     "social": [
+      84
+     ],
+     "software": [
+      92
+     ],
+     "supervised": [
+      41
+     ],
+     "tasks": [
+      20
+     ],
+     "tasks,": [
+      87
+     ],
+     "text-as-data": [
+      19
+     ],
+     "the": [
+      45,
+      70
+     ],
+     "these": [
+      81
+     ],
+     "this": [
+      37
+     ],
+     "to": [
+      5,
+      14,
+      61,
+      83
+     ],
+     "topic": [
+      29
+     ],
+     "training": [
+      56
+     ],
+     "wide": [
+      16
+     ],
+     "without": [
+      44
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165733156"
+        ],
+        "raw_affiliation_string": "Department of Political Science, University of Georgia, Athens, GA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Joseph T. Ornstein",
+       "id": "https://openalex.org/A5047418469",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5704-2098"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5704-2098",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Georgia",
+        "id": "https://openalex.org/I165733156",
+        "lineage": [
+         "https://openalex.org/I165733156"
+        ],
+        "ror": "https://ror.org/00te3t702",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Political Science, University of Georgia, Athens, GA, USA"
+      ],
+      "raw_author_name": "Joseph T. Ornstein",
+      "raw_orcid": "https://orcid.org/0000-0002-5704-2098"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165733156"
+        ],
+        "raw_affiliation_string": "Department of Political Science, University of Georgia, Athens, GA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Elise Blasingame",
+       "id": "https://openalex.org/A5064156149",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-8850-8643"
+       ],
+       "orcid": "https://orcid.org/0009-0006-8850-8643",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Georgia",
+        "id": "https://openalex.org/I165733156",
+        "lineage": [
+         "https://openalex.org/I165733156"
+        ],
+        "ror": "https://ror.org/00te3t702",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Political Science, University of Georgia, Athens, GA, USA"
+      ],
+      "raw_author_name": "Elise N. Blasingame",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I33213144"
+        ],
+        "raw_affiliation_string": "Department of Political Science, University of Florida, Gainesville, FL, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Jake S. Truscott",
+       "id": "https://openalex.org/A5061118844",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9914-9248"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9914-9248",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Florida",
+        "id": "https://openalex.org/I33213144",
+        "lineage": [
+         "https://openalex.org/I33213144"
+        ],
+        "ror": "https://ror.org/02y3ad647",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Political Science, University of Florida, Gainesville, FL, USA"
+      ],
+      "raw_author_name": "Jake S. Truscott",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1017/psrm.2024.64",
+    "id": "https://openalex.org/W4406376809",
+    "primary_location": {
+     "doi": "https://doi.org/10.1017/psrm.2024.64",
+     "id": "doi:10.1017/psrm.2024.64",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1017/psrm.2024.64",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8EAA8096779B5C9DDBDF1BFC71C63AEC/S2049847024000645a.pdf/div-class-title-how-to-train-your-stochastic-parrot-large-language-models-for-political-texts-div.pdf",
+     "raw_source_name": "Political Science Research and Methods",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Political Science Research and Methods",
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "host_organization_name": "Cambridge University Press",
+      "id": "https://openalex.org/S2764571748",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2049-8470",
+       "2049-8489"
+      ],
+      "issn_l": "2049-8470",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "erih-plus",
+       "jufo-2",
+       "norway-2",
+       "poland-40",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "How to train your stochastic parrot: large language models for political texts"
+   },
+   {
+    "abstract_inverted_index": {
+     "2021": [
+      68
+     ],
+     "Analysing": [
+      94
+     ],
+     "Angelina": [
+      89
+     ],
+     "Be": [
+      79
+     ],
+     "Bender,": [
+      86
+     ],
+     "Big?’": [
+      81
+     ],
+     "Can": [
+      76
+     ],
+     "ChatGPT.": [
+      48
+     ],
+     "Dangers": [
+      72
+     ],
+     "Emily": [
+      84
+     ],
+     "Following": [
+      23
+     ],
+     "Gebru,": [
+      88
+     ],
+     "It": [
+      49,
+      118
+     ],
+     "Language": [
+      77
+     ],
+     "M.": [
+      85
+     ],
+     "Margaret": [
+      92
+     ],
+     "McMillan-Major,": [
+      90
+     ],
+     "Mitchell.": [
+      93
+     ],
+     "Models": [
+      78
+     ],
+     "Parrots:": [
+      75
+     ],
+     "Stochastic": [
+      74
+     ],
+     "This": [
+      0
+     ],
+     "Timnit": [
+      87
+     ],
+     "Too": [
+      80
+     ],
+     "a": [
+      24
+     ],
+     "and": [
+      17,
+      42,
+      56,
+      91,
+      104,
+      116,
+      134,
+      139
+     ],
+     "article": [
+      1,
+      34,
+      69,
+      98
+     ],
+     "artificial": [
+      40
+     ],
+     "assesses": [
+      99
+     ],
+     "authored": [
+      82
+     ],
+     "brief": [
+      25
+     ],
+     "by": [
+      47,
+      65,
+      83
+     ],
+     "calls": [
+      140
+     ],
+     "championed": [
+      46
+     ],
+     "change.": [
+      153
+     ],
+     "combine": [
+      11
+     ],
+     "confirms": [
+      136
+     ],
+     "consciousness": [
+      133
+     ],
+     "context": [
+      112
+     ],
+     "creation": [
+      19,
+      122
+     ],
+     "critical": [
+      132
+     ],
+     "debunking": [
+      13
+     ],
+     "definitions": [
+      30
+     ],
+     "demythologization": [
+      103
+     ],
+     "developed": [
+      58
+     ],
+     "development": [
+      130,
+      142
+     ],
+     "education": [
+      9
+     ],
+     "education.": [
+      117
+     ],
+     "emancipation,": [
+      135
+     ],
+     "examine": [
+      53
+     ],
+     "explores": [
+      2
+     ],
+     "famous": [
+      67
+     ],
+     "finds": [
+      119
+     ],
+     "for": [
+      129,
+      141
+     ],
+     "has": [
+      126
+     ],
+     "have": [
+      148
+     ],
+     "hypothesis": [
+      4
+     ],
+     "hypothesis,": [
+      138
+     ],
+     "impact": [
+      101,
+      106
+     ],
+     "impactful": [
+      145
+     ],
+     "in": [
+      110
+     ],
+     "in-depth": [
+      6
+     ],
+     "incepted": [
+      64
+     ],
+     "intelligence": [
+      41
+     ],
+     "into": [
+      36
+     ],
+     "language": [
+      44
+     ],
+     "large": [
+      43
+     ],
+     "looks": [
+      35
+     ],
+     "many": [
+      29
+     ],
+     "models": [
+      45
+     ],
+     "moves": [
+      50
+     ],
+     "myth": [
+      38,
+      59
+     ],
+     "myth,": [
+      32
+     ],
+     "mythologization": [
+      109
+     ],
+     "myths": [
+      16,
+      125,
+      146
+     ],
+     "myths,": [
+      96
+     ],
+     "myths.": [
+      22
+     ],
+     "new": [
+      21,
+      108,
+      124
+     ],
+     "of": [
+      8,
+      14,
+      20,
+      27,
+      31,
+      39,
+      60,
+      73,
+      102,
+      107,
+      113,
+      123,
+      131,
+      143,
+      151
+     ],
+     "old": [
+      15
+     ],
+     "on": [
+      51
+     ],
+     "opposite’": [
+      55
+     ],
+     "overview": [
+      26
+     ],
+     "parrot,": [
+      63
+     ],
+     "potential": [
+      128
+     ],
+     "power": [
+      150
+     ],
+     "recently": [
+      57
+     ],
+     "research": [
+      115
+     ],
+     "scholarly": [
+      114
+     ],
+     "should": [
+      10
+     ],
+     "social": [
+      152
+     ],
+     "stochastic": [
+      62
+     ],
+     "that": [
+      5,
+      120,
+      147
+     ],
+     "the": [
+      3,
+      12,
+      18,
+      28,
+      33,
+      37,
+      54,
+      61,
+      66,
+      71,
+      97,
+      100,
+      105,
+      111,
+      121,
+      127,
+      137,
+      149
+     ],
+     "these": [
+      95
+     ],
+     "to": [
+      52
+     ],
+     "transformation": [
+      7
+     ],
+     "‘On": [
+      70
+     ],
+     "‘real-world’,": [
+      144
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210129203"
+        ],
+        "raw_affiliation_string": "Professor, Zagreb University of Applied Sciences, Zagreb, Croatia"
+       }
+      ],
+      "author": {
+       "display_name": "Petar Jandrić",
+       "id": "https://openalex.org/A5040000092",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6464-4142"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6464-4142",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HR"
+      ],
+      "institutions": [
+       {
+        "country_code": "HR",
+        "display_name": "Tehničko Veleučilište u Zagrebu",
+        "id": "https://openalex.org/I4210129203",
+        "lineage": [
+         "https://openalex.org/I4210129203"
+        ],
+        "ror": "https://ror.org/03jbhek14",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Professor, Zagreb University of Applied Sciences, Zagreb, Croatia"
+      ],
+      "raw_author_name": "Petar Jandrić",
+      "raw_orcid": "https://orcid.org/0000-0002-6464-4142"
+     }
+    ],
+    "doi": "https://doi.org/10.1163/25902539-06030002",
+    "id": "https://openalex.org/W4415814156",
+    "primary_location": {
+     "doi": "https://doi.org/10.1163/25902539-06030002",
+     "id": "doi:10.1163/25902539-06030002",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1163/25902539-06030002",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1163/25902539-06030002",
+     "raw_source_name": "Beijing International Review of Education",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Beijing international review of education",
+      "host_organization": "https://openalex.org/P4310320017",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320017"
+      ],
+      "host_organization_lineage_names": [
+       "SAGE Publishing"
+      ],
+      "host_organization_name": "SAGE Publishing",
+      "id": "https://openalex.org/S4210206148",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2590-2539",
+       "2590-2547"
+      ],
+      "issn_l": "2590-2539",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1",
+       "russia-white-list-4"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "The Creation of Myths as An Educational Strategy and Emancipatory Opportunity"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      23
+     ],
+     "(SCM)": [
+      51
+     ],
+     "AI,": [
+      10
+     ],
+     "Causal": [
+      49
+     ],
+     "If": [
+      103
+     ],
+     "LLM": [
+      74,
+      99
+     ],
+     "LLMs": [
+      113,
+      137
+     ],
+     "Model": [
+      50
+     ],
+     "Our": [
+      129
+     ],
+     "SCM": [
+      56,
+      63,
+      85
+     ],
+     "Some": [
+      0
+     ],
+     "Structural": [
+      48
+     ],
+     "To": [
+      37
+     ],
+     "We": [
+      15,
+      67
+     ],
+     "`causal": [
+      141
+     ],
+     "a": [
+      44,
+      82
+     ],
+     "about": [
+      61
+     ],
+     "achieve": [
+      9
+     ],
+     "all": [
+      4
+     ],
+     "analysis": [
+      131
+     ],
+     "and": [
+      27,
+      42
+     ],
+     "are": [
+      114,
+      138
+     ],
+     "argue": [
+      1
+     ],
+     "be": [
+      25
+     ],
+     "between": [
+      89
+     ],
+     "call": [
+      54
+     ],
+     "cannot": [
+      24
+     ],
+     "cases": [
+      72
+     ],
+     "causal": [
+      13,
+      26,
+      59,
+      78,
+      90,
+      123
+     ],
+     "clear": [
+      18
+     ],
+     "conjecture": [
+      68
+     ],
+     "correlations": [
+      88
+     ],
+     "covering": [
+      11
+     ],
+     "current": [
+      136
+     ],
+     "data": [
+      97
+     ],
+     "data.": [
+      128
+     ],
+     "define": [
+      41
+     ],
+     "doing": [
+      77
+     ],
+     "embedded": [
+      125
+     ],
+     "empirical": [
+      130
+     ],
+     "encode": [
+      58
+     ],
+     "end,": [
+      39
+     ],
+     "even": [
+      12,
+      139
+     ],
+     "evidence": [
+      134
+     ],
+     "exemplify": [
+      43
+     ],
+     "exposed": [
+      87
+     ],
+     "facts": [
+      60,
+      91
+     ],
+     "favoring": [
+      133
+     ],
+     "feel": [
+      35
+     ],
+     "give": [
+      28
+     ],
+     "holds": [
+      106
+     ],
+     "hypothesis": [
+      105
+     ],
+     "imply": [
+      111
+     ],
+     "in": [
+      70,
+      76,
+      92,
+      117,
+      126
+     ],
+     "inference,": [
+      79
+     ],
+     "is": [
+      3,
+      6
+     ],
+     "it": [
+      17
+     ],
+     "knowledge": [
+      124
+     ],
+     "language": [
+      21,
+      94
+     ],
+     "large": [
+      20
+     ],
+     "like": [
+      115
+     ],
+     "make": [
+      16
+     ],
+     "meta": [
+      55,
+      84
+     ],
+     "might": [
+      34
+     ],
+     "models": [
+      22
+     ],
+     "models.": [
+      14
+     ],
+     "natural": [
+      93
+     ],
+     "needed": [
+      7
+     ],
+     "new": [
+      45
+     ],
+     "of": [
+      47
+     ],
+     "on": [
+      95
+     ],
+     "onto": [
+      30
+     ],
+     "other": [
+      62
+     ],
+     "otherwise.": [
+      36
+     ],
+     "our": [
+      104
+     ],
+     "parrots": [
+      116
+     ],
+     "parrots.'": [
+      142
+     ],
+     "provides": [
+      132
+     ],
+     "reason": [
+      29
+     ],
+     "recite": [
+      121
+     ],
+     "respective": [
+      83
+     ],
+     "scale": [
+      2
+     ],
+     "simply": [
+      120
+     ],
+     "sometimes": [
+      32
+     ],
+     "subgroup": [
+      46
+     ],
+     "succeed": [
+      75
+     ],
+     "that": [
+      19,
+      52,
+      69,
+      86,
+      112,
+      118,
+      135
+     ],
+     "the": [
+      71,
+      98,
+      122,
+      127
+     ],
+     "their": [
+      65
+     ],
+     "then": [
+      108
+     ],
+     "they": [
+      119
+     ],
+     "this": [
+      38,
+      109
+     ],
+     "to": [
+      8
+     ],
+     "trained.": [
+      102
+     ],
+     "true,": [
+      107
+     ],
+     "ultimately": [
+      101
+     ],
+     "underlying": [
+      80
+     ],
+     "variables.": [
+      66
+     ],
+     "was": [
+      81,
+      100
+     ],
+     "we": [
+      33,
+      40,
+      53
+     ],
+     "weak": [
+      140
+     ],
+     "what": [
+      5
+     ],
+     "where": [
+      73
+     ],
+     "which": [
+      57
+     ],
+     "whose": [
+      96
+     ],
+     "why": [
+      31
+     ],
+     "within": [
+      64
+     ],
+     "would": [
+      110
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, TU Darmstadt, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Matej Zečević",
+       "id": "https://openalex.org/A5039693339",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5293-5850"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5293-5850",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, TU Darmstadt, Germany"
+      ],
+      "raw_author_name": "Zečević, Matej",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department , TU Darmstadt , Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Moritz Willig",
+       "id": "https://openalex.org/A5069053848",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9838-5110"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9838-5110",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department , TU Darmstadt , Germany"
+      ],
+      "raw_author_name": "Willig, Moritz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, TU Darmstadt, Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4392021234"
+        ],
+        "raw_affiliation_string": "Hessian Center for AI (hessian.AI), Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Devendra Singh Dhami",
+       "id": "https://openalex.org/A5029345613",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4331-7193",
+        "https://orcid.org/0009-0001-1024-7483"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4331-7193",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Hessian Center for Artificial Intelligence",
+        "id": "https://openalex.org/I4392021234",
+        "lineage": [
+         "https://openalex.org/I31512782",
+         "https://openalex.org/I4392021234"
+        ],
+        "ror": "https://ror.org/014ybqb54",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, TU Darmstadt, Germany",
+       "Hessian Center for AI (hessian.AI), Germany"
+      ],
+      "raw_author_name": "Dhami, Devendra Singh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Computer Science Department, TU Darmstadt, Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ],
+        "raw_affiliation_string": "Centre for Cognitive Science, TU Darmstadt, Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4392021234"
+        ],
+        "raw_affiliation_string": "Hessian Center for AI (hessian.AI), Germany"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I33256026"
+        ],
+        "raw_affiliation_string": "German Research Center for Artificial Intelligence (DFKI), Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Kristian Kersting",
+       "id": "https://openalex.org/A5037636074",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2873-9152"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2873-9152",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technische Universität Darmstadt",
+        "id": "https://openalex.org/I31512782",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ],
+        "ror": "https://ror.org/05n911h24",
+        "type": "education"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "German Research Centre for Artificial Intelligence",
+        "id": "https://openalex.org/I33256026",
+        "lineage": [
+         "https://openalex.org/I33256026"
+        ],
+        "ror": "https://ror.org/01ayc5b57",
+        "type": "nonprofit"
+       },
+       {
+        "country_code": "DE",
+        "display_name": "Hessian Center for Artificial Intelligence",
+        "id": "https://openalex.org/I4392021234",
+        "lineage": [
+         "https://openalex.org/I31512782",
+         "https://openalex.org/I4392021234"
+        ],
+        "ror": "https://ror.org/014ybqb54",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, TU Darmstadt, Germany",
+       "Centre for Cognitive Science, TU Darmstadt, Germany",
+       "Hessian Center for AI (hessian.AI), Germany",
+       "German Research Center for Artificial Intelligence (DFKI), Germany"
+      ],
+      "raw_author_name": "Kersting, Kristian",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2308.13067",
+    "id": "https://openalex.org/W4386240783",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:jmlr.org:tmlr/tv46tCzs83",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/pdf?id=tv46tCzs83",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://openreview.net/pdf?id=tv46tCzs83",
+     "raw_source_name": "Transactions on Machine Learning Research",
+     "raw_type": "info:eu-repo/semantics/article",
+     "source": {
+      "display_name": "Transactions on machine learning research",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4393919742",
+      "is_core": false,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2835-8856"
+      ],
+      "issn_l": "2835-8856",
+      "listed_in": [
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Causal Parrots: Large Language Models May Talk Causality But Are Not Causal"
+   }
+  ]
+ }
+}

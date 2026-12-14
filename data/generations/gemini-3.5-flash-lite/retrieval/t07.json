@@ -1,0 +1,187 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t07",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1306,
+    "prompt_tokens": 3644
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Tianyu Gao",
+          "Xingcheng Yao",
+          "Danqi Chen"
+        ],
+        "key": "R1",
+        "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2021
+      },
+      "R10": {
+        "authors": [
+          "Sosuke Nishikawa",
+          "Ryokan Ri",
+          "Ikuya Yamada",
+          "Yoshimasa Tsuruoka",
+          "Isao Echizen"
+        ],
+        "key": "R10",
+        "title": "EASE: Entity-Aware Contrastive Learning of Sentence Embedding",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "year": 2022
+      },
+      "R11": {
+        "authors": [
+          "Che Liu",
+          "Rui Wang",
+          "Jinghua Liu",
+          "Jian Qiao Sun",
+          "Fei Huang",
+          "Luo Si"
+        ],
+        "key": "R11",
+        "title": "DialogueCSE: Dialogue-based Contrastive Learning of Sentence Embeddings",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2021
+      },
+      "R2": {
+        "authors": [
+          "Yung-Sung Chuang",
+          "Rumen Dangovski",
+          "Hongyin Luo",
+          "Yang Zhang",
+          "Shiyu Chang",
+          "Marin Soljacic"
+        ],
+        "key": "R2",
+        "title": "DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "year": 2022
+      },
+      "R5": {
+        "authors": [
+          "Qinyuan Cheng",
+          "Xiaogui Yang",
+          "Tianxiang Sun",
+          "Linyang Li",
+          "Xipeng Qiu"
+        ],
+        "key": "R5",
+        "title": "Improving Contrastive Learning of Sentence Embeddings from AI Feedback",
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "year": 2023
+      },
+      "R7": {
+        "authors": [
+          "Desheng Dash Wu",
+          "Chaochen Gao",
+          "Zijia Lin",
+          "Jizhong Han",
+          "Zhongyuan Wang",
+          "Songlin Hu"
+        ],
+        "key": "R7",
+        "title": "InfoCSE: Information-aggregated Contrastive Learning of Sentence Embeddings",
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "year": 2022
+      },
+      "R8": {
+        "authors": [
+          "Miaoran Zhang",
+          "Marius Mosbach",
+          "David Ifeoluwa Adelani",
+          "Michael A. Hedderich",
+          "Dietrich Klakow"
+        ],
+        "key": "R8",
+        "title": "MCSE: Multimodal Contrastive Learning of Sentence Embeddings",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "year": 2022
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R1"
+        ],
+        "text": "Contrastive learning has become a prominent approach for training sentence embeddings, with frameworks like SimCSE demonstrating that simple objectives using standard dropout can yield strong unsupervised representations [R1]."
+      },
+      {
+        "cites": [
+          "R1"
+        ],
+        "text": "Building on this foundation, various extensions have been proposed to refine the training signals and incorporate different types of supervision or structural information."
+      },
+      {
+        "cites": [
+          "R2"
+        ],
+        "text": "For instance, DiffCSE introduces an unsupervised framework that leverages masked language modeling to learn sentence embeddings sensitive to differences between original and edited sentences [R2]."
+      },
+      {
+        "cites": [
+          "R10"
+        ],
+        "text": "To capture richer semantic indicators and improve cross-lingual alignment, EASE utilizes contrastive learning between sentences and their related entities [R10]."
+      },
+      {
+        "cites": [
+          "R11"
+        ],
+        "text": "Similarly, dialogue contexts can be exploited to learn low-cost and domain-adaptable sentence representations through dialogue-based contrastive frameworks [R11]."
+      },
+      {
+        "cites": [
+          "R8"
+        ],
+        "text": "Other efforts have explored multimodal information by combining visual and textual data via multimodal contrastive objectives to enhance semantic sentence embeddings [R8]."
+      },
+      {
+        "cites": [
+          "R5"
+        ],
+        "text": "To address limitations in discrete text augmentation, CLAIF incorporates AI feedback to generate more refined training signals [R5]."
+      },
+      {
+        "cites": [
+          "R7"
+        ],
+        "text": "Furthermore, InfoCSE forces sentence representations to aggregate denser information by requiring reconstructions of original sentence fragments [R7]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "c6bc19f64fd141bb6d151c0c8f011fc80b0d8fddd6a57d348818180701cf6ad7",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Contrastive learning has become a prominent approach for training sentence embeddings, with frameworks like SimCSE demonstrating that simple objectives using standard dropout can yield strong unsupervised representations [R1].\",\n      \"cites\": [\n        \"R1\"\n      ]\n    },\n    {\n      \"text\": \"Building on this foundation, various extensions have been proposed to refine the training signals and incorporate different types of supervision or structural information.\",\n      \"cites\": [\n        \"R1\"\n      ]\n    },\n    {\n      \"text\": \"For instance, DiffCSE introduces an unsupervised framework that leverages masked language modeling to learn sentence embeddings sensitive to differences between original and edited sentences [R2].\",\n      \"cites\": [\n        \"R2\"\n      ]\n    },\n    {\n      \"text\": \"To capture richer semantic indicators and improve cross-lingual alignment, EASE utilizes contrastive learning between sentences and their related entities [R10].\",\n      \"cites\": [\n        \"R10\"\n      ]\n    },\n    {\n      \"text\": \"Similarly, dialogue contexts can be exploited to learn low-cost and domain-adaptable sentence representations through dialogue-based contrastive frameworks [R11].\",\n      \"cites\": [\n        \"R11\"\n      ]\n    },\n    {\n      \"text\": \"Other efforts have explored multimodal information by combining visual and textual data via multimodal contrastive objectives to enhance semantic sentence embeddings [R8].\",\n      \"cites\": [\n        \"R8\"\n      ]\n    },\n    {\n      \"text\": \"To address limitations in discrete text augmentation, CLAIF incorporates AI feedback to generate more refined training signals [R5].\",\n      \"cites\": [\n        \"R5\"\n      ]\n    },\n    {\n      \"text\": \"Furthermore, InfoCSE forces sentence representations to aggregate denser information by requiring reconstructions of original sentence fragments [R7].\",\n      \"cites\": [\n        \"R7\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R1\",\n      \"title\": \"SimCSE: Simple Contrastive Learning of Sentence Embeddings\",\n      \"authors\": [\n        \"Tianyu Gao\",\n        \"Xingcheng Yao\",\n        \"Danqi Chen\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R2\",\n      \"title\": \"DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings\",\n      \"authors\": [\n        \"Yung-Sung Chuang\",\n        \"Rumen Dangovski\",\n        \"Hongyin Luo\",\n        \"Yang Zhang\",\n        \"Shiyu Chang\",\n        \"Marin Soljacic\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)\"\n    },\n    {\n      \"key\": \"R5\",\n      \"title\": \"Improving Contrastive Learning of Sentence Embeddings from AI Feedback\",\n      \"authors\": [\n        \"Qinyuan Cheng\",\n        \"Xiaogui Yang\",\n        \"Tianxiang Sun\",\n        \"Linyang Li\",\n        \"Xipeng Qiu\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"Findings of the Association for Computational Linguistics: ACL (Findings of ACL)\"\n    },\n    {\n      \"key\": \"R7\",\n      \"title\": \"InfoCSE: Information-aggregated Contrastive Learning of Sentence Embeddings\",\n      \"authors\": [\n        \"Desheng Dash Wu\",\n        \"Chaochen Gao\",\n        \"Zijia Lin\",\n        \"Jizhong Han\",\n        \"Zhongyuan Wang\",\n        \"Songlin Hu\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)\"\n    },\n    {\n      \"key\": \"R8\",\n      \"title\": \"MCSE: Multimodal Contrastive Learning of Sentence Embeddings\",\n      \"authors\": [\n        \"Miaoran Zhang\",\n        \"Marius Mosbach\",\n        \"David Ifeoluwa Adelani\",\n        \"Michael A. Hedderich\",\n        \"Dietrich Klakow\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)\"\n    },\n    {\n      \"key\": \"R10\",\n      \"title\": \"EASE: Entity-Aware Contrastive Learning of Sentence Embedding\",\n      \"authors\": [\n        \"Sosuke Nishikawa\",\n        \"Ryokan Ri\",\n        \"Ikuya Yamada\",\n        \"Yoshimasa Tsuruoka\",\n        \"Isao Echizen\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)\"\n    },\n    {\n      \"key\": \"R11\",\n      \"title\": \"DialogueCSE: Dialogue-based Contrastive Learning of Sentence Embeddings\",\n      \"authors\": [\n        \"Che Liu\",\n        \"Rui Wang\",\n        \"Jinghua Liu\",\n        \"Jian Qiao Sun\",\n        \"Fei Huang\",\n        \"Luo Si\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "contrastive learning for sentence embeddings",
+  "topic_id": "t07"
+}

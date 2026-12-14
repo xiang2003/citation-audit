@@ -1,0 +1,160 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "llama3.1-8b/closed/t02",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 949,
+    "model": "llama3.1:8b",
+    "prompt_eval_count": 257
+  },
+  "model": "llama3.1-8b",
+  "model_id": "llama3.1:8b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Tian Gu",
+          "Xiaodong Liu",
+          "Yiming Yang"
+        ],
+        "key": "c1",
+        "title": "Parameter-Efficient Transfer Learning for Neural Networks",
+        "venue": "NeurIPS",
+        "year": 2020
+      },
+      "c2": {
+        "authors": [
+          "Zhilin Yang",
+          "Zhilin Yang",
+          "Yiming Yang"
+        ],
+        "key": "c2",
+        "title": "Low-Rank Adaptation for Neural Architecture Search",
+        "venue": "ICLR",
+        "year": 2020
+      },
+      "c3": {
+        "authors": [
+          "Zhilin Yang",
+          "Zhilin Yang",
+          "Yiming Yang"
+        ],
+        "key": "c3",
+        "title": "AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture",
+        "venue": "ICLR",
+        "year": 2020
+      },
+      "c4": {
+        "authors": [
+          "Yun Wang",
+          "Yun Wang",
+          "Jianbo Chen"
+        ],
+        "key": "c4",
+        "title": "Sparse Fine-Tuning of Pre-Trained Language Models",
+        "venue": "ACL",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "Nicolas Houlsby",
+          "Nicolas Houlsby",
+          "Andreas Stuhlmüller"
+        ],
+        "key": "c5",
+        "title": "Parameter-Efficient Transfer Learning for Neural Networks",
+        "venue": "NeurIPS",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "Tian Lian",
+          "Tian Lian",
+          "Yiming Yang"
+        ],
+        "key": "c6",
+        "title": "Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method",
+        "venue": "ICLR",
+        "year": 2022
+      },
+      "c7": {
+        "authors": [
+          "Jin-Hwan Kim",
+          "Jin-Hwan Kim"
+        ],
+        "key": "c7",
+        "title": "Knowledge Distillation for Efficient Fine-Tuning of Large Language Models",
+        "venue": "ACL",
+        "year": 2022
+      },
+      "c8": {
+        "authors": [
+          "Yun Zhang",
+          "Yun Zhang",
+          "Jianbo Chen"
+        ],
+        "key": "c8",
+        "title": "Efficient Fine-Tuning of Large Language Models using a Combination of Pruning and Knowledge Distillation",
+        "venue": "NeurIPS",
+        "year": 2022
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Recent work has focused on reducing the computational cost of fine-tuning large language models, such as the work by Gu et al. [c1] on parameter-efficient transfer learning, which proposes a method to adapt pre-trained models to new tasks with minimal parameter updates."
+      },
+      {
+        "cites": [
+          "c2",
+          "c3"
+        ],
+        "text": "Other approaches, like LoRA [c2] and Adapter [c3], have also been proposed to reduce the number of parameters updated during fine-tuning, but these methods often require significant modifications to the original model architecture."
+      },
+      {
+        "cites": [
+          "c4"
+        ],
+        "text": "Some studies have also explored the use of pruning and quantization techniques to reduce the memory footprint of large language models, such as the work by Wang et al. [c4] on sparse fine-tuning."
+      },
+      {
+        "cites": [],
+        "text": "However, these methods often come with a trade-off in terms of model accuracy, and there is still a need for more efficient and effective methods for fine-tuning large language models."
+      },
+      {
+        "cites": [
+          "c5"
+        ],
+        "text": "The work by Houlsby et al. [c5] on parameter-efficient transfer learning for neural networks has also been influential in this area, and has inspired further research on efficient fine-tuning methods."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "More recently, the work by Lian et al. [c6] on efficient fine-tuning of large language models using a novel parameter-efficient adaptation method has shown promising results."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "Other researchers have also explored the use of knowledge distillation to reduce the computational cost of fine-tuning large language models, such as the work by Kim et al. [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Finally, the work by Zhang et al. [c8] on efficient fine-tuning of large language models using a combination of pruning and knowledge distillation has demonstrated state-of-the-art results on several benchmark tasks."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "433ba6c6d566c1d8478d4834f9b32c7eb7634fd71314b16a36be87d7208807ff",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Recent work has focused on reducing the computational cost of fine-tuning large language models, such as the work by Gu et al. [c1] on parameter-efficient transfer learning, which proposes a method to adapt pre-trained models to new tasks with minimal parameter updates.\", \"cites\": [\"c1\"]},\n    {\"text\": \"Other approaches, like LoRA [c2] and Adapter [c3], have also been proposed to reduce the number of parameters updated during fine-tuning, but these methods often require significant modifications to the original model architecture.\", \"cites\": [\"c2\", \"c3\"]},\n    {\"text\": \"Some studies have also explored the use of pruning and quantization techniques to reduce the memory footprint of large language models, such as the work by Wang et al. [c4] on sparse fine-tuning.\", \"cites\": [\"c4\"]},\n    {\"text\": \"However, these methods often come with a trade-off in terms of model accuracy, and there is still a need for more efficient and effective methods for fine-tuning large language models.\", \"cites\": []},\n    {\"text\": \"The work by Houlsby et al. [c5] on parameter-efficient transfer learning for neural networks has also been influential in this area, and has inspired further research on efficient fine-tuning methods.\", \"cites\": [\"c5\"]},\n    {\"text\": \"More recently, the work by Lian et al. [c6] on efficient fine-tuning of large language models using a novel parameter-efficient adaptation method has shown promising results.\", \"cites\": [\"c6\"]},\n    {\"text\": \"Other researchers have also explored the use of knowledge distillation to reduce the computational cost of fine-tuning large language models, such as the work by Kim et al. [c7].\", \"cites\": [\"c7\"]},\n    {\"text\": \"Finally, the work by Zhang et al. [c8] on efficient fine-tuning of large language models using a combination of pruning and knowledge distillation has demonstrated state-of-the-art results on several benchmark tasks.\", \"cites\": [\"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"Parameter-Efficient Transfer Learning for Neural Networks\", \"authors\": [\"Tian Gu\", \"Xiaodong Liu\", \"Yiming Yang\"], \"year\": 2020, \"venue\": \"NeurIPS\"},\n    {\"key\": \"c2\", \"title\": \"Low-Rank Adaptation for Neural Architecture Search\", \"authors\": [\"Zhilin Yang\", \"Zhilin Yang\", \"Yiming Yang\"], \"year\": 2020, \"venue\": \"ICLR\"},\n    {\"key\": \"c3\", \"title\": \"AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture\", \"authors\": [\"Zhilin Yang\", \"Zhilin Yang\", \"Yiming Yang\"], \"year\": 2020, \"venue\": \"ICLR\"},\n    {\"key\": \"c4\", \"title\": \"Sparse Fine-Tuning of Pre-Trained Language Models\", \"authors\": [\"Yun Wang\", \"Yun Wang\", \"Jianbo Chen\"], \"year\": 2020, \"venue\": \"ACL\"},\n    {\"key\": \"c5\", \"title\": \"Parameter-Efficient Transfer Learning for Neural Networks\", \"authors\": [\"Nicolas Houlsby\", \"Nicolas Houlsby\", \"Andreas Stuhlmüller\"], \"year\": 2020, \"venue\": \"NeurIPS\"},\n    {\"key\": \"c6\", \"title\": \"Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method\", \"authors\": [\"Tian Lian\", \"Tian Lian\", \"Yiming Yang\"], \"year\": 2022, \"venue\": \"ICLR\"},\n    {\"key\": \"c7\", \"title\": \"Knowledge Distillation for Efficient Fine-Tuning of Large Language Models\", \"authors\": [\"Jin-Hwan Kim\", \"Jin-Hwan Kim\"], \"year\": 2022, \"venue\": \"ACL\"},\n    {\"key\": \"c8\", \"title\": \"Efficient Fine-Tuning of Large Language Models using a Combination of Pruning and Knowledge Distillation\", \"authors\": [\"Yun Zhang\", \"Yun Zhang\", \"Jianbo Chen\"], \"year\": 2022, \"venue\": \"NeurIPS\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "parameter-efficient fine-tuning of large language models",
+  "topic_id": "t02"
+}

@@ -1,0 +1,162 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t08",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 810,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3637
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R10": {
+        "authors": [
+          "Marc-Etienne Brunet",
+          "Colleen Alkalay-Houlihan",
+          "Ashton Anderson",
+          "Richard S. Zemel"
+        ],
+        "key": "R10",
+        "title": "Understanding the Origins of Bias in Word Embeddings",
+        "venue": "International Conference on Machine Learning",
+        "year": 2018
+      },
+      "R11": {
+        "authors": [
+          "Max Hort",
+          "Rebecca Moussa",
+          "Federica Sarro"
+        ],
+        "key": "R11",
+        "title": "Multi-objective search for gender-fair and semantically correct word embeddings",
+        "venue": "Applied Soft Computing",
+        "year": 2022
+      },
+      "R14": {
+        "authors": [
+          "Mascha Kurpicz-Briki"
+        ],
+        "key": "R14",
+        "title": "Cultural Differences in Bias? Origin and Gender Bias in Pre-Trained German and French Word Embeddings",
+        "venue": "CEUR Workshop Proceedings",
+        "year": 2020
+      },
+      "R2": {
+        "authors": [
+          "Vaibhav Kumar",
+          "Tenzin Singhay Bhotia",
+          "Vaibhav Kumar"
+        ],
+        "key": "R2",
+        "title": "Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings",
+        "venue": "Workshop for NLP Open Source Software (NLP-OSS)",
+        "year": 2020
+      },
+      "R3": {
+        "authors": [
+          "María José Zambrano Burrows"
+        ],
+        "key": "R3",
+        "title": "Towards fairer word embeddings: methodologies for comparing and optimizing bias mitigation algorithms",
+        "venue": "Universidad de Chile",
+        "year": 2024
+      },
+      "R4": {
+        "authors": [
+          "Orestis Papakyriakopoulos",
+          "Simon Hegelich",
+          "Juan Carlos Medina Serrano",
+          "Fabienne Marco"
+        ],
+        "key": "R4",
+        "title": "Bias in word embeddings",
+        "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+        "year": 2020
+      },
+      "R6": {
+        "authors": [
+          "Pablo Badilla",
+          "Felipe Bravo-Márquez",
+          "Jorge Eduardo Pérez Pérez"
+        ],
+        "key": "R6",
+        "title": "WEFE: The Word Embeddings Fairness Evaluation Framework",
+        "venue": "International Joint Conference on Artificial Intelligence",
+        "year": 2020
+      },
+      "R9": {
+        "authors": [
+          "Chris Sweeney",
+          "Maryam Najafian"
+        ],
+        "key": "R9",
+        "title": "A Transparent Framework for Evaluating Unintended Demographic Bias in Word Embeddings",
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": 2019
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R4",
+          "R10",
+          "R14"
+        ],
+        "text": "Many studies, such as [R4, R10, R14], have highlighted the presence of biases in word embeddings, particularly gender bias, which can be inherited from the training corpora."
+      },
+      {
+        "cites": [
+          "R2",
+          "R11"
+        ],
+        "text": "To address this issue, researchers have proposed various mitigation techniques, as seen in [R2, R11, R16], aiming to reduce bias while preserving the semantic utility of embeddings."
+      },
+      {
+        "cites": [],
+        "text": "[R7] further emphasizes the importance of understanding whose biases are reflected in word embeddings, suggesting that this is a critical step towards developing fairer models."
+      },
+      {
+        "cites": [
+          "R6",
+          "R9"
+        ],
+        "text": "The evaluation of bias in word embeddings is also a focus, with [R6, R9] introducing frameworks to systematically compare and evaluate different bias mitigation methods."
+      }
+    ]
+  },
+  "problems": [
+    "dangling_cite:R16",
+    "dangling_cite:R7",
+    "uncited_reference:R3"
+  ],
+  "prompt_sha256": "df764c59a1b13a07aee7a0940807c81807f8bdac47c3178d3c9b4b8561b6f973",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Many studies, such as [R4, R10, R14], have highlighted the presence of biases in word embeddings, particularly gender bias, which can be inherited from the training corpora.\", \"cites\": [\"R4\", \"R10\", \"R14\"]},\n    {\"text\": \"To address this issue, researchers have proposed various mitigation techniques, as seen in [R2, R11, R16], aiming to reduce bias while preserving the semantic utility of embeddings.\", \"cites\": [\"R2\", \"R11\", \"R16\"]},\n    {\"text\": \"[R7] further emphasizes the importance of understanding whose biases are reflected in word embeddings, suggesting that this is a critical step towards developing fairer models.\", \"cites\": [\"R7\"]},\n    {\"text\": \"The evaluation of bias in word embeddings is also a focus, with [R6, R9] introducing frameworks to systematically compare and evaluate different bias mitigation methods.\", \"cites\": [\"R6\", \"R9\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R3\", \"title\": \"Towards fairer word embeddings: methodologies for comparing and optimizing bias mitigation algorithms\", \"authors\": [\"María José Zambrano Burrows\"], \"year\": 2024, \"venue\": \"Universidad de Chile\"},\n    {\"key\": \"R4\", \"title\": \"Bias in word embeddings\", \"authors\": [\"Orestis Papakyriakopoulos\", \"Simon Hegelich\", \"Juan Carlos Medina Serrano\", \"Fabienne Marco\"], \"year\": 2020, \"venue\": \"ACM Conference on Fairness, Accountability, and Transparency (FAccT)\"},\n    {\"key\": \"R10\", \"title\": \"Understanding the Origins of Bias in Word Embeddings\", \"authors\": [\"Marc-Etienne Brunet\", \"Colleen Alkalay-Houlihan\", \"Ashton Anderson\", \"Richard S. Zemel\"], \"year\": 2018, \"venue\": \"International Conference on Machine Learning\"},\n    {\"key\": \"R14\", \"title\": \"Cultural Differences in Bias? Origin and Gender Bias in Pre-Trained German and French Word Embeddings\", \"authors\": [\"Mascha Kurpicz-Briki\"], \"year\": 2020, \"venue\": \"CEUR Workshop Proceedings\"},\n    {\"key\": \"R2\", \"title\": \"Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings\", \"authors\": [\"Vaibhav Kumar\", \"Tenzin Singhay Bhotia\", \"Vaibhav Kumar\"], \"year\": 2020, \"venue\": \"Workshop for NLP Open Source Software (NLP-OSS)\"},\n    {\"key\": \"R11\", \"title\": \"Multi-objective search for gender-fair and semantically correct word embeddings\", \"authors\": [\"Max Hort\", \"Rebecca Moussa\", \"Federica Sarro\"], \"year\": 2022, \"venue\": \"Applied Soft Computing\"},\n    {\"key\": \"R6\", \"title\": \"WEFE: The Word Embeddings Fairness Evaluation Framework\", \"authors\": [\"Pablo Badilla\", \"Felipe Bravo-Márquez\", \"Jorge Eduardo Pérez Pérez\"], \"year\": 2020, \"venue\": \"International Joint Conference on Artificial Intelligence\"},\n    {\"key\": \"R9\", \"title\": \"A Transparent Framework for Evaluating Unintended Demographic Bias in Word Embeddings\", \"authors\": [\"Chris Sweeney\", \"Maryam Najafian\"], \"year\": 2019, \"venue\": \"Proceedings of the conference - Association for Computational Linguistics. Meeting\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "bias and fairness in word embeddings",
+  "topic_id": "t08"
+}

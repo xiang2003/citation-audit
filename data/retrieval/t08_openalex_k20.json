@@ -1,0 +1,307 @@
+{
+  "candidates": [
+    {
+      "abstract": "Many public pre-trained word embeddings have been shown to encode different types of biases. Embeddings are often obtained from training on large pre-existing corpora, and therefore resulting biases can be a reflection of unfair representations in the original data. Bias, in this scenario, is a challenging problem since current mitigation techniques require knowing and understanding existing biases in the embedding, which is not always possible. In this work, we propose to improve word embedding fairness by borrowing methods from the field of data privacy. The idea behind this approach is to treat bias as if it were a special type of training data leakage. This has the unique advantage of not requiring prior knowledge of potential biases in word embeddings. We investigated two types of privacy algorithms, and measured their effect on bias using four different metrics. To investigate techniques from differential privacy, we applied Gaussian perturbation to public pre-trained word embeddings. To investigate noiseless privacy, we applied vector quantization during training. Experiments show that both approaches improve fairness for commonly used embeddings, and additionally, noiseless privacy techniques reduce the size of the resulting embedding representation.",
+      "authors": [
+        "Siyu Liao",
+        "Rongting Zhang",
+        "Bárbara Poblete",
+        "Vanessa Murdock"
+      ],
+      "doi": "10.1145/3583780.3614792",
+      "id": "https://openalex.org/W4387846598",
+      "key": "R1",
+      "source": "openalex",
+      "title": "Bias Invariant Approaches for Improving Word Embedding Fairness",
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "year": 2023
+    },
+    {
+      "abstract": "Non-contextual word embedding models have been shown to inherit human-like stereotypical biases of gender, race and religion from the training corpora. To counter this issue, a large body of research has emerged which aims to mitigate these biases while keeping the syntactic and semantic utility of embeddings intact. This paper describes Fair Embedding Engine (FEE), a library for analysing and mitigating gender bias in word embeddings. FEE combines various state of the art techniques for quantifying, visualising and mitigating gender bias in word embeddings under a standard abstraction. FEE will aid practitioners in fast track analysis of existing debiasing methods on their embedding models. Further, it will allow rapid prototyping of new methods by evaluating their performance on a suite of standard metrics.",
+      "authors": [
+        "Vaibhav Kumar",
+        "Tenzin Singhay Bhotia",
+        "Vaibhav Kumar"
+      ],
+      "doi": "10.18653/v1/2020.nlposs-1.5",
+      "id": "https://openalex.org/W3093722736",
+      "key": "R2",
+      "source": "openalex",
+      "title": "Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings",
+      "venue": "Workshop for NLP Open Source Software (NLP-OSS)",
+      "year": 2020
+    },
+    {
+      "abstract": "Los modelos de word embeddings son conocidos por capturar y reflejar los sesgos presentes en los datos sobre los cuales son entrenados, lo que ha llevado a una extensa investigación sobre métricas de medición de sesgos y algoritmos de mitigación. Estos algoritmos tienen como objetivo reducir el sesgo en los modelos de word embeddings según diversas métricas de medición de sesgo. A pesar del interés en desarrollar modelos más justos, existe una comparación sistemática de estos algoritmos, lo que impide determinar cuál es el que mejor mitiga el sesgo. El objetivo de esta tesis es realizar una comparación justa de los algoritmos de mitigación de sesgos. Se identifican tres factores de confusión clave que dificultan las comparaciones precisas: (1) uso de diferentes conjuntos de palabras al aplicar los algoritmos, (2) la interferencia entre las palabras de entrenamiento utilizadas por los métodos de mitigación y las palabras de evaluación utilizadas por las métricas, y (3) las inconsistencias en las transformaciones de normalización entre algoritmos. Además de estos factores, se destacan dos fuentes adicionales de variabilidad: (1) la selección de palabras utilizadas para entrenar y evaluar los modelos de mitigación de sesgo, y (2) los hiperparámetros de los modelos de mitigación de sesgo. El objetivo de esta tesis es lograr una comparación equitativa de los algoritmos de mitigación de sesgos abordando estas cuestiones. Para ello, se proponen dos líneas de investigación que abordan conjuntamente este objetivo. En primer lugar, se introduce una metodología sencilla para comparar algoritmos de mitigación de sesgos que resuelve los tres factores de confusión. En segundo lugar, se presenta un esquema robusto que aborda las dos fuentes adicionales de variabilidad incorporando técnicas de algoritmos de aprendizaje automático supervisado, como la optimización de hiperparámetros y la validación cruzada. Los resultados de los experimentos revelan que, al compararlos en un entorno controlado, las diferencias en el rendimiento de los algoritmos disminuyen, observándose resultados más similares entre ellos. Además, se observa que ninguno de los algoritmos supera significativamente al algoritmo original Hard Debias, lo que refuerza un problema común en la investigación científica: se afirma que los métodos son significativamente mejores que otros, pero en condiciones controladas, estas diferencias son menos pronunciadas.",
+      "authors": [
+        "María José Zambrano Burrows"
+      ],
+      "doi": "10.58011/fk3z-qv69",
+      "id": "https://openalex.org/W7117112445",
+      "key": "R3",
+      "source": "openalex",
+      "title": "Towards fairer word embeddings: methodologies for comparing and optimizing bias mitigation algorithms",
+      "venue": "Universidad de Chile",
+      "year": 2024
+    },
+    {
+      "abstract": "Word embeddings are a widely used set of natural language processing techniques that map words to vectors of real numbers. These vectors are used to improve the quality of generative and predictive models. Recent studies demonstrate that word embeddings contain and amplify biases present in data, such as stereotypes and prejudice. In this study, we provide a complete overview of bias in word embeddings. We develop a new technique for bias detection for gendered languages and use it to compare bias in embeddings trained on Wikipedia and on political social media data. We investigate bias diffusion and prove that existing biases are transferred to further machine learning models. We test two techniques for bias mitigation and show that the generally proposed methodology for debiasing models at the embeddings level is insufficient. Finally, we employ biased word embeddings and illustrate that they can be used for the detection of similar biases in new data. Given that word embeddings are widely used by commercial companies, we discuss the challenges and required actions towards fair algorithmic implementations and applications.",
+      "authors": [
+        "Orestis Papakyriakopoulos",
+        "Simon Hegelich",
+        "Juan Carlos Medina Serrano",
+        "Fabienne Marco"
+      ],
+      "doi": "10.1145/3351095.3372843",
+      "id": "https://openalex.org/W3013854004",
+      "key": "R4",
+      "source": "openalex",
+      "title": "Bias in word embeddings",
+      "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+      "year": 2020
+    },
+    {
+      "abstract": "Neural machine translation has significantly pushed forward the quality of the field. However, there are remaining big issues with the output translations and one of them is fairness. Neural models are trained on large text corpora which contain biases and stereotypes. As a consequence, models inherit these social biases. Recent methods have shown results in reducing gender bias in other natural language processing tools such as word embeddings. We take advantage of the fact that word embeddings are used in neural machine translation to propose a method to equalize gender biases in neural machine translation using these representations. Specifically, we propose, experiment and analyze the integration of two debiasing techniques over GloVe embeddings in the Transformer translation architecture. We evaluate our proposed system on the WMT English-Spanish benchmark task, showing gains up to one BLEU point. As for the gender bias evaluation, we generate a test set of occupations and we show that our proposed system learns to equalize existing biases from the baseline system.",
+      "authors": [
+        "Joel Escudé Font",
+        "Marta R. Costa‐jussà"
+      ],
+      "doi": "10.18653/v1/w19-3821",
+      "id": "https://openalex.org/W2972568911",
+      "key": "R5",
+      "source": "openalex",
+      "title": "Equalizing Gender Bias in Neural Machine Translation with Word Embeddings Techniques",
+      "venue": "Workshop on Gender Bias in Natural Language Processing (GeBNLP)",
+      "year": 2019
+    },
+    {
+      "abstract": "Word embeddings are known to exhibit stereotypical biases towards gender, race, religion, among other criteria. Severa fairness metrics have been proposed in order to automatically quantify these biases. Although all metrics have a similar objective, the relationship between them is by no means clear. Two issues that prevent a clean comparison is that they operate with different inputs, and that their outputs are incompatible with each other. In this paper we propose WEFE, the word embeddings fairness evaluation framework, to encapsulate, evaluate and compare fairness metrics. Our framework needs a list of pre-trained embeddings and a set of fairness criteria, and it is based on checking correlations between fairness rankings induced by these criteria. We conduct a case study showing that rankings produced by existing fairness methods tend to correlate when measuring gender bias. This correlation is considerably less for other biases like race or religion. We also compare the fairness rankings with an embedding benchmark showing that there is no clear correlation between fairness and good performance in downstream tasks.",
+      "authors": [
+        "Pablo Badilla",
+        "Felipe Bravo-Márquez",
+        "Jorge Eduardo Pérez Pérez"
+      ],
+      "doi": "10.24963/ijcai.2020/60",
+      "id": "https://openalex.org/W3035448343",
+      "key": "R6",
+      "source": "openalex",
+      "title": "WEFE: The Word Embeddings Fairness Evaluation Framework",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "year": 2020
+    },
+    {
+      "abstract": "From Curriculum Vitae parsing to web search and recommendation systems, Word2Vec and other word embedding techniques have an increasing presence in everyday interactions in human society. Biases, such as gender bias, have been thoroughly researched and evidenced to be present in word embeddings. Most of the research focuses on discovering and mitigating gender bias within the frames of the vector space itself. Nevertheless, whose bias is reflected in word embeddings has not yet been investigated. Besides discovering and mitigating gender bias, it is also important to examine whether a feminine or a masculine-centric view is represented in the biases of word embeddings. This way, we will not only gain more insight into the origins of the before mentioned biases, but also present a novel approach to investigating biases in Natural Language Processing systems. Based on previous research in the social sciences and gender studies, we hypothesize that masculine-centric, otherwise known as androcentric, biases are dominant in word embeddings. To test this hypothesis we used the largest English word association test data set publicly available. We compare the distance of the responses of male and female participants to cue words in a word embedding vector space. We found that the word embedding is biased towards a masculine-centric viewpoint, predominantly reflecting the worldviews of the male participants in the word association test data set. Therefore, by conducting this research, we aimed to unravel another layer of bias to be considered when examining fairness in algorithms.",
+      "authors": [
+        "Davor Petreski",
+        "Ibrahim Hashim"
+      ],
+      "doi": "10.1007/s00146-022-01443-w",
+      "id": "https://openalex.org/W4281553050",
+      "key": "R7",
+      "source": "openalex",
+      "title": "Word embeddings are biased. But whose bias are they reflecting?",
+      "venue": "AI & Society",
+      "year": 2022
+    },
+    {
+      "abstract": "Word embeddings are numeric representations of meaning derived from word co-occurrence statistics in corpora of human-produced texts. The statistical regularities in language corpora encode well-known social biases into word embeddings (e.g., the word vector for family is closer to the vector women than to men). Although efforts have been made to mitigate bias in word embeddings, with the hope of improving fairness in downstream Natural Language Processing (NLP) applications, these efforts will remain limited until we more deeply understand the multiple (and often subtle) ways that social biases can be reflected in word embeddings. Here, we focus on gender to provide a comprehensive analysis of group-based biases in widely-used static English word embeddings trained on internet corpora (GloVe 2014, fastText 2017). While some previous research has helped uncover biases in specific semantic associations between a group and a target domain (e.g., women - family), using the Single-Category Word Embedding Association Test, we demonstrate the widespread prevalence of gender biases that also show differences in: (1) frequencies of words associated with men versus women; (b) part-of-speech tags in gender-associated words; (c) semantic categories in gender-associated words; and (d) valence, arousal, and dominance in gender-associated words. We leave the analysis of non-binary gender to future work due to the challenges in accurate group representation caused by limitations inherent in data. First, in terms of word frequency: we find that, of the 1,000 most frequent words in the vocabulary, 77% are more associated with men than women, providing direct evidence of a masculine default in the everyday language of the English-speaking world. Second, turning to parts-of-speech: the top male-associated words are typically verbs (e.g., fight, overpower) while the top female-associated words are typically adjectives and adverbs (e.g., giving, emotionally). Gender biases in embeddings also permeate parts-of-speech. Third, for semantic categories: bottom-up, cluster analyses of the top 1,000 words associated with each gender. The top male-associated concepts include roles and domains of big tech, engineering, religion, sports, and violence; in contrast, the top female-associated concepts are less focused on roles, including, instead, female-specific slurs and sexual content, as well as appearance and kitchen terms. Fourth, using human ratings of word valence, arousal, and dominance from a ~20,000 word lexicon, we find that male-associated words are higher on arousal and dominance, while female-associated words are higher on valence. Ultimately, these findings move the study of gender bias in word embeddings beyond the basic investigation of semantic relationships to also study gender differences in multiple manifestations in text. Given the central role of word embeddings in NLP applications, it is essential to more comprehensively document where biases exist and may remain hidden, allowing them to persist without our awareness throughout large text corpora.",
+      "authors": [
+        "Aylin Caliskan",
+        "Pimparkar Parth Ajay",
+        "Tessa Elizabeth Sadie Charlesworth",
+        "Robert Wolfe",
+        "Mahzarin R. Banaji"
+      ],
+      "doi": "10.1145/3514094.3534162",
+      "id": "https://openalex.org/W4282026609",
+      "key": "R8",
+      "source": "openalex",
+      "title": "Gender Bias in Word Embeddings: A Comprehensive Analysis of Frequency, Syntax, and Semantics",
+      "venue": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+      "year": 2022
+    },
+    {
+      "abstract": "Word embedding models have gained a lot of traction in the Natural Language Processing community, however, they suffer from unintended demographic biases. Most approaches to evaluate these biases rely on vector space based metrics like the Word Embedding Association Test (WEAT). While these approaches offer great geometric insights into unintended biases in the embedding vector space, they fail to offer an interpretable meaning for how the embeddings could cause discrimination in downstream NLP applications. In this work, we present a transparent framework and metric for evaluating discrimination across protected groups with respect to their word embedding bias. Our metric (Relative Negative Sentiment Bias, RNSB) measures fairness in word embeddings via the relative negative sentiment associated with demographic identity terms from various protected groups. We show that our framework and metric enable useful analysis into the bias in word embeddings.",
+      "authors": [
+        "Chris Sweeney",
+        "Maryam Najafian"
+      ],
+      "doi": "10.18653/v1/p19-1162",
+      "id": "https://openalex.org/W2952929029",
+      "key": "R9",
+      "source": "openalex",
+      "title": "A Transparent Framework for Evaluating Unintended Demographic Bias in Word Embeddings",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2019
+    },
+    {
+      "abstract": "The power of machine learning systems not only promises great technical progress, but risks societal harm. As a recent example, researchers have shown that popular word embedding algorithms exhibit stereotypical biases, such as gender bias. The widespread use of these algorithms in machine learning systems, from automated translation services to curriculum vitae scanners, can amplify stereotypes in important contexts. Although methods have been developed to measure these biases and alter word embeddings to mitigate their biased representations, there is a lack of understanding in how word embedding bias depends on the training data. In this work, we develop a technique for understanding the origins of bias in word embeddings. Given a word embedding trained on a corpus, our method identifies how perturbing the corpus will affect the bias of the resulting embedding. This can be used to trace the origins of word embedding bias back to the original training documents. Using our method, one can investigate trends in the bias of the underlying corpus and identify subsets of documents whose removal would most reduce bias. We demonstrate our techniques on both a New York Times and Wikipedia corpus and find that our influence function-based approximations are very accurate.",
+      "authors": [
+        "Marc-Etienne Brunet",
+        "Colleen Alkalay-Houlihan",
+        "Ashton Anderson",
+        "Richard S. Zemel"
+      ],
+      "doi": "10.48550/arxiv.1810.03611",
+      "id": "https://openalex.org/W2963723885",
+      "key": "R10",
+      "source": "openalex",
+      "title": "Understanding the Origins of Bias in Word Embeddings",
+      "venue": "International Conference on Machine Learning",
+      "year": 2018
+    },
+    {
+      "abstract": "Fairness is a crucial non-functional requirement of modern software systems that rely on the use of Artificial Intelligence (AI) to make decisions regarding our daily lives in application domains such as justice, healthcare and education. In fact, these algorithms can exhibit unwanted discriminatory behaviours that create unfair outcomes when the software is used, such as giving privilege to one group of users over another (e.g., males vs. females). Mitigating algorithmic bias during the development life cycle of AI-enabled software is crucial given that any bias in these algorithms is inherited by the software systems using them. However, previous work has shown that mitigating bias can impact the performance of such systems. Therefore, we propose herein a novel use of soft computing for improving AI-enabled software fairness. Specifically, we exploit multi-objective search, as opposed to previous work optimising fairness only, to strike an optimal balance between reducing gender bias and improving semantic correctness of word embedding models, which are at the core of many AI-enabled systems. To assess the effectiveness of our proposal, we carry out a thorough empirical study based on the most recent best practice for the evaluation of search-based approaches and AI-enabled software. We explore seven different search-based approaches, and benchmark them against both baseline and state-of-the-art approaches applied to a popular and widely used word embedding model, namely Word2Vec. Our results show that multi-objective search outperforms single-objective search, and generates word embeddings that are strictly better than the original ones in both objectives, bias and semantic correctness, for all investigated cases. Additionally, our approach generates word embeddings of higher semantic correctness than those generated by using state-of-the-art techniques in all cases, while also achieving a higher degree of fairness in 67% of the cases. These findings show the feasibility and effectiveness of multi-objective search as a tool for engineers to incorporate fair and accurate word embedding models in their AI-enabled systems.",
+      "authors": [
+        "Max Hort",
+        "Rebecca Moussa",
+        "Federica Sarro"
+      ],
+      "doi": "10.1016/j.asoc.2022.109916",
+      "id": "https://openalex.org/W4313431124",
+      "key": "R11",
+      "source": "openalex",
+      "title": "Multi-objective search for gender-fair and semantically correct word embeddings",
+      "venue": "Applied Soft Computing",
+      "year": 2022
+    },
+    {
+      "abstract": "Gender bias is highly impacting natural language processing applications. Word embeddings have clearly been proven both to keep and amplify gender biases that are present in current data sources. Recently, contextualized word embeddings have enhanced previous word embedding techniques by computing word vector representations dependent on the sentence they appear in. In this paper, we study the impact of this conceptual change in the word embedding computation in relation with gender bias. Our analysis includes different measures previously applied in the literature to standard word embeddings. Our findings suggest that contextualized word embeddings are less biased than standard ones even when the latter are debiased.",
+      "authors": [
+        "Christine Basta",
+        "Marta R. Costa‐jussà",
+        "Noé Casas"
+      ],
+      "doi": "10.18653/v1/w19-3805",
+      "id": "https://openalex.org/W2972668795",
+      "key": "R12",
+      "source": "openalex",
+      "title": "Evaluating the Underlying Gender Bias in Contextualized Word Embeddings",
+      "venue": "Workshop on Gender Bias in Natural Language Processing (GeBNLP)",
+      "year": 2019
+    },
+    {
+      "abstract": "In this work, we examine the extent to which embeddings may encode marginalized populations differently, and how this may lead to a perpetuation of biases and worsened performance on clinical tasks. We pretrain deep embedding models (BERT) on medical notes from the MIMIC-III hospital dataset, and quantify potential disparities using two approaches. First, we identify dangerous latent relationships that are captured by the contextual word embeddings using a fill-in-the-blank method with text from real clinical notes and a log probability bias score quantification. Second, we evaluate performance gaps across different definitions of fairness on over 50 downstream clinical prediction tasks that include detection of acute and chronic conditions. We find that classifiers trained from BERT representations exhibit statistically significant differences in performance, often favoring the majority group with regards to gender, language, ethnicity, and insurance status. Finally, we explore shortcomings of using adversarial debiasing to obfuscate subgroup information in contextual word embeddings, and recommend best practices for such deep embedding models in clinical settings.",
+      "authors": [
+        "Haoran Zhang",
+        "Amy X. Lu",
+        "Mohamed Abdalla",
+        "Matthew B. A. McDermott",
+        "Marzyeh Ghassemi"
+      ],
+      "doi": "10.1145/3368555.3384448",
+      "id": "https://openalex.org/W3011762034",
+      "key": "R13",
+      "source": "openalex",
+      "title": "Hurtful words: quantifying biases in clinical contextual word embeddings",
+      "venue": "ACM Conference on Health, Inference, and Learning (CHIL)",
+      "year": 2020
+    },
+    {
+      "abstract": "Smart applications often rely on training data in form of text. If there is a bias in that training data, the decision of the applications might not be fair. Common training data has been shown to be biased towards different groups of minorities. However, there is no generic algorithm to determine the fairness of training data. One existing approach is to measure gender bias using word embeddings. Most research in this field has been dedicated to the English language. In this work, we identified that there is a bias towards gender and origin in both German and French word embeddings. In particular, we found that real-world bias and stereotypes from the 18th century are still included in today’s word embeddings. Furthermore, we show that the gender bias in German has a different form from English and there is indication that bias has cultural differences that need to be considered when analyzing texts and word embeddings in different languages.",
+      "authors": [
+        "Mascha Kurpicz-Briki"
+      ],
+      "doi": "10.24451/arbor.11922",
+      "id": "https://openalex.org/W3037387464",
+      "key": "R14",
+      "source": "openalex",
+      "title": "Cultural Differences in Bias? Origin and Gender Bias in Pre-Trained German and French Word Embeddings",
+      "venue": "CEUR Workshop Proceedings",
+      "year": 2020
+    },
+    {
+      "abstract": "Concerns about gender bias in word embedding models have captured substantial attention in the algorithmic bias research literature. Other bias types however have received lesser amounts of scrutiny. This work describes a large-scale analysis of sentiment associations in popular word embedding models along the lines of gender and ethnicity but also along the less frequently studied dimensions of socioeconomic status, age, physical appearance, sexual orientation, religious sentiment and political leanings. Consistent with previous scholarly literature, this work has found systemic bias against given names popular among African-Americans in most embedding models examined. Gender bias in embedding models however appears to be multifaceted and often reversed in polarity to what has been regularly reported. Interestingly, using the common operationalization of the term bias in the fairness literature, novel types of so far unreported bias types in word embedding models have also been identified. Specifically, the popular embedding models analyzed here display negative biases against middle and working-class socioeconomic status, male children, senior citizens, plain physical appearance and intellectual phenomena such as Islamic religious faith, non-religiosity and conservative political orientation. Reasons for the paradoxical underreporting of these bias types in the relevant literature are probably manifold but widely held blind spots when searching for algorithmic bias and a lack of widespread technical jargon to unambiguously describe a variety of algorithmic associations could conceivably be playing a role. The causal origins for the multiplicity of loaded associations attached to distinct demographic groups within embedding models are often unclear but the heterogeneity of said associations and their potential multifactorial roots raises doubts about the validity of grouping them all under the umbrella term bias. Richer and more fine-grained terminology as well as a more comprehensive exploration of the bias landscape could help the fairness epistemic community to characterize and neutralize algorithmic discrimination more efficiently.",
+      "authors": [
+        "David Rozado"
+      ],
+      "doi": "10.1371/journal.pone.0231189",
+      "id": "https://openalex.org/W3016719704",
+      "key": "R15",
+      "source": "openalex",
+      "title": "Wide range screening of algorithmic bias in word embedding models using large sentiment lexicons reveals underreported bias types",
+      "venue": "PLoS ONE",
+      "year": 2020
+    },
+    {
+      "abstract": "Fairness is a principal social value that is observable in civilisations around the world. Yet, a fairness metric for digital texts that describe even a simple social interaction, e.g., 'The boy hurt the girl' has not been developed. We address this by employing word embeddings that use factors found in a new social psychology literature review on the topic. We use these factors to build fairness vectors. These vectors are used as sentence level measures, whereby each dimension reflects a fairness component. The approach is employed to approximate human perceptions of fairness. The method leverages a pro-social bias within word embeddings, for which we obtain an F1 = 79.8 on a list of sentences using the Universal Sentence Encoder (USE). A second approach, using principal component analysis (PCA) and machine learning (ML), produces an F1 = 86.2. Repeating these tests using Sentence Bidirectional Encoder Representations from Transformers (SBERT) produces an F1 = 96.9 and F1 = 100 respectively. Improvements using subspace representations are further suggested. By proposing a first-principles approach, the paper contributes to the analysis of digital texts along an ethical dimension.",
+      "authors": [
+        "Ahmed Izzidien",
+        "Stephen Fitz",
+        "Peter Romero",
+        "Bao Sheng Loe",
+        "David J. Stillwell"
+      ],
+      "doi": "10.1007/s42803-022-00049-4",
+      "id": "https://openalex.org/W4304080906",
+      "key": "R16",
+      "source": "openalex",
+      "title": "Developing a sentence level fairness metric using word embeddings",
+      "venue": "International Journal of Digital Humanities",
+      "year": 2022
+    },
+    {
+      "abstract": "We generalize the notion of measuring social biases in word embeddings to visually grounded word embeddings. Biases are present in grounded embeddings, and indeed seem to be equally or more significant than for ungrounded embeddings. This is despite the fact that vision and language can suffer from different biases, which one might hope could attenuate the biases in both. Multiple ways exist to generalize metrics measuring bias in word embeddings to this new setting. We introduce the space of generalizations (Grounded-WEAT and Grounded-SEAT) and demonstrate that three generalizations answer different yet important questions about how biases, language, and vision interact. These metrics are used on a new dataset, the first for grounded bias, created by augmenting standard linguistic bias benchmarks with 10,228 images from COCO, Conceptual Captions, and Google Images. Dataset construction is challenging because vision datasets are themselves very biased. The presence of these biases in systems will begin to have real-world consequences as they are deployed, making carefully measuring bias and then mitigating it critical to building a fair society.",
+      "authors": [
+        "Candace Ross",
+        "Boris Katz",
+        "Andrei Barbu"
+      ],
+      "doi": "10.18653/v1/2021.naacl-main.78",
+      "id": "https://openalex.org/W3008019634",
+      "key": "R17",
+      "source": "openalex",
+      "title": "Measuring Social Biases in Grounded Vision and Language Embeddings",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "year": 2021
+    },
+    {
+      "abstract": "Abstract. This article examines the presence and mechanisms of gender bias in natural language processing (NLP) systems, particularly large language models (LLMs) and word embeddings. It explores how AI systems infer gender from textual data, the ethical implications of such inference, and the ways in which stereotypes are encoded in training datasets. The study synthesizes findings from computational linguistics, machine learning fairness research, and sociolinguistics to explain how bias emerges in data-driven language technologies. It also discusses current approaches for detecting gender stereotypes in datasets and evaluates mitigation strategies aimed at improving fairness in NLP systems.",
+      "authors": [
+        "Komilova Nilufar Abdilkadimovna"
+      ],
+      "doi": null,
+      "id": "https://openalex.org/W7220037454",
+      "key": "R18",
+      "source": "openalex",
+      "title": "GENDER BIAS IN LARGE LANGUAGE MODELS AND WORD EMBEDDINGS",
+      "venue": "International Journal of Literature and Language Studies",
+      "year": 2026
+    },
+    {
+      "abstract": "Recent advances in data-driven machine learning techniques (e.g., deep neural networks) have revolutionized many natural language processing applications. These approaches automatically learn how to make decisions based on the statistics and diagnostic information from large amounts of training data. Despite the remarkable accuracy of machine learning in various applications, learning algorithms run the risk of relying on societal biases encoded in the training data to make predictions. This often occurs even when gender and ethnicity information is not explicitly provided to the system because learning algorithms are able to discover implicit associations between individuals and their demographic information based on other variables such as names, titles, home addresses, etc. Therefore, machine learning algorithms risk potentially encouraging unfair and discriminatory decision making and raise serious privacy concerns. Without properly quantifying and reducing the reliance on such correlations, broad adoption of these models might have the undesirable effect of magnifying harmful stereotypes or implicit biases that rely on sensitive demographic attributes. In this tutorial, we will review the history of bias and fairness studies in machine learning and language processing and present recent community effort in quantifying and mitigating bias in natural language processing models for a wide spectrum of tasks, including word embeddings, co-reference resolution, machine translation, and vision-and-language tasks. In particular, we will focus on the following topics:+ Definitions of fairness and bias.+ Data, algorithms, and models that propagate and even amplify social bias to NLP applications and metrics to quantify these biases.+ Algorithmic solutions; learning objective; design principles to prevent social bias in NLP systems and their potential drawbacks. The tutorial will bring researchers and practitioners to be aware of this issue, and encourage the research community to propose innovative solutions to promote fairness in NLP.",
+      "authors": [
+        "Kai-Wei Chang",
+        "Vinod M. Prabhakaran",
+        "Vicente Ordóñez"
+      ],
+      "doi": null,
+      "id": "https://openalex.org/W2997607995",
+      "key": "R19",
+      "source": "openalex",
+      "title": "Bias and Fairness in Natural Language Processing",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2019
+    },
+    {
+      "abstract": "Word embeddings provide quantitative representations of word semantics and the associations between word meanings in text data, including in large repositories in media and social media archives. This article introduces social psychologists to word embedding research via a consideration of bias analysis, a topic of central concern in the discipline. We explain how word embeddings are constructed and how they can be used to measure bias along bipolar dimensions that are comparable to semantic differential scales. We review recent studies that show how familiar social biases can be detected in embeddings and how these change over time and in conjunction with real-world discriminatory practices. The evidence suggests that embeddings yield valid and reliable estimates of bias and that they can identify subtle biases that may not be communicated explicitly. We argue that word embedding research can extend scholarship on prejudice and stereotyping, providing measures of the bias environment of human thought and action.",
+      "authors": [
+        "Kevin L. Durrheim",
+        "Maria Schuld",
+        "Martin Canaan Mafunda",
+        "Sindisiwe Mazibuko"
+      ],
+      "doi": "10.1111/bjso.12560",
+      "id": "https://openalex.org/W4286792058",
+      "key": "R20",
+      "source": "openalex",
+      "title": "Using word embeddings to investigate cultural biases",
+      "venue": "British Journal of Social Psychology",
+      "year": 2022
+    }
+  ],
+  "topic": {
+    "id": "t08",
+    "topic": "bias and fairness in word embeddings"
+  }
+}

@@ -1,0 +1,4718 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "CodeBERT: Pre-training Large-Scale Code Models",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 4132,
+   "db_response_time_ms": 97,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (CodeBERT: Pre-training Large-Scale Code Models) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "CodeBERT: Pre-training Large-Scale Code Models"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:CodeBERT: Pre-training Large-Scale Code Models&per_page=5",
+    "x_new_oql": "get works with (CodeBERT: Pre-training Large-Scale Code Models) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(NL).": [
+      14
+     ],
+     "(PL)": [
+      10
+     ],
+     "CodeBERT": [
+      15,
+      36,
+      100,
+      112,
+      160
+     ],
+     "CodeBERT,": [
+      2,
+      136
+     ],
+     "Furthermore,": [
+      126
+     ],
+     "NL-PL": [
+      22,
+      76,
+      103,
+      142
+     ],
+     "NLPL": [
+      168
+     ],
+     "Results": [
+      109,
+      157
+     ],
+     "This": [
+      67
+     ],
+     "Transformer-based": [
+      38
+     ],
+     "We": [
+      0,
+      34,
+      98
+     ],
+     "a": [
+      3,
+      45,
+      139,
+      147
+     ],
+     "achieves": [
+      113
+     ],
+     "alternatives": [
+      63
+     ],
+     "and": [
+      11,
+      41,
+      78,
+      122,
+      144
+     ],
+     "applications": [
+      23,
+      104
+     ],
+     "architecture,": [
+      40
+     ],
+     "are": [
+      155
+     ],
+     "as": [
+      25
+     ],
+     "better": [
+      96,
+      162
+     ],
+     "bimodal": [
+      4
+     ],
+     "both": [
+      72,
+      117
+     ],
+     "by": [
+      105
+     ],
+     "code": [
+      28,
+      30,
+      120,
+      123
+     ],
+     "construct": [
+      138
+     ],
+     "data": [
+      74
+     ],
+     "data,": [
+      80
+     ],
+     "dataset": [
+      140
+     ],
+     "detect": [
+      61
+     ],
+     "detection,": [
+      57
+     ],
+     "develop": [
+      35
+     ],
+     "documentation": [
+      31,
+      124
+     ],
+     "downstream": [
+      21
+     ],
+     "enables": [
+      68
+     ],
+     "etc.": [
+      33
+     ],
+     "evaluate": [
+      99,
+      145
+     ],
+     "fine-tuning": [
+      106
+     ],
+     "fixed.": [
+      156
+     ],
+     "for": [
+      7,
+      87,
+      141
+     ],
+     "former": [
+      83
+     ],
+     "from": [
+      65
+     ],
+     "function": [
+      48
+     ],
+     "general-purpose": [
+      17
+     ],
+     "generation,": [
+      32
+     ],
+     "generation.": [
+      125
+     ],
+     "generators.": [
+      66,
+      97
+     ],
+     "helps": [
+      93
+     ],
+     "hybrid": [
+      46
+     ],
+     "in": [
+      135,
+      146
+     ],
+     "incorporates": [
+      50
+     ],
+     "input": [
+      85
+     ],
+     "investigate": [
+      128
+     ],
+     "is": [
+      59,
+      133
+     ],
+     "it": [
+      43
+     ],
+     "knowledge": [
+      132
+     ],
+     "language": [
+      9,
+      13,
+      27,
+      119
+     ],
+     "latter": [
+      92
+     ],
+     "learn": [
+      95
+     ],
+     "learned": [
+      134
+     ],
+     "learns": [
+      16
+     ],
+     "model": [
+      6,
+      88,
+      107
+     ],
+     "models": [
+      154,
+      166
+     ],
+     "natural": [
+      12,
+      26,
+      118
+     ],
+     "neural": [
+      39
+     ],
+     "objective": [
+      47
+     ],
+     "of": [
+      54,
+      75,
+      131,
+      152
+     ],
+     "on": [
+      101,
+      116,
+      167
+     ],
+     "pairs": [
+      77
+     ],
+     "parameters": [
+      151
+     ],
+     "parameters.": [
+      108
+     ],
+     "performance": [
+      115
+     ],
+     "performs": [
+      161
+     ],
+     "plausible": [
+      62
+     ],
+     "pre-trained": [
+      5,
+      153,
+      165
+     ],
+     "pre-training": [
+      52
+     ],
+     "present": [
+      1
+     ],
+     "previous": [
+      164
+     ],
+     "probing,": [
+      143
+     ],
+     "probing.": [
+      169
+     ],
+     "programming": [
+      8
+     ],
+     "provides": [
+      84
+     ],
+     "replaced": [
+      55
+     ],
+     "representations": [
+      18
+     ],
+     "sampled": [
+      64
+     ],
+     "search": [
+      121
+     ],
+     "search,": [
+      29
+     ],
+     "setting": [
+      149
+     ],
+     "show": [
+      110,
+      158
+     ],
+     "state-of-the-art": [
+      114
+     ],
+     "such": [
+      24
+     ],
+     "support": [
+      20
+     ],
+     "task": [
+      53
+     ],
+     "than": [
+      163
+     ],
+     "that": [
+      19,
+      49,
+      111,
+      159
+     ],
+     "the": [
+      51,
+      82,
+      91
+     ],
+     "to": [
+      60,
+      70,
+      94,
+      127
+     ],
+     "token": [
+      56
+     ],
+     "tokens": [
+      86
+     ],
+     "train": [
+      42
+     ],
+     "training": [
+      89
+     ],
+     "two": [
+      102
+     ],
+     "type": [
+      130
+     ],
+     "us": [
+      69
+     ],
+     "utilize": [
+      71
+     ],
+     "we": [
+      137
+     ],
+     "what": [
+      129
+     ],
+     "where": [
+      81,
+      150
+     ],
+     "which": [
+      58
+     ],
+     "while": [
+      90
+     ],
+     "with": [
+      37,
+      44
+     ],
+     "zero-shot": [
+      148
+     ],
+     "“bimodal”": [
+      73
+     ],
+     "“unimodal": [
+      79
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhangyin Feng",
+       "id": "https://openalex.org/A5007059246",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5909-1339",
+        "https://orcid.org/0009-0002-8126-8190"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5909-1339",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+      ],
+      "raw_author_name": "Zhangyin Feng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157773358"
+        ],
+        "raw_affiliation_string": "The School of Data and Computer Science, Sun Yat-sen University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Daya Guo",
+       "id": "https://openalex.org/A5060364305",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-0822-1517"
+       ],
+       "orcid": "https://orcid.org/0009-0008-0822-1517",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Sun Yat-sen University",
+        "id": "https://openalex.org/I157773358",
+        "lineage": [
+         "https://openalex.org/I157773358"
+        ],
+        "ror": "https://ror.org/0064kty71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The School of Data and Computer Science, Sun Yat-sen University, China"
+      ],
+      "raw_author_name": "Daya Guo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research Asia, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Duyu Tang",
+       "id": "https://openalex.org/A5110628758",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-0667-6583"
+       ],
+       "orcid": "https://orcid.org/0009-0005-0667-6583",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Asia, Beijing, China"
+      ],
+      "raw_author_name": "Duyu Tang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research Asia, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Nan Duan",
+       "id": "https://openalex.org/A5042018181",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3387-4674"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3387-4674",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Asia, Beijing, China"
+      ],
+      "raw_author_name": "Nan Duan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaocheng Feng",
+       "id": "https://openalex.org/A5073213620",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6011-0496"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6011-0496",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+      ],
+      "raw_author_name": "Xiaocheng Feng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Search Technology Center Asia, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Gong",
+       "id": "https://openalex.org/A5101640051",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6140-7187"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6140-7187",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Search Technology Center Asia, Beijing, China"
+      ],
+      "raw_author_name": "Ming Gong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Search Technology Center Asia, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Linjun Shou",
+       "id": "https://openalex.org/A5077262995",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1050-7708"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1050-7708",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Search Technology Center Asia, Beijing, China"
+      ],
+      "raw_author_name": "Linjun Shou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Bing Qin",
+       "id": "https://openalex.org/A5017671620",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2543-5604"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2543-5604",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+      ],
+      "raw_author_name": "Bing Qin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Ting Liu",
+       "id": "https://openalex.org/A5100418156",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9091-7757"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9091-7757",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval, Harbin Institute of Technology, China"
+      ],
+      "raw_author_name": "Ting Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Search Technology Center Asia, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Daxin Jiang",
+       "id": "https://openalex.org/A5060116992",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6657-5806"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6657-5806",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Search Technology Center Asia, Beijing, China"
+      ],
+      "raw_author_name": "Daxin Jiang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research Asia, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Zhou",
+       "id": "https://openalex.org/A5100701572",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2551-2964"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2551-2964",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Asia, Beijing, China"
+      ],
+      "raw_author_name": "Ming Zhou",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.139",
+    "id": "https://openalex.org/W3098605233",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.139",
+     "id": "doi:10.18653/v1/2020.findings-emnlp.139",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.findings-emnlp.139",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/2020.findings-emnlp.139.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407096085",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NL).": [
+      14
+     ],
+     "(PL)": [
+      10
+     ],
+     "CodeBERT": [
+      15,
+      35,
+      99,
+      111,
+      160
+     ],
+     "CodeBERT,": [
+      2,
+      136
+     ],
+     "Furthermore,": [
+      126
+     ],
+     "NL-PL": [
+      22,
+      75,
+      102,
+      142,
+      168
+     ],
+     "Results": [
+      108,
+      157
+     ],
+     "This": [
+      66
+     ],
+     "Transformer-based": [
+      37
+     ],
+     "We": [
+      0,
+      33,
+      97
+     ],
+     "a": [
+      3,
+      44,
+      139,
+      147
+     ],
+     "achieves": [
+      112
+     ],
+     "alternatives": [
+      62
+     ],
+     "and": [
+      11,
+      40,
+      77,
+      121,
+      144
+     ],
+     "applications": [
+      23,
+      103
+     ],
+     "architecture,": [
+      39
+     ],
+     "are": [
+      155
+     ],
+     "as": [
+      25
+     ],
+     "better": [
+      95,
+      162
+     ],
+     "bimodal": [
+      4,
+      72
+     ],
+     "both": [
+      71,
+      116
+     ],
+     "by": [
+      104
+     ],
+     "code": [
+      29,
+      119,
+      122
+     ],
+     "codesearch,": [
+      28
+     ],
+     "construct": [
+      138
+     ],
+     "data": [
+      73
+     ],
+     "data,": [
+      79
+     ],
+     "dataset": [
+      140
+     ],
+     "detect": [
+      60
+     ],
+     "detection,": [
+      56
+     ],
+     "develop": [
+      34
+     ],
+     "documentation": [
+      30,
+      123
+     ],
+     "downstream": [
+      21
+     ],
+     "enables": [
+      67
+     ],
+     "etc.": [
+      32
+     ],
+     "evaluate": [
+      98,
+      145
+     ],
+     "fine-tuning": [
+      105
+     ],
+     "fixed.": [
+      156
+     ],
+     "for": [
+      7,
+      86,
+      141
+     ],
+     "former": [
+      82
+     ],
+     "from": [
+      64
+     ],
+     "function": [
+      47
+     ],
+     "general-purpose": [
+      17
+     ],
+     "generation": [
+      124
+     ],
+     "generation,": [
+      31
+     ],
+     "generators.": [
+      65,
+      96
+     ],
+     "helps": [
+      92
+     ],
+     "hybrid": [
+      45
+     ],
+     "in": [
+      135,
+      146
+     ],
+     "incorporates": [
+      49
+     ],
+     "input": [
+      84
+     ],
+     "investigate": [
+      128
+     ],
+     "is": [
+      58,
+      133
+     ],
+     "it": [
+      42
+     ],
+     "knowledge": [
+      132
+     ],
+     "language": [
+      9,
+      13,
+      27,
+      118
+     ],
+     "latter": [
+      91
+     ],
+     "learn": [
+      94
+     ],
+     "learned": [
+      134
+     ],
+     "learns": [
+      16
+     ],
+     "model": [
+      6,
+      87,
+      106
+     ],
+     "models": [
+      154,
+      166
+     ],
+     "nat-ural": [
+      12
+     ],
+     "natural": [
+      26,
+      117
+     ],
+     "neural": [
+      38
+     ],
+     "objective": [
+      46
+     ],
+     "of": [
+      53,
+      74,
+      131,
+      152
+     ],
+     "on": [
+      100,
+      115,
+      167
+     ],
+     "pairs": [
+      76
+     ],
+     "parameters": [
+      151
+     ],
+     "parameters.": [
+      107
+     ],
+     "performance": [
+      114
+     ],
+     "performs": [
+      161
+     ],
+     "plausible": [
+      61
+     ],
+     "pre-trained": [
+      5,
+      153,
+      165
+     ],
+     "pre-training": [
+      51
+     ],
+     "present": [
+      1
+     ],
+     "previous": [
+      164
+     ],
+     "probing,": [
+      143
+     ],
+     "probing.": [
+      169
+     ],
+     "programming": [
+      8
+     ],
+     "provides": [
+      83
+     ],
+     "replaced": [
+      54
+     ],
+     "representations": [
+      18
+     ],
+     "sampled": [
+      63
+     ],
+     "search": [
+      120
+     ],
+     "setting": [
+      149
+     ],
+     "show": [
+      109,
+      158
+     ],
+     "state-of-the-art": [
+      113
+     ],
+     "such": [
+      24
+     ],
+     "support": [
+      20
+     ],
+     "task": [
+      52
+     ],
+     "tasks.": [
+      125
+     ],
+     "than": [
+      163
+     ],
+     "that": [
+      19,
+      48,
+      110,
+      159
+     ],
+     "the": [
+      50,
+      81,
+      90
+     ],
+     "to": [
+      59,
+      69,
+      93,
+      127
+     ],
+     "token": [
+      55
+     ],
+     "tokens": [
+      85
+     ],
+     "train": [
+      41
+     ],
+     "training": [
+      88
+     ],
+     "two": [
+      101
+     ],
+     "type": [
+      130
+     ],
+     "unimodal": [
+      78
+     ],
+     "us": [
+      68
+     ],
+     "utilize": [
+      70
+     ],
+     "we": [
+      137
+     ],
+     "what": [
+      129
+     ],
+     "where": [
+      80,
+      150
+     ],
+     "which": [
+      57
+     ],
+     "while": [
+      89
+     ],
+     "with": [
+      36,
+      43
+     ],
+     "zero-shot": [
+      148
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Harbin Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Zhangyin Feng",
+       "id": "https://openalex.org/A5007059246",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5909-1339",
+        "https://orcid.org/0009-0002-8126-8190"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5909-1339",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China",
+       "Harbin Institute of Technology"
+      ],
+      "raw_author_name": "Feng, Zhangyin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157773358"
+        ],
+        "raw_affiliation_string": "The School of Data and Computer Science , Sun Yat-sen University , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Harbin Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Daya Guo",
+       "id": "https://openalex.org/A5060364305",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-0822-1517"
+       ],
+       "orcid": "https://orcid.org/0009-0008-0822-1517",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Sun Yat-sen University",
+        "id": "https://openalex.org/I157773358",
+        "lineage": [
+         "https://openalex.org/I157773358"
+        ],
+        "ror": "https://ror.org/0064kty71",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The School of Data and Computer Science , Sun Yat-sen University , China",
+       "Harbin Institute of Technology"
+      ],
+      "raw_author_name": "Guo, Daya",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research Asia , Beijing , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Harbin Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Duyu Tang",
+       "id": "https://openalex.org/A5110628758",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-0667-6583"
+       ],
+       "orcid": "https://orcid.org/0009-0005-0667-6583",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Asia , Beijing , China",
+       "Harbin Institute of Technology"
+      ],
+      "raw_author_name": "Tang, Duyu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research Asia , Beijing , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Harbin Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Nan Duan",
+       "id": "https://openalex.org/A5042018181",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3387-4674"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3387-4674",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Asia , Beijing , China",
+       "Harbin Institute of Technology"
+      ],
+      "raw_author_name": "Duan, Nan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I142974352",
+         "https://openalex.org/I157773358"
+        ],
+        "raw_affiliation_string": "Sun-Yat-Sen University"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaocheng Feng",
+       "id": "https://openalex.org/A5073213620",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6011-0496"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6011-0496",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "TW"
+      ],
+      "institutions": [
+       {
+        "country_code": "TW",
+        "display_name": "National Sun Yat-sen University",
+        "id": "https://openalex.org/I142974352",
+        "lineage": [
+         "https://openalex.org/I142974352"
+        ],
+        "ror": "https://ror.org/00mjawt10",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Sun Yat-sen University",
+        "id": "https://openalex.org/I157773358",
+        "lineage": [
+         "https://openalex.org/I157773358"
+        ],
+        "ror": "https://ror.org/0064kty71",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China",
+       "Sun-Yat-Sen University"
+      ],
+      "raw_author_name": "Feng, Xiaocheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Search Technology Center Asia , Beijing , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Gong",
+       "id": "https://openalex.org/A5101640051",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6140-7187"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6140-7187",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Search Technology Center Asia , Beijing , China",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Gong, Ming",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Search Technology Center Asia , Beijing , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Linjun Shou",
+       "id": "https://openalex.org/A5077262995",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1050-7708"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1050-7708",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Search Technology Center Asia , Beijing , China",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Shou, Linjun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Bing Qin",
+       "id": "https://openalex.org/A5017671620",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2543-5604"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2543-5604",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Qin, Bing",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ],
+        "raw_affiliation_string": "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Ting Liu",
+       "id": "https://openalex.org/A5100418156",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9091-7757"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9091-7757",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Harbin Institute of Technology",
+        "id": "https://openalex.org/I204983213",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ],
+        "ror": "https://ror.org/01yqg2h08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Research Center for Social Computing and Information Retrieval , Harbin Institute of Technology , China",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Liu, Ting",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Search Technology Center Asia , Beijing , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Daxin Jiang",
+       "id": "https://openalex.org/A5060116992",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6657-5806"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6657-5806",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Search Technology Center Asia , Beijing , China",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Jiang, Daxin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research Asia , Beijing , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "(Microsoft)"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Zhou",
+       "id": "https://openalex.org/A5100701572",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2551-2964"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2551-2964",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Asia , Beijing , China",
+       "(Microsoft)"
+      ],
+      "raw_author_name": "Zhou, Ming",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2002.08155",
+    "id": "https://openalex.org/W3008088841",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2002.08155",
+     "id": "pmh:oai:arXiv.org:2002.08155",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2002.08155",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2002.08155",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages"
+   },
+   {
+    "abstract_inverted_index": {
+     "(and": [
+      50
+     ],
+     "(omitting)": [
+      148
+     ],
+     "2,510": [
+      243
+     ],
+     "40": [
+      247
+     ],
+     "Although": [
+      31
+     ],
+     "CODEBERT-NT,": [
+      221
+     ],
+     "CODEBERTNT": [
+      255
+     ],
+     "Consequently,": [
+      55
+     ],
+     "Much": [
+      0
+     ],
+     "Our": [
+      122,
+      240
+     ],
+     "Pre-trained": [
+      100
+     ],
+     "SmartShark": [
+      251
+     ],
+     "Thus,": [
+      140
+     ],
+     "To": [
+      83
+     ],
+     "We": [
+      165,
+      216
+     ],
+     "a": [
+      62,
+      74,
+      153
+     ],
+     "a)": [
+      171
+     ],
+     "ability": [
+      161
+     ],
+     "an": [
+      113
+     ],
+     "and": [
+      21,
+      45,
+      65,
+      116,
+      157,
+      189,
+      198,
+      222,
+      259,
+      263
+     ],
+     "are": [
+      58,
+      102,
+      108
+     ],
+     "associations": [
+      120
+     ],
+     "at": [
+      152,
+      194
+     ],
+     "b)": [
+      181
+     ],
+     "based": [
+      236
+     ],
+     "be": [
+      23,
+      41
+     ],
+     "between": [
+      186
+     ],
+     "big": [
+      106
+     ],
+     "both,": [
+      257
+     ],
+     "buggy": [
+      228,
+      244
+     ],
+     "built": [
+      104
+     ],
+     "by": [
+      133,
+      146
+     ],
+     "c)": [
+      199
+     ],
+     "can": [
+      22,
+      40
+     ],
+     "capability": [
+      225
+     ],
+     "checking": [
+      158
+     ],
+     "code": [
+      17,
+      38,
+      48,
+      98,
+      128,
+      149,
+      235
+     ],
+     "code,": [
+      10,
+      14,
+      191
+     ],
+     "code-sequences,": [
+      156
+     ],
+     "comparable": [
+      265
+     ],
+     "completion": [
+      210
+     ],
+     "complexity-based": [
+      260
+     ],
+     "computing": [
+      182,
+      200
+     ],
+     "confidence": [
+      202
+     ],
+     "consuming": [
+      44
+     ],
+     "corpus": [
+      39,
+      64
+     ],
+     "data,": [
+      107
+     ],
+     "dataset,": [
+      252
+     ],
+     "different": [
+      168
+     ],
+     "doing": [
+      207
+     ],
+     "during": [
+      53
+     ],
+     "easy": [
+      109
+     ],
+     "embedding": [
+      184
+     ],
+     "encountered": [
+      52
+     ],
+     "estimate": [
+      68
+     ],
+     "evaluate": [
+      223
+     ],
+     "exact": [
+      176
+     ],
+     "explore": [
+      166
+     ],
+     "fact": [
+      12
+     ],
+     "from": [
+      249
+     ],
+     "generative": [
+      93,
+      136
+     ],
+     "has": [
+      5
+     ],
+     "i.e.,": [
+      192
+     ],
+     "idea": [
+      124
+     ],
+     "implement": [
+      217
+     ],
+     "in": [
+      15,
+      112
+     ],
+     "include": [
+      117
+     ],
+     "infer": [
+      97,
+      144
+     ],
+     "investigate": [
+      88
+     ],
+     "investigated": [
+      6
+     ],
+     "is": [
+      19,
+      125
+     ],
+     "issues,": [
+      86
+     ],
+     "its": [
+      131,
+      224,
+      238
+     ],
+     "key": [
+      123
+     ],
+     "language": [
+      27,
+      70,
+      94,
+      138
+     ],
+     "large": [
+      37
+     ],
+     "learning": [
+      119
+     ],
+     "like": [
+      29
+     ],
+     "lines": [
+      229
+     ],
+     "masking": [
+      147
+     ],
+     "matches": [
+      177
+     ],
+     "measuring": [
+      172
+     ],
+     "mechanisms.": [
+      121
+     ],
+     "metrics;": [
+      170
+     ],
+     "model": [
+      205
+     ],
+     "models": [
+      28,
+      35,
+      57,
+      95,
+      101
+     ],
+     "models.": [
+      139,
+      270
+     ],
+     "models’": [
+      160
+     ],
+     "n-gram": [
+      269
+     ],
+     "n-gram.": [
+      30
+     ],
+     "named": [
+      220
+     ],
+     "naturalness": [
+      8,
+      71,
+      129,
+      145
+     ],
+     "naturalness.": [
+      99,
+      239
+     ],
+     "non-buggy": [
+      231
+     ],
+     "number": [
+      174
+     ],
+     "of": [
+      1,
+      9,
+      77,
+      81,
+      91,
+      155,
+      175,
+      178,
+      203,
+      213,
+      246
+     ],
+     "often": [
+      59,
+      103
+     ],
+     "on": [
+      36,
+      61,
+      105,
+      237,
+      242
+     ],
+     "one": [
+      151
+     ],
+     "ones": [
+      232
+     ],
+     "only": [
+      67
+     ],
+     "or": [
+      79
+     ],
+     "original": [
+      188
+     ],
+     "out-of-the-box": [
+      114
+     ],
+     "outcome.": [
+      215
+     ],
+     "outperforms": [
+      256
+     ],
+     "over": [
+      230
+     ],
+     "overcome": [
+      84
+     ],
+     "patterns": [
+      49
+     ],
+     "powerful": [
+      118
+     ],
+     "powerful,": [
+      32
+     ],
+     "practices)": [
+      51
+     ],
+     "pre-trained": [
+      92,
+      137
+     ],
+     "predict": [
+      163
+     ],
+     "predictability": [
+      169
+     ],
+     "predictability,": [
+      132
+     ],
+     "predicted": [
+      24,
+      190
+     ],
+     "predictions,": [
+      180
+     ],
+     "prioritize": [
+      227
+     ],
+     "programming": [
+      78
+     ],
+     "project.": [
+      82
+     ],
+     "projects": [
+      248
+     ],
+     "quantify": [
+      127
+     ],
+     "random-uniform": [
+      258
+     ],
+     "ranking": [
+      234,
+      261
+     ],
+     "recent": [
+      2
+     ],
+     "regardless": [
+      212
+     ],
+     "relative": [
+      72
+     ],
+     "repetitive": [
+      20
+     ],
+     "research": [
+      4
+     ],
+     "results": [
+      266
+     ],
+     "results,": [
+      241
+     ],
+     "sensitive": [
+      46
+     ],
+     "show": [
+      253
+     ],
+     "similarity": [
+      185,
+      193
+     ],
+     "small": [
+      16,
+      63
+     ],
+     "snippets,": [
+      18
+     ],
+     "software-engineering": [
+      3
+     ],
+     "space,": [
+      197
+     ],
+     "specific": [
+      75
+     ],
+     "state-of-the-art": [
+      135
+     ],
+     "statistical": [
+      26
+     ],
+     "style": [
+      76
+     ],
+     "such": [
+      34
+     ],
+     "suggest": [
+      142
+     ],
+     "task": [
+      211
+     ],
+     "techniques,": [
+      262
+     ],
+     "tedious,": [
+      42
+     ],
+     "that": [
+      13,
+      254
+     ],
+     "the": [
+      7,
+      11,
+      69,
+      89,
+      159,
+      173,
+      179,
+      183,
+      187,
+      195,
+      201,
+      204,
+      208,
+      214,
+      250,
+      268
+     ],
+     "them.": [
+      164
+     ],
+     "these": [
+      56,
+      85
+     ],
+     "this": [
+      218
+     ],
+     "three": [
+      167
+     ],
+     "through": [
+      130
+     ],
+     "thus": [
+      66
+     ],
+     "time": [
+      43
+     ],
+     "time,": [
+      154
+     ],
+     "to": [
+      47,
+      73,
+      96,
+      110,
+      126,
+      143,
+      162,
+      226,
+      267
+     ],
+     "token": [
+      209
+     ],
+     "tokens,": [
+      150
+     ],
+     "trained": [
+      60
+     ],
+     "training": [
+      33
+     ],
+     "training.": [
+      54
+     ],
+     "type": [
+      80
+     ],
+     "use": [
+      90,
+      111
+     ],
+     "using": [
+      25,
+      134
+     ],
+     "vector": [
+      196
+     ],
+     "versions": [
+      245
+     ],
+     "way": [
+      115
+     ],
+     "we": [
+      87,
+      141
+     ],
+     "when": [
+      206,
+      233
+     ],
+     "workflow,": [
+      219
+     ],
+     "yields": [
+      264
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I186903577"
+        ],
+        "raw_affiliation_string": "University of Luxembourg, Luxembourg, Luxembourg"
+       }
+      ],
+      "author": {
+       "display_name": "Ahmed Khanfir",
+       "id": "https://openalex.org/A5075318858",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7471-6050"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7471-6050",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "LU"
+      ],
+      "institutions": [
+       {
+        "country_code": "LU",
+        "display_name": "University of Luxembourg",
+        "id": "https://openalex.org/I186903577",
+        "lineage": [
+         "https://openalex.org/I186903577"
+        ],
+        "ror": "https://ror.org/036x5ad56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Luxembourg, Luxembourg, Luxembourg"
+      ],
+      "raw_author_name": "Ahmed Khanfir",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I186903577"
+        ],
+        "raw_affiliation_string": "University of Luxembourg, Luxembourg, Luxembourg"
+       }
+      ],
+      "author": {
+       "display_name": "Matthieu Jimenez",
+       "id": "https://openalex.org/A5101828371",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4061-1108"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4061-1108",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "LU"
+      ],
+      "institutions": [
+       {
+        "country_code": "LU",
+        "display_name": "University of Luxembourg",
+        "id": "https://openalex.org/I186903577",
+        "lineage": [
+         "https://openalex.org/I186903577"
+        ],
+        "ror": "https://ror.org/036x5ad56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Luxembourg, Luxembourg, Luxembourg"
+      ],
+      "raw_author_name": "Matthieu Jimenez",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I186903577"
+        ],
+        "raw_affiliation_string": "University of Luxembourg, Luxembourg, Luxembourg"
+       }
+      ],
+      "author": {
+       "display_name": "Mike Papadakis",
+       "id": "https://openalex.org/A5081145634",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1852-2547"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1852-2547",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "LU"
+      ],
+      "institutions": [
+       {
+        "country_code": "LU",
+        "display_name": "University of Luxembourg",
+        "id": "https://openalex.org/I186903577",
+        "lineage": [
+         "https://openalex.org/I186903577"
+        ],
+        "ror": "https://ror.org/036x5ad56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Luxembourg, Luxembourg, Luxembourg"
+      ],
+      "raw_author_name": "Mike Papadakis",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I186903577"
+        ],
+        "raw_affiliation_string": "University of Luxembourg, Luxembourg, Luxembourg"
+       }
+      ],
+      "author": {
+       "display_name": "Yves Le Traon",
+       "id": "https://openalex.org/A5040574362",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1045-4861"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1045-4861",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "LU"
+      ],
+      "institutions": [
+       {
+        "country_code": "LU",
+        "display_name": "University of Luxembourg",
+        "id": "https://openalex.org/I186903577",
+        "lineage": [
+         "https://openalex.org/I186903577"
+        ],
+        "ror": "https://ror.org/036x5ad56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Luxembourg, Luxembourg, Luxembourg"
+      ],
+      "raw_author_name": "Yves Le Traon",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/qrs57517.2022.00098",
+    "id": "https://openalex.org/W4328028680",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/qrs57517.2022.00098",
+     "id": "doi:10.1109/qrs57517.2022.00098",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/qrs57517.2022.00098",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2022 IEEE 22nd International Conference on Software Quality, Reliability and Security (QRS)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE International Conference on Software Quality, Reliability and Security (QRS)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4363608552",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "CodeBERT-nt: Code Naturalness via CodeBERT"
+   },
+   {
+    "abstract_inverted_index": {
+     "Accordingly,": [
+      59
+     ],
+     "Code": [
+      0
+     ],
+     "CodeReviewer,": [
+      120
+     ],
+     "Further": [
+      200
+     ],
+     "Furthermore,": [
+      162
+     ],
+     "In": [
+      71
+     ],
+     "It": [
+      41
+     ],
+     "Modern": [
+      19
+     ],
+     "The": [
+      184
+     ],
+     "To": [
+      111,
+      136
+     ],
+     "We": [
+      88
+     ],
+     "a": [
+      90,
+      121,
+      165
+     ],
+     "activities": [
+      22
+     ],
+     "activities,": [
+      150
+     ],
+     "aims": [
+      12
+     ],
+     "all": [
+      198
+     ],
+     "an": [
+      3
+     ],
+     "analysis": [
+      201
+     ],
+     "and": [
+      27,
+      38,
+      97,
+      116,
+      159,
+      178,
+      208,
+      222
+     ],
+     "approaches": [
+      196
+     ],
+     "assess": [
+      33
+     ],
+     "at": [
+      13
+     ],
+     "automate": [
+      66
+     ],
+     "based": [
+      169
+     ],
+     "benchmark": [
+      167
+     ],
+     "benefit": [
+      213
+     ],
+     "better": [
+      112
+     ],
+     "change": [
+      153
+     ],
+     "changes": [
+      96,
+      221
+     ],
+     "code": [
+      20,
+      55,
+      68,
+      85,
+      95,
+      98,
+      114,
+      133,
+      148,
+      152,
+      160,
+      220
+     ],
+     "codes.": [
+      18
+     ],
+     "collect": [
+      89
+     ],
+     "collected": [
+      172
+     ],
+     "comment": [
+      157
+     ],
+     "comprehensive": [
+      180
+     ],
+     "conduct": [
+      179
+     ],
+     "data": [
+      173
+     ],
+     "dataset": [
+      92,
+      168,
+      212
+     ],
+     "demand": [
+      64
+     ],
+     "demonstrate": [
+      187
+     ],
+     "developers": [
+      24,
+      45
+     ],
+     "development": [
+      8
+     ],
+     "diffs": [
+      115
+     ],
+     "essential": [
+      4
+     ],
+     "establish": [
+      164
+     ],
+     "estimation,": [
+      155
+     ],
+     "evaluate": [
+      137
+     ],
+     "even": [
+      28
+     ],
+     "experimental": [
+      185
+     ],
+     "experiments": [
+      181
+     ],
+     "factors.": [
+      40
+     ],
+     "far": [
+      49
+     ],
+     "focus": [
+      75,
+      141
+     ],
+     "for": [
+      80,
+      131,
+      174
+     ],
+     "four": [
+      126
+     ],
+     "from": [
+      100
+     ],
+     "functionality,": [
+      35
+     ],
+     "generation": [
+      158
+     ],
+     "guaranteeing": [
+      14
+     ],
+     "have": [
+      46
+     ],
+     "high-quality": [
+      166
+     ],
+     "in": [
+      62,
+      83,
+      103,
+      197
+     ],
+     "including": [
+      151
+     ],
+     "is": [
+      2,
+      61
+     ],
+     "it": [
+      11,
+      60
+     ],
+     "it.": [
+      183
+     ],
+     "key": [
+      144
+     ],
+     "languages.": [
+      110
+     ],
+     "large-scale": [
+      91
+     ],
+     "latency,": [
+      36
+     ],
+     "lifecycle": [
+      9
+     ],
+     "logic,": [
+      34
+     ],
+     "model": [
+      123,
+      190,
+      215
+     ],
+     "model,": [
+      139
+     ],
+     "most": [
+      107
+     ],
+     "much": [
+      51
+     ],
+     "multilingual": [
+      210
+     ],
+     "necessitate": [
+      23
+     ],
+     "nine": [
+      104
+     ],
+     "of": [
+      17,
+      56,
+      93,
+      105,
+      219
+     ],
+     "on": [
+      76,
+      142,
+      170,
+      182,
+      216
+     ],
+     "open-source": [
+      101
+     ],
+     "other": [
+      39
+     ],
+     "our": [
+      138,
+      171,
+      189,
+      204
+     ],
+     "out": [
+      43
+     ],
+     "outperforms": [
+      191
+     ],
+     "part": [
+      5
+     ],
+     "peers.": [
+      58
+     ],
+     "popular": [
+      108
+     ],
+     "pre-trained": [
+      122
+     ],
+     "pre-training": [
+      78,
+      127,
+      195,
+      206,
+      211
+     ],
+     "previous": [
+      193
+     ],
+     "process.": [
+      70
+     ],
+     "programming": [
+      109
+     ],
+     "programs": [
+      31
+     ],
+     "projects": [
+      102
+     ],
+     "propose": [
+      119
+     ],
+     "proposed": [
+      205
+     ],
+     "quality": [
+      16,
+      154
+     ],
+     "real-world": [
+      94
+     ],
+     "refinement.": [
+      161
+     ],
+     "related": [
+      146
+     ],
+     "research,": [
+      73
+     ],
+     "results": [
+      186
+     ],
+     "review": [
+      1,
+      21,
+      69,
+      86,
+      134,
+      149,
+      156
+     ],
+     "reviewing": [
+      53
+     ],
+     "reviews": [
+      99
+     ],
+     "reviews,": [
+      117
+     ],
+     "reviews.": [
+      223
+     ],
+     "running": [
+      29
+     ],
+     "scenario.": [
+      87,
+      135
+     ],
+     "show": [
+      202
+     ],
+     "significant": [
+      63
+     ],
+     "since": [
+      10
+     ],
+     "software": [
+      7
+     ],
+     "specifically": [
+      130
+     ],
+     "spend": [
+      48
+     ],
+     "state-of-the-art": [
+      194
+     ],
+     "style": [
+      37
+     ],
+     "tailored": [
+      129
+     ],
+     "tasks": [
+      82,
+      128,
+      145,
+      177,
+      207
+     ],
+     "tasks.": [
+      199
+     ],
+     "techniques": [
+      79
+     ],
+     "that": [
+      44,
+      124,
+      188,
+      203
+     ],
+     "the": [
+      15,
+      30,
+      54,
+      67,
+      81,
+      84,
+      106,
+      132,
+      192,
+      209,
+      214,
+      217
+     ],
+     "their": [
+      57
+     ],
+     "these": [
+      175
+     ],
+     "this": [
+      72
+     ],
+     "three": [
+      143,
+      176
+     ],
+     "time": [
+      52
+     ],
+     "to": [
+      6,
+      32,
+      47,
+      65,
+      147
+     ],
+     "too": [
+      50
+     ],
+     "turns": [
+      42
+     ],
+     "understand": [
+      113
+     ],
+     "understanding": [
+      26,
+      218
+     ],
+     "utilizes": [
+      125
+     ],
+     "utilizing": [
+      77
+     ],
+     "viewing,": [
+      25
+     ],
+     "we": [
+      74,
+      118,
+      140,
+      163
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20231570"
+        ],
+        "raw_affiliation_string": "Peking University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhiyu Li",
+       "id": "https://openalex.org/A5100390297",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8187-4177"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8187-4177",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Peking University",
+        "id": "https://openalex.org/I20231570",
+        "lineage": [
+         "https://openalex.org/I20231570"
+        ],
+        "ror": "https://ror.org/02v51f717",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Peking University, China"
+      ],
+      "raw_author_name": "Zhiyu Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research, China"
+       }
+      ],
+      "author": {
+       "display_name": "Shuai Lu",
+       "id": "https://openalex.org/A5112547849",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7466-2064"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7466-2064",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, China"
+      ],
+      "raw_author_name": "Shuai Lu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157773358"
+        ],
+        "raw_affiliation_string": "Sun Yat-sen University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Daya Guo",
+       "id": "https://openalex.org/A5060364305",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-0822-1517"
+       ],
+       "orcid": "https://orcid.org/0009-0008-0822-1517",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Sun Yat-sen University",
+        "id": "https://openalex.org/I157773358",
+        "lineage": [
+         "https://openalex.org/I157773358"
+        ],
+        "ror": "https://ror.org/0064kty71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sun Yat-sen University, China"
+      ],
+      "raw_author_name": "Daya Guo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210113369"
+        ],
+        "raw_affiliation_string": "Microsoft Research, China"
+       }
+      ],
+      "author": {
+       "display_name": "Nan Duan",
+       "id": "https://openalex.org/A5042018181",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3387-4674"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3387-4674",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Microsoft Research Asia (China)",
+        "id": "https://openalex.org/I4210113369",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4210113369"
+        ],
+        "ror": "https://ror.org/0300m5276",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, China"
+      ],
+      "raw_author_name": "Nan Duan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1316064682"
+        ],
+        "raw_affiliation_string": "LinkedIn, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Shailesh Jannu",
+       "id": "https://openalex.org/A5016911965",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "LinkedIn (United States)",
+        "id": "https://openalex.org/I1316064682",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I1316064682"
+        ],
+        "ror": "https://ror.org/02fyxhe35",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "LinkedIn, USA"
+      ],
+      "raw_author_name": "Shailesh Jannu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1316064682"
+        ],
+        "raw_affiliation_string": "LinkedIn, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Grant Jenks",
+       "id": "https://openalex.org/A5049287797",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5010-405X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5010-405X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "LinkedIn (United States)",
+        "id": "https://openalex.org/I1316064682",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I1316064682"
+        ],
+        "ror": "https://ror.org/02fyxhe35",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "LinkedIn, USA"
+      ],
+      "raw_author_name": "Grant Jenks",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1316064682"
+        ],
+        "raw_affiliation_string": "LinkedIn, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Deep Majumder",
+       "id": "https://openalex.org/A5010460013",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "LinkedIn (United States)",
+        "id": "https://openalex.org/I1316064682",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I1316064682"
+        ],
+        "ror": "https://ror.org/02fyxhe35",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "LinkedIn, USA"
+      ],
+      "raw_author_name": "Deep Majumder",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1316064682"
+        ],
+        "raw_affiliation_string": "LinkedIn, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Jared Green",
+       "id": "https://openalex.org/A5051546442",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "LinkedIn (United States)",
+        "id": "https://openalex.org/I1316064682",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I1316064682"
+        ],
+        "ror": "https://ror.org/02fyxhe35",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "LinkedIn, USA"
+      ],
+      "raw_author_name": "Jared Green",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft, USA"
+       }
+      ],
+      "author": {
+       "display_name": "A. Svyatkovskiy",
+       "id": "https://openalex.org/A5107913291",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7714-4481"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7714-4481",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft, USA"
+      ],
+      "raw_author_name": "Alexey Svyatkovskiy",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Sheng‐Yu Fu",
+       "id": "https://openalex.org/A5031659418",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-0879-4771",
+        "https://orcid.org/0000-0002-0893-2430"
+       ],
+       "orcid": "https://orcid.org/0009-0000-0879-4771",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft, USA"
+      ],
+      "raw_author_name": "Shengyu Fu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Neel Sundaresan",
+       "id": "https://openalex.org/A5085284883",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0394-7588"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0394-7588",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft, USA"
+      ],
+      "raw_author_name": "Neel Sundaresan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3540250.3549081",
+    "id": "https://openalex.org/W4308643152",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3540250.3549081",
+     "id": "doi:10.1145/3540250.3549081",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3540250.3549081",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608883",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Automating code review activities by large-scale pre-training"
+   },
+   {
+    "abstract_inverted_index": {
+     "CodeBERT": [
+      170
+     ],
+     "Further,": [
+      82
+     ],
+     "GraphCodeBERT.": [
+      172
+     ],
+     "However,": [
+      21
+     ],
+     "In": [
+      46
+     ],
+     "Our": [
+      134
+     ],
+     "RoBERTa": [
+      149
+     ],
+     "This": [
+      173
+     ],
+     "We": [
+      60,
+      101
+     ],
+     "With": [
+      0
+     ],
+     "a": [
+      26,
+      38,
+      106
+     ],
+     "above": [
+      166
+     ],
+     "adapt": [
+      34
+     ],
+     "adopted": [
+      13
+     ],
+     "algorithm": [
+      126
+     ],
+     "an": [
+      51,
+      93
+     ],
+     "and": [
+      57,
+      69,
+      111,
+      131,
+      171
+     ],
+     "apply": [
+      102
+     ],
+     "approach": [
+      52,
+      104,
+      154
+     ],
+     "as": [
+      125,
+      169
+     ],
+     "been": [
+      11,
+      43
+     ],
+     "bridge": [
+      54
+     ],
+     "classification,": [
+      127
+     ],
+     "clone": [
+      129
+     ],
+     "code": [
+      19,
+      122,
+      128,
+      132,
+      143,
+      160,
+      185
+     ],
+     "code-related": [
+      58
+     ],
+     "compared": [
+      22
+     ],
+     "costly": [
+      24
+     ],
+     "could": [
+      155
+     ],
+     "curriculum": [
+      85
+     ],
+     "data": [
+      67,
+      91
+     ],
+     "data,": [
+      144
+     ],
+     "detection,": [
+      130
+     ],
+     "diversity,": [
+      68
+     ],
+     "downstream": [
+      15,
+      66
+     ],
+     "easy-to-hard": [
+      94
+     ],
+     "effectively": [
+      33
+     ],
+     "enrich": [
+      65
+     ],
+     "equivalent": [
+      80
+     ],
+     "even": [
+      136
+     ],
+     "existing": [
+      98,
+      159
+     ],
+     "experiments": [
+      135
+     ],
+     "exploit": [
+      61
+     ],
+     "explored.": [
+      45
+     ],
+     "features": [
+      75
+     ],
+     "finding": [
+      174
+     ],
+     "fine-tune": [
+      97
+     ],
+     "fine-tuned": [
+      150,
+      163
+     ],
+     "for": [
+      17,
+      120,
+      182
+     ],
+     "from": [
+      29
+     ],
+     "fully": [
+      44
+     ],
+     "great": [
+      2
+     ],
+     "has": [
+      10,
+      41
+     ],
+     "heavy": [
+      140
+     ],
+     "help": [
+      70
+     ],
+     "how": [
+      31
+     ],
+     "improvement": [
+      183
+     ],
+     "in": [
+      92,
+      184
+     ],
+     "introduce": [
+      84
+     ],
+     "invariant": [
+      76
+     ],
+     "is": [
+      178
+     ],
+     "language": [
+      146
+     ],
+     "large-scale": [
+      27
+     ],
+     "learn": [
+      73
+     ],
+     "learning": [
+      86
+     ],
+     "lightweight": [
+      153
+     ],
+     "manner": [
+      95
+     ],
+     "model": [
+      28,
+      148
+     ],
+     "models": [
+      36,
+      56,
+      72,
+      117,
+      162
+     ],
+     "models,": [
+      6,
+      110
+     ],
+     "models.": [
+      100,
+      187
+     ],
+     "much": [
+      180
+     ],
+     "natural": [
+      145
+     ],
+     "new": [
+      39
+     ],
+     "not": [
+      42
+     ],
+     "of": [
+      4,
+      108
+     ],
+     "on": [
+      14,
+      118,
+      142,
+      164
+     ],
+     "or": [
+      157
+     ],
+     "organize": [
+      88
+     ],
+     "our": [
+      103,
+      152
+     ],
+     "outperform": [
+      114,
+      156
+     ],
+     "paper,": [
+      48
+     ],
+     "paradigm": [
+      9
+     ],
+     "pre-trained": [
+      5,
+      35,
+      55,
+      71,
+      99,
+      109,
+      147,
+      161,
+      186
+     ],
+     "pre-training": [
+      141
+     ],
+     "pretrain-then-finetune": [
+      8
+     ],
+     "propose": [
+      50
+     ],
+     "range": [
+      107
+     ],
+     "rival": [
+      158
+     ],
+     "room": [
+      181
+     ],
+     "scratch,": [
+      30
+     ],
+     "search.": [
+      133
+     ],
+     "semantic": [
+      74
+     ],
+     "semantic-preserving": [
+      62
+     ],
+     "semantically": [
+      79
+     ],
+     "show": [
+      137
+     ],
+     "significantly": [
+      113
+     ],
+     "source": [
+      18,
+      121
+     ],
+     "state-of-the-art": [
+      116
+     ],
+     "still": [
+      179
+     ],
+     "success": [
+      3
+     ],
+     "such": [
+      124,
+      168
+     ],
+     "suggests": [
+      175
+     ],
+     "task": [
+      40
+     ],
+     "tasks": [
+      16,
+      119
+     ],
+     "tasks,": [
+      167
+     ],
+     "tasks.": [
+      59
+     ],
+     "that": [
+      138,
+      176
+     ],
+     "the": [
+      1,
+      7,
+      89,
+      115,
+      165
+     ],
+     "there": [
+      177
+     ],
+     "these": [
+      78
+     ],
+     "they": [
+      112
+     ],
+     "this": [
+      47
+     ],
+     "to": [
+      23,
+      32,
+      37,
+      53,
+      64,
+      77,
+      87,
+      96,
+      105
+     ],
+     "training": [
+      25
+     ],
+     "transformation": [
+      63
+     ],
+     "transformations.": [
+      81
+     ],
+     "transformed": [
+      90
+     ],
+     "understanding,": [
+      123
+     ],
+     "understanding.": [
+      20
+     ],
+     "we": [
+      49,
+      83
+     ],
+     "widely": [
+      12
+     ],
+     "with": [
+      151
+     ],
+     "without": [
+      139
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170215575"
+        ],
+        "raw_affiliation_string": "National University of Defense Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Deze Wang",
+       "id": "https://openalex.org/A5039600551",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7935-6840"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7935-6840",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "National University of Defense Technology",
+        "id": "https://openalex.org/I170215575",
+        "lineage": [
+         "https://openalex.org/I170215575"
+        ],
+        "ror": "https://ror.org/05d2yfz11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Defense Technology, China"
+      ],
+      "raw_author_name": "Deze Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170215575"
+        ],
+        "raw_affiliation_string": "National University of Defense Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhouyang Jia",
+       "id": "https://openalex.org/A5075198725",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2533-4547"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2533-4547",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "National University of Defense Technology",
+        "id": "https://openalex.org/I170215575",
+        "lineage": [
+         "https://openalex.org/I170215575"
+        ],
+        "ror": "https://ror.org/05d2yfz11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Defense Technology, China"
+      ],
+      "raw_author_name": "Zhouyang Jia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170215575"
+        ],
+        "raw_affiliation_string": "National University of Defense Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Shanshan Li",
+       "id": "https://openalex.org/A5100656932",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0798-974X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0798-974X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "National University of Defense Technology",
+        "id": "https://openalex.org/I170215575",
+        "lineage": [
+         "https://openalex.org/I170215575"
+        ],
+        "ror": "https://ror.org/05d2yfz11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Defense Technology, China"
+      ],
+      "raw_author_name": "Shanshan Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170215575"
+        ],
+        "raw_affiliation_string": "National University of Defense Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yue Yu",
+       "id": "https://openalex.org/A5100397991",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9865-2212",
+        "https://orcid.org/0000-0001-5035-8332"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9865-2212",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "National University of Defense Technology",
+        "id": "https://openalex.org/I170215575",
+        "lineage": [
+         "https://openalex.org/I170215575"
+        ],
+        "ror": "https://ror.org/05d2yfz11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Defense Technology, China"
+      ],
+      "raw_author_name": "Yue Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I24943067"
+        ],
+        "raw_affiliation_string": "Fudan University, Shanghai, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yun Xiong",
+       "id": "https://openalex.org/A5001877137",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8575-5415"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8575-5415",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Fudan University",
+        "id": "https://openalex.org/I24943067",
+        "lineage": [
+         "https://openalex.org/I24943067"
+        ],
+        "ror": "https://ror.org/013q1eq08",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Fudan University, Shanghai, China"
+      ],
+      "raw_author_name": "Yun Xiong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170215575"
+        ],
+        "raw_affiliation_string": "National University of Defense Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Dong",
+       "id": "https://openalex.org/A5100654380",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8033-7943"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8033-7943",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "National University of Defense Technology",
+        "id": "https://openalex.org/I170215575",
+        "lineage": [
+         "https://openalex.org/I170215575"
+        ],
+        "ror": "https://ror.org/05d2yfz11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Defense Technology, China"
+      ],
+      "raw_author_name": "Wei Dong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170215575"
+        ],
+        "raw_affiliation_string": "National University of Defense Technology, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiangke Liao",
+       "id": "https://openalex.org/A5000688713",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6125-3330"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6125-3330",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "National University of Defense Technology",
+        "id": "https://openalex.org/I170215575",
+        "lineage": [
+         "https://openalex.org/I170215575"
+        ],
+        "ror": "https://ror.org/05d2yfz11",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Defense Technology, China"
+      ],
+      "raw_author_name": "Xiangke Liao",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3510003.3510062",
+    "id": "https://openalex.org/W4200633062",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3510003.3510062",
+     "id": "doi:10.1145/3510003.3510062",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3510003.3510062",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 44th International Conference on Software Engineering",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210203175",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0270-5257",
+       "1558-1225"
+      ],
+      "issn_l": "0270-5257",
+      "listed_in": [
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Bridging pre-trained models and downstream tasks for source code understanding"
+   }
+  ]
+ }
+}

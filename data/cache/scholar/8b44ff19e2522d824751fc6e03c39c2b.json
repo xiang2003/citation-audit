@@ -1,0 +1,432 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.18653/v1/2021.eacl-main.74",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 63,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.18653/v1/2021.eacl-main.74",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.18653/v1/2021.eacl-main.74"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.eacl-main.74",
+    "x_new_oql": "get works where DOI is https://doi.org/10.18653/v1/2021.eacl-main.74"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Generative": [
+      0
+     ],
+     "In": [
+      36
+     ],
+     "Interestingly,": [
+      66
+     ],
+     "Natural": [
+      60
+     ],
+     "Questions": [
+      61
+     ],
+     "This": [
+      84
+     ],
+     "TriviaQA": [
+      63
+     ],
+     "We": [
+      54
+     ],
+     "While": [
+      17
+     ],
+     "a": [
+      91
+     ],
+     "aggregate": [
+      96
+     ],
+     "and": [
+      34,
+      62,
+      97
+     ],
+     "answering": [
+      6
+     ],
+     "approach": [
+      20
+     ],
+     "are": [
+      30
+     ],
+     "be": [
+      10
+     ],
+     "benchmarks.": [
+      65
+     ],
+     "benefit": [
+      46
+     ],
+     "billions": [
+      26
+     ],
+     "can": [
+      45
+     ],
+     "combine": [
+      98
+     ],
+     "competitive,": [
+      11
+     ],
+     "containing": [
+      52
+     ],
+     "domain": [
+      4
+     ],
+     "efficiently": [
+      95
+     ],
+     "evidence": [
+      86,
+      99
+     ],
+     "evidence.": [
+      53
+     ],
+     "expensive": [
+      31
+     ],
+     "external": [
+      15
+     ],
+     "flexible": [
+      92
+     ],
+     "for": [
+      2
+     ],
+     "framework": [
+      93
+     ],
+     "from": [
+      47,
+      100
+     ],
+     "have": [
+      7
+     ],
+     "how": [
+      41
+     ],
+     "improves": [
+      76
+     ],
+     "increasing": [
+      78
+     ],
+     "investigate": [
+      40
+     ],
+     "is": [
+      85
+     ],
+     "knowledge.": [
+      16
+     ],
+     "method": [
+      74
+     ],
+     "models": [
+      1,
+      24,
+      44,
+      89
+     ],
+     "much": [
+      42
+     ],
+     "multiple": [
+      101
+     ],
+     "number": [
+      80
+     ],
+     "observe": [
+      68
+     ],
+     "obtain": [
+      55
+     ],
+     "of": [
+      27,
+      72,
+      81
+     ],
+     "offers": [
+      90
+     ],
+     "on": [
+      58
+     ],
+     "open": [
+      3,
+      64
+     ],
+     "paper,": [
+      38
+     ],
+     "parameters,": [
+      28
+     ],
+     "passages,": [
+      50
+     ],
+     "passages.": [
+      83,
+      102
+     ],
+     "performance": [
+      71
+     ],
+     "potentially": [
+      51
+     ],
+     "promising,": [
+      18
+     ],
+     "proven": [
+      8
+     ],
+     "query.": [
+      35
+     ],
+     "question": [
+      5
+     ],
+     "requires": [
+      21
+     ],
+     "resorting": [
+      13
+     ],
+     "results": [
+      57
+     ],
+     "retrieved": [
+      82
+     ],
+     "retrieving": [
+      48
+     ],
+     "sequence-to-sequence": [
+      88
+     ],
+     "significantly": [
+      75
+     ],
+     "state-of-the-art": [
+      56
+     ],
+     "text": [
+      49
+     ],
+     "that": [
+      69,
+      87
+     ],
+     "the": [
+      59,
+      70,
+      79
+     ],
+     "these": [
+      43
+     ],
+     "this": [
+      19,
+      37,
+      73
+     ],
+     "to": [
+      9,
+      14,
+      22,
+      32,
+      94
+     ],
+     "train": [
+      33
+     ],
+     "use": [
+      23
+     ],
+     "we": [
+      39,
+      67
+     ],
+     "when": [
+      77
+     ],
+     "which": [
+      29
+     ],
+     "with": [
+      25
+     ],
+     "without": [
+      12
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook"
+       }
+      ],
+      "author": {
+       "display_name": "Gautier Izacard",
+       "id": "https://openalex.org/A5007815326",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook"
+      ],
+      "raw_author_name": "Gautier Izacard",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook"
+       }
+      ],
+      "author": {
+       "display_name": "Édouard Grave",
+       "id": "https://openalex.org/A5069316249",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Facebook"
+      ],
+      "raw_author_name": "Edouard Grave",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+    "id": "https://openalex.org/W3039017601",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+     "id": "doi:10.18653/v1/2021.eacl-main.74",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4306418011",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering"
+   }
+  ]
+ }
+}

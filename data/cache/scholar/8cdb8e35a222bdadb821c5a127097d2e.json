@@ -1,0 +1,48 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Multi-stage Pretraining for Abstractive Summarization"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Neural models for abstractive summarization tend to achieve the best performance in the presence of highly specialized, summarization specific modeling add-ons such as pointer-generator, coverage-modeling, and inferencetime heuristics. We show here that pretraining can complement such modeling advancements to yield improved results in both short-form and long-form abstractive summarization using two key concepts: full-network initialization and multi-stage pretraining. Our method allows the model to transitively benefit from multiple pretraining tasks, from generic language tasks to a specialized summarization task to an even more specialized one such as bullet-based summarization. Using this approach, we demonstrate improvements of 1.05 ROUGE-L points on the Gigaword benchmark and 1.78 ROUGE-L points on the CNN/DailyMail benchmark, compared to a randomly-initialized baseline.",
+    "authors": [
+     {
+      "authorId": "7685850",
+      "name": "Sebastian Goodman"
+     },
+     {
+      "authorId": "2362534",
+      "name": "Zhenzhong Lan"
+     },
+     {
+      "authorId": "1737285",
+      "name": "Radu Soricut"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1909.10599",
+     "CorpusId": 202734593,
+     "DBLP": "journals/corr/abs-1909-10599",
+     "DOI": "10.48550/arXiv.1909.10599",
+     "MAG": "2975208275"
+    },
+    "matchScore": 194.29582,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1909.10599, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "a69541146510cb37a4056ac30cbe9b70e29ac0ac",
+    "title": "Multi-stage Pretraining for Abstractive Summarization",
+    "venue": "arXiv.org",
+    "year": 2019
+   }
+  ]
+ }
+}

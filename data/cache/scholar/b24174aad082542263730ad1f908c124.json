@@ -1,0 +1,47 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Mathematical reasoning remains a significant challenge for large language models (LLMs), despite progress in prompting techniques such as Chain-of-Thought (CoT). We present **Chain of Mathematically Annotated Thought (CoMAT)**, which enhances reasoning through two stages: *Symbolic Conversion* (converting natural language queries into symbolic form) and *Reasoning Execution* (deriving answers from symbolic representations). CoMAT operates entirely with a single LLM and without external solvers. Across four LLMs, CoMAT outperforms traditional CoT on six out of seven benchmarks, achieving gains of 4.48% on MMLU-Redux (MATH) and 4.58% on GaoKao MCQ. In addition to improved performance, CoMAT ensures faithfulness and verifiability, offering a transparent reasoning process for complex mathematical tasks",
+    "authors": [
+     {
+      "authorId": "2304953513",
+      "name": "Joshua Ong Jun Leang"
+     },
+     {
+      "authorId": "27080447",
+      "name": "Aryo Pradipta Gema"
+     },
+     {
+      "authorId": "2305359771",
+      "name": "Shay B. Cohen"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2410.10336",
+     "CorpusId": 273345869,
+     "DBLP": "journals/corr/abs-2410-10336",
+     "DOI": "10.18653/v1/2025.emnlp-main.1024"
+    },
+    "matchScore": 263.6562,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.10336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://aclanthology.org/2025.emnlp-main.1024.pdf"
+    },
+    "paperId": "d7c561960db46635d24678b171daf472fa72d9ff",
+    "title": "CoMAT: Chain of Mathematically Annotated Thought Improves Mathematical Reasoning",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2024
+   }
+  ]
+ }
+}

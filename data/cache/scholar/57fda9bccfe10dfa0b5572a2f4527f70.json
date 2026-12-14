@@ -1,0 +1,47 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Evaluating Verifiability of Generative Search Engines"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Generative search engines directly generate responses to user queries, along with in-line citations. A prerequisite trait of a trustworthy generative search engine is verifiability, i.e., systems should cite comprehensively (high citation recall; all statements are fully supported by citations) and accurately (high citation precision; every cite supports its associated statement). We conduct human evaluation to audit four popular generative search engines -- Bing Chat, NeevaAI, perplexity.ai, and YouChat -- across a diverse set of queries from a variety of sources (e.g., historical Google user queries, dynamically-collected open-ended questions on Reddit, etc.). We find that responses from existing generative search engines are fluent and appear informative, but frequently contain unsupported statements and inaccurate citations: on average, a mere 51.5% of generated sentences are fully supported by citations and only 74.5% of citations support their associated sentence. We believe that these results are concerningly low for systems that may serve as a primary tool for information-seeking users, especially given their facade of trustworthiness. We hope that our results further motivate the development of trustworthy generative search engines and help researchers and users better understand the shortcomings of existing commercial systems.",
+    "authors": [
+     {
+      "authorId": "22243769",
+      "name": "Nelson F. Liu"
+     },
+     {
+      "authorId": "2146331419",
+      "name": "Tianyi Zhang"
+     },
+     {
+      "authorId": "145419642",
+      "name": "Percy Liang"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2304.09848",
+     "CorpusId": 258212854,
+     "DBLP": "journals/corr/abs-2304-09848",
+     "DOI": "10.48550/arXiv.2304.09848"
+    },
+    "matchScore": 193.67801,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.09848, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": "http://arxiv.org/pdf/2304.09848"
+    },
+    "paperId": "e03dc5bd72bea7d1db03de380d4c43b7e610fbee",
+    "title": "Evaluating Verifiability in Generative Search Engines",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023
+   }
+  ]
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.18653/v1/2021.acl-long.353",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 20,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.18653/v1/2021.acl-long.353",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.18653/v1/2021.acl-long.353"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.acl-long.353",
+    "x_new_oql": "get works where DOI is https://doi.org/10.18653/v1/2021.acl-long.353"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "0.1%": [
+      110
+     ],
+     "BART": [
+      101
+     ],
+     "Fine-tuning": [
+      0
+     ],
+     "GPT-2": [
+      95
+     ],
+     "However,": [
+      15
+     ],
+     "In": [
+      33
+     ],
+     "Prefix-tuning": [
+      69
+     ],
+     "We": [
+      91,
+      104
+     ],
+     "a": [
+      27,
+      39,
+      58
+     ],
+     "all": [
+      18
+     ],
+     "allowing": [
+      77
+     ],
+     "alternative": [
+      41
+     ],
+     "and": [
+      23,
+      55,
+      99,
+      128
+     ],
+     "apply": [
+      92
+     ],
+     "are": [
+      136
+     ],
+     "as": [
+      85
+     ],
+     "attend": [
+      81
+     ],
+     "better": [
+      130
+     ],
+     "by": [
+      107
+     ],
+     "call": [
+      66
+     ],
+     "comparable": [
+      116
+     ],
+     "continuous": [
+      61
+     ],
+     "copy": [
+      29
+     ],
+     "data": [
+      121
+     ],
+     "de": [
+      3
+     ],
+     "downstream": [
+      13
+     ],
+     "draws": [
+      70
+     ],
+     "during": [
+      138
+     ],
+     "each": [
+      31
+     ],
+     "examples": [
+      132
+     ],
+     "extrapolates": [
+      129
+     ],
+     "facto": [
+      4
+     ],
+     "fine-tuning": [
+      16,
+      43,
+      124
+     ],
+     "for": [
+      12,
+      30,
+      44,
+      74,
+      96,
+      102
+     ],
+     "from": [
+      72
+     ],
+     "frozen": [
+      54
+     ],
+     "full": [
+      28,
+      120
+     ],
+     "generation": [
+      47,
+      98
+     ],
+     "if": [
+      86
+     ],
+     "in": [
+      118,
+      125
+     ],
+     "inspiration": [
+      71
+     ],
+     "instead": [
+      56
+     ],
+     "is": [
+      1
+     ],
+     "it": [
+      87
+     ],
+     "keeps": [
+      50
+     ],
+     "language": [
+      10,
+      20,
+      46,
+      51,
+      75
+     ],
+     "large": [
+      8
+     ],
+     "learning": [
+      108
+     ],
+     "leveraging": [
+      7
+     ],
+     "lightweight": [
+      40
+     ],
+     "low-data": [
+      126
+     ],
+     "model": [
+      21,
+      52
+     ],
+     "models": [
+      11
+     ],
+     "models,": [
+      76
+     ],
+     "modifies": [
+      17
+     ],
+     "natural": [
+      45
+     ],
+     "necessitates": [
+      25
+     ],
+     "obtains": [
+      115
+     ],
+     "of": [
+      6,
+      60,
+      111
+     ],
+     "only": [
+      109
+     ],
+     "optimizes": [
+      57
+     ],
+     "outperforms": [
+      123
+     ],
+     "paper,": [
+      35
+     ],
+     "parameters": [
+      22,
+      53
+     ],
+     "parameters,": [
+      113
+     ],
+     "performance": [
+      117
+     ],
+     "prefix": [
+      84
+     ],
+     "prefix-tuning": [
+      93,
+      114
+     ],
+     "prefix-tuning,": [
+      38
+     ],
+     "prefix.": [
+      68
+     ],
+     "pretrained": [
+      9
+     ],
+     "prompting": [
+      73
+     ],
+     "propose": [
+      37
+     ],
+     "sequence": [
+      59
+     ],
+     "setting,": [
+      122
+     ],
+     "settings,": [
+      127
+     ],
+     "show": [
+      105
+     ],
+     "storing": [
+      26
+     ],
+     "subsequent": [
+      78
+     ],
+     "summarization.": [
+      103
+     ],
+     "table-to-text": [
+      97
+     ],
+     "task-specific": [
+      62
+     ],
+     "task.": [
+      32
+     ],
+     "tasks,": [
+      48
+     ],
+     "tasks.": [
+      14
+     ],
+     "that": [
+      106,
+      135
+     ],
+     "the": [
+      2,
+      19,
+      67,
+      112,
+      119
+     ],
+     "therefore": [
+      24
+     ],
+     "this": [
+      34,
+      83
+     ],
+     "to": [
+      42,
+      80,
+      82,
+      94,
+      100,
+      131
+     ],
+     "tokens": [
+      79
+     ],
+     "tokens”.": [
+      90
+     ],
+     "topics": [
+      134
+     ],
+     "training.": [
+      139
+     ],
+     "unseen": [
+      137
+     ],
+     "vectors,": [
+      63
+     ],
+     "way": [
+      5
+     ],
+     "we": [
+      36,
+      65
+     ],
+     "were": [
+      88
+     ],
+     "which": [
+      49,
+      64
+     ],
+     "with": [
+      133
+     ],
+     "“virtual": [
+      89
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Xiang Lisa Li",
+       "id": "https://openalex.org/A5041701394",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Stanford University"
+      ],
+      "raw_author_name": "Xiang Lisa Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Percy Liang",
+       "id": "https://openalex.org/A5025255782",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0458-6139"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0458-6139",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Stanford University"
+      ],
+      "raw_author_name": "Percy Liang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.acl-long.353",
+    "id": "https://openalex.org/W3174770825",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.acl-long.353",
+     "id": "doi:10.18653/v1/2021.acl-long.353",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.acl-long.353",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2021.acl-long.353.pdf",
+     "raw_source_name": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": null,
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation"
+   }
+  ]
+ }
+}

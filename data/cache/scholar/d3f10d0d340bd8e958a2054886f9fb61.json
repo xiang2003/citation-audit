@@ -1,0 +1,4655 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "CodeGen: A Large-Scale Code Generation Model",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 3219,
+   "db_response_time_ms": 69,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (CodeGen: A Large-Scale Code Generation Model) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "CodeGen: A Large-Scale Code Generation Model"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:CodeGen: A Large-Scale Code Generation Model&per_page=5",
+    "x_new_oql": "get works with (CodeGen: A Large-Scale Code Generation Model) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(MTPB),": [
+      137
+     ],
+     "115": [
+      140
+     ],
+     "16.1B": [
+      63
+     ],
+     "Benchmark": [
+      136
+     ],
+     "CODEGEN": [
+      161
+     ],
+     "CODEGEN,": [
+      66
+     ],
+     "HumanEval.": [
+      105
+     ],
+     "JAXFORMER": [
+      181
+     ],
+     "JAXFORMER.": [
+      80
+     ],
+     "MTPB": [
+      153
+     ],
+     "Multi-Turn": [
+      134
+     ],
+     "Our": [
+      150
+     ],
+     "Program": [
+      0
+     ],
+     "Programming": [
+      135
+     ],
+     "Python": [
+      101
+     ],
+     "The": [
+      24
+     ],
+     "To": [
+      48,
+      126
+     ],
+     "We": [
+      81,
+      106,
+      176
+     ],
+     "a": [
+      5,
+      9,
+      12,
+      55,
+      116,
+      173
+     ],
+     "access": [
+      44
+     ],
+     "advances": [
+      30
+     ],
+     "an": [
+      131
+     ],
+     "analysis": [
+      151
+     ],
+     "and": [
+      40,
+      53,
+      70,
+      74,
+      182
+     ],
+     "are": [
+      145
+     ],
+     "as": [
+      8,
+      172,
+      186
+     ],
+     "available": [
+      185
+     ],
+     "benchmark,": [
+      133
+     ],
+     "by": [
+      89
+     ],
+     "called": [
+      65
+     ],
+     "checkpoints": [
+      184
+     ],
+     "code": [
+      102
+     ],
+     "competitive": [
+      94
+     ],
+     "computer": [
+      6
+     ],
+     "consisting": [
+      138
+     ],
+     "construct": [
+      130
+     ],
+     "contribution:": [
+      189
+     ],
+     "data": [
+      41
+     ],
+     "data,": [
+      73
+     ],
+     "democratize": [
+      49
+     ],
+     "demonstrating": [
+      90
+     ],
+     "descriptions.": [
+      23
+     ],
+     "diverse": [
+      141
+     ],
+     "end,": [
+      128
+     ],
+     "examples": [
+      19
+     ],
+     "expressed": [
+      16
+     ],
+     "factorized": [
+      120,
+      146
+     ],
+     "family": [
+      56
+     ],
+     "fashion": [
+      164
+     ],
+     "for": [
+      33,
+      112
+     ],
+     "further": [
+      107
+     ],
+     "generate": [
+      4
+     ],
+     "generation": [
+      103
+     ],
+     "given": [
+      13
+     ],
+     "https://github.com/salesforce/CodeGen.": [
+      190
+     ],
+     "impede": [
+      42
+     ],
+     "improves": [
+      166
+     ],
+     "in": [
+      162
+     ],
+     "input-output": [
+      18
+     ],
+     "intent": [
+      158
+     ],
+     "into": [
+      121,
+      147
+     ],
+     "investigate": [
+      108
+     ],
+     "is": [
+      93,
+      119
+     ],
+     "it": [
+      92
+     ],
+     "language": [
+      22,
+      28,
+      59,
+      69,
+      72
+     ],
+     "large": [
+      27,
+      58
+     ],
+     "library": [
+      79,
+      180
+     ],
+     "limited": [
+      37
+     ],
+     "make": [
+      177
+     ],
+     "model": [
+      88,
+      183
+     ],
+     "models": [
+      29,
+      60
+     ],
+     "models.": [
+      47
+     ],
+     "multi-step": [
+      110
+     ],
+     "multi-turn": [
+      148,
+      163
+     ],
+     "multiple": [
+      122
+     ],
+     "natural": [
+      21,
+      68
+     ],
+     "of": [
+      26,
+      57,
+      85,
+      139
+     ],
+     "on": [
+      67,
+      99,
+      104,
+      152
+     ],
+     "open": [
+      43,
+      75,
+      132,
+      187
+     ],
+     "or": [
+      20
+     ],
+     "over": [
+      169
+     ],
+     "paradigm": [
+      111
+     ],
+     "parameters,": [
+      64
+     ],
+     "prevalence": [
+      25
+     ],
+     "previous": [
+      97
+     ],
+     "problem": [
+      14,
+      142
+     ],
+     "program": [
+      7,
+      34,
+      113,
+      118,
+      167
+     ],
+     "programming": [
+      71
+     ],
+     "prompts": [
+      123
+     ],
+     "prompts.": [
+      149
+     ],
+     "provided": [
+      159,
+      171
+     ],
+     "release": [
+      54
+     ],
+     "resources": [
+      39
+     ],
+     "same": [
+      157
+     ],
+     "sets": [
+      143
+     ],
+     "show": [
+      82
+     ],
+     "shows": [
+      154
+     ],
+     "significantly": [
+      165
+     ],
+     "single": [
+      117,
+      174
+     ],
+     "solution": [
+      10
+     ],
+     "source": [
+      76,
+      188
+     ],
+     "specification,": [
+      15
+     ],
+     "specifying": [
+      124
+     ],
+     "state-of-the-art": [
+      32,
+      98
+     ],
+     "strives": [
+      2
+     ],
+     "subproblems.": [
+      125
+     ],
+     "such": [
+      46
+     ],
+     "synthesis": [
+      1,
+      168
+     ],
+     "synthesis,": [
+      35,
+      114
+     ],
+     "that": [
+      91,
+      144,
+      155,
+      170
+     ],
+     "the": [
+      31,
+      77,
+      83,
+      86,
+      96,
+      109,
+      156,
+      178
+     ],
+     "this": [
+      127
+     ],
+     "this,": [
+      50
+     ],
+     "though": [
+      36
+     ],
+     "to": [
+      3,
+      11,
+      45,
+      62,
+      160
+     ],
+     "train": [
+      52
+     ],
+     "trained": [
+      87
+     ],
+     "training": [
+      38,
+      78,
+      179
+     ],
+     "turn.": [
+      175
+     ],
+     "up": [
+      61
+     ],
+     "utility": [
+      84
+     ],
+     "we": [
+      51,
+      129
+     ],
+     "where": [
+      115
+     ],
+     "with": [
+      17,
+      95
+     ],
+     "zero-shot": [
+      100
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Erik Nijkamp",
+       "id": "https://openalex.org/A5081408444",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Nijkamp, Erik",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Bo Pang",
+       "id": "https://openalex.org/A5058655480",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4359-2937",
+        "https://orcid.org/0009-0006-6354-6766"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4359-2937",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Pang, Bo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Hayashi, Hiroaki",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Hayashi, Hiroaki",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Lifu Tu",
+       "id": "https://openalex.org/A5020349176",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Tu, Lifu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Huan Wang",
+       "id": "https://openalex.org/A5047123961",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9688-6242"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9688-6242",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Wang, Huan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Yingbo Zhou",
+       "id": "https://openalex.org/A5040821130",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6034-9667"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6034-9667",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Zhou, Yingbo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Silvio Savarese",
+       "id": "https://openalex.org/A5042646536",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Savarese, Silvio",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210155268"
+        ],
+        "raw_affiliation_string": "Salesforce Research"
+       }
+      ],
+      "author": {
+       "display_name": "Caiming Xiong",
+       "id": "https://openalex.org/A5032046813",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0349-8628"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0349-8628",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Salesforce (United States)",
+        "id": "https://openalex.org/I4210155268",
+        "lineage": [
+         "https://openalex.org/I4210155268"
+        ],
+        "ror": "https://ror.org/057315g56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Salesforce Research"
+      ],
+      "raw_author_name": "Xiong, Caiming",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2203.13474",
+    "id": "https://openalex.org/W4226485558",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2023/iaYcJKpY2B_",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=iaYcJKpY2B_",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2023",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis"
+   },
+   {
+    "abstract_inverted_index": {
+     "18": [
+      100,
+      118
+     ],
+     "Although": [
+      16
+     ],
+     "CodeGen": [
+      147
+     ],
+     "Codex": [
+      145,
+      154
+     ],
+     "Finally,": [
+      190
+     ],
+     "HumanEval": [
+      110
+     ],
+     "InCoder": [
+      149
+     ],
+     "Large": [
+      0
+     ],
+     "MBPP": [
+      114
+     ],
+     "MultiPL-E": [
+      90,
+      106,
+      174,
+      192
+     ],
+     "MultiPL-E,": [
+      66
+     ],
+     "Python": [
+      95,
+      162
+     ],
+     "Python,": [
+      47
+     ],
+     "The": [
+      38,
+      167
+     ],
+     "Using": [
+      129
+     ],
+     "We": [
+      64,
+      79,
+      104,
+      151
+     ],
+     "[1]": [
+      112
+     ],
+     "[1],": [
+      146
+     ],
+     "[2]": [
+      116
+     ],
+     "[3]and": [
+      148
+     ],
+     "[4].": [
+      150
+     ],
+     "a": [
+      67,
+      122
+     ],
+     "ability": [
+      6
+     ],
+     "additional": [
+      101
+     ],
+     "allow": [
+      175
+     ],
+     "and": [
+      12,
+      113,
+      127,
+      184,
+      206,
+      216
+     ],
+     "approach": [
+      193
+     ],
+     "are": [
+      21,
+      30,
+      35
+     ],
+     "benchmark": [
+      87,
+      111,
+      115
+     ],
+     "benchmarks": [
+      33,
+      44,
+      75,
+      98,
+      198
+     ],
+     "benchmarks,": [
+      133,
+      215
+     ],
+     "both": [
+      9,
+      204
+     ],
+     "by": [
+      88
+     ],
+     "code": [
+      18,
+      42,
+      56,
+      73,
+      85,
+      96,
+      142,
+      196
+     ],
+     "compiling": [
+      195
+     ],
+     "contemporary": [
+      17
+     ],
+     "corpora": [
+      24
+     ],
+     "create": [
+      80
+     ],
+     "demonstrated": [
+      4
+     ],
+     "encompass": [
+      121
+     ],
+     "evaluate": [
+      135,
+      212
+     ],
+     "even": [
+      157
+     ],
+     "evidence": [
+      53
+     ],
+     "exceeds": [
+      158
+     ],
+     "explore": [
+      178
+     ],
+     "extend": [
+      108
+     ],
+     "extensible,": [
+      207
+     ],
+     "features": [
+      186
+     ],
+     "find": [
+      152
+     ],
+     "first": [
+      82
+     ],
+     "for": [
+      69,
+      163
+     ],
+     "frequency": [
+      183
+     ],
+     "generate": [
+      8
+     ],
+     "generation": [
+      19,
+      43,
+      57,
+      74,
+      86,
+      97,
+      143,
+      197
+     ],
+     "have": [
+      3
+     ],
+     "how": [
+      55
+     ],
+     "impact": [
+      180
+     ],
+     "in": [
+      173
+     ],
+     "is": [
+      50,
+      203
+     ],
+     "it": [
+      209
+     ],
+     "its": [
+      159
+     ],
+     "language": [
+      1,
+      11,
+      14,
+      182,
+      185
+     ],
+     "languages": [
+      119,
+      171,
+      202
+     ],
+     "languages,": [
+      28
+     ],
+     "languages.": [
+      63,
+      78,
+      103,
+      166,
+      217
+     ],
+     "little": [
+      51
+     ],
+     "making": [
+      208
+     ],
+     "massively": [
+      83
+     ],
+     "matches": [
+      155
+     ],
+     "model": [
+      188
+     ],
+     "models": [
+      2,
+      20,
+      58
+     ],
+     "models,": [
+      214
+     ],
+     "models:": [
+      144
+     ],
+     "monolingual.": [
+      37
+     ],
+     "most": [
+      39
+     ],
+     "multi-language": [
+      137
+     ],
+     "multilingual": [
+      84
+     ],
+     "natural": [
+      10
+     ],
+     "new": [
+      77,
+      131,
+      200,
+      213
+     ],
+     "of": [
+      54,
+      124,
+      139,
+      169,
+      181,
+      194
+     ],
+     "on": [
+      23,
+      60,
+      161,
+      187
+     ],
+     "only": [
+      45
+     ],
+     "or": [
+      156
+     ],
+     "other": [
+      61,
+      165
+     ],
+     "paradigms": [
+      126
+     ],
+     "parallel": [
+      132
+     ],
+     "perform": [
+      59
+     ],
+     "performance": [
+      138,
+      160
+     ],
+     "performance.": [
+      189
+     ],
+     "popular": [
+      94
+     ],
+     "popularity.": [
+      128
+     ],
+     "programming": [
+      13,
+      27,
+      62,
+      102,
+      125,
+      170,
+      201
+     ],
+     "propose": [
+      65
+     ],
+     "quantitative": [
+      52
+     ],
+     "range": [
+      123,
+      168
+     ],
+     "represented": [
+      172
+     ],
+     "scalable": [
+      205
+     ],
+     "several": [
+      26,
+      164
+     ],
+     "so": [
+      48
+     ],
+     "state-of-the-art": [
+      141
+     ],
+     "straightforward": [
+      210
+     ],
+     "system": [
+      68
+     ],
+     "target": [
+      46
+     ],
+     "test-driven": [
+      72
+     ],
+     "tested": [
+      31
+     ],
+     "text.": [
+      15
+     ],
+     "that": [
+      34,
+      120,
+      153
+     ],
+     "the": [
+      5,
+      81,
+      109,
+      136,
+      179,
+      191
+     ],
+     "there": [
+      49
+     ],
+     "these": [
+      130
+     ],
+     "they": [
+      29
+     ],
+     "three": [
+      140
+     ],
+     "to": [
+      7,
+      76,
+      91,
+      99,
+      107,
+      117,
+      177,
+      199,
+      211
+     ],
+     "trained": [
+      22
+     ],
+     "translate": [
+      92
+     ],
+     "translating": [
+      70
+     ],
+     "two": [
+      93
+     ],
+     "typically": [
+      36
+     ],
+     "unit": [
+      71
+     ],
+     "us": [
+      176
+     ],
+     "use": [
+      105
+     ],
+     "used": [
+      41
+     ],
+     "using": [
+      32,
+      89
+     ],
+     "we": [
+      134
+     ],
+     "widely": [
+      40
+     ],
+     "with": [
+      25
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Federico Cassano",
+       "id": "https://openalex.org/A5061118771",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9318-7454"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9318-7454",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "Federico Cassano",
+      "raw_orcid": "https://orcid.org/0000-0002-9318-7454"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "John Gouwar",
+       "id": "https://openalex.org/A5002038171",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0494-7245"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0494-7245",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "John Gouwar",
+      "raw_orcid": "https://orcid.org/0000-0003-0494-7245"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Hanover High School, Hanover, NH, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Daniel Nguyen",
+       "id": "https://openalex.org/A5101711261",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4609-0844"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4609-0844",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hanover High School, Hanover, NH, USA"
+      ],
+      "raw_author_name": "Daniel Nguyen",
+      "raw_orcid": "https://orcid.org/0000-0002-4609-0844"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I189731429"
+        ],
+        "raw_affiliation_string": "Computer Science, Wellesley College, Wellesley, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Sydney Nguyen",
+       "id": null,
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7053-699X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7053-699X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Wellesley College",
+        "id": "https://openalex.org/I189731429",
+        "lineage": [
+         "https://openalex.org/I189731429"
+        ],
+        "ror": "https://ror.org/01srpnj69",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Wellesley College, Wellesley, MA, USA"
+      ],
+      "raw_author_name": "Sydney Nguyen",
+      "raw_orcid": "https://orcid.org/0000-0002-7053-699X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Luna Phipps-Costin",
+       "id": "https://openalex.org/A5085474894",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-4398-6987"
+       ],
+       "orcid": "https://orcid.org/0009-0001-4398-6987",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "Luna Phipps-Costin",
+      "raw_orcid": "https://orcid.org/0009-0001-4398-6987"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Donald Pinckney",
+       "id": "https://openalex.org/A5021568199",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8612-5178"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8612-5178",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "Donald Pinckney",
+      "raw_orcid": "https://orcid.org/0000-0001-8612-5178"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Ming‐Ho Yee",
+       "id": "https://openalex.org/A5056054051",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8008-8481"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8008-8481",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "Ming-Ho Yee",
+      "raw_orcid": "https://orcid.org/0000-0002-8008-8481"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Yangtian Zi",
+       "id": "https://openalex.org/A5018675797",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2606-3280"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2606-3280",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "Yangtian Zi",
+      "raw_orcid": "https://orcid.org/0000-0003-2606-3280"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I189731429"
+        ],
+        "raw_affiliation_string": "Computer Science, Wellesley College, Wellesley, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Carolyn Jane Anderson",
+       "id": "https://openalex.org/A5075492610",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5717-4210"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5717-4210",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Wellesley College",
+        "id": "https://openalex.org/I189731429",
+        "lineage": [
+         "https://openalex.org/I189731429"
+        ],
+        "ror": "https://ror.org/01srpnj69",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Wellesley College, Wellesley, MA, USA"
+      ],
+      "raw_author_name": "Carolyn Jane Anderson",
+      "raw_orcid": "https://orcid.org/0000-0001-5717-4210"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I70571728"
+        ],
+        "raw_affiliation_string": "Computer Science, Oberlin College, Oberlin, OH, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Molly Q Feldman",
+       "id": "https://openalex.org/A5010858670",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5222-7720"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5222-7720",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Oberlin College",
+        "id": "https://openalex.org/I70571728",
+        "lineage": [
+         "https://openalex.org/I70571728"
+        ],
+        "ror": "https://ror.org/05ac26z88",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Oberlin College, Oberlin, OH, USA"
+      ],
+      "raw_author_name": "Molly Q Feldman",
+      "raw_orcid": "https://orcid.org/0000-0002-5222-7720"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Computer Science, Northeastern University, Boston, MA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Arjun Guha",
+       "id": "https://openalex.org/A5044042294",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7493-3271"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7493-3271",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Northeastern University, Boston, MA, USA"
+      ],
+      "raw_author_name": "Arjun Guha",
+      "raw_orcid": "https://orcid.org/0000-0002-7493-3271"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I108468826"
+        ],
+        "raw_affiliation_string": "Computer Science, Stevens Institute of Technology, Hoboken, NJ, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Michael Greenberg",
+       "id": "https://openalex.org/A5075185353",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0014-7670"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0014-7670",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stevens Institute of Technology",
+        "id": "https://openalex.org/I108468826",
+        "lineage": [
+         "https://openalex.org/I108468826"
+        ],
+        "ror": "https://ror.org/02z43xh36",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science, Stevens Institute of Technology, Hoboken, NJ, USA"
+      ],
+      "raw_author_name": "Michael Greenberg",
+      "raw_orcid": "https://orcid.org/0000-0003-0014-7670"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Research, Redmond, WA, USA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Research in Software Engineering, Microsoft Research, Redmond, WA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Abhinav Jangda",
+       "id": "https://openalex.org/A5034240415",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4849-6776"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4849-6776",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research, Redmond, WA, USA",
+       "Research in Software Engineering, Microsoft Research, Redmond, WA, USA"
+      ],
+      "raw_author_name": "Abhinav Jangda",
+      "raw_orcid": "https://orcid.org/0000-0002-4849-6776"
+     }
+    ],
+    "doi": "https://doi.org/10.1109/tse.2023.3267446",
+    "id": "https://openalex.org/W4366204357",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/tse.2023.3267446",
+     "id": "doi:10.1109/tse.2023.3267446",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/tse.2023.3267446",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ieeexplore.ieee.org/ielx7/32/4359463/10103177.pdf",
+     "raw_source_name": "IEEE Transactions on Software Engineering",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "IEEE Transactions on Software Engineering",
+      "host_organization": "https://openalex.org/P4310320439",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320439",
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "IEEE Computer Society",
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "IEEE Computer Society",
+      "id": "https://openalex.org/S8351582",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0098-5589",
+       "1939-3520",
+       "2326-3881"
+      ],
+      "issn_l": "0098-5589",
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-a",
+       "cwts-core",
+       "dongbi-a",
+       "fnege-3",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "MultiPL-E: A Scalable and Polyglot Approach to Benchmarking Neural Code Generation"
+   },
+   {
+    "abstract_inverted_index": {
+     "10": [
+      19
+     ],
+     "Furthermore,": [
+      102
+     ],
+     "HumanEval,": [
+      12
+     ],
+     "MBXP": [
+      9
+     ],
+     "MathQA-X.": [
+      14
+     ],
+     "Multilingual": [
+      11
+     ],
+     "Overall,": [
+      137
+     ],
+     "Python": [
+      39
+     ],
+     "These": [
+      15
+     ],
+     "Using": [
+      49
+     ],
+     "We": [
+      0,
+      154
+     ],
+     "a": [
+      26,
+      64,
+      141,
+      145
+     ],
+     "abilities": [
+      97
+     ],
+     "abilities.": [
+      153
+     ],
+     "ability": [
+      70,
+      84
+     ],
+     "able": [
+      54
+     ],
+     "advantages": [
+      77
+     ],
+     "and": [
+      10,
+      13,
+      22,
+      33,
+      67,
+      94,
+      159
+     ],
+     "are": [
+      23,
+      53
+     ],
+     "as": [
+      130
+     ],
+     "assess": [
+      56
+     ],
+     "at": [
+      161
+     ],
+     "be": [
+      123
+     ],
+     "benchmarks": [
+      3,
+      139
+     ],
+     "benchmarks,": [
+      51
+     ],
+     "bootstrapping": [
+      112
+     ],
+     "can": [
+      122
+     ],
+     "canonical": [
+      116
+     ],
+     "cases": [
+      35
+     ],
+     "code": [
+      6,
+      60,
+      106,
+      131,
+      151,
+      158
+     ],
+     "code-related": [
+      127
+     ],
+     "conversion": [
+      28
+     ],
+     "corresponding": [
+      43
+     ],
+     "cover": [
+      17
+     ],
+     "data": [
+      44
+     ],
+     "datasets": [
+      16,
+      40,
+      160
+     ],
+     "deeper": [
+      146
+     ],
+     "discovered": [
+      68
+     ],
+     "evaluation": [
+      5
+     ],
+     "evaluations": [
+      128
+     ],
+     "even": [
+      98
+     ],
+     "fashion,": [
+      66
+     ],
+     "few-shot": [
+      86
+     ],
+     "for": [
+      125
+     ],
+     "framework": [
+      29
+     ],
+     "from": [
+      36
+     ],
+     "generalization": [
+      69
+     ],
+     "generated": [
+      24
+     ],
+     "generation": [
+      7,
+      61,
+      107,
+      152
+     ],
+     "https://github.com/amazon-research/mxeval.": [
+      162
+     ],
+     "in": [
+      45,
+      63,
+      118
+     ],
+     "insertion,": [
+      132
+     ],
+     "into": [
+      41
+     ],
+     "language": [
+      72,
+      149
+     ],
+     "language.": [
+      48
+     ],
+     "languages": [
+      21
+     ],
+     "languages,": [
+      76,
+      93,
+      120
+     ],
+     "large-scale": [
+      111
+     ],
+     "model": [
+      91,
+      108
+     ],
+     "models": [
+      62,
+      73,
+      80
+     ],
+     "models'": [
+      150
+     ],
+     "models:": [
+      8
+     ],
+     "mono-lingual": [
+      100
+     ],
+     "mono-lingual,": [
+      82
+     ],
+     "multi-lingual": [
+      65,
+      79
+     ],
+     "new": [
+      2,
+      92
+     ],
+     "obtain": [
+      114
+     ],
+     "of": [
+      59,
+      71,
+      78,
+      85,
+      148
+     ],
+     "on": [
+      4,
+      74,
+      99
+     ],
+     "or": [
+      134
+     ],
+     "original": [
+      38
+     ],
+     "other": [
+      126
+     ],
+     "our": [
+      105,
+      138,
+      157
+     ],
+     "out-of-domain": [
+      75
+     ],
+     "over": [
+      18,
+      81
+     ],
+     "perform": [
+      110
+     ],
+     "performance": [
+      58
+     ],
+     "present": [
+      1
+     ],
+     "programming": [
+      20
+     ],
+     "prompting": [
+      87
+     ],
+     "prompts": [
+      32
+     ],
+     "publicly": [
+      155
+     ],
+     "release": [
+      156
+     ],
+     "represents": [
+      140
+     ],
+     "robustness,": [
+      133
+     ],
+     "scalable": [
+      27
+     ],
+     "settings.": [
+      101
+     ],
+     "several": [
+      119
+     ],
+     "significant": [
+      142
+     ],
+     "solutions": [
+      117
+     ],
+     "step": [
+      143
+     ],
+     "such": [
+      129
+     ],
+     "summarization": [
+      135
+     ],
+     "synthetic": [
+      115
+     ],
+     "target": [
+      47
+     ],
+     "tasks.": [
+      136
+     ],
+     "teach": [
+      89
+     ],
+     "test": [
+      34
+     ],
+     "that": [
+      30
+     ],
+     "the": [
+      37,
+      42,
+      46,
+      57,
+      83,
+      90
+     ],
+     "these": [
+      50
+     ],
+     "to": [
+      55,
+      88,
+      109,
+      113
+     ],
+     "towards": [
+      144
+     ],
+     "translation": [
+      96
+     ],
+     "transpiles": [
+      31
+     ],
+     "understanding": [
+      147
+     ],
+     "use": [
+      104
+     ],
+     "used": [
+      124
+     ],
+     "using": [
+      25
+     ],
+     "we": [
+      52,
+      103
+     ],
+     "which": [
+      121
+     ],
+     "zero-shot": [
+      95
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Ben Athiwaratkun",
+       "id": "https://openalex.org/A5013502032",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2009-496X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2009-496X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Athiwaratkun, Ben",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Sanjay Krishna Gouda",
+       "id": "https://openalex.org/A5016513062",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Gouda, Sanjay Krishna",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Zijian Wang",
+       "id": "https://openalex.org/A5107249140",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4368-5092"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4368-5092",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Wang, Zijian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaopeng Li",
+       "id": "https://openalex.org/A5026532411",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4916-1131"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4916-1131",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Li, Xiaopeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Yuchen Tian",
+       "id": "https://openalex.org/A5101210809",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-4952-721X"
+       ],
+       "orcid": "https://orcid.org/0009-0002-4952-721X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Tian, Yuchen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Tan, Ming",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Tan, Ming",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Wasi Uddin Ahmad",
+       "id": "https://openalex.org/A5103968040",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8171-9583"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8171-9583",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Ahmad, Wasi Uddin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Shiqi Wang",
+       "id": "https://openalex.org/A5100385180",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5369-884X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5369-884X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Wang, Shiqi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Qing Sun",
+       "id": "https://openalex.org/A5100427493",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5158-1106"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5158-1106",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Sun, Qing",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Mingyue Shang",
+       "id": "https://openalex.org/A5052835344",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-6523-3516"
+       ],
+       "orcid": "https://orcid.org/0009-0000-6523-3516",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Shang, Mingyue",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Sujan K. Gonugondla",
+       "id": "https://openalex.org/A5030673462",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4743-6461"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4743-6461",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Gonugondla, Sujan Kumar",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Hantian Ding",
+       "id": "https://openalex.org/A5059197338",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Ding, Hantian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Varun Kumar",
+       "id": "https://openalex.org/A5100432990",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-3961-8439"
+       ],
+       "orcid": "https://orcid.org/0009-0000-3961-8439",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Kumar, Varun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Nathan Fulton",
+       "id": "https://openalex.org/A5069329835",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4172-7631"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4172-7631",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Fulton, Nathan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Farahani, Arash",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Farahani, Arash",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Siddhartha Jain",
+       "id": "https://openalex.org/A5103921447",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-3845-6478"
+       ],
+       "orcid": "https://orcid.org/0009-0006-3845-6478",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Jain, Siddhartha",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Robert A. Giaquinto",
+       "id": "https://openalex.org/A5053215509",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Giaquinto, Robert",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Haifeng Qian",
+       "id": "https://openalex.org/A5066647898",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7189-6903"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7189-6903",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Qian, Haifeng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Murali Krishna Ramanathan",
+       "id": "https://openalex.org/A5107242862",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6568-017X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6568-017X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Ramanathan, Murali Krishna",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Ramesh M. Nallapati",
+       "id": "https://openalex.org/A5109250040",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Nallapati, Ramesh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Baishakhi Ray",
+       "id": "https://openalex.org/A5064541855",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3406-5235"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3406-5235",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Ray, Baishakhi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Parminder Bhatia",
+       "id": "https://openalex.org/A5077875900",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0038-5081"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0038-5081",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Bhatia, Parminder",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Sudipta Sengupta",
+       "id": "https://openalex.org/A5091546931",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-6331-9524"
+       ],
+       "orcid": "https://orcid.org/0009-0001-6331-9524",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Sengupta, Sudipta",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Dan Roth",
+       "id": "https://openalex.org/A5023802054",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-1447-5173"
+       ],
+       "orcid": "https://orcid.org/0009-0002-1447-5173",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Roth, Dan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Bing Xiang",
+       "id": "https://openalex.org/A5107249743",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-4028-4935"
+       ],
+       "orcid": "https://orcid.org/0009-0006-4028-4935",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Xiang, Bing",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2210.14868",
+    "id": "https://openalex.org/W4307479317",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2023/Bo7eeXm6An8",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=Bo7eeXm6An8",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2023",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Multi-lingual Evaluation of Code Generation Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Volume": [
+      41
+     ],
+     "1:": [
+      42
+     ],
+     "2023.": [
+      45
+     ],
+     "61st": [
+      32
+     ],
+     "Annual": [
+      33
+     ],
+     "Association": [
+      37
+     ],
+     "Baishakhi": [
+      16
+     ],
+     "Bhatia,": [
+      19
+     ],
+     "Bing": [
+      27
+     ],
+     "Chenghao": [
+      6
+     ],
+     "Computational": [
+      39
+     ],
+     "Dan": [
+      25
+     ],
+     "Haifeng": [
+      4
+     ],
+     "Krishna": [
+      23
+     ],
+     "Kumar,": [
+      13
+     ],
+     "Li,": [
+      3
+     ],
+     "Linguistics": [
+      40
+     ],
+     "Long": [
+      43
+     ],
+     "Meeting": [
+      34
+     ],
+     "Mingyue": [
+      10
+     ],
+     "Murali": [
+      22
+     ],
+     "Nallapati,": [
+      21
+     ],
+     "Papers).": [
+      44
+     ],
+     "Parminder": [
+      18
+     ],
+     "Proceedings": [
+      29
+     ],
+     "Qian,": [
+      5
+     ],
+     "Ramanathan,": [
+      24
+     ],
+     "Ramesh": [
+      20
+     ],
+     "Ray,": [
+      17
+     ],
+     "Roth,": [
+      26
+     ],
+     "Samson": [
+      14
+     ],
+     "Shang,": [
+      11
+     ],
+     "Shiqi": [
+      0
+     ],
+     "Tan,": [
+      15
+     ],
+     "Varun": [
+      12
+     ],
+     "Wang,": [
+      1,
+      9
+     ],
+     "Xiang.": [
+      28
+     ],
+     "Yang,": [
+      7
+     ],
+     "Zheng": [
+      2
+     ],
+     "Zijian": [
+      8
+     ],
+     "for": [
+      38
+     ],
+     "of": [
+      30,
+      35
+     ],
+     "the": [
+      31,
+      36
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Shiqi Wang",
+       "id": "https://openalex.org/A5100385178",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3583-959X",
+        "https://orcid.org/0000-0002-8944-6580"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3583-959X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Shiqi Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Zheng Li",
+       "id": "https://openalex.org/A5100415036",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9704-7651"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9704-7651",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Zheng Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Haifeng Qian",
+       "id": "https://openalex.org/A5066647898",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7189-6903"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7189-6903",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Haifeng Qian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40347166"
+        ],
+        "raw_affiliation_string": "University of Chicago"
+       }
+      ],
+      "author": {
+       "display_name": "Chenghao Yang",
+       "id": "https://openalex.org/A5078193661",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3214-328X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3214-328X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Chicago",
+        "id": "https://openalex.org/I40347166",
+        "lineage": [
+         "https://openalex.org/I40347166"
+        ],
+        "ror": "https://ror.org/024mw5h28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Chicago"
+      ],
+      "raw_author_name": "Chenghao Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Zijian Wang",
+       "id": "https://openalex.org/A5107249140",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4368-5092"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4368-5092",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Zijian Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Mingyue Shang",
+       "id": "https://openalex.org/A5052835344",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-6523-3516"
+       ],
+       "orcid": "https://orcid.org/0009-0000-6523-3516",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Mingyue Shang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Varun Kumar",
+       "id": "https://openalex.org/A5100432990",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-3961-8439"
+       ],
+       "orcid": "https://orcid.org/0009-0000-3961-8439",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Varun Kumar",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Research & Education"
+       }
+      ],
+      "author": {
+       "display_name": "Samson Tan",
+       "id": "https://openalex.org/A5103099741",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1019-8228"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1019-8228",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Research & Education"
+      ],
+      "raw_author_name": "Samson Tan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Baishakhi Ray",
+       "id": "https://openalex.org/A5064541855",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3406-5235"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3406-5235",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Baishakhi Ray",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Parminder Bhatia",
+       "id": "https://openalex.org/A5077875900",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0038-5081"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0038-5081",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Parminder Bhatia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Ramesh M. Nallapati",
+       "id": "https://openalex.org/A5109250040",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Ramesh Nallapati",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Murali Krishna Ramanathan",
+       "id": "https://openalex.org/A5002609733",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9943-150X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9943-150X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Murali Krishna Ramanathan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Dan Roth",
+       "id": "https://openalex.org/A5023802054",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-1447-5173"
+       ],
+       "orcid": "https://orcid.org/0009-0002-1447-5173",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Dan Roth",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AWS AI Labs"
+       }
+      ],
+      "author": {
+       "display_name": "Bing Xiang",
+       "id": "https://openalex.org/A5107249743",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-4028-4935"
+       ],
+       "orcid": "https://orcid.org/0009-0006-4028-4935",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "AWS AI Labs"
+      ],
+      "raw_author_name": "Bing Xiang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.acl-long.773",
+    "id": "https://openalex.org/W4385571808",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.acl-long.773",
+     "id": "doi:10.18653/v1/2023.acl-long.773",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.acl-long.773",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.acl-long.773.pdf",
+     "raw_source_name": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "ReCode: Robustness Evaluation of Code Generation Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(50%": [
+      239
+     ],
+     "(>2600": [
+      202
+     ],
+     "(LLMs)": [
+      5
+     ],
+     "(StarCoder),": [
+      159
+     ],
+     "(by": [
+      173
+     ],
+     "(i)": [
+      195
+     ],
+     "(ii)": [
+      210
+     ],
+     "1026": [
+      84
+     ],
+     "1243": [
+      88
+     ],
+     "25%).": [
+      243
+     ],
+     "253": [
+      96
+     ],
+     ">15%": [
+      174
+     ],
+     ">3%).": [
+      185
+     ],
+     "AND": [
+      245
+     ],
+     "AVAILABILITY": [
+      244
+     ],
+     "All": [
+      247
+     ],
+     "As": [
+      11
+     ],
+     "BioCoder": [
+      68,
+      128
+     ],
+     "BioCoder,": [
+      57
+     ],
+     "CodeGen,": [
+      145
+     ],
+     "CodeGen2,": [
+      146
+     ],
+     "Docker": [
+      250
+     ],
+     "Furthermore,": [
+      154
+     ],
+     "GPT-3.5,": [
+      151
+     ],
+     "GPT-3.5/4": [
+      230
+     ],
+     "GPT-4.": [
+      153
+     ],
+     "GitHub,": [
+      93
+     ],
+     "Here,": [
+      37
+     ],
+     "IMPLEMENTATION:": [
+      246
+     ],
+     "InCoder,": [
+      144
+     ],
+     "InstructCodeT5+,": [
+      150
+     ],
+     "It": [
+      82
+     ],
+     "Java": [
+      89
+     ],
+     "LLMs": [
+      63
+     ],
+     "Pass@K": [
+      178
+     ],
+     "Pretrained": [
+      1
+     ],
+     "Project,": [
+      101
+     ],
+     "Python": [
+      85
+     ],
+     "Rosalind": [
+      100
+     ],
+     "SUMMARY:": [
+      0
+     ],
+     "SantaCoder,": [
+      147
+     ],
+     "StarCoder+,": [
+      149
+     ],
+     "StarCoder,": [
+      148
+     ],
+     "Successful": [
+      196
+     ],
+     "The": [
+      186
+     ],
+     "They": [
+      211
+     ],
+     "This": [
+      222
+     ],
+     "Using": [
+      106
+     ],
+     "We": [
+      55,
+      135
+     ],
+     "a": [
+      58,
+      130,
+      199
+     ],
+     "accommodate": [
+      198
+     ],
+     "algorithms,": [
+      48
+     ],
+     "all": [
+      102
+     ],
+     "along": [
+      94
+     ],
+     "always": [
+      184
+     ],
+     "amount": [
+      44
+     ],
+     "an": [
+      18
+     ],
+     "and": [
+      29,
+      49,
+      79,
+      87,
+      152,
+      183,
+      252,
+      261
+     ],
+     "applied": [
+      137
+     ],
+     "appropriately": [
+      32
+     ],
+     "are": [
+      257
+     ],
+     "aspects": [
+      191
+     ],
+     "at:": [
+      259
+     ],
+     "available": [
+      258
+     ],
+     "be": [
+      31
+     ],
+     "benchmark": [
+      59,
+      172,
+      238
+     ],
+     "benchmark,": [
+      249
+     ],
+     "beyond": [
+      217
+     ],
+     "bioinformatics": [
+      40,
+      126
+     ],
+     "bioinformatics,": [
+      216
+     ],
+     "bioinformatics-specific": [
+      66
+     ],
+     "bioinformatics.": [
+      105
+     ],
+     "calculations.": [
+      127
+     ],
+     "can": [
+      165
+     ],
+     "capability.": [
+      221
+     ],
+     "certain": [
+      180
+     ],
+     "class": [
+      77
+     ],
+     "code": [
+      9,
+      118
+     ],
+     "code.": [
+      67
+     ],
+     "coding": [
+      220
+     ],
+     "compared": [
+      231
+     ],
+     "configurations": [
+      182
+     ],
+     "contain": [
+      212
+     ],
+     "context,": [
+      206
+     ],
+     "coverage": [
+      114
+     ],
+     "covering": [
+      74
+     ],
+     "cross-file": [
+      75
+     ],
+     "data": [
+      50
+     ],
+     "dataset": [
+      164
+     ],
+     "datasets,": [
+      248
+     ],
+     "declarations,": [
+      78
+     ],
+     "demonstrating": [
+      160
+     ],
+     "dependencies,": [
+      76
+     ],
+     "dependencies.": [
+      209
+     ],
+     "developed": [
+      60
+     ],
+     "discipline": [
+      53
+     ],
+     "domain": [
+      46
+     ],
+     "domain-specific": [
+      213
+     ],
+     "domains.": [
+      36
+     ],
+     "due": [
+      41
+     ],
+     "enhance": [
+      166
+     ],
+     "evaluate": [
+      62,
+      140
+     ],
+     "evaluation.": [
+      134
+     ],
+     "evident": [
+      224
+     ],
+     "examples": [
+      97
+     ],
+     "extracted": [
+      91
+     ],
+     "field,": [
+      73
+     ],
+     "fine-tuned": [
+      156
+     ],
+     "for": [
+      21,
+      133,
+      255
+     ],
+     "framework": [
+      132
+     ],
+     "from": [
+      92,
+      98,
+      225
+     ],
+     "full": [
+      123,
+      205
+     ],
+     "functional": [
+      208
+     ],
+     "functions": [
+      86
+     ],
+     "fuzz-testing": [
+      131
+     ],
+     "gain": [
+      228
+     ],
+     "general": [
+      219
+     ],
+     "generating": [
+      65
+     ],
+     "generation.": [
+      10
+     ],
+     "global": [
+      80
+     ],
+     "handle": [
+      25
+     ],
+     "have": [
+      6,
+      136
+     ],
+     "highlight": [
+      188
+     ],
+     "https://biocoder-benchmark.github.io/.": [
+      262
+     ],
+     "https://github.com/gersteinlab/biocoder": [
+      260
+     ],
+     "images,": [
+      251
+     ],
+     "improved": [
+      8
+     ],
+     "in": [
+      64,
+      175
+     ],
+     "included": [
+      117
+     ],
+     "including": [
+      143,
+      207
+     ],
+     "incorporates": [
+      83,
+      129
+     ],
+     "increasing": [
+      19
+     ],
+     "intricate": [
+      27
+     ],
+     "is": [
+      17,
+      119,
+      223
+     ],
+     "it": [
+      138
+     ],
+     "just": [
+      218
+     ],
+     "key": [
+      190
+     ],
+     "knowledge": [
+      214
+     ],
+     "knowledge,": [
+      47
+     ],
+     "language": [
+      3
+     ],
+     "large": [
+      2
+     ],
+     "long": [
+      200
+     ],
+     "methods": [
+      90
+     ],
+     "model": [
+      158
+     ],
+     "modeling,": [
+      108
+     ],
+     "models": [
+      4,
+      13,
+      142,
+      197,
+      235
+     ],
+     "models:": [
+      194
+     ],
+     "more": [
+      26
+     ],
+     "much": [
+      70
+     ],
+     "need": [
+      20
+     ],
+     "of": [
+      45,
+      71,
+      115,
+      121,
+      125,
+      177,
+      192,
+      215,
+      229
+     ],
+     "on": [
+      169,
+      236
+     ],
+     "one": [
+      157
+     ],
+     "operations": [
+      51
+     ],
+     "our": [
+      162,
+      170,
+      237
+     ],
+     "output": [
+      23
+     ],
+     "overall": [
+      113
+     ],
+     "particular": [
+      35
+     ],
+     "performance": [
+      168,
+      227
+     ],
+     "pertaining": [
+      103
+     ],
+     "present": [
+      56
+     ],
+     "prompt": [
+      181,
+      201
+     ],
+     "representative": [
+      120
+     ],
+     "required": [
+      254
+     ],
+     "requires.": [
+      54
+     ],
+     "results": [
+      187
+     ],
+     "scale": [
+      14
+     ],
+     "scripts": [
+      253
+     ],
+     "show": [
+      110
+     ],
+     "significantly": [
+      7
+     ],
+     "smaller": [
+      234
+     ],
+     "spans": [
+      69
+     ],
+     "specialized": [
+      33
+     ],
+     "spectrum": [
+      124
+     ],
+     "successful": [
+      193
+     ],
+     "target": [
+      39
+     ],
+     "tasks": [
+      28
+     ],
+     "terms": [
+      176
+     ],
+     "testing": [
+      171,
+      256
+     ],
+     "that": [
+      111,
+      161
+     ],
+     "the": [
+      22,
+      43,
+      72,
+      99,
+      112,
+      116,
+      122,
+      167,
+      226,
+      233
+     ],
+     "there": [
+      16
+     ],
+     "these": [
+      12
+     ],
+     "this": [
+      52
+     ],
+     "to": [
+      24,
+      30,
+      34,
+      42,
+      61,
+      104,
+      139,
+      232,
+      242
+     ],
+     "tokens)": [
+      203
+     ],
+     "topic": [
+      107
+     ],
+     "training": [
+      163
+     ],
+     "two": [
+      189
+     ],
+     "under": [
+      179
+     ],
+     "up": [
+      241
+     ],
+     "up,": [
+      15
+     ],
+     "variables.": [
+      81
+     ],
+     "various": [
+      141
+     ],
+     "versus": [
+      240
+     ],
+     "we": [
+      38,
+      109,
+      155
+     ],
+     "with": [
+      95,
+      204
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Xiangru Tang",
+       "id": "https://openalex.org/A5102697489",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Yale University",
+        "id": "https://openalex.org/I32971472",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ],
+        "ror": "https://ror.org/03v76x132",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+      ],
+      "raw_author_name": "Xiangru Tang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Bill Qian",
+       "id": "https://openalex.org/A5101389051",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Yale University",
+        "id": "https://openalex.org/I32971472",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ],
+        "ror": "https://ror.org/03v76x132",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+      ],
+      "raw_author_name": "Bill Qian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Rick Gao",
+       "id": "https://openalex.org/A5113270364",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Yale University",
+        "id": "https://openalex.org/I32971472",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ],
+        "ror": "https://ror.org/03v76x132",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+      ],
+      "raw_author_name": "Rick Gao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Jiakang Chen",
+       "id": "https://openalex.org/A5114207878",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6196-7464"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6196-7464",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Yale University",
+        "id": "https://openalex.org/I32971472",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ],
+        "ror": "https://ror.org/03v76x132",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+      ],
+      "raw_author_name": "Jiakang Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Deepmind , Mountain View, CA 94043, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Xinyun Chen",
+       "id": "https://openalex.org/A5101977008",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-9700-8951"
+       ],
+       "orcid": "https://orcid.org/0009-0001-9700-8951",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Deepmind , Mountain View, CA 94043, United States"
+      ],
+      "raw_author_name": "Xinyun Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Biomedical Informatics & Data Science, Yale University , New Haven, CT 06520, United States"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Yale University , New Haven, CT 06520, United States"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Molecular Biophysics & Biochemistry, Yale University , New Haven, CT 06520, United States"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Department of Statistics & Data Science, Yale University , New Haven, CT 06520, United States"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ],
+        "raw_affiliation_string": "Program in Computational Biology & Bioinformatics, Yale University , New Haven, CT 06520, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Mark Gerstein",
+       "id": "https://openalex.org/A5042321575",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9746-3719"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9746-3719",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Yale University",
+        "id": "https://openalex.org/I32971472",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ],
+        "ror": "https://ror.org/03v76x132",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Biomedical Informatics & Data Science, Yale University , New Haven, CT 06520, United States",
+       "Department of Computer Science, Yale University , New Haven, CT 06520, United States",
+       "Department of Molecular Biophysics & Biochemistry, Yale University , New Haven, CT 06520, United States",
+       "Department of Statistics & Data Science, Yale University , New Haven, CT 06520, United States",
+       "Program in Computational Biology & Bioinformatics, Yale University , New Haven, CT 06520, United States"
+      ],
+      "raw_author_name": "Mark B Gerstein",
+      "raw_orcid": "https://orcid.org/0000-0002-9746-3719"
+     }
+    ],
+    "doi": "https://doi.org/10.1093/bioinformatics/btae230",
+    "id": "https://openalex.org/W4400140877",
+    "primary_location": {
+     "doi": "https://doi.org/10.1093/bioinformatics/btae230",
+     "id": "doi:10.1093/bioinformatics/btae230",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1093/bioinformatics/btae230",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Bioinformatics",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Bioinformatics",
+      "host_organization": "https://openalex.org/P4310311648",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311648",
+       "https://openalex.org/P4310311647"
+      ],
+      "host_organization_lineage_names": [
+       "Oxford University Press",
+       "University of Oxford"
+      ],
+      "host_organization_name": "Oxford University Press",
+      "id": "https://openalex.org/S52395412",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1367-4803",
+       "1367-4811"
+      ],
+      "issn_l": "1367-4803",
+      "listed_in": [
+       "abdc-a",
+       "anvur-class-a",
+       "anvur-scientific",
+       "ccf-a",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-3",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "BioCoder: a benchmark for bioinformatics code generation with large language models"
+   }
+  ]
+ }
+}

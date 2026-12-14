@@ -1,0 +1,717 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.1109/easct59475.2023.10393603",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 36,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.1109/easct59475.2023.10393603",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.1109/easct59475.2023.10393603"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.1109%2Feasct59475.2023.10393603",
+    "x_new_oql": "get works where DOI is https://doi.org/10.1109/easct59475.2023.10393603"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Automated": [
+      0
+     ],
+     "Automating": [
+      37
+     ],
+     "BART": [
+      85
+     ],
+     "CNN/Dailymail": [
+      106
+     ],
+     "Fine": [
+      148
+     ],
+     "For": [
+      99
+     ],
+     "GPT2": [
+      83
+     ],
+     "In": [
+      124
+     ],
+     "It": [
+      18
+     ],
+     "T5,": [
+      82
+     ],
+     "The": [
+      81
+     ],
+     "There": [
+      51
+     ],
+     "Tuning.": [
+      149
+     ],
+     "a": [
+      68
+     ],
+     "abstractive": [
+      58,
+      90,
+      144
+     ],
+     "accurate": [
+      32
+     ],
+     "amounts": [
+      25
+     ],
+     "analyze": [
+      138
+     ],
+     "analyzing": [
+      62
+     ],
+     "and": [
+      70,
+      84,
+      116
+     ],
+     "are": [
+      52
+     ],
+     "assessing": [
+      115
+     ],
+     "be": [
+      94
+     ],
+     "better": [
+      127,
+      142
+     ],
+     "big": [
+      35
+     ],
+     "by": [
+      112,
+      121
+     ],
+     "chooses": [
+      74
+     ],
+     "compared": [
+      95
+     ],
+     "content,": [
+      27
+     ],
+     "contrasting": [
+      117
+     ],
+     "create": [
+      56,
+      67
+     ],
+     "created": [
+      111
+     ],
+     "creating": [
+      31
+     ],
+     "crucial": [
+      42
+     ],
+     "data.": [
+      17
+     ],
+     "dataset,": [
+      107
+     ],
+     "due": [
+      9
+     ],
+     "effectiveness": [
+      46
+     ],
+     "especially": [
+      28
+     ],
+     "ever": [
+      8
+     ],
+     "exponential": [
+      12
+     ],
+     "extractive": [
+      71
+     ],
+     "for": [
+      89,
+      114,
+      133,
+      143
+     ],
+     "from": [
+      77
+     ],
+     "have": [
+      103
+     ],
+     "how": [
+      129
+     ],
+     "humans": [
+      113
+     ],
+     "important": [
+      6
+     ],
+     "in": [
+      96
+     ],
+     "includes": [
+      61,
+      109
+     ],
+     "increase": [
+      44
+     ],
+     "internet": [
+      15
+     ],
+     "investigation,": [
+      101
+     ],
+     "is": [
+      3,
+      41
+     ],
+     "large": [
+      24
+     ],
+     "learning": [
+      49
+     ],
+     "machine": [
+      48
+     ],
+     "manually": [
+      30
+     ],
+     "model": [
+      140
+     ],
+     "models": [
+      88,
+      131
+     ],
+     "models.": [
+      50,
+      123
+     ],
+     "more": [
+      5
+     ],
+     "news": [
+      91,
+      145
+     ],
+     "now": [
+      4
+     ],
+     "of": [
+      14,
+      26,
+      34,
+      47
+     ],
+     "order": [
+      125
+     ],
+     "original": [
+      64,
+      79
+     ],
+     "our": [
+      100
+     ],
+     "perform": [
+      132
+     ],
+     "performs": [
+      141
+     ],
+     "pertinent": [
+      75
+     ],
+     "pre-trained": [
+      86
+     ],
+     "process": [
+      40
+     ],
+     "produced": [
+      120
+     ],
+     "publications.": [
+      36
+     ],
+     "rise": [
+      13
+     ],
+     "sentences": [
+      76
+     ],
+     "sift": [
+      22
+     ],
+     "study.": [
+      98
+     ],
+     "summaries": [
+      33,
+      110,
+      119
+     ],
+     "summaries:": [
+      57
+     ],
+     "summarization": [
+      2,
+      39,
+      92,
+      135,
+      146
+     ],
+     "summarization,": [
+      59,
+      72
+     ],
+     "summary,": [
+      69
+     ],
+     "takes": [
+      19
+     ],
+     "tasks,": [
+      136
+     ],
+     "text": [
+      1,
+      16,
+      65,
+      134
+     ],
+     "text.": [
+      80
+     ],
+     "than": [
+      7
+     ],
+     "the": [
+      11,
+      38,
+      45,
+      63,
+      78,
+      105,
+      118
+     ],
+     "this": [
+      97
+     ],
+     "through": [
+      23
+     ],
+     "time": [
+      20
+     ],
+     "to": [
+      10,
+      21,
+      43,
+      55,
+      66,
+      126
+     ],
+     "transformer": [
+      87,
+      130
+     ],
+     "two": [
+      53
+     ],
+     "understand": [
+      128
+     ],
+     "used": [
+      104
+     ],
+     "various": [
+      122
+     ],
+     "ways": [
+      54
+     ],
+     "we": [
+      102,
+      137
+     ],
+     "when": [
+      29
+     ],
+     "which": [
+      60,
+      73,
+      108,
+      139
+     ],
+     "will": [
+      93
+     ],
+     "with": [
+      147
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+       }
+      ],
+      "author": {
+       "display_name": "Bharathi Mohan G",
+       "id": "https://openalex.org/A5002643721",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Amrita Vishwa Vidyapeetham",
+        "id": "https://openalex.org/I81556334",
+        "lineage": [
+         "https://openalex.org/I81556334"
+        ],
+        "ror": "https://ror.org/03am10p12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India",
+       "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+      ],
+      "raw_author_name": "Bharathi Mohan G",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+       }
+      ],
+      "author": {
+       "display_name": "R Prasanna Kumar",
+       "id": "https://openalex.org/A5111727218",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6103-259X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6103-259X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Amrita Vishwa Vidyapeetham",
+        "id": "https://openalex.org/I81556334",
+        "lineage": [
+         "https://openalex.org/I81556334"
+        ],
+        "ror": "https://ror.org/03am10p12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India",
+       "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+      ],
+      "raw_author_name": "Prasanna Kumar R",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Birla Institute of Technology and Science (School of Computing),Computer Science and Engineering,Dubai,UAE"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Computer Science and Engineering, Birla Institute of Technology and Science (School of Computing), Dubai, UAE"
+       }
+      ],
+      "author": {
+       "display_name": "R Elakkiya",
+       "id": "https://openalex.org/A5065579469",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2257-0640"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2257-0640",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AE"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Birla Institute of Technology and Science (School of Computing),Computer Science and Engineering,Dubai,UAE",
+       "Computer Science and Engineering, Birla Institute of Technology and Science (School of Computing), Dubai, UAE"
+      ],
+      "raw_author_name": "Elakkiya R",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+       }
+      ],
+      "author": {
+       "display_name": "Siva Jyothi Natha Reddy B",
+       "id": "https://openalex.org/A5102638384",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Amrita Vishwa Vidyapeetham",
+        "id": "https://openalex.org/I81556334",
+        "lineage": [
+         "https://openalex.org/I81556334"
+        ],
+        "ror": "https://ror.org/03am10p12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India",
+       "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+      ],
+      "raw_author_name": "Siva Jyothi Natha Reddy B",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I81556334"
+        ],
+        "raw_affiliation_string": "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+       }
+      ],
+      "author": {
+       "display_name": "Vemireddy Anvitha",
+       "id": "https://openalex.org/A5093759981",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-5985-8530"
+       ],
+       "orcid": "https://orcid.org/0009-0002-5985-8530",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Amrita Vishwa Vidyapeetham",
+        "id": "https://openalex.org/I81556334",
+        "lineage": [
+         "https://openalex.org/I81556334"
+        ],
+        "ror": "https://ror.org/03am10p12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India",
+       "Computer Science and Engineering, Amrita Vishwa Vidyapeetham (School of Computing), Chennai, India"
+      ],
+      "raw_author_name": "Vemireddy Anvitha",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I33585257"
+        ],
+        "raw_affiliation_string": "Anna Administrative Staff College, Chennai, India"
+       }
+      ],
+      "author": {
+       "display_name": "V. Sulochana",
+       "id": "https://openalex.org/A5089664906",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-4464-8346"
+       ],
+       "orcid": "https://orcid.org/0009-0002-4464-8346",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Anna University, Chennai",
+        "id": "https://openalex.org/I33585257",
+        "lineage": [
+         "https://openalex.org/I33585257"
+        ],
+        "ror": "https://ror.org/01qhf1r47",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Anna Administrative Staff College, Chennai, India"
+      ],
+      "raw_author_name": "V Sulochana",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/easct59475.2023.10393603",
+    "id": "https://openalex.org/W4391093512",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/easct59475.2023.10393603",
+     "id": "doi:10.1109/easct59475.2023.10393603",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/easct59475.2023.10393603",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2023 International Conference on Evolutionary Algorithms and Soft Computing Techniques (EASCT)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Evolutionary Algorithms and Soft Computing Techniques (EASCT)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S7407096981",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Fine Tuning Pretrained Transformers for Abstractive News Summarization"
+   }
+  ]
+ }
+}

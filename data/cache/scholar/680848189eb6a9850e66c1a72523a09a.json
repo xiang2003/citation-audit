@@ -1,0 +1,45 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can benefit from retrieving text passages, potentially containing evidence. We obtain state-of-the-art results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method significantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a flexible framework to efficiently aggregate and combine evidence from multiple passages.",
+    "authors": [
+     {
+      "authorId": "1410231361",
+      "name": "Gautier Izacard"
+     },
+     {
+      "authorId": "3024698",
+      "name": "E. Grave"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2021.eacl-main.74",
+     "ArXiv": "2007.01282",
+     "CorpusId": 220302360,
+     "DBLP": "conf/eacl/IzacardG21",
+     "DOI": "10.48550/arXiv.2007.01282",
+     "MAG": "3039017601"
+    },
+    "matchScore": 269.23825,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2007.01282, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/2007.01282"
+    },
+    "paperId": "ea8c46e193d5121e440daf96edfd15a47151c293",
+    "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+    "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+    "year": 2020
+   }
+  ]
+ }
+}

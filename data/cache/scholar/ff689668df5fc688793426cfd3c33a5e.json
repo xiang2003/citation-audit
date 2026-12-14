@@ -1,0 +1,3337 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Axiomatic Debiasing of Word Embeddings",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 286,
+   "db_response_time_ms": 59,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Axiomatic Debiasing of Word Embeddings) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Axiomatic Debiasing of Word Embeddings"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Axiomatic Debiasing of Word Embeddings&per_page=5",
+    "x_new_oql": "get works with (Axiomatic Debiasing of Word Embeddings) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(ALA)": [
+      83
+     ],
+     "(LMMs)": [
+      7
+     ],
+     "(VLMs)": [
+      2
+     ],
+     "(VQA).": [
+      22
+     ],
+     ",": [
+      89
+     ],
+     "AI": [
+      225
+     ],
+     "ALA": [
+      110,
+      155
+     ],
+     "Adaptive": [
+      80
+     ],
+     "Adjustment": [
+      82
+     ],
+     "Alignment": [
+      86
+     ],
+     "Bias": [
+      85
+     ],
+     "Existing": [
+      46
+     ],
+     "However,": [
+      23
+     ],
+     "In": [
+      75
+     ],
+     "LMMs,": [
+      189
+     ],
+     "Large": [
+      4
+     ],
+     "Logit": [
+      81
+     ],
+     "Models": [
+      1,
+      6
+     ],
+     "Multimodal": [
+      5
+     ],
+     "Neutralization": [
+      88
+     ],
+     "Notably,": [
+      173
+     ],
+     "Our": [
+      123,
+      198
+     ],
+     "Unlike": [
+      103
+     ],
+     "VLMs": [
+      187
+     ],
+     "VQA": [
+      161
+     ],
+     "Vision-Language": [
+      0
+     ],
+     "We": [
+      153
+     ],
+     "a": [
+      90,
+      183,
+      205,
+      217
+     ],
+     "accuracy.": [
+      172
+     ],
+     "across": [
+      190
+     ],
+     "adjusts": [
+      112
+     ],
+     "advanced": [
+      10
+     ],
+     "alternative": [
+      209
+     ],
+     "analysis": [
+      139
+     ],
+     "and": [
+      3,
+      18,
+      36,
+      65,
+      87,
+      134,
+      144,
+      159,
+      188,
+      207,
+      213
+     ],
+     "answering": [
+      21
+     ],
+     "applicable": [
+      177
+     ],
+     "applies": [
+      136
+     ],
+     "approach": [
+      124,
+      175
+     ],
+     "approaches": [
+      105
+     ],
+     "approaches,": [
+      215
+     ],
+     "architectures": [
+      181
+     ],
+     "as": [
+      15
+     ],
+     "at": [
+      54
+     ],
+     "attribute": [
+      30
+     ],
+     "autoregressive": [
+      100,
+      195
+     ],
+     "be": [
+      67
+     ],
+     "between": [
+      32,
+      132
+     ],
+     "bias": [
+      70,
+      130,
+      168
+     ],
+     "bias-inducing": [
+      142
+     ],
+     "biases": [
+      117
+     ],
+     "biases,": [
+      28
+     ],
+     "biases.": [
+      152
+     ],
+     "building": [
+      222
+     ],
+     "can": [
+      61
+     ],
+     "captioning": [
+      17,
+      158
+     ],
+     "classifiers": [
+      127
+     ],
+     "contextual": [
+      171
+     ],
+     "debiasing": [
+      47,
+      92,
+      203
+     ],
+     "decoder": [
+      58
+     ],
+     "degrade": [
+      62
+     ],
+     "demonstrating": [
+      163
+     ],
+     "different": [
+      191
+     ],
+     "directly": [
+      96
+     ],
+     "distorting": [
+      119
+     ],
+     "during": [
+      99
+     ],
+     "dynamically": [
+      145
+     ],
+     "effectiveness": [
+      165
+     ],
+     "efficient": [
+      208
+     ],
+     "embedding-centric": [
+      214
+     ],
+     "encoder": [
+      56
+     ],
+     "encoder-": [
+      212
+     ],
+     "essential": [
+      120
+     ],
+     "evaluate": [
+      154
+     ],
+     "exhibit": [
+      27
+     ],
+     "existing": [
+      211
+     ],
+     "external": [
+      73,
+      126
+     ],
+     "fairer": [
+      223
+     ],
+     "flexible": [
+      206
+     ],
+     "focus": [
+      50
+     ],
+     "for": [
+      84,
+      221
+     ],
+     "from": [
+      72
+     ],
+     "generated": [
+      34
+     ],
+     "generation": [
+      12
+     ],
+     "generation.": [
+      102,
+      197
+     ],
+     "gradient-based": [
+      137
+     ],
+     "harmful": [
+      44
+     ],
+     "have": [
+      8
+     ],
+     "identify": [
+      141
+     ],
+     "image": [
+      16,
+      133,
+      157
+     ],
+     "image,": [
+      39
+     ],
+     "image-to-text": [
+      11
+     ],
+     "importance": [
+      138
+     ],
+     "in": [
+      166,
+      182
+     ],
+     "including": [
+      29,
+      186
+     ],
+     "input": [
+      38
+     ],
+     "internal": [
+      108
+     ],
+     "involve": [
+      194
+     ],
+     "is": [
+      176
+     ],
+     "its": [
+      164
+     ],
+     "level,": [
+      59
+     ],
+     "leverages": [
+      125
+     ],
+     "logit-based": [
+      202
+     ],
+     "logits": [
+      98
+     ],
+     "maintaining": [
+      170
+     ],
+     "manner,": [
+      185
+     ],
+     "may": [
+      66
+     ],
+     "measure": [
+      129
+     ],
+     "method": [
+      93
+     ],
+     "misalignment": [
+      31,
+      131
+     ],
+     "mitigate": [
+      116
+     ],
+     "mitigating": [
+      167
+     ],
+     "model": [
+      63,
+      121
+     ],
+     "model-agnostic": [
+      184
+     ],
+     "models": [
+      25
+     ],
+     "modify": [
+      107
+     ],
+     "modifying": [
+      52
+     ],
+     "more": [
+      218
+     ],
+     "multimodal": [
+      180,
+      224
+     ],
+     "of": [
+      43
+     ],
+     "offers": [
+      204
+     ],
+     "often": [
+      26
+     ],
+     "on": [
+      51,
+      97,
+      156
+     ],
+     "operates": [
+      95
+     ],
+     "or": [
+      40,
+      57
+     ],
+     "our": [
+      174
+     ],
+     "outputs.": [
+      122
+     ],
+     "performance": [
+      64
+     ],
+     "post-hoc": [
+      91
+     ],
+     "practical": [
+      219
+     ],
+     "primarily": [
+      49
+     ],
+     "prior": [
+      104
+     ],
+     "probabilities": [
+      114,
+      148
+     ],
+     "propose": [
+      79
+     ],
+     "providing": [
+      216
+     ],
+     "question": [
+      20
+     ],
+     "reduce": [
+      150
+     ],
+     "refines": [
+      146
+     ],
+     "reinforcement": [
+      42
+     ],
+     "reintroduction": [
+      71
+     ],
+     "representations": [
+      53
+     ],
+     "representations,": [
+      109
+     ],
+     "results": [
+      199
+     ],
+     "selectively": [
+      111
+     ],
+     "show": [
+      200
+     ],
+     "significantly": [
+      9
+     ],
+     "solution": [
+      220
+     ],
+     "sources.": [
+      74
+     ],
+     "stereotypes.": [
+      45
+     ],
+     "such": [
+      14
+     ],
+     "susceptible": [
+      68
+     ],
+     "systems.": [
+      226
+     ],
+     "tasks": [
+      13,
+      192
+     ],
+     "tasks,": [
+      162
+     ],
+     "techniques": [
+      48
+     ],
+     "text": [
+      35,
+      101,
+      196
+     ],
+     "text,": [
+      135
+     ],
+     "that": [
+      94,
+      106,
+      193,
+      201
+     ],
+     "the": [
+      33,
+      37,
+      41,
+      55
+     ],
+     "these": [
+      24
+     ],
+     "this": [
+      76
+     ],
+     "to": [
+      69,
+      115,
+      128,
+      140,
+      149,
+      178,
+      210
+     ],
+     "token": [
+      113,
+      147
+     ],
+     "tokens,": [
+      143
+     ],
+     "undesired": [
+      151
+     ],
+     "various": [
+      160,
+      179
+     ],
+     "visual": [
+      19
+     ],
+     "we": [
+      78
+     ],
+     "which": [
+      60
+     ],
+     "while": [
+      169
+     ],
+     "without": [
+      118
+     ],
+     "work,": [
+      77
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I219193219"
+        ],
+        "raw_affiliation_string": "Elmore Family School of Electrical and Computer Engineering Purdue University West Lafayette , IN 47907 , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Hoin Jung",
+       "id": "https://openalex.org/A5073350093",
+       "observed_orcids": [
+        "https://orcid.org/0009-0009-2101-6750"
+       ],
+       "orcid": "https://orcid.org/0009-0009-2101-6750",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Purdue University West Lafayette",
+        "id": "https://openalex.org/I219193219",
+        "lineage": [
+         "https://openalex.org/I219193219"
+        ],
+        "ror": "https://ror.org/02dqehb95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Elmore Family School of Electrical and Computer Engineering Purdue University West Lafayette , IN 47907 , USA"
+      ],
+      "raw_author_name": "Hoin Jung",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I219193219"
+        ],
+        "raw_affiliation_string": "Elmore Family School of Electrical and Computer Engineering Purdue University West Lafayette , IN 47907 , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Junyi Chai",
+       "id": "https://openalex.org/A5030594584",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1560-845X",
+        "https://orcid.org/0009-0007-7792-0904"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1560-845X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Purdue University West Lafayette",
+        "id": "https://openalex.org/I219193219",
+        "lineage": [
+         "https://openalex.org/I219193219"
+        ],
+        "ror": "https://ror.org/02dqehb95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Elmore Family School of Electrical and Computer Engineering Purdue University West Lafayette , IN 47907 , USA"
+      ],
+      "raw_author_name": "Junyi Chai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I219193219"
+        ],
+        "raw_affiliation_string": "Elmore Family School of Electrical and Computer Engineering Purdue University West Lafayette , IN 47907 , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoqian Wang",
+       "id": "https://openalex.org/A5162740497",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Purdue University West Lafayette",
+        "id": "https://openalex.org/I219193219",
+        "lineage": [
+         "https://openalex.org/I219193219"
+        ],
+        "ror": "https://ror.org/02dqehb95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Elmore Family School of Electrical and Computer Engineering Purdue University West Lafayette , IN 47907 , USA"
+      ],
+      "raw_author_name": "Xiaoqian Wang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W7236524028",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.iclr.cc:2026/5810666374031717089033d95f9973ea",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5810666374031717089033d95f9973ea-Abstract-Conference.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5810666374031717089033d95f9973ea-Paper-Conference.pdf",
+     "raw_source_name": "International Conference on Learning Representations 2026",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Adaptive Logit Adjustment for Debiasing Multimodal Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "AI": [
+      21
+     ],
+     "Finally,": [
+      78
+     ],
+     "First,": [
+      42
+     ],
+     "In": [
+      23
+     ],
+     "The": [
+      0
+     ],
+     "Then,": [
+      63
+     ],
+     "These": [
+      95
+     ],
+     "XAI-based": [
+      49
+     ],
+     "a": [
+      45,
+      59,
+      103
+     ],
+     "about": [
+      11
+     ],
+     "adoption": [
+      2
+     ],
+     "analyze": [
+      52
+     ],
+     "and": [
+      13,
+      32,
+      109
+     ],
+     "artifact": [
+      86
+     ],
+     "artifacts": [
+      34,
+      111
+     ],
+     "assess": [
+      56
+     ],
+     "attributes.": [
+      77,
+      115
+     ],
+     "away": [
+      74
+     ],
+     "be": [
+      89
+     ],
+     "between": [
+      30,
+      106
+     ],
+     "bias,": [
+      14
+     ],
+     "biases": [
+      18
+     ],
+     "bidirectional": [
+      104
+     ],
+     "can": [
+      88
+     ],
+     "computer": [
+      39
+     ],
+     "concerns": [
+      10
+     ],
+     "connection": [
+      105
+     ],
+     "corresponding": [
+      112
+     ],
+     "critical": [
+      9
+     ],
+     "debiasing": [
+      31,
+      68
+     ],
+     "decision-making": [
+      61
+     ],
+     "demonstrate": [
+      65
+     ],
+     "developed": [
+      84
+     ],
+     "development.": [
+      22
+     ],
+     "effectively": [
+      90
+     ],
+     "ensuring": [
+      107
+     ],
+     "essential": [
+      19
+     ],
+     "evidence": [
+      98
+     ],
+     "existence": [
+      101
+     ],
+     "fairness": [
+      12,
+      108
+     ],
+     "fairness.": [
+      94
+     ],
+     "findings": [
+      96
+     ],
+     "focus": [
+      73
+     ],
+     "for": [
+      20,
+      38,
+      85,
+      92,
+      99
+     ],
+     "from": [
+      75
+     ],
+     "harmful": [
+      17
+     ],
+     "has": [
+      7
+     ],
+     "improving": [
+      93
+     ],
+     "in": [
+      35,
+      58
+     ],
+     "introduce": [
+      44
+     ],
+     "investigate": [
+      27
+     ],
+     "learning": [
+      5
+     ],
+     "machine": [
+      4
+     ],
+     "making": [
+      15
+     ],
+     "maps": [
+      54
+     ],
+     "methods": [
+      69
+     ],
+     "metrics": [
+      50
+     ],
+     "mitigating": [
+      16
+     ],
+     "model": [
+      72
+     ],
+     "model's": [
+      60
+     ],
+     "networks": [
+      37
+     ],
+     "neural": [
+      36
+     ],
+     "novel": [
+      48
+     ],
+     "of": [
+      3,
+      47,
+      102
+     ],
+     "originally": [
+      83
+     ],
+     "paper,": [
+      25
+     ],
+     "process.": [
+      62
+     ],
+     "protected": [
+      76,
+      114
+     ],
+     "provide": [
+      97
+     ],
+     "raised": [
+      8
+     ],
+     "redirect": [
+      71
+     ],
+     "relationship": [
+      29
+     ],
+     "removal": [
+      87
+     ],
+     "removing": [
+      33,
+      110
+     ],
+     "repurposed": [
+      91
+     ],
+     "saliency": [
+      53
+     ],
+     "set": [
+      46
+     ],
+     "shifts": [
+      57
+     ],
+     "show": [
+      80
+     ],
+     "successful": [
+      67
+     ],
+     "systematically": [
+      70
+     ],
+     "systems": [
+      6
+     ],
+     "tasks.": [
+      41
+     ],
+     "techniques": [
+      82
+     ],
+     "that": [
+      51,
+      66,
+      81
+     ],
+     "the": [
+      28,
+      100
+     ],
+     "this": [
+      24
+     ],
+     "to": [
+      55,
+      113
+     ],
+     "vision": [
+      40
+     ],
+     "we": [
+      26,
+      43,
+      64,
+      79
+     ],
+     "widespread": [
+      1
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I46597724"
+        ],
+        "raw_affiliation_string": "Institute of Computing Science , Poznan University of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Lukasz Sztukiewicz",
+       "id": "https://openalex.org/A5098937090",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-7077-0226"
+       ],
+       "orcid": "https://orcid.org/0009-0008-7077-0226",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "PL"
+      ],
+      "institutions": [
+       {
+        "country_code": "PL",
+        "display_name": "Poznań University of Technology",
+        "id": "https://openalex.org/I46597724",
+        "lineage": [
+         "https://openalex.org/I46597724"
+        ],
+        "ror": "https://ror.org/00p7p3302",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute of Computing Science , Poznan University of Technology"
+      ],
+      "raw_author_name": "Sztukiewicz, Lukasz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I46597724"
+        ],
+        "raw_affiliation_string": "Institute of Computing Science , Poznan University of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Ignacy Stępka",
+       "id": "https://openalex.org/A5094228399",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-4575-0689"
+       ],
+       "orcid": "https://orcid.org/0009-0004-4575-0689",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "PL"
+      ],
+      "institutions": [
+       {
+        "country_code": "PL",
+        "display_name": "Poznań University of Technology",
+        "id": "https://openalex.org/I46597724",
+        "lineage": [
+         "https://openalex.org/I46597724"
+        ],
+        "ror": "https://ror.org/00p7p3302",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute of Computing Science , Poznan University of Technology"
+      ],
+      "raw_author_name": "Stępka, Ignacy",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I46597724"
+        ],
+        "raw_affiliation_string": "Institute of Computing Science, Poznan University of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Michał Wiliński",
+       "id": "https://openalex.org/A5114957007",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-4818-8417"
+       ],
+       "orcid": "https://orcid.org/0009-0004-4818-8417",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "PL"
+      ],
+      "institutions": [
+       {
+        "country_code": "PL",
+        "display_name": "Poznań University of Technology",
+        "id": "https://openalex.org/I46597724",
+        "lineage": [
+         "https://openalex.org/I46597724"
+        ],
+        "ror": "https://ror.org/00p7p3302",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Institute of Computing Science, Poznan University of Technology"
+      ],
+      "raw_author_name": "Wiliński, Michał",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I46597724"
+        ],
+        "raw_affiliation_string": "Institute of Computing Science , Poznan University of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Jerzy Stefanowski",
+       "id": "https://openalex.org/A5053315898",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4949-8271"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4949-8271",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "PL"
+      ],
+      "institutions": [
+       {
+        "country_code": "PL",
+        "display_name": "Poznań University of Technology",
+        "id": "https://openalex.org/I46597724",
+        "lineage": [
+         "https://openalex.org/I46597724"
+        ],
+        "ror": "https://ror.org/00p7p3302",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Institute of Computing Science , Poznan University of Technology"
+      ],
+      "raw_author_name": "Stefanowski, Jerzy",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2503.00234",
+    "id": "https://openalex.org/W4415306727",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:ceur-ws.org:Vol-4017/paper_29",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://ceur-ws.org/Vol-4017/paper_29.pdf",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ceur-ws.org/Vol-4017/paper_29.pdf",
+     "raw_source_name": "CEUR Workshop Proceedings",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "CEUR Workshop Proceedings",
+      "host_organization": "https://openalex.org/I4210134436",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210134436"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "German Informatics Society",
+      "id": "https://openalex.org/S4210204615",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1613-0073"
+      ],
+      "issn_l": "1613-0073",
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Investigating the Relationship Between Debiasing and Artifact Removal using Saliency Maps"
+   },
+   {
+    "abstract_inverted_index": {
+     "(DBR)": [
+      61
+     ],
+     "(NLU)": [
+      42
+     ],
+     "(PLMs)": [
+      3
+     ],
+     "Based": [
+      59
+     ],
+     "Consequently,": [
+      44
+     ],
+     "Divergence": [
+      58
+     ],
+     "However,": [
+      14
+     ],
+     "In": [
+      53
+     ],
+     "NLU": [
+      109
+     ],
+     "Our": [
+      68,
+      124
+     ],
+     "Pre-trained": [
+      0
+     ],
+     "Regularization": [
+      60
+     ],
+     "This": [
+      88
+     ],
+     "We": [
+      103
+     ],
+     "a": [
+      32
+     ],
+     "ability": [
+      140
+     ],
+     "accuracy.": [
+      123
+     ],
+     "achieved": [
+      5
+     ],
+     "and": [
+      27,
+      80,
+      111,
+      133
+     ],
+     "been": [
+      86
+     ],
+     "behavior.": [
+      67
+     ],
+     "being": [
+      95
+     ],
+     "between": [
+      73
+     ],
+     "biases.": [
+      102
+     ],
+     "by": [
+      98
+     ],
+     "can": [
+      136
+     ],
+     "data.": [
+      52
+     ],
+     "demonstrate": [
+      126
+     ],
+     "developing": [
+      31
+     ],
+     "distributions": [
+      76
+     ],
+     "divergence": [
+      72
+     ],
+     "enhance": [
+      137
+     ],
+     "especially": [
+      37
+     ],
+     "evaluate": [
+      104
+     ],
+     "examples": [
+      79,
+      81
+     ],
+     "features": [
+      26,
+      100,
+      135
+     ],
+     "find": [
+      112
+     ],
+     "for": [
+      38,
+      77
+     ],
+     "from": [
+      94
+     ],
+     "generalization": [
+      139
+     ],
+     "generalize": [
+      49
+     ],
+     "genuine": [
+      33
+     ],
+     "has": [
+      17
+     ],
+     "have": [
+      4,
+      85
+     ],
+     "impressive": [
+      6
+     ],
+     "improves": [
+      115
+     ],
+     "in-domain": [
+      122
+     ],
+     "influenced": [
+      97
+     ],
+     "instead": [
+      29
+     ],
+     "it": [
+      114
+     ],
+     "language": [
+      1,
+      11,
+      40,
+      144
+     ],
+     "language,": [
+      36
+     ],
+     "large": [
+      142
+     ],
+     "learning": [
+      66
+     ],
+     "little": [
+      119
+     ],
+     "loss": [
+      120
+     ],
+     "masked.": [
+      87
+     ],
+     "measures": [
+      70
+     ],
+     "method": [
+      69
+     ],
+     "mitigate": [
+      63
+     ],
+     "model": [
+      106
+     ],
+     "model's": [
+      92
+     ],
+     "models": [
+      2,
+      21,
+      46
+     ],
+     "models.": [
+      145
+     ],
+     "natural": [
+      10,
+      39
+     ],
+     "of": [
+      30,
+      35,
+      121,
+      141
+     ],
+     "often": [
+      22
+     ],
+     "on": [
+      8,
+      24,
+      107,
+      131
+     ],
+     "or": [
+      101
+     ],
+     "original": [
+      78
+     ],
+     "our": [
+      105
+     ],
+     "out-of-domain": [
+      51,
+      116
+     ],
+     "output": [
+      75
+     ],
+     "overly": [
+      96
+     ],
+     "performance": [
+      117
+     ],
+     "predictions": [
+      93
+     ],
+     "pretrained": [
+      143
+     ],
+     "prevents": [
+      90
+     ],
+     "process": [
+      89
+     ],
+     "processing": [
+      12
+     ],
+     "propose": [
+      57
+     ],
+     "recent": [
+      15
+     ],
+     "reducing": [
+      128
+     ],
+     "reliance": [
+      130
+     ],
+     "rely": [
+      23
+     ],
+     "research": [
+      16
+     ],
+     "results": [
+      7,
+      125
+     ],
+     "revealed": [
+      18
+     ],
+     "shortcut": [
+      65,
+      83,
+      99
+     ],
+     "shortcuts": [
+      28,
+      132
+     ],
+     "struggle": [
+      47
+     ],
+     "superficial": [
+      25,
+      134
+     ],
+     "tasks": [
+      110
+     ],
+     "tasks.": [
+      13,
+      43
+     ],
+     "that": [
+      19,
+      113,
+      127
+     ],
+     "the": [
+      45,
+      71,
+      74,
+      91,
+      129,
+      138
+     ],
+     "these": [
+      20
+     ],
+     "this": [
+      54,
+      64
+     ],
+     "three": [
+      108
+     ],
+     "to": [
+      48,
+      50,
+      62
+     ],
+     "tokens": [
+      84
+     ],
+     "understanding": [
+      34,
+      41
+     ],
+     "various": [
+      9
+     ],
+     "we": [
+      56
+     ],
+     "where": [
+      82
+     ],
+     "with": [
+      118
+     ],
+     "work,": [
+      55
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I118118575"
+        ],
+        "raw_affiliation_string": "New Jersey Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Zihao Li",
+       "id": "https://openalex.org/A5100342792",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0034-1783"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0034-1783",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "New Jersey Institute of Technology",
+        "id": "https://openalex.org/I118118575",
+        "lineage": [
+         "https://openalex.org/I118118575"
+        ],
+        "ror": "https://ror.org/05e74xb87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "New Jersey Institute of Technology"
+      ],
+      "raw_author_name": "Zihao Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I102322142"
+        ],
+        "raw_affiliation_string": "Rutgers University"
+       }
+      ],
+      "author": {
+       "display_name": "Ruixiang Tang",
+       "id": "https://openalex.org/A5101660251",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6476-2336",
+        "https://orcid.org/0009-0004-8296-5478",
+        "https://orcid.org/0000-0001-6476-2360"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6476-2336",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Rutgers, The State University of New Jersey",
+        "id": "https://openalex.org/I102322142",
+        "lineage": [
+         "https://openalex.org/I102322142"
+        ],
+        "ror": "https://ror.org/05vt9qd57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Rutgers University"
+      ],
+      "raw_author_name": "Ruixiang Tang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I39422238"
+        ],
+        "raw_affiliation_string": "University of Illinois Chicago"
+       }
+      ],
+      "author": {
+       "display_name": "Lu Cheng",
+       "id": "https://openalex.org/A5040552536",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2503-2522"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2503-2522",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Chicago",
+        "id": "https://openalex.org/I39422238",
+        "lineage": [
+         "https://openalex.org/I39422238"
+        ],
+        "ror": "https://ror.org/02mpq6x41",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois Chicago"
+      ],
+      "raw_author_name": "Lu Cheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu"
+       }
+      ],
+      "author": {
+       "display_name": "Shuaiqiang Wang",
+       "id": "https://openalex.org/A5050255638",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9212-1947"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9212-1947",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu"
+      ],
+      "raw_author_name": "Shuaiqiang Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98301712"
+        ],
+        "raw_affiliation_string": "Baidu"
+       }
+      ],
+      "author": {
+       "display_name": "Dawei Yin",
+       "id": "https://openalex.org/A5101771060",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0684-6205",
+        "https://orcid.org/0000-0001-6813-680X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0684-6205",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Baidu (China)",
+        "id": "https://openalex.org/I98301712",
+        "lineage": [
+         "https://openalex.org/I98301712"
+        ],
+        "ror": "https://ror.org/03vs3wt56",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Baidu"
+      ],
+      "raw_author_name": "Dawei Yin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I118118575"
+        ],
+        "raw_affiliation_string": "New Jersey Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Mengnan Du",
+       "id": "https://openalex.org/A5072191151",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1614-6069",
+        "https://orcid.org/0009-0006-6120-5175"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1614-6069",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "New Jersey Institute of Technology",
+        "id": "https://openalex.org/I118118575",
+        "lineage": [
+         "https://openalex.org/I118118575"
+        ],
+        "ror": "https://ror.org/05e74xb87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "New Jersey Institute of Technology"
+      ],
+      "raw_author_name": "Mengnan Du",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3748239.3748241",
+    "id": "https://openalex.org/W4412073499",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3748239.3748241",
+     "id": "doi:10.1145/3748239.3748241",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3748239.3748241",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3748239.3748241",
+     "raw_source_name": "ACM SIGKDD Explorations Newsletter",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM SIGKDD Explorations Newsletter",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4210176598",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1931-0145",
+       "1931-0153"
+      ],
+      "issn_l": "1931-0145",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "norway-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "DBR: Divergence-Based Regularization for Debiasing Natural Language Understanding Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PLMs)": [
+      7
+     ],
+     "(defined": [
+      40
+     ],
+     "(named": [
+      92
+     ],
+     "**Data**-Centric": [
+      89
+     ],
+     "**Debias**ing": [
+      90
+     ],
+     "Data-Debias": [
+      193
+     ],
+     "Data-Debias),": [
+      93
+     ],
+     "Existing": [
+      31
+     ],
+     "Extensive": [
+      179
+     ],
+     "Finally,": [
+      162
+     ],
+     "Gradients": [
+      122
+     ],
+     "However,": [
+      58
+     ],
+     "Human-like": [
+      0
+     ],
+     "Integrated": [
+      121
+     ],
+     "PLMs": [
+      184
+     ],
+     "PLMs.": [
+      30,
+      82,
+      109,
+      178
+     ],
+     "Specifically,": [
+      110
+     ],
+     "The": [
+      15
+     ],
+     "To": [
+      83,
+      142
+     ],
+     "a": [
+      88,
+      131,
+      152
+     ],
+     "abilities.": [
+      204
+     ],
+     "achieves": [
+      194
+     ],
+     "all": [
+      117
+     ],
+     "amplify": [
+      156
+     ],
+     "an": [
+      96
+     ],
+     "and": [
+      124,
+      198
+     ],
+     "are": [
+      22
+     ],
+     "as": [
+      41,
+      138
+     ],
+     "assist": [
+      106,
+      175
+     ],
+     "associated": [
+      67
+     ],
+     "attention.": [
+      14
+     ],
+     "attracted": [
+      12
+     ],
+     "attribute": [
+      43
+     ],
+     "attributions": [
+      115
+     ],
+     "augmentation": [
+      52
+     ],
+     "balance": [
+      54
+     ],
+     "bias": [
+      2,
+      38,
+      64,
+      70,
+      103,
+      140,
+      158,
+      167
+     ],
+     "biased": [
+      153
+     ],
+     "causes": [
+      27
+     ],
+     "classification": [
+      189
+     ],
+     "complex": [
+      73
+     ],
+     "compute": [
+      112
+     ],
+     "consideration": [
+      61
+     ],
+     "counterfactual": [
+      50
+     ],
+     "data": [
+      21,
+      51
+     ],
+     "data,": [
+      75
+     ],
+     "data-centric": [
+      32
+     ],
+     "data.": [
+      57
+     ],
+     "debiasing": [
+      33,
+      108,
+      177,
+      185,
+      196
+     ],
+     "decision": [
+      137
+     ],
+     "demographic": [
+      47
+     ],
+     "demonstrate": [
+      191
+     ],
+     "different": [
+      188
+     ],
+     "distribution": [
+      74
+     ],
+     "downstream": [
+      9
+     ],
+     "each": [
+      160
+     ],
+     "end,": [
+      85
+     ],
+     "experimental": [
+      180
+     ],
+     "explainability": [
+      97
+     ],
+     "explicit": [
+      37,
+      69
+     ],
+     "factor": [
+      25
+     ],
+     "fairness": [
+      80
+     ],
+     "feature": [
+      114
+     ],
+     "flaws": [
+      17
+     ],
+     "for": [
+      49,
+      101
+     ],
+     "generalization": [
+      200
+     ],
+     "groups)": [
+      48
+     ],
+     "harms": [
+      78
+     ],
+     "have": [
+      11,
+      130
+     ],
+     "impact": [
+      133
+     ],
+     "implicit": [
+      63,
+      102,
+      139,
+      166
+     ],
+     "in": [
+      18,
+      29,
+      72,
+      107,
+      170,
+      176
+     ],
+     "increasing": [
+      13
+     ],
+     "indirectly": [
+      77
+     ],
+     "iteration": [
+      173
+     ],
+     "iteration.": [
+      161
+     ],
+     "iteratively": [
+      150
+     ],
+     "lack": [
+      60
+     ],
+     "language": [
+      5
+     ],
+     "large": [
+      132
+     ],
+     "last": [
+      172
+     ],
+     "leverage": [
+      36
+     ],
+     "main": [
+      24
+     ],
+     "mainly": [
+      35
+     ],
+     "maintaining": [
+      202
+     ],
+     "make": [
+      143
+     ],
+     "method": [
+      91,
+      98
+     ],
+     "method,": [
+      123
+     ],
+     "model": [
+      154
+     ],
+     "models": [
+      6
+     ],
+     "model’s": [
+      136
+     ],
+     "more": [
+      147
+     ],
+     "multiple": [
+      183
+     ],
+     "of": [
+      3,
+      62,
+      81,
+      116
+     ],
+     "on": [
+      8,
+      134,
+      182,
+      186
+     ],
+     "performance": [
+      197
+     ],
+     "potential": [
+      16
+     ],
+     "potentially": [
+      66
+     ],
+     "pre-trained": [
+      4
+     ],
+     "precise,": [
+      148
+     ],
+     "predictive": [
+      203
+     ],
+     "propose": [
+      87
+     ],
+     "results": [
+      146,
+      181
+     ],
+     "search": [
+      100,
+      145
+     ],
+     "searched": [
+      169
+     ],
+     "sensitive": [
+      42
+     ],
+     "social": [
+      1
+     ],
+     "specific": [
+      45
+     ],
+     "state-of-the-art": [
+      195
+     ],
+     "strategies": [
+      34
+     ],
+     "strong": [
+      199
+     ],
+     "tasks": [
+      10,
+      190
+     ],
+     "that": [
+      26,
+      129,
+      192
+     ],
+     "the": [
+      19,
+      23,
+      55,
+      79,
+      113,
+      120,
+      127,
+      135,
+      144,
+      157,
+      165,
+      171
+     ],
+     "then": [
+      125
+     ],
+     "they": [
+      59
+     ],
+     "this": [
+      84
+     ],
+     "three": [
+      187
+     ],
+     "to": [
+      46,
+      53,
+      99,
+      105,
+      155,
+      174
+     ],
+     "tokens": [
+      118,
+      128
+     ],
+     "train": [
+      151
+     ],
+     "training": [
+      20,
+      56
+     ],
+     "treat": [
+      126
+     ],
+     "unfairness": [
+      28
+     ],
+     "use": [
+      164
+     ],
+     "uses": [
+      95
+     ],
+     "using": [
+      119
+     ],
+     "we": [
+      86,
+      111,
+      149,
+      163
+     ],
+     "which": [
+      76,
+      94
+     ],
+     "while": [
+      201
+     ],
+     "with": [
+      68,
+      159
+     ],
+     "words": [
+      39,
+      44,
+      65,
+      71,
+      104,
+      168
+     ],
+     "words.": [
+      141
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I194450716"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology , Jilin University , Changchun , China"
+       }
+      ],
+      "author": {
+       "display_name": "Yingji Li",
+       "id": "https://openalex.org/A5004425429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3575-1395"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3575-1395",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jilin University",
+        "id": "https://openalex.org/I194450716",
+        "lineage": [
+         "https://openalex.org/I194450716"
+        ],
+        "ror": "https://ror.org/00js3aw79",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology , Jilin University , Changchun , China"
+      ],
+      "raw_author_name": "Yingji Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I118118575"
+        ],
+        "raw_affiliation_string": "Department of Data Science , New Jersey Institute of Technology , Newark , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Mengnan Du",
+       "id": "https://openalex.org/A5072191151",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1614-6069",
+        "https://orcid.org/0009-0006-6120-5175"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1614-6069",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "New Jersey Institute of Technology",
+        "id": "https://openalex.org/I118118575",
+        "lineage": [
+         "https://openalex.org/I118118575"
+        ],
+        "ror": "https://ror.org/05e74xb87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Data Science , New Jersey Institute of Technology , Newark , USA"
+      ],
+      "raw_author_name": "Mengnan Du",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I194450716"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology , Jilin University , Changchun , China"
+       }
+      ],
+      "author": {
+       "display_name": "Rui Song",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jilin University",
+        "id": "https://openalex.org/I194450716",
+        "lineage": [
+         "https://openalex.org/I194450716"
+        ],
+        "ror": "https://ror.org/00js3aw79",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology , Jilin University , Changchun , China"
+      ],
+      "raw_author_name": "Rui Song",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I194450716"
+        ],
+        "raw_affiliation_string": "School of Artificial Intelligence , Jilin University , Changchun , China"
+       }
+      ],
+      "author": {
+       "display_name": "Xin Wang",
+       "id": "https://openalex.org/A5100327868",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9651-0651"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9651-0651",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jilin University",
+        "id": "https://openalex.org/I194450716",
+        "lineage": [
+         "https://openalex.org/I194450716"
+        ],
+        "ror": "https://ror.org/00js3aw79",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Artificial Intelligence , Jilin University , Changchun , China"
+      ],
+      "raw_author_name": "Xin Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I194450716"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology , Jilin University , Changchun , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I194450716",
+         "https://openalex.org/I4405259713"
+        ],
+        "raw_affiliation_string": "Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education , Jilin University , Changchun , China"
+       }
+      ],
+      "author": {
+       "display_name": "Wang Ying",
+       "id": "https://openalex.org/A5071184650",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8332-8500"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8332-8500",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Jilin University",
+        "id": "https://openalex.org/I194450716",
+        "lineage": [
+         "https://openalex.org/I194450716"
+        ],
+        "ror": "https://ror.org/00js3aw79",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education, Jilin University",
+        "id": "https://openalex.org/I4405259713",
+        "lineage": [
+         "https://openalex.org/I4405259713"
+        ],
+        "ror": "https://ror.org/02knk1347",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology , Jilin University , Changchun , China",
+       "Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education , Jilin University , Changchun , China"
+      ],
+      "raw_author_name": "Ying Wang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.findings-acl.226",
+    "id": "https://openalex.org/W4402670442",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.findings-acl.226",
+     "id": "doi:10.18653/v1/2024.findings-acl.226",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "http://dx.doi.org/10.18653/v1/2024.findings-acl.226",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.findings-acl.226.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics ACL 2024",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363605144",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Data-Centric Explainable Debiasing for Improving Fairness in Pre-trained Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "Code": [
+      137
+     ],
+     "Existing": [
+      27
+     ],
+     "Experiments": [
+      119
+     ],
+     "Finally,": [
+      105
+     ],
+     "However,": [
+      17
+     ],
+     "LLMs": [
+      124
+     ],
+     "LLMs,": [
+      66
+     ],
+     "Large": [
+      0
+     ],
+     "Our": [
+      75
+     ],
+     "To": [
+      49
+     ],
+     "We": [
+      89
+     ],
+     "a": [
+      9,
+      55
+     ],
+     "across": [
+      8,
+      86
+     ],
+     "activations": [
+      114
+     ],
+     "additional": [
+      34
+     ],
+     "address": [
+      50
+     ],
+     "adjectives": [
+      80
+     ],
+     "analysis": [
+      85
+     ],
+     "and": [
+      61,
+      81
+     ],
+     "as": [
+      31
+     ],
+     "at": [
+      115,
+      140
+     ],
+     "attribute": [
+      91
+     ],
+     "attributing": [
+      62
+     ],
+     "attribution": [
+      99
+     ],
+     "available": [
+      139
+     ],
+     "based": [
+      101
+     ],
+     "behavior": [
+      93
+     ],
+     "bias": [
+      64,
+      108,
+      131
+     ],
+     "biased": [
+      92
+     ],
+     "biases,": [
+      23
+     ],
+     "by": [
+      109
+     ],
+     "capabilities": [
+      7
+     ],
+     "challenges,": [
+      52
+     ],
+     "comparative": [
+      84
+     ],
+     "compromise": [
+      43
+     ],
+     "concerns.": [
+      26
+     ],
+     "datasets": [
+      35
+     ],
+     "debiasing": [
+      28
+     ],
+     "demographic": [
+      87
+     ],
+     "demonstrate": [
+      125
+     ],
+     "demonstrated": [
+      5
+     ],
+     "detecting": [
+      58
+     ],
+     "directly": [
+      110
+     ],
+     "effectively": [
+      129
+     ],
+     "engineering,": [
+      38
+     ],
+     "exhibit": [
+      21
+     ],
+     "experience": [
+      45
+     ],
+     "face": [
+      39
+     ],
+     "fairness": [
+      25
+     ],
+     "fine-tuning": [
+      32,
+      71
+     ],
+     "first": [
+      77
+     ],
+     "for": [
+      57,
+      70
+     ],
+     "framework": [
+      56,
+      76
+     ],
+     "github": [
+      142
+     ],
+     "gradients.": [
+      104
+     ],
+     "groups.": [
+      88
+     ],
+     "have": [
+      4
+     ],
+     "https://github.com/XMUDeepLIT/Bi-directional-Bias-Attribution.": [
+      144
+     ],
+     "identifies": [
+      78
+     ],
+     "impressive": [
+      6
+     ],
+     "in": [
+      46,
+      65
+     ],
+     "integrated": [
+      103
+     ],
+     "interactions.": [
+      48
+     ],
+     "intervening": [
+      111
+     ],
+     "is": [
+      138
+     ],
+     "issues": [
+      41
+     ],
+     "language": [
+      1,
+      14
+     ],
+     "layer.": [
+      118
+     ],
+     "link:": [
+      143
+     ],
+     "method": [
+      128
+     ],
+     "methods,": [
+      29
+     ],
+     "mitigate": [
+      107
+     ],
+     "model": [
+      135
+     ],
+     "models": [
+      2
+     ],
+     "modification.": [
+      74
+     ],
+     "multi-turn": [
+      47
+     ],
+     "natural": [
+      13
+     ],
+     "need": [
+      69
+     ],
+     "neuron-level": [
+      63
+     ],
+     "neurons": [
+      96
+     ],
+     "nouns": [
+      82
+     ],
+     "of": [
+      12
+     ],
+     "often": [
+      20
+     ],
+     "on": [
+      33,
+      102,
+      112,
+      120
+     ],
+     "or": [
+      36,
+      42,
+      72
+     ],
+     "our": [
+      127
+     ],
+     "outputs": [
+      19
+     ],
+     "overall": [
+      134
+     ],
+     "performance.": [
+      136
+     ],
+     "preserving": [
+      133
+     ],
+     "processing": [
+      15
+     ],
+     "projection": [
+      117
+     ],
+     "prompt": [
+      37,
+      73
+     ],
+     "propose": [
+      54
+     ],
+     "raising": [
+      24
+     ],
+     "range": [
+      11
+     ],
+     "reduces": [
+      130
+     ],
+     "scalability": [
+      40
+     ],
+     "social": [
+      22
+     ],
+     "specific": [
+      95
+     ],
+     "stereotype-inducing": [
+      59,
+      79
+     ],
+     "strategies": [
+      100
+     ],
+     "such": [
+      30
+     ],
+     "tasks.": [
+      16
+     ],
+     "that": [
+      126
+     ],
+     "the": [
+      68,
+      116,
+      141
+     ],
+     "their": [
+      18,
+      113
+     ],
+     "then": [
+      90
+     ],
+     "these": [
+      51
+     ],
+     "three": [
+      121
+     ],
+     "to": [
+      94
+     ],
+     "two": [
+      98
+     ],
+     "used": [
+      123
+     ],
+     "user": [
+      44
+     ],
+     "using": [
+      97
+     ],
+     "via": [
+      83
+     ],
+     "we": [
+      53,
+      106
+     ],
+     "while": [
+      132
+     ],
+     "wide": [
+      10
+     ],
+     "widely": [
+      122
+     ],
+     "without": [
+      67
+     ],
+     "words": [
+      60
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I191208505"
+        ],
+        "raw_affiliation_string": "School of Informatics , Xiamen University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Yujie Lin",
+       "id": "https://openalex.org/A5040926650",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0514-6186"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0514-6186",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Xiamen University",
+        "id": "https://openalex.org/I191208505",
+        "lineage": [
+         "https://openalex.org/I191208505"
+        ],
+        "ror": "https://ror.org/00mcjh785",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Informatics , Xiamen University , China"
+      ],
+      "raw_author_name": "Lin, Yujie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I191208505"
+        ],
+        "raw_affiliation_string": "School of Informatics , Xiamen University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Kunquan Li",
+       "id": "https://openalex.org/A5125100224",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Xiamen University",
+        "id": "https://openalex.org/I191208505",
+        "lineage": [
+         "https://openalex.org/I191208505"
+        ],
+        "ror": "https://ror.org/00mcjh785",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Informatics , Xiamen University , China"
+      ],
+      "raw_author_name": "Li, Kunquan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "vivo AI Lab , China"
+       }
+      ],
+      "author": {
+       "display_name": "Yixuan Liao",
+       "id": "https://openalex.org/A5133374371",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "vivo AI Lab , China"
+      ],
+      "raw_author_name": "Liao, Yixuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "vivo AI Lab , China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoxin Chen",
+       "id": "https://openalex.org/A5125746422",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "vivo AI Lab , China"
+      ],
+      "raw_author_name": "Chen, Xiaoxin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I191208505"
+        ],
+        "raw_affiliation_string": "Key Laboratory of Digital Protection and Intelligent Processing of Intangible Cultural Heritage of Fujian and Taiwan (Xiamen University) , Ministry of Culture and Tourism , China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I191208505"
+        ],
+        "raw_affiliation_string": "School of Informatics , Xiamen University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Jinsong Su",
+       "id": "https://openalex.org/A5125212348",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Xiamen University",
+        "id": "https://openalex.org/I191208505",
+        "lineage": [
+         "https://openalex.org/I191208505"
+        ],
+        "ror": "https://ror.org/00mcjh785",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Key Laboratory of Digital Protection and Intelligent Processing of Intangible Cultural Heritage of Fujian and Taiwan (Xiamen University) , Ministry of Culture and Tourism , China",
+       "School of Informatics , Xiamen University , China"
+      ],
+      "raw_author_name": "Su, Jinsong",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2602.04398",
+    "id": "https://openalex.org/W7127987255",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.iclr.cc:2026/871ed095b734818cfba48db6aeb25a62",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/871ed095b734818cfba48db6aeb25a62-Abstract-Conference.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/871ed095b734818cfba48db6aeb25a62-Paper-Conference.pdf",
+     "raw_source_name": "International Conference on Learning Representations 2026",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Bi-directional Bias Attribution: Debiasing Large Language Models without Modifying Prompts"
+   }
+  ]
+ }
+}

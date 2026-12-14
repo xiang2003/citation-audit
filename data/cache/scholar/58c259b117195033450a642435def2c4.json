@@ -1,0 +1,424 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "CodeGen: A Large-Scale Code Generation Model Jia Li",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1109/cec.2004.1331123",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Kephart",
+       "given": "D.E.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "LeFevre",
+       "given": "J.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 2004 Congress on Evolutionary Computation (IEEE Cat. No.04TH8753)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "CODEGEN: the generation and testing of DNA code words"
+     ]
+    },
+    {
+     "DOI": "10.1142/s0218194023500584",
+     "abstract": "<jats:p> Code generation has a positive significance in supporting software development, reducing labor intensity, and improving development efficiency. Some scholars use similar code information to enhance the quality of code generation. However, to improve the efficiency and accuracy of programming in daily development tasks, developers often search for similar samples as references. They get the code’s syntactic structure and semantic information from similar samples to assist in programming development. Inspired by this, we argue that similar samples are helpful for code generation. This paper proposes a CodeGen-Search model to improve code generation quality by incorporating similar samples. To fully utilize the information of similar samples, the model adopts the “pre-training [Formula: see text] fine-tuning” pattern. The model uses a minimum edit distance algorithm to find some similar samples with natural language (NL), and uses different encoders to extract the features of the NL and the code in similar samples. Experimental results show that our model efficiently improves the quality of the generated code. Compared to the state-of-the-art model, the CodeGen-Search model improves the BLEU by 1.5%, the Rough by 0.8% on the HS dataset, and the StrAcc by 0.5% on the ATIS dataset. </jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9199-6397",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Li",
+       "given": "HongWei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8443-1112",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Kuang",
+       "given": "JiangLing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-1081-8514",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhong",
+       "given": "MaoSheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-9139-6703",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Wang",
+       "given": "ZhiXiang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9789-540X",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Liu",
+       "given": "Gen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9130-6352",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Liu",
+       "given": "GanLin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-0180-4760",
+       "affiliation": [
+        {
+         "name": "School of Computer and Information Engineering, Jiangxi Normal University, Nanchang, Jiangxi, P. R. China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Xiao",
+       "given": "YingJian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "International Journal of Software Engineering and Knowledge Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        30
+       ]
+      ]
+     },
+     "title": [
+      "CodeGen-Search: A Code Generation Model Incorporating Similar Sample Information"
+     ]
+    },
+    {
+     "DOI": "10.1109/cbase60015.2023.10439105",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Jiangxi Normal University,Computer and Information Engineering College,Nanchang City,China"
+        }
+       ],
+       "family": "Zhong",
+       "given": "Maosheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Jiangxi Normal University,Computer and Information Engineering College,Nanchang City,China"
+        }
+       ],
+       "family": "Wang",
+       "given": "Zhixiang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Jiangxi Normal University,Computer and Information Engineering College,Nanchang City,China"
+        }
+       ],
+       "family": "Liu",
+       "given": "Gen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Jiangxi Normal University,Computer and Information Engineering College,Nanchang City,China"
+        }
+       ],
+       "family": "Chen",
+       "given": "Youde",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Jiangxi Normal University,Computer and Information Engineering College,Nanchang City,China"
+        }
+       ],
+       "family": "Liu",
+       "given": "Huizhu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Jiangxi Normal University,Computer and Information Engineering College,Nanchang City,China"
+        }
+       ],
+       "family": "Wu",
+       "given": "Ruping",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2023 2nd International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        3
+       ]
+      ]
+     },
+     "title": [
+      "CodeGen-Test: An Automatic Code Generation Model Integrating Program Test Information"
+     ]
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-2710941/v1",
+     "abstract": "<jats:title>Abstract</jats:title>\n        <jats:p>High-quality code comment is important to help developer review and comprehend source code. Inspired by the effectiveness of deep learning techniques in the NLP field, many studies focus on using the machine translation algorithm to automatically generate comment for the source code. Most of the current studies typically involve in collecting a large number of dataset regarding the function-comment pairs, and then encode the information (e.g., AST) from the whole function for training a generation model. Most of current studies indistinguishably encode every statement in a function, which may not be the best strategy for comment generation because each statement in a function plays different roles, and the non-core code statements may have no effect or even a negative effect on the comment generation. In this paper, we propose a flexible encoding strategy that highlights the most informative statements from the function, called beacon statements, for code comment generation. Specifically, the beacon statements are detected from the function according to their roles when human understanding program, and then a pre-training model is proposed to encode the knowledge of the beacon statements. At last, the knowledge of the beacon statements is transferring to a basic model for comment generation by sharing the training parameters. The encouraging experimental results demonstrate the feasibility and effectiveness of our comment generation model.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Hebei GEO University"
+        }
+       ],
+       "family": "Jia",
+       "given": "Nan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Guangzhou University of Traditional Chinese Medicine First Affiliated Hospital"
+        }
+       ],
+       "family": "Chen",
+       "given": "Jie",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Hebei GEO University"
+        }
+       ],
+       "family": "Li",
+       "given": "Mingliang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        5,
+        5
+       ]
+      ]
+     },
+     "title": [
+      "Encoding Beacon Statements for Code Comment Generation"
+     ]
+    },
+    {
+     "DOI": "10.14711/thesis-b1750046",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Siu",
+       "given": "Sing Yu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Mesh operation in large scale LOD model generation"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 10406777
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,3613 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Code Summarization with Graph Attention Networks",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 357252,
+   "db_response_time_ms": 318,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Code Summarization with Graph Attention Networks) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Code Summarization with Graph Attention Networks"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Code Summarization with Graph Attention Networks&per_page=5",
+    "x_new_oql": "get works with (Code Summarization with Graph Attention Networks) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Attention": [
+      55
+     ],
+     "GSCS": [
+      30,
+      52,
+      92,
+      132
+     ],
+     "Graph": [
+      54
+     ],
+     "In": [
+      22
+     ],
+     "Java": [
+      36,
+      125
+     ],
+     "Networks": [
+      56
+     ],
+     "RNN-based": [
+      97
+     ],
+     "Source": [
+      0
+     ],
+     "To": [
+      49
+     ],
+     "We": [
+      118
+     ],
+     "a": [
+      12,
+      27,
+      69,
+      114
+     ],
+     "abstract": [
+      61
+     ],
+     "additional": [
+      96
+     ],
+     "aggregate": [
+      82
+     ],
+     "aims": [
+      3
+     ],
+     "an": [
+      95
+     ],
+     "and": [
+      19,
+      42,
+      81,
+      105
+     ],
+     "approach": [
+      121
+     ],
+     "approach–": [
+      29
+     ],
+     "assigning": [
+      85
+     ],
+     "attention": [
+      71
+     ],
+     "automatically": [
+      32
+     ],
+     "baselines.": [
+      136
+     ],
+     "both": [
+      40
+     ],
+     "by": [
+      84,
+      109
+     ],
+     "code": [
+      1,
+      9,
+      47
+     ],
+     "combining": [
+      110
+     ],
+     "comprehension": [
+      18
+     ],
+     "concise": [
+      6
+     ],
+     "confirm": [
+      130
+     ],
+     "datasets;": [
+      126
+     ],
+     "descriptions": [
+      7
+     ],
+     "different": [
+      86
+     ],
+     "diverse": [
+      78
+     ],
+     "embedding": [
+      116
+     ],
+     "employ": [
+      68
+     ],
+     "end,": [
+      51
+     ],
+     "evaluate": [
+      119
+     ],
+     "experiment": [
+      128
+     ],
+     "facilitates": [
+      16
+     ],
+     "features": [
+      76,
+      83,
+      104
+     ],
+     "for": [
+      8,
+      35
+     ],
+     "further": [
+      93
+     ],
+     "generate": [
+      5,
+      33
+     ],
+     "harnesses": [
+      94
+     ],
+     "in": [
+      11,
+      77
+     ],
+     "information": [
+      44
+     ],
+     "its": [
+      89,
+      111
+     ],
+     "language,": [
+      14
+     ],
+     "layer.": [
+      117
+     ],
+     "learn": [
+      74
+     ],
+     "leverages": [
+      39
+     ],
+     "maintenance.": [
+      21
+     ],
+     "mechanism": [
+      72
+     ],
+     "methods,": [
+      37
+     ],
+     "model": [
+      99
+     ],
+     "multi-head": [
+      70
+     ],
+     "natural": [
+      13
+     ],
+     "neighbor": [
+      90
+     ],
+     "node": [
+      75
+     ],
+     "nodes.": [
+      91
+     ],
+     "novel": [
+      28
+     ],
+     "obtain": [
+      101
+     ],
+     "of": [
+      45,
+      64
+     ],
+     "on": [
+      122
+     ],
+     "optimizes": [
+      106
+     ],
+     "our": [
+      120
+     ],
+     "outperforms": [
+      133
+     ],
+     "output": [
+      112
+     ],
+     "paper,": [
+      24
+     ],
+     "process": [
+      58
+     ],
+     "program": [
+      17
+     ],
+     "program,": [
+      66
+     ],
+     "propose": [
+      26
+     ],
+     "representation": [
+      79
+     ],
+     "results": [
+      129
+     ],
+     "semantic": [
+      41,
+      103
+     ],
+     "sequence": [
+      98
+     ],
+     "snippets": [
+      10
+     ],
+     "snippets.": [
+      48
+     ],
+     "software": [
+      20
+     ],
+     "state-of-the-art": [
+      135
+     ],
+     "structural": [
+      43
+     ],
+     "structure": [
+      108
+     ],
+     "sub-spaces,": [
+      80
+     ],
+     "summaries": [
+      34
+     ],
+     "summarization": [
+      2
+     ],
+     "syntax": [
+      62
+     ],
+     "that": [
+      131
+     ],
+     "the": [
+      46,
+      59,
+      65,
+      102,
+      107,
+      127,
+      134
+     ],
+     "thereby": [
+      15
+     ],
+     "this": [
+      23,
+      50
+     ],
+     "to": [
+      4,
+      57,
+      73,
+      88,
+      100
+     ],
+     "tokenized": [
+      60
+     ],
+     "transformed": [
+      115
+     ],
+     "tree": [
+      63
+     ],
+     "two": [
+      123
+     ],
+     "utilizes": [
+      53
+     ],
+     "we": [
+      25
+     ],
+     "weights": [
+      87
+     ],
+     "which": [
+      38,
+      67
+     ],
+     "widely-adopted": [
+      124
+     ],
+     "with": [
+      113
+     ],
+     "–to": [
+      31
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9842412"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4391768078",
+         "https://openalex.org/I881766915"
+        ],
+        "raw_affiliation_string": "State Key Lab. for Novel Software Technology, Nanjing University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yu Zhou",
+       "id": "https://openalex.org/A5038150414",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3723-7584"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3723-7584",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "State Key Laboratory of New Technology of Computer Software",
+        "id": "https://openalex.org/I4391768078",
+        "lineage": [
+         "https://openalex.org/I4391768078",
+         "https://openalex.org/I881766915"
+        ],
+        "ror": "https://ror.org/04xqp3a64",
+        "type": "facility"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University",
+        "id": "https://openalex.org/I881766915",
+        "lineage": [
+         "https://openalex.org/I881766915"
+        ],
+        "ror": "https://ror.org/01rxvg760",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University of Aeronautics and Astronautics",
+        "id": "https://openalex.org/I9842412",
+        "lineage": [
+         "https://openalex.org/I9842412"
+        ],
+        "ror": "https://ror.org/01scyh794",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+       "State Key Lab. for Novel Software Technology, Nanjing University, China"
+      ],
+      "raw_author_name": "Yu Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9842412"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Juanjuan Shen",
+       "id": "https://openalex.org/A5060250902",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University of Aeronautics and Astronautics",
+        "id": "https://openalex.org/I9842412",
+        "lineage": [
+         "https://openalex.org/I9842412"
+        ],
+        "ror": "https://ror.org/01scyh794",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+      ],
+      "raw_author_name": "Juanjuan Shen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9842412"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoqing Zhang",
+       "id": "https://openalex.org/A5100434637",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8114-7121"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8114-7121",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University of Aeronautics and Astronautics",
+        "id": "https://openalex.org/I9842412",
+        "lineage": [
+         "https://openalex.org/I9842412"
+        ],
+        "ror": "https://ror.org/01scyh794",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+      ],
+      "raw_author_name": "Xiaoqing Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I9842412"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4391768078",
+         "https://openalex.org/I881766915"
+        ],
+        "raw_affiliation_string": "State Key Lab. for Novel Software Technology, Nanjing University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Wenhua Yang",
+       "id": "https://openalex.org/A5056747983",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1213-6733"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1213-6733",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "State Key Laboratory of New Technology of Computer Software",
+        "id": "https://openalex.org/I4391768078",
+        "lineage": [
+         "https://openalex.org/I4391768078",
+         "https://openalex.org/I881766915"
+        ],
+        "ror": "https://ror.org/04xqp3a64",
+        "type": "facility"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University",
+        "id": "https://openalex.org/I881766915",
+        "lineage": [
+         "https://openalex.org/I881766915"
+        ],
+        "ror": "https://ror.org/01rxvg760",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University of Aeronautics and Astronautics",
+        "id": "https://openalex.org/I9842412",
+        "lineage": [
+         "https://openalex.org/I9842412"
+        ],
+        "ror": "https://ror.org/01scyh794",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+       "State Key Lab. for Novel Software Technology, Nanjing University, China"
+      ],
+      "raw_author_name": "Wenhua Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98259816"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Birkbeck, University of London, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Tingting Han",
+       "id": "https://openalex.org/A5025707429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2131-9200"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2131-9200",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "Birkbeck, University of London",
+        "id": "https://openalex.org/I98259816",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I98259816"
+        ],
+        "ror": "https://ror.org/02mb95055",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Birkbeck, University of London, UK"
+      ],
+      "raw_author_name": "Tingting Han",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98259816"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Birkbeck, University of London, UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4391768078",
+         "https://openalex.org/I881766915"
+        ],
+        "raw_affiliation_string": "State Key Lab. for Novel Software Technology, Nanjing University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Taolue Chen",
+       "id": "https://openalex.org/A5030747944",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5993-1665"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5993-1665",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "State Key Laboratory of New Technology of Computer Software",
+        "id": "https://openalex.org/I4391768078",
+        "lineage": [
+         "https://openalex.org/I4391768078",
+         "https://openalex.org/I881766915"
+        ],
+        "ror": "https://ror.org/04xqp3a64",
+        "type": "facility"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University",
+        "id": "https://openalex.org/I881766915",
+        "lineage": [
+         "https://openalex.org/I881766915"
+        ],
+        "ror": "https://ror.org/01rxvg760",
+        "type": "education"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "Birkbeck, University of London",
+        "id": "https://openalex.org/I98259816",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I98259816"
+        ],
+        "ror": "https://ror.org/02mb95055",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Birkbeck, University of London, UK",
+       "State Key Lab. for Novel Software Technology, Nanjing University, China"
+      ],
+      "raw_author_name": "Taolue Chen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.jss.2022.111257",
+    "id": "https://openalex.org/W4210831819",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.jss.2022.111257",
+     "id": "doi:10.1016/j.jss.2022.111257",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.jss.2022.111257",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0164121222000279/pdf",
+     "raw_source_name": "Journal of Systems and Software",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Journal of Systems and Software",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S37879656",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0164-1212",
+       "1873-1228"
+      ],
+      "issn_l": "0164-1212",
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "dongbi-c",
+       "fnege-4",
+       "jufo-3",
+       "ki-jl-1",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Automatic source code summarization with graph attention networks"
+   },
+   {
+    "abstract_inverted_index": {
+     "Extensive": [
+      177
+     ],
+     "Graph": [
+      0
+     ],
+     "However,": [
+      22
+     ],
+     "In": [
+      86
+     ],
+     "Recently,": [
+      62
+     ],
+     "Specifically,": [
+      108
+     ],
+     "The": [
+      44
+     ],
+     "Then": [
+      158
+     ],
+     "With": [
+      138
+     ],
+     "a": [
+      4,
+      55,
+      92,
+      118,
+      174
+     ],
+     "able": [
+      130
+     ],
+     "advancements": [
+      68
+     ],
+     "aggregating": [
+      167
+     ],
+     "aims": [
+      112
+     ],
+     "also": [
+      199
+     ],
+     "analysis.": [
+      207
+     ],
+     "and": [
+      17,
+      42,
+      46,
+      105,
+      120,
+      145,
+      152
+     ],
+     "areas.": [
+      85
+     ],
+     "as": [
+      3
+     ],
+     "attention": [
+      74,
+      111,
+      128
+     ],
+     "attention,": [
+      102,
+      147
+     ],
+     "attentions.": [
+      107
+     ],
+     "attracted": [
+      18
+     ],
+     "based": [
+      9,
+      98,
+      123,
+      171
+     ],
+     "be": [
+      155
+     ],
+     "been": [
+      26,
+      80
+     ],
+     "between": [
+      117
+     ],
+     "both": [
+      143
+     ],
+     "bring": [
+      50
+     ],
+     "but": [
+      198
+     ],
+     "by": [
+      166
+     ],
+     "can": [
+      154,
+      162
+     ],
+     "challenges": [
+      52
+     ],
+     "considerable": [
+      19
+     ],
+     "considered": [
+      28
+     ],
+     "considered.": [
+      157
+     ],
+     "contains": [
+      37
+     ],
+     "deep": [
+      11,
+      70
+     ],
+     "demonstrate": [
+      200
+     ],
+     "demonstrated": [
+      82
+     ],
+     "designing": [
+      54
+     ],
+     "different": [
+      38,
+      136
+     ],
+     "embedding": [
+      165
+     ],
+     "exciting": [
+      67
+     ],
+     "experimental": [
+      178
+     ],
+     "features": [
+      168
+     ],
+     "first": [
+      90
+     ],
+     "for": [
+      33,
+      53,
+      59,
+      205
+     ],
+     "from": [
+      142,
+      169
+     ],
+     "fully": [
+      27,
+      156
+     ],
+     "generate": [
+      163
+     ],
+     "good": [
+      203
+     ],
+     "graph": [
+      6,
+      30,
+      35,
+      56,
+      95,
+      206
+     ],
+     "graph.": [
+      61
+     ],
+     "graphs": [
+      184
+     ],
+     "great": [
+      51,
+      77
+     ],
+     "has": [
+      13,
+      24,
+      79
+     ],
+     "heterogeneity": [
+      45
+     ],
+     "heterogeneous": [
+      34,
+      60,
+      94,
+      183
+     ],
+     "hierarchical": [
+      101,
+      175
+     ],
+     "importance": [
+      116,
+      134,
+      141,
+      149
+     ],
+     "in": [
+      29,
+      69,
+      83,
+      173
+     ],
+     "including": [
+      103
+     ],
+     "information": [
+      49
+     ],
+     "interest.": [
+      21
+     ],
+     "interpretability": [
+      204
+     ],
+     "is": [
+      72,
+      129
+     ],
+     "it": [
+      23
+     ],
+     "its": [
+      121,
+      201
+     ],
+     "learn": [
+      114,
+      132
+     ],
+     "learned": [
+      140
+     ],
+     "learning": [
+      71
+     ],
+     "learning,": [
+      12
+     ],
+     "links.": [
+      43
+     ],
+     "manner.": [
+      176
+     ],
+     "mechanism,": [
+      75
+     ],
+     "meta-path": [
+      122,
+      153,
+      170
+     ],
+     "meta-paths.": [
+      137
+     ],
+     "model": [
+      161,
+      194
+     ],
+     "most": [
+      66
+     ],
+     "neighbors": [
+      172
+     ],
+     "neighbors,": [
+      124
+     ],
+     "network": [
+      32,
+      58,
+      97
+     ],
+     "network,": [
+      2
+     ],
+     "neural": [
+      1,
+      31,
+      57,
+      96
+     ],
+     "node": [
+      119,
+      151,
+      164
+     ],
+     "node-level": [
+      104,
+      110,
+      144
+     ],
+     "nodes": [
+      41
+     ],
+     "not": [
+      25,
+      185
+     ],
+     "novel": [
+      93
+     ],
+     "of": [
+      40,
+      64,
+      135,
+      150,
+      191
+     ],
+     "on": [
+      10,
+      99,
+      180
+     ],
+     "one": [
+      63
+     ],
+     "only": [
+      186
+     ],
+     "our": [
+      192
+     ],
+     "over": [
+      195
+     ],
+     "paper,": [
+      88
+     ],
+     "performance": [
+      16,
+      190
+     ],
+     "potential": [
+      78
+     ],
+     "potentially": [
+      202
+     ],
+     "powerful": [
+      5
+     ],
+     "propose": [
+      91
+     ],
+     "proposed": [
+      160,
+      193
+     ],
+     "real-world": [
+      182
+     ],
+     "representation": [
+      7
+     ],
+     "research": [
+      20
+     ],
+     "results": [
+      179
+     ],
+     "rich": [
+      47
+     ],
+     "semantic": [
+      48
+     ],
+     "semantic-level": [
+      106,
+      127,
+      146
+     ],
+     "show": [
+      187
+     ],
+     "shown": [
+      14
+     ],
+     "state-of-the-arts,": [
+      197
+     ],
+     "superior": [
+      15,
+      189
+     ],
+     "technique": [
+      8
+     ],
+     "the": [
+      65,
+      73,
+      100,
+      109,
+      115,
+      126,
+      133,
+      139,
+      148,
+      159,
+      188,
+      196
+     ],
+     "this": [
+      87
+     ],
+     "three": [
+      181
+     ],
+     "to": [
+      113,
+      131
+     ],
+     "types": [
+      39
+     ],
+     "various": [
+      84
+     ],
+     "we": [
+      89
+     ],
+     "well": [
+      81
+     ],
+     "which": [
+      36
+     ],
+     "while": [
+      125
+     ],
+     "whose": [
+      76
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiao Wang",
+       "id": "https://openalex.org/A5100411426",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6117-6745"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6117-6745",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Xiao Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Houye Ji",
+       "id": "https://openalex.org/A5032218432",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1465-238X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1465-238X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Houye Ji",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Chuan Shi",
+       "id": "https://openalex.org/A5100705849",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3734-0266"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3734-0266",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Chuan Shi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I139759216"
+        ],
+        "raw_affiliation_string": "Beijing University of Posts and Telecommunications, China"
+       }
+      ],
+      "author": {
+       "display_name": "Bai Wang",
+       "id": "https://openalex.org/A5113631327",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing University of Posts and Telecommunications",
+        "id": "https://openalex.org/I139759216",
+        "lineage": [
+         "https://openalex.org/I139759216"
+        ],
+        "ror": "https://ror.org/04w9fbh59",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing University of Posts and Telecommunications, China"
+      ],
+      "raw_author_name": "Bai Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12097938"
+        ],
+        "raw_affiliation_string": "West Virginia University, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Yanfang Ye",
+       "id": "https://openalex.org/A5027601906",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6038-2173"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6038-2173",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "West Virginia University",
+        "id": "https://openalex.org/I12097938",
+        "lineage": [
+         "https://openalex.org/I12097938"
+        ],
+        "ror": "https://ror.org/011vxgd24",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "West Virginia University, USA"
+      ],
+      "raw_author_name": "Yanfang Ye",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Tsinghua University, China"
+       }
+      ],
+      "author": {
+       "display_name": "Peng Cui",
+       "id": "https://openalex.org/A5009228005",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2957-8511"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2957-8511",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tsinghua University, China"
+      ],
+      "raw_author_name": "Peng Cui",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I39422238"
+        ],
+        "raw_affiliation_string": "University of Illinois at Chicago, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Philip S. Yu",
+       "id": "https://openalex.org/A5036357902",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3491-5968"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3491-5968",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Chicago",
+        "id": "https://openalex.org/I39422238",
+        "lineage": [
+         "https://openalex.org/I39422238"
+        ],
+        "ror": "https://ror.org/02mpq6x41",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois at Chicago, USA"
+      ],
+      "raw_author_name": "Philip S Yu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3308558.3313562",
+    "id": "https://openalex.org/W2911286998",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3308558.3313562",
+     "id": "doi:10.1145/3308558.3313562",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3308558.3313562",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "The World Wide Web Conference",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International World Wide Web Conference (WWW)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S7407088480",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Heterogeneous Graph Attention Network"
+   },
+   {
+    "abstract_inverted_index": {
+     "(GATs)": [
+      3
+     ],
+     ".": [
+      179
+     ],
+     "11": [
+      162
+     ],
+     "Attention": [
+      1
+     ],
+     "Because": [
+      87
+     ],
+     "Deep": [
+      191
+     ],
+     "GAT": [
+      46,
+      100,
+      113,
+      160
+     ],
+     "GAT,": [
+      25
+     ],
+     "GAT.": [
+      149
+     ],
+     "GATs": [
+      88
+     ],
+     "GATv2": [
+      158,
+      180
+     ],
+     "GATv2:": [
+      137
+     ],
+     "GNN": [
+      10,
+      197
+     ],
+     "Geometric": [
+      188
+     ],
+     "Graph": [
+      0,
+      192
+     ],
+     "However,": [
+      39
+     ],
+     "In": [
+      24
+     ],
+     "Library,": [
+      193
+     ],
+     "Networks": [
+      2
+     ],
+     "OGB": [
+      163
+     ],
+     "Our": [
+      173
+     ],
+     "PyTorch": [
+      187
+     ],
+     "TensorFlow": [
+      196
+     ],
+     "To": [
+      120
+     ],
+     "We": [
+      66,
+      150
+     ],
+     "a": [
+      48,
+      81,
+      90,
+      104,
+      126,
+      138
+     ],
+     "across": [
+      161
+     ],
+     "an": [
+      152
+     ],
+     "and": [
+      12,
+      77,
+      135,
+      155,
+      164,
+      194
+     ],
+     "architecture": [
+      18
+     ],
+     "architectures": [
+      11
+     ],
+     "are": [
+      4,
+      13,
+      95
+     ],
+     "as": [
+      15,
+      36,
+      74,
+      183
+     ],
+     "at": [
+      177
+     ],
+     "attends": [
+      28
+     ],
+     "attention": [
+      58,
+      73,
+      76,
+      92,
+      111,
+      141
+     ],
+     "attention.": [
+      86
+     ],
+     "attention:": [
+      53
+     ],
+     "available": [
+      176,
+      182
+     ],
+     "benchmarks": [
+      166
+     ],
+     "by": [
+      129
+     ],
+     "cannot": [
+      101
+     ],
+     "code": [
+      174
+     ],
+     "computes": [
+      47
+     ],
+     "considered": [
+      14
+     ],
+     "controlled": [
+      105
+     ],
+     "costs.": [
+      172
+     ],
+     "data.": [
+      119
+     ],
+     "define": [
+      68
+     ],
+     "distinguish": [
+      78
+     ],
+     "dynamic": [
+      85,
+      139
+     ],
+     "evaluation": [
+      154
+     ],
+     "even": [
+      115
+     ],
+     "every": [
+      26
+     ],
+     "express:": [
+      102
+     ],
+     "expressive": [
+      84,
+      147
+     ],
+     "extensive": [
+      153
+     ],
+     "fitting": [
+      116
+     ],
+     "fix": [
+      128
+     ],
+     "for": [
+      19
+     ],
+     "formally": [
+      67
+     ],
+     "from": [
+      80,
+      114
+     ],
+     "given": [
+      32
+     ],
+     "graph": [
+      97,
+      140
+     ],
+     "graphs.": [
+      23
+     ],
+     "hinders": [
+      112
+     ],
+     "https://github.com/tech-srl/how_attentive_are_gats": [
+      178
+     ],
+     "in": [
+      40,
+      103
+     ],
+     "introduce": [
+      125
+     ],
+     "is": [
+      60,
+      144,
+      175,
+      181
+     ],
+     "it": [
+      79
+     ],
+     "its": [
+      30,
+      33
+     ],
+     "kind": [
+      51,
+      71
+     ],
+     "learning": [
+      21
+     ],
+     "library,": [
+      189
+     ],
+     "library.": [
+      198
+     ],
+     "limitation,": [
+      123
+     ],
+     "limited": [
+      50
+     ],
+     "match": [
+      169
+     ],
+     "mechanism,": [
+      93
+     ],
+     "modifying": [
+      130
+     ],
+     "more": [
+      83,
+      146
+     ],
+     "most": [
+      8
+     ],
+     "neighbors": [
+      31
+     ],
+     "node": [
+      27
+     ],
+     "node.": [
+      65
+     ],
+     "of": [
+      6,
+      52,
+      56,
+      72,
+      133,
+      185
+     ],
+     "on": [
+      62
+     ],
+     "one": [
+      5
+     ],
+     "operations": [
+      134
+     ],
+     "order": [
+      132
+     ],
+     "other": [
+      165
+     ],
+     "outperforms": [
+      159
+     ],
+     "own": [
+      34
+     ],
+     "paper": [
+      42
+     ],
+     "parametric": [
+      171
+     ],
+     "part": [
+      184
+     ],
+     "perform": [
+      151
+     ],
+     "popular": [
+      9
+     ],
+     "problem,": [
+      106
+     ],
+     "problems": [
+      98
+     ],
+     "propose": [
+      136
+     ],
+     "query": [
+      64
+     ],
+     "query.": [
+      38
+     ],
+     "ranking": [
+      55
+     ],
+     "remove": [
+      121
+     ],
+     "representation": [
+      20,
+      35
+     ],
+     "restricted": [
+      70
+     ],
+     "scores": [
+      59
+     ],
+     "show": [
+      44,
+      108,
+      156
+     ],
+     "simple": [
+      96,
+      127
+     ],
+     "state-of-the-art": [
+      17
+     ],
+     "static": [
+      75,
+      91,
+      110
+     ],
+     "strictly": [
+      82,
+      145
+     ],
+     "than": [
+      148
+     ],
+     "that": [
+      45,
+      99,
+      109,
+      143,
+      157
+     ],
+     "the": [
+      7,
+      16,
+      37,
+      54,
+      57,
+      63,
+      117,
+      131,
+      186,
+      190,
+      195
+     ],
+     "their": [
+      170
+     ],
+     "there": [
+      94
+     ],
+     "this": [
+      41,
+      69,
+      122
+     ],
+     "to": [
+      29
+     ],
+     "training": [
+      118
+     ],
+     "unconditioned": [
+      61
+     ],
+     "use": [
+      89
+     ],
+     "variant": [
+      142
+     ],
+     "very": [
+      49
+     ],
+     "we": [
+      43,
+      107,
+      124,
+      168
+     ],
+     "while": [
+      167
+     ],
+     "with": [
+      22
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Technion"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Technion-Israel Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Shaked Brody",
+       "id": "https://openalex.org/A5069099769",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Technion – Israel Institute of Technology",
+        "id": "https://openalex.org/I174306211",
+        "lineage": [
+         "https://openalex.org/I174306211"
+        ],
+        "ror": "https://ror.org/03qryx823",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technion",
+       "Technion-Israel Institute of Technology"
+      ],
+      "raw_author_name": "Brody, Shaked",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute Carnegie Mellon University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Uri Saggie Alon",
+       "id": "https://openalex.org/A5010209966",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6903-9956",
+        "https://orcid.org/0000-0003-1121-5907"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6903-9956",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute Carnegie Mellon University",
+       "Carnegie Mellon University"
+      ],
+      "raw_author_name": "Alon, Uri",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Technion"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Technion-Israel Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Eran Yahav",
+       "id": "https://openalex.org/A5061044883",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4305-6314"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4305-6314",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Technion – Israel Institute of Technology",
+        "id": "https://openalex.org/I174306211",
+        "lineage": [
+         "https://openalex.org/I174306211"
+        ],
+        "ror": "https://ror.org/03qryx823",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Technion",
+       "Technion-Israel Institute of Technology"
+      ],
+      "raw_author_name": "Yahav, Eran",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2105.14491",
+    "id": "https://openalex.org/W3171970564",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:iclr.cc:2022/F72ximsx7C1",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/forum?id=F72ximsx7C1",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "International Conference on Learning Representations 2022",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "How Attentive are Graph Attention Networks?"
+   },
+   {
+    "abstract_inverted_index": {
+     "2.1": [
+      168
+     ],
+     "AI": [
+      38
+     ],
+     "AST": [
+      83,
+      94,
+      154
+     ],
+     "ASTs.": [
+      107
+     ],
+     "Automatic": [
+      0,
+      15
+     ],
+     "However,": [
+      108
+     ],
+     "In": [
+      40
+     ],
+     "Java": [
+      170
+     ],
+     "Recently,": [
+      87
+     ],
+     "The": [
+      74
+     ],
+     "Therefore,": [
+      132
+     ],
+     "We": [
+      159
+     ],
+     "Yet": [
+      58
+     ],
+     "a": [
+      19,
+      54,
+      59,
+      85,
+      117,
+      130,
+      142,
+      164
+     ],
+     "advances": [
+      33
+     ],
+     "advantage": [
+      31
+     ],
+     "an": [
+      138
+     ],
+     "and": [
+      37,
+      52,
+      173,
+      186
+     ],
+     "approach": [
+      139
+     ],
+     "approaches": [
+      76,
+      90
+     ],
+     "architecture": [
+      145
+     ],
+     "area,": [
+      23
+     ],
+     "as": [
+      25,
+      50,
+      68,
+      126
+     ],
+     "based": [
+      91
+     ],
+     "baseline": [
+      178
+     ],
+     "better": [
+      147
+     ],
+     "code": [
+      2,
+      16,
+      43,
+      49,
+      124
+     ],
+     "code.": [
+      14
+     ],
+     "community": [
+      27
+     ],
+     "complex": [
+      89
+     ],
+     "consensus": [
+      61
+     ],
+     "data": [
+      165
+     ],
+     "default": [
+      150
+     ],
+     "describe": [
+      114
+     ],
+     "description.": [
+      57
+     ],
+     "descriptions": [
+      11
+     ],
+     "developing": [
+      63
+     ],
+     "does": [
+      112
+     ],
+     "engineering": [
+      184
+     ],
+     "especially": [
+      24
+     ],
+     "evaluate": [
+      160
+     ],
+     "expanding": [
+      21
+     ],
+     "first": [
+      75
+     ],
+     "flattened": [
+      81,
+      106
+     ],
+     "for": [
+      12
+     ],
+     "four": [
+      177
+     ],
+     "from": [
+      181,
+      188
+     ],
+     "general,": [
+      41
+     ],
+     "generate": [
+      156
+     ],
+     "generating": [
+      8
+     ],
+     "graph": [
+      97,
+      118
+     ],
+     "graph-based": [
+      143
+     ],
+     "greater": [
+      30
+     ],
+     "has": [
+      28
+     ],
+     "have": [
+      100
+     ],
+     "improved": [
+      72,
+      101
+     ],
+     "improvement": [
+      175
+     ],
+     "in": [
+      34,
+      133
+     ],
+     "information": [
+      67,
+      80
+     ],
+     "input": [
+      51,
+      69
+     ],
+     "inputs": [
+      128
+     ],
+     "into": [
+      84
+     ],
+     "is": [
+      4,
+      18,
+      62
+     ],
+     "language": [
+      10,
+      56
+     ],
+     "leads": [
+      70
+     ],
+     "learning": [
+      190
+     ],
+     "literature": [
+      110
+     ],
+     "literature,": [
+      185
+     ],
+     "literature.": [
+      191
+     ],
+     "machine": [
+      189
+     ],
+     "matches": [
+      148
+     ],
+     "method-comment": [
+      171
+     ],
+     "million": [
+      169
+     ],
+     "model.": [
+      131
+     ],
+     "models": [
+      104
+     ],
+     "more": [
+      88
+     ],
+     "natural": [
+      9,
+      55
+     ],
+     "network": [
+      36,
+      120
+     ],
+     "networks": [
+      99
+     ],
+     "neural": [
+      35,
+      98,
+      119,
+      144
+     ],
+     "not": [
+      113
+     ],
+     "of": [
+      7,
+      32,
+      152,
+      167
+     ],
+     "on": [
+      92,
+      102
+     ],
+     "or": [
+      96
+     ],
+     "our": [
+      161
+     ],
+     "outputs": [
+      53
+     ],
+     "over": [
+      176
+     ],
+     "pairs": [
+      172
+     ],
+     "paper,": [
+      135
+     ],
+     "paths": [
+      95
+     ],
+     "performance.": [
+      73
+     ],
+     "present": [
+      137
+     ],
+     "random": [
+      93
+     ],
+     "rapidly": [
+      20
+     ],
+     "research": [
+      22
+     ],
+     "separate": [
+      127
+     ],
+     "sequence": [
+      125
+     ],
+     "sequence.": [
+      86
+     ],
+     "set": [
+      166
+     ],
+     "show": [
+      174
+     ],
+     "software": [
+      183
+     ],
+     "source": [
+      1,
+      13,
+      42,
+      48,
+      123
+     ],
+     "still": [
+      111
+     ],
+     "strong": [
+      60
+     ],
+     "structural": [
+      66,
+      79
+     ],
+     "structure": [
+      151
+     ],
+     "summaries.": [
+      158
+     ],
+     "summarization": [
+      3,
+      17,
+      44
+     ],
+     "taken": [
+      29
+     ],
+     "task": [
+      6
+     ],
+     "technique": [
+      162
+     ],
+     "techniques": [
+      45
+     ],
+     "techniques,": [
+      179
+     ],
+     "technologies.": [
+      39
+     ],
+     "that": [
+      64,
+      140,
+      146
+     ],
+     "the": [
+      5,
+      26,
+      47,
+      82,
+      103,
+      109,
+      115,
+      149,
+      153,
+      182
+     ],
+     "these": [
+      157
+     ],
+     "this": [
+      134
+     ],
+     "to": [
+      71,
+      77,
+      129,
+      155
+     ],
+     "together": [
+      121
+     ],
+     "two": [
+      180,
+      187
+     ],
+     "use": [
+      46,
+      78
+     ],
+     "uses": [
+      141
+     ],
+     "using": [
+      65,
+      105,
+      116,
+      163
+     ],
+     "we": [
+      136
+     ],
+     "with": [
+      122
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "University of Notre Dame, South Bend, IN"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "Univ. of Notre Dame, South Bend, IN"
+       }
+      ],
+      "author": {
+       "display_name": "Alexander LeClair",
+       "id": "https://openalex.org/A5015785386",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Notre Dame",
+        "id": "https://openalex.org/I107639228",
+        "lineage": [
+         "https://openalex.org/I107639228"
+        ],
+        "ror": "https://ror.org/00mkhxb43",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Notre Dame, South Bend, IN",
+       "Univ. of Notre Dame, South Bend, IN"
+      ],
+      "raw_author_name": "Alexander LeClair",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "University of Notre Dame, South Bend, IN"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "Univ. of Notre Dame, South Bend, IN"
+       }
+      ],
+      "author": {
+       "display_name": "Sakib Haque",
+       "id": "https://openalex.org/A5019604003",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0596-1164"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0596-1164",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Notre Dame",
+        "id": "https://openalex.org/I107639228",
+        "lineage": [
+         "https://openalex.org/I107639228"
+        ],
+        "ror": "https://ror.org/00mkhxb43",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Notre Dame, South Bend, IN",
+       "Univ. of Notre Dame, South Bend, IN"
+      ],
+      "raw_author_name": "Sakib Haque",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114115"
+        ],
+        "raw_affiliation_string": "IBM Research, Yorktown Heights, NY"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114115"
+        ],
+        "raw_affiliation_string": "IBM Res., Yorktown Heights, NY"
+       }
+      ],
+      "author": {
+       "display_name": "Lingfei Wu",
+       "id": "https://openalex.org/A5011825081",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3660-651X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3660-651X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM Research - Thomas J. Watson Research Center",
+        "id": "https://openalex.org/I4210114115",
+        "lineage": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "ror": "https://ror.org/0265w5591",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research, Yorktown Heights, NY",
+       "IBM Res., Yorktown Heights, NY"
+      ],
+      "raw_author_name": "Lingfei Wu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "University of Notre Dame, South Bend, IN"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I107639228"
+        ],
+        "raw_affiliation_string": "Univ. of Notre Dame, South Bend, IN"
+       }
+      ],
+      "author": {
+       "display_name": "Collin McMillan",
+       "id": "https://openalex.org/A5084874990",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-0887-1083"
+       ],
+       "orcid": "https://orcid.org/0009-0005-0887-1083",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Notre Dame",
+        "id": "https://openalex.org/I107639228",
+        "lineage": [
+         "https://openalex.org/I107639228"
+        ],
+        "ror": "https://ror.org/00mkhxb43",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Notre Dame, South Bend, IN",
+       "Univ. of Notre Dame, South Bend, IN"
+      ],
+      "raw_author_name": "Collin McMillan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3387904.3389268",
+    "id": "https://openalex.org/W3014173464",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3387904.3389268",
+     "id": "doi:10.1145/3387904.3389268",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3387904.3389268",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 28th International Conference on Program Comprehension",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Program Comprehension",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419777",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Improved Code Summarization via a Graph Neural Network"
+   },
+   {
+    "abstract_inverted_index": {
+     "(version": [
+      147
+     ],
+     "0.574": [
+      175
+     ],
+     "0.697": [
+      204
+     ],
+     "1": [
+      198
+     ],
+     "1.2),": [
+      148
+     ],
+     "4": [
+      166
+     ],
+     "6": [
+      168,
+      200
+     ],
+     "An": [
+      207
+     ],
+     "Attention": [
+      122
+     ],
+     "DBpedia": [
+      141
+     ],
+     "ESBM": [
+      146
+     ],
+     "F-measure.": [
+      176
+     ],
+     "FACES": [
+      154
+     ],
+     "Furthermore,": [
+      124
+     ],
+     "GATES": [
+      138,
+      160,
+      182
+     ],
+     "GATES,": [
+      95
+     ],
+     "Given": [
+      19
+     ],
+     "Graph": [
+      121
+     ],
+     "LMDB": [
+      143
+     ],
+     "NDCG": [
+      205
+     ],
+     "Network.": [
+      123
+     ],
+     "Our": [
+      156
+     ],
+     "Pertaining": [
+      177
+     ],
+     "Presently,": [
+      48
+     ],
+     "T": [
+      23,
+      41,
+      71
+     ],
+     "The": [
+      0,
+      112
+     ],
+     "To": [
+      89
+     ],
+     "We": [
+      76,
+      136
+     ],
+     "a": [
+      20,
+      35,
+      96,
+      120
+     ],
+     "an": [
+      25
+     ],
+     "and": [
+      24,
+      61,
+      105,
+      142,
+      171,
+      213
+     ],
+     "applied": [
+      128
+     ],
+     "approach": [
+      100,
+      212
+     ],
+     "approaches": [
+      52,
+      164
+     ],
+     "are": [
+      222
+     ],
+     "arts": [
+      189
+     ],
+     "as": [
+      149,
+      151,
+      190
+     ],
+     "at": [
+      203,
+      224
+     ],
+     "attention": [
+      11
+     ],
+     "available": [
+      223
+     ],
+     "be": [
+      83
+     ],
+     "being": [
+      12
+     ],
+     "best": [
+      50
+     ],
+     "better": [
+      87
+     ],
+     "boost": [
+      130
+     ],
+     "bound": [
+      46
+     ],
+     "by": [
+      117
+     ],
+     "can": [
+      82
+     ],
+     "code": [
+      216
+     ],
+     "combines": [
+      102
+     ],
+     "compute": [
+      86
+     ],
+     "concise": [
+      45
+     ],
+     "configuration": [
+      169,
+      201
+     ],
+     "datasets": [
+      144
+     ],
+     "datasets.": [
+      155
+     ],
+     "description.": [
+      47
+     ],
+     "during": [
+      72
+     ],
+     "e": [
+      27
+     ],
+     "e's": [
+      44
+     ],
+     "embeddings": [
+      108
+     ],
+     "encode": [
+      110
+     ],
+     "encoded": [
+      116
+     ],
+     "ensemble": [
+      125
+     ],
+     "entity": [
+      16,
+      26,
+      32,
+      59,
+      98
+     ],
+     "evaluate": [
+      137
+     ],
+     "experiments": [
+      221
+     ],
+     "exploited": [
+      84
+     ],
+     "found": [
+      28
+     ],
+     "from": [
+      40,
+      145
+     ],
+     "generate": [
+      58
+     ],
+     "graph": [
+      22,
+      107
+     ],
+     "graphs": [
+      6
+     ],
+     "has": [
+      7
+     ],
+     "highest": [
+      194
+     ],
+     "https://github.com/dice-group/GATES.": [
+      225
+     ],
+     "hypothesis,": [
+      92
+     ],
+     "hypothesize": [
+      77
+     ],
+     "implementation": [
+      209
+     ],
+     "increased": [
+      10
+     ],
+     "information": [
+      69,
+      81,
+      104,
+      114
+     ],
+     "is": [
+      115,
+      127
+     ],
+     "it": [
+      191
+     ],
+     "knowledge": [
+      5,
+      21,
+      106
+     ],
+     "learning": [
+      126
+     ],
+     "led": [
+      8
+     ],
+     "little": [
+      63
+     ],
+     "means": [
+      118
+     ],
+     "models": [
+      56
+     ],
+     "modern": [
+      4
+     ],
+     "necessary": [
+      217
+     ],
+     "new": [
+      97
+     ],
+     "none": [
+      65
+     ],
+     "obtains": [
+      192
+     ],
+     "of": [
+      3,
+      37,
+      66,
+      70,
+      119,
+      133,
+      167,
+      187,
+      199,
+      210,
+      214
+     ],
+     "on": [
+      54,
+      139,
+      152,
+      165,
+      197
+     ],
+     "only": [
+      196
+     ],
+     "open-source": [
+      208
+     ],
+     "our": [
+      91,
+      211,
+      220
+     ],
+     "outperforms": [
+      161
+     ],
+     "paid": [
+      13
+     ],
+     "performance": [
+      132
+     ],
+     "performing": [
+      51
+     ],
+     "process.": [
+      75
+     ],
+     "propose": [
+      94
+     ],
+     "quality,": [
+      181
+     ],
+     "reaches": [
+      172
+     ],
+     "rely": [
+      53
+     ],
+     "rerun": [
+      219
+     ],
+     "resulted": [
+      179
+     ],
+     "results": [
+      157
+     ],
+     "score": [
+      195
+     ],
+     "score.": [
+      206
+     ],
+     "scoring.": [
+      135
+     ],
+     "select": [
+      34
+     ],
+     "sequence-to-sequence": [
+      55
+     ],
+     "settings": [
+      170,
+      202
+     ],
+     "sheer": [
+      1
+     ],
+     "show": [
+      158
+     ],
+     "size": [
+      2
+     ],
+     "solutions": [
+      30
+     ],
+     "state": [
+      186
+     ],
+     "state-of-the-art": [
+      163
+     ],
+     "still": [
+      183
+     ],
+     "structure": [
+      68,
+      80
+     ],
+     "subset": [
+      36
+     ],
+     "summaries": [
+      60,
+      180
+     ],
+     "summaries.": [
+      88
+     ],
+     "summarization": [
+      17,
+      33,
+      74,
+      99
+     ],
+     "summarize": [
+      43
+     ],
+     "task.": [
+      18
+     ],
+     "that": [
+      78,
+      101,
+      159
+     ],
+     "the": [
+      15,
+      38,
+      49,
+      67,
+      73,
+      131,
+      140,
+      153,
+      162,
+      185,
+      188,
+      193,
+      215
+     ],
+     "therein,": [
+      29
+     ],
+     "this": [
+      79
+     ],
+     "to": [
+      9,
+      14,
+      31,
+      57,
+      64,
+      85,
+      109,
+      129,
+      174,
+      178,
+      218
+     ],
+     "topological": [
+      103,
+      113
+     ],
+     "triple": [
+      134
+     ],
+     "triples": [
+      39
+     ],
+     "triples.": [
+      111
+     ],
+     "underperforms": [
+      184
+     ],
+     "up": [
+      173
+     ],
+     "use": [
+      62
+     ],
+     "verify": [
+      90
+     ],
+     "we": [
+      93
+     ],
+     "well": [
+      150
+     ],
+     "which": [
+      42
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I206945453"
+        ],
+        "raw_affiliation_string": "Paderborn University, Paderborn, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Asep Fajar Firmansyah",
+       "id": "https://openalex.org/A5074958611",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5775-6966"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5775-6966",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Paderborn University",
+        "id": "https://openalex.org/I206945453",
+        "lineage": [
+         "https://openalex.org/I206945453"
+        ],
+        "ror": "https://ror.org/058kzsd48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Paderborn University, Paderborn, Germany"
+      ],
+      "raw_author_name": "Asep Fajar Firmansyah",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I206945453"
+        ],
+        "raw_affiliation_string": "Paderborn University & Globo, Paderborn, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Diego Moussallem",
+       "id": "https://openalex.org/A5013483395",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3757-2013"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3757-2013",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Paderborn University",
+        "id": "https://openalex.org/I206945453",
+        "lineage": [
+         "https://openalex.org/I206945453"
+        ],
+        "ror": "https://ror.org/058kzsd48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Paderborn University & Globo, Paderborn, Germany"
+      ],
+      "raw_author_name": "Diego Moussallem",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I206945453"
+        ],
+        "raw_affiliation_string": "Paderborn University, Paderborn, Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Axel-Cyrille Ngonga Ngomo",
+       "id": "https://openalex.org/A5038745720",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7112-3516"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7112-3516",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Paderborn University",
+        "id": "https://openalex.org/I206945453",
+        "lineage": [
+         "https://openalex.org/I206945453"
+        ],
+        "ror": "https://ror.org/058kzsd48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Paderborn University, Paderborn, Germany"
+      ],
+      "raw_author_name": "Axel-Cyrille Ngonga Ngomo",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3460210.3493574",
+    "id": "https://openalex.org/W3215601956",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3460210.3493574",
+     "id": "doi:10.1145/3460210.3493574",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3460210.3493574",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 11th Knowledge Capture Conference",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Knowledge Capture",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4306419630",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "GATES: Using Graph Attention Networks for Entity Summarization"
+   }
+  ]
+ }
+}

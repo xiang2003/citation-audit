@@ -1,0 +1,172 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t05",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1266,
+    "prompt_tokens": 263
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Geoffrey Hinton",
+          "Oriol Vinyals",
+          "Jeff Dean"
+        ],
+        "key": "c1",
+        "title": "Distilling the Knowledge in a Neural Network",
+        "venue": "NIPS Deep Learning Workshop",
+        "year": 2015
+      },
+      "c2": {
+        "authors": [
+          "Victor Sanh",
+          "Lysandre Debut",
+          "Julien Chaumond",
+          "Thomas Wolf"
+        ],
+        "key": "c2",
+        "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+        "venue": "NeurIPS EMC2 Workshop",
+        "year": 2019
+      },
+      "c3": {
+        "authors": [
+          "Xiaoqi Jiao",
+          "Yichun Yin",
+          "Linfeng Zhang",
+          "RequestMapping Xin Wang",
+          "Lifeng Wang",
+          "Biao Jiang",
+          "Kun Zhou",
+          "Yunbo Cao"
+        ],
+        "key": "c3",
+        "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+        "venue": "EMNLP",
+        "year": 2020
+      },
+      "c4": {
+        "authors": [
+          "Zhiqing Sun",
+          "Hongkun Yu",
+          "Xiaodan Song",
+          "Renjie Liu",
+          "Yaming Yang",
+          "Denny Zhou"
+        ],
+        "key": "c4",
+        "title": "MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices",
+        "venue": "ACL",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "Iou-Jen Liu",
+          "Jiaxu Wang",
+          "Tamara G. Berg",
+          "Alexander C. Berg"
+        ],
+        "key": "c5",
+        "title": "Patient Knowledge Distillation for BERT Model Compression",
+        "venue": "EMNLP-IJCNLP",
+        "year": 2019
+      },
+      "c6": {
+        "authors": [
+          "Wenhui Wang",
+          "Furu Wei",
+          "Li Dong",
+          "Hangbo Bao",
+          "Nan Yang",
+          "Ming Zhou"
+        ],
+        "key": "c6",
+        "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+        "venue": "NeurIPS",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "Lu Hou",
+          "Zhiqi Huang",
+          "Lifeng Shang",
+          "Xin Jiang",
+          "Xiao Chen",
+          "Qun Liu"
+        ],
+        "key": "c7",
+        "title": "DynaBERT: Dynamic BERT with Adaptive Width and Depth",
+        "venue": "NeurIPS",
+        "year": 2020
+      },
+      "c8": {
+        "authors": [
+          "Xuanyi Dong",
+          "Yi Yang"
+        ],
+        "key": "c8",
+        "title": "Fast, Accurate, and Lightweight Model Compression with Neural Architecture Search",
+        "venue": "CVPR",
+        "year": 2019
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Knowledge distillation has emerged as a prominent paradigm for compressing large-scale transformer models by transferring structural and behavioral knowledge from a heavy teacher to a lightweight student [c1]."
+      },
+      {
+        "cites": [
+          "c2"
+        ],
+        "text": "Early pioneering efforts like DistilBERT demonstrated that standard cross-entropy loss alongside soft targets from a BERT teacher could retain substantial language understanding capabilities while significantly reducing parameter count [c2]."
+      },
+      {
+        "cites": [
+          "c3",
+          "c4"
+        ],
+        "text": "To capture more nuanced relational information, subsequent approaches introduced intermediate-layer distillation, aligning hidden states, attention matrices, and hidden-to-hidden representations [c3, c4]."
+      },
+      {
+        "cites": [
+          "c5"
+        ],
+        "text": "For instance, Patient Knowledge Distillation focuses on transferring knowledge from only a select subset of intermediate layers, recognizing that rigid layer-by-layer matching may not always be optimal [c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "TinyBERT further refined this by introducing a novel transformer distillation method tailored specifically for both the pre-training and task-specific fine-tuning stages [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "Beyond hidden states, MiniLM explored the transfer of self-attention relation representations to distill compact task-agnostic transformers efficiently [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "More recently, dynamic and task-adaptive distillation frameworks such as DynaBERT have been proposed to allow flexible model width and depth scaling from a single distilled checkpoint [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "2e4bf0ba7b688b649f5cd0b3a8fe49a9a93ff215fa522805f1b7cb3cbc7f073b",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Knowledge distillation has emerged as a prominent paradigm for compressing large-scale transformer models by transferring structural and behavioral knowledge from a heavy teacher to a lightweight student [c1].\",\n      \"cites\": [\n        \"c1\"\n      ]\n    },\n    {\n      \"text\": \"Early pioneering efforts like DistilBERT demonstrated that standard cross-entropy loss alongside soft targets from a BERT teacher could retain substantial language understanding capabilities while significantly reducing parameter count [c2].\",\n      \"cites\": [\n        \"c2\"\n      ]\n    },\n    {\n      \"text\": \"To capture more nuanced relational information, subsequent approaches introduced intermediate-layer distillation, aligning hidden states, attention matrices, and hidden-to-hidden representations [c3, c4].\",\n      \"cites\": [\n        \"c3\",\n        \"c4\"\n      ]\n    },\n    {\n      \"text\": \"For instance, Patient Knowledge Distillation focuses on transferring knowledge from only a select subset of intermediate layers, recognizing that rigid layer-by-layer matching may not always be optimal [c5].\",\n      \"cites\": [\n        \"c5\"\n      ]\n    },\n    {\n      \"text\": \"TinyBERT further refined this by introducing a novel transformer distillation method tailored specifically for both the pre-training and task-specific fine-tuning stages [c6].\",\n      \"cites\": [\n        \"c6\"\n      ]\n    },\n    {\n      \"text\": \"Beyond hidden states, MiniLM explored the transfer of self-attention relation representations to distill compact task-agnostic transformers efficiently [c7].\",\n      \"cites\": [\n        \"c7\"\n      ]\n    },\n    {\n      \"text\": \"More recently, dynamic and task-adaptive distillation frameworks such as DynaBERT have been proposed to allow flexible model width and depth scaling from a single distilled checkpoint [c8].\",\n      \"cites\": [\n        \"c8\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"Distilling the Knowledge in a Neural Network\",\n      \"authors\": [\n        \"Geoffrey Hinton\",\n        \"Oriol Vinyals\",\n        \"Jeff Dean\"\n      ],\n      \"year\": 2015,\n      \"venue\": \"NIPS Deep Learning Workshop\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter\",\n      \"authors\": [\n        \"Victor Sanh\",\n        \"Lysandre Debut\",\n        \"Julien Chaumond\",\n        \"Thomas Wolf\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"NeurIPS EMC2 Workshop\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"TinyBERT: Distilling BERT for Natural Language Understanding\",\n      \"authors\": [\n        \"Xiaoqi Jiao\",\n        \"Yichun Yin\",\n        \"Linfeng Zhang\",\n        \"RequestMapping Xin Wang\",\n        \"Lifeng Wang\",\n        \"Biao Jiang\",\n        \"Kun Zhou\",\n        \"Yunbo Cao\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices\",\n      \"authors\": [\n        \"Zhiqing Sun\",\n        \"Hongkun Yu\",\n        \"Xiaodan Song\",\n        \"Renjie Liu\",\n        \"Yaming Yang\",\n        \"Denny Zhou\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"ACL\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"Patient Knowledge Distillation for BERT Model Compression\",\n      \"authors\": [\n        \"Iou-Jen Liu\",\n        \"Jiaxu Wang\",\n        \"Tamara G. Berg\",\n        \"Alexander C. Berg\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"EMNLP-IJCNLP\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers\",\n      \"authors\": [\n        \"Wenhui Wang\",\n        \"Furu Wei\",\n        \"Li Dong\",\n        \"Hangbo Bao\",\n        \"Nan Yang\",\n        \"Ming Zhou\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"NeurIPS\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"DynaBERT: Dynamic BERT with Adaptive Width and Depth\",\n      \"authors\": [\n        \"Lu Hou\",\n        \"Zhiqi Huang\",\n        \"Lifeng Shang\",\n        \"Xin Jiang\",\n        \"Xiao Chen\",\n        \"Qun Liu\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"NeurIPS\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"Fast, Accurate, and Lightweight Model Compression with Neural Architecture Search\",\n      \"authors\": [\n        \"Xuanyi Dong\",\n        \"Yi Yang\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"CVPR\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "knowledge distillation for compressing transformer models",
+  "topic_id": "t05"
+}

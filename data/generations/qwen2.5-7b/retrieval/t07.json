@@ -1,0 +1,105 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t07",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 468,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3761
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Tianyu Gao",
+          "Xingcheng Yao",
+          "Danqi Chen"
+        ],
+        "key": "R1",
+        "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2021
+      },
+      "R2": {
+        "authors": [
+          "Yung-Sung Chuang",
+          "Rumen Dangovski",
+          "Hongyin Luo",
+          "Yang Zhang",
+          "Shiyu Chang",
+          "Marin Soljacic"
+        ],
+        "key": "R2",
+        "title": "DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings",
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "year": 2022
+      },
+      "R3": {
+        "authors": [
+          "Junlei Zhang",
+          "Zhenzhong Lan",
+          "Junxian He"
+        ],
+        "key": "R3",
+        "title": "Contrastive Learning of Sentence Embeddings from Scratch",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2023
+      },
+      "R5": {
+        "authors": [
+          "Qinyuan Cheng",
+          "Xiaogui Yang",
+          "Tianxiang Sun",
+          "Linyang Li",
+          "Xipeng Qiu"
+        ],
+        "key": "R5",
+        "title": "Improving Contrastive Learning of Sentence Embeddings from AI Feedback",
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R1",
+          "R2",
+          "R3",
+          "R5"
+        ],
+        "text": "Several studies [R1, R2, R3, R5] have explored contrastive learning for sentence embeddings, with [R1] introducing SimCSE, which uses simple dropout for noise, and [R2] proposing DiffCSE, which focuses on differences between original and edited sentences. [R3] addresses challenges in acquiring unlabeled data, while [R5] enhances contrastive learning with AI feedback."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "c6bc19f64fd141bb6d151c0c8f011fc80b0d8fddd6a57d348818180701cf6ad7",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Several studies [R1, R2, R3, R5] have explored contrastive learning for sentence embeddings, with [R1] introducing SimCSE, which uses simple dropout for noise, and [R2] proposing DiffCSE, which focuses on differences between original and edited sentences. [R3] addresses challenges in acquiring unlabeled data, while [R5] enhances contrastive learning with AI feedback.\", \"cites\": [\"R1\", \"R2\", \"R3\", \"R5\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R1\", \"title\": \"SimCSE: Simple Contrastive Learning of Sentence Embeddings\", \"authors\": [\"Tianyu Gao\", \"Xingcheng Yao\", \"Danqi Chen\"], \"year\": 2021, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"},\n    {\"key\": \"R2\", \"title\": \"DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings\", \"authors\": [\"Yung-Sung Chuang\", \"Rumen Dangovski\", \"Hongyin Luo\", \"Yang Zhang\", \"Shiyu Chang\", \"Marin Soljacic\"], \"year\": 2022, \"venue\": \"Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)\"},\n    {\"key\": \"R3\", \"title\": \"Contrastive Learning of Sentence Embeddings from Scratch\", \"authors\": [\"Junlei Zhang\", \"Zhenzhong Lan\", \"Junxian He\"], \"year\": 2023, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"},\n    {\"key\": \"R5\", \"title\": \"Improving Contrastive Learning of Sentence Embeddings from AI Feedback\", \"authors\": [\"Qinyuan Cheng\", \"Xiaogui Yang\", \"Tianxiang Sun\", \"Linyang Li\", \"Xipeng Qiu\"], \"year\": 2023, \"venue\": \"Findings of the Association for Computational Linguistics: ACL (Findings of ACL)\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "contrastive learning for sentence embeddings",
+  "topic_id": "t07"
+}

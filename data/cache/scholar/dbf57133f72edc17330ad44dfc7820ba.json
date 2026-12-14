@@ -1,0 +1,3063 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "The Effect of Corpus Size and Homogeneity on Word Embeddings",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 8106,
+   "db_response_time_ms": 173,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (The Effect of Corpus Size \"and\" Homogeneity on Word Embeddings) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "The Effect of Corpus Size and Homogeneity on Word Embeddings"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:The Effect of Corpus Size and Homogeneity on Word Embeddings&per_page=5",
+    "x_new_oql": "get works with (The Effect of Corpus Size \"and\" Homogeneity on Word Embeddings) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Both": [
+      126
+     ],
+     "In": [
+      60
+     ],
+     "Many": [
+      16
+     ],
+     "Researchers": [
+      0
+     ],
+     "Results": [
+      93
+     ],
+     "Statistical": [
+      37
+     ],
+     "a": [
+      24,
+      99,
+      120,
+      132
+     ],
+     "about": [
+      114
+     ],
+     "analysis": [
+      20,
+      51
+     ],
+     "and": [
+      42,
+      70,
+      131,
+      146
+     ],
+     "another.": [
+      125
+     ],
+     "appear": [
+      140
+     ],
+     "application": [
+      48
+     ],
+     "applications": [
+      55
+     ],
+     "between": [
+      44,
+      78
+     ],
+     "bodies": [
+      13
+     ],
+     "brief": [
+      150
+     ],
+     "but": [
+      26
+     ],
+     "calculated": [
+      104
+     ],
+     "characteristics": [
+      33
+     ],
+     "closely": [
+      116
+     ],
+     "comparing": [
+      136,
+      147
+     ],
+     "comparisons": [
+      43,
+      77
+     ],
+     "containing": [
+      149
+     ],
+     "contains": [
+      111
+     ],
+     "corpora": [
+      41,
+      45,
+      69,
+      81,
+      148
+     ],
+     "corpora.": [
+      36
+     ],
+     "corpus": [
+      121
+     ],
+     "corpus,": [
+      25
+     ],
+     "corpus.": [
+      92
+     ],
+     "cosine": [
+      102,
+      137
+     ],
+     "created": [
+      64
+     ],
+     "distance": [
+      138
+     ],
+     "distances": [
+      103
+     ],
+     "documents": [
+      22,
+      89,
+      118
+     ],
+     "each": [
+      91
+     ],
+     "examined": [
+      31,
+      71
+     ],
+     "examining": [
+      145
+     ],
+     "experiments": [
+      96
+     ],
+     "few": [
+      28
+     ],
+     "fields": [
+      3
+     ],
+     "for": [
+      135,
+      144
+     ],
+     "from": [
+      1,
+      105
+     ],
+     "have": [
+      4,
+      30,
+      46,
+      142
+     ],
+     "homogeneity": [
+      87
+     ],
+     "how": [
+      115
+     ],
+     "in": [
+      49
+     ],
+     "information": [
+      113
+     ],
+     "large": [
+      12
+     ],
+     "make": [
+      9,
+      76
+     ],
+     "many": [
+      2
+     ],
+     "matrices": [
+      139
+     ],
+     "matrix": [
+      65,
+      100
+     ],
+     "media": [
+      58
+     ],
+     "method": [
+      130
+     ],
+     "non-parametric": [
+      133
+     ],
+     "of": [
+      11,
+      14,
+      21,
+      34,
+      39,
+      52,
+      67,
+      80,
+      88,
+      94,
+      101,
+      108
+     ],
+     "one": [
+      124
+     ],
+     "organized": [
+      54
+     ],
+     "pairs": [
+      79
+     ],
+     "phrases": [
+      110
+     ],
+     "platforms.": [
+      59
+     ],
+     "potential": [
+      47
+     ],
+     "quantitative": [
+      19
+     ],
+     "relate": [
+      122
+     ],
+     "relatively": [
+      27
+     ],
+     "representations": [
+      66
+     ],
+     "respect": [
+      83
+     ],
+     "sense": [
+      10
+     ],
+     "several": [
+      68,
+      72
+     ],
+     "short": [
+      109
+     ],
+     "social": [
+      57
+     ],
+     "statistical": [
+      6,
+      32,
+      73
+     ],
+     "studies": [
+      29
+     ],
+     "study,": [
+      62
+     ],
+     "such": [
+      56
+     ],
+     "suggested": [
+      97
+     ],
+     "summaries": [
+      38,
+      107
+     ],
+     "summarization": [
+      129
+     ],
+     "support": [
+      18
+     ],
+     "test": [
+      134
+     ],
+     "tested": [
+      128
+     ],
+     "tests": [
+      74
+     ],
+     "text.": [
+      15
+     ],
+     "texts.": [
+      151
+     ],
+     "that": [
+      98
+     ],
+     "the": [
+      50,
+      85,
+      117,
+      127
+     ],
+     "this": [
+      61
+     ],
+     "three": [
+      95
+     ],
+     "to": [
+      8,
+      75,
+      84,
+      123,
+      141
+     ],
+     "tools": [
+      7,
+      17
+     ],
+     "topical": [
+      86
+     ],
+     "topically": [
+      53
+     ],
+     "used": [
+      5
+     ],
+     "useful": [
+      112
+     ],
+     "utility": [
+      143
+     ],
+     "vector": [
+      106
+     ],
+     "we": [
+      63
+     ],
+     "whole": [
+      35,
+      40
+     ],
+     "with": [
+      82
+     ],
+     "within": [
+      23,
+      90,
+      119
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I70983195"
+        ],
+        "raw_affiliation_string": "Syracuse University"
+       }
+      ],
+      "author": {
+       "display_name": "Jeffrey M. Stanton",
+       "id": "https://openalex.org/A5030578127",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6120-7273"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6120-7273",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Syracuse University",
+        "id": "https://openalex.org/I70983195",
+        "lineage": [
+         "https://openalex.org/I70983195"
+        ],
+        "ror": "https://ror.org/025r5qe02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Syracuse University"
+      ],
+      "raw_author_name": "Jeffrey M. Stanton",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I70983195"
+        ],
+        "raw_affiliation_string": "Syracuse University"
+       }
+      ],
+      "author": {
+       "display_name": "Yisi Sang",
+       "id": "https://openalex.org/A5078860840",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8876-7542"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8876-7542",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Syracuse University",
+        "id": "https://openalex.org/I70983195",
+        "lineage": [
+         "https://openalex.org/I70983195"
+        ],
+        "ror": "https://ror.org/025r5qe02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Syracuse University"
+      ],
+      "raw_author_name": "Yisi Sang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W3190579354",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:surface.syr.edu:istpub-1197",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://surface.syr.edu/istpub/193",
+     "license": "cc-by-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nd",
+     "pdf_url": "https://surface.syr.edu/cgi/viewcontent.cgi?article=1197&context=istpub",
+     "raw_source_name": "School of Information Studies - Faculty Scholarship",
+     "raw_type": "text",
+     "source": {
+      "display_name": "Syracuse University Libraries (Syracuse University)",
+      "host_organization": "https://openalex.org/I70983195",
+      "host_organization_lineage": [
+       "https://openalex.org/I70983195"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "Syracuse University",
+      "id": "https://openalex.org/S4306401700",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Assessing Topical Homogeneity with Word Embedding and Distance Matrices"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"debias\"": [
+      170
+     ],
+     "Geometrically,": [
+      81
+     ],
+     "Google": [
+      54
+     ],
+     "News": [
+      55
+     ],
+     "Second,": [
+      97
+     ],
+     "Such": [
+      15
+     ],
+     "The": [
+      0,
+      212
+     ],
+     "This": [
+      65
+     ],
+     "Using": [
+      115,
+      173
+     ],
+     "We": [
+      46,
+      153
+     ],
+     "a": [
+      16,
+      24,
+      62,
+      91,
+      120
+     ],
+     "ability": [
+      202
+     ],
+     "algorithms": [
+      168,
+      186
+     ],
+     "amplify": [
+      78
+     ],
+     "amplifying": [
+      10,
+      221
+     ],
+     "an": [
+      124
+     ],
+     "analogy": [
+      210
+     ],
+     "and": [
+      41,
+      139,
+      151,
+      160,
+      166,
+      207
+     ],
+     "application": [
+      2
+     ],
+     "applications": [
+      219
+     ],
+     "are": [
+      101
+     ],
+     "articles": [
+      56
+     ],
+     "as": [
+      31,
+      72,
+      131,
+      146,
+      176,
+      178,
+      200
+     ],
+     "association": [
+      133
+     ],
+     "associations": [
+      144
+     ],
+     "be": [
+      88,
+      104,
+      216
+     ],
+     "because": [
+      68
+     ],
+     "been": [
+      35
+     ],
+     "benchmarks,": [
+      180
+     ],
+     "between": [
+      134,
+      135,
+      147
+     ],
+     "bias": [
+      83,
+      190
+     ],
+     "bias.": [
+      223
+     ],
+     "biases": [
+      11,
+      163
+     ],
+     "biases.": [
+      80
+     ],
+     "blind": [
+      1
+     ],
+     "both": [
+      158
+     ],
+     "by": [
+      90
+     ],
+     "can": [
+      215
+     ],
+     "captured": [
+      89
+     ],
+     "cluster": [
+      204
+     ],
+     "concepts": [
+      206
+     ],
+     "concerns": [
+      67
+     ],
+     "crowd-worker": [
+      174
+     ],
+     "danger": [
+      17
+     ],
+     "data": [
+      30
+     ],
+     "data.": [
+      14
+     ],
+     "define": [
+      154
+     ],
+     "definition": [
+      109
+     ],
+     "demonstrate": [
+      183
+     ],
+     "describe,": [
+      74
+     ],
+     "desired": [
+      143
+     ],
+     "develop": [
+      167
+     ],
+     "direct": [
+      159
+     ],
+     "direction": [
+      92
+     ],
+     "disturbing": [
+      63
+     ],
+     "embedding": [
+      125
+     ],
+     "embedding,": [
+      23
+     ],
+     "embedding.": [
+      96,
+      114,
+      172
+     ],
+     "embeddings": [
+      51,
+      192,
+      214
+     ],
+     "embeddings,": [
+      165
+     ],
+     "empirically": [
+      182
+     ],
+     "evaluation": [
+      175
+     ],
+     "even": [
+      49
+     ],
+     "exhibit": [
+      57
+     ],
+     "extent.": [
+      64
+     ],
+     "facing": [
+      19
+     ],
+     "female,": [
+      140
+     ],
+     "female.": [
+      152
+     ],
+     "female/male": [
+      58
+     ],
+     "first": [
+      85
+     ],
+     "for": [
+      122
+     ],
+     "framework": [
+      26
+     ],
+     "from": [
+      107
+     ],
+     "gender": [
+      59,
+      82,
+      98,
+      108,
+      128,
+      162,
+      189,
+      222
+     ],
+     "has": [
+      34
+     ],
+     "in": [
+      13,
+      37,
+      93,
+      111,
+      164,
+      191,
+      218
+     ],
+     "indirect": [
+      161
+     ],
+     "is": [
+      18,
+      84
+     ],
+     "its": [
+      196
+     ],
+     "language": [
+      43
+     ],
+     "learning": [
+      5,
+      40
+     ],
+     "linearly": [
+      105
+     ],
+     "machine": [
+      4,
+      39
+     ],
+     "maintaining": [
+      142
+     ],
+     "many": [
+      38
+     ],
+     "methodology": [
+      121
+     ],
+     "metrics": [
+      155
+     ],
+     "modifying": [
+      123
+     ],
+     "natural": [
+      42
+     ],
+     "neutral": [
+      99
+     ],
+     "of": [
+      3,
+      9
+     ],
+     "often": [
+      75
+     ],
+     "on": [
+      53
+     ],
+     "our": [
+      185
+     ],
+     "popular": [
+      25
+     ],
+     "present": [
+      12
+     ],
+     "preserving": [
+      194
+     ],
+     "processing": [
+      44
+     ],
+     "properties": [
+      198
+     ],
+     "properties,": [
+      117
+     ],
+     "provide": [
+      119
+     ],
+     "quantify": [
+      157
+     ],
+     "queen": [
+      150
+     ],
+     "raises": [
+      66
+     ],
+     "receptionist": [
+      138
+     ],
+     "reduce": [
+      188
+     ],
+     "related": [
+      205
+     ],
+     "remove": [
+      127
+     ],
+     "represent": [
+      28
+     ],
+     "resulting": [
+      213
+     ],
+     "risk": [
+      8
+     ],
+     "runs": [
+      6
+     ],
+     "separable": [
+      106
+     ],
+     "show": [
+      47
+     ],
+     "shown": [
+      86,
+      102
+     ],
+     "significantly": [
+      187
+     ],
+     "solve": [
+      209
+     ],
+     "standard": [
+      179
+     ],
+     "stereotypes": [
+      60
+     ],
+     "stereotypes,": [
+      129
+     ],
+     "such": [
+      130,
+      145,
+      199
+     ],
+     "tasks.": [
+      45,
+      211
+     ],
+     "tends": [
+      76
+     ],
+     "text": [
+      29
+     ],
+     "that": [
+      48,
+      184
+     ],
+     "the": [
+      7,
+      94,
+      112,
+      132,
+      136,
+      148,
+      171,
+      195,
+      201
+     ],
+     "their": [
+      69
+     ],
+     "these": [
+      79,
+      116
+     ],
+     "to": [
+      27,
+      61,
+      77,
+      87,
+      103,
+      126,
+      156,
+      169,
+      203,
+      208
+     ],
+     "trained": [
+      52
+     ],
+     "us": [
+      20
+     ],
+     "use,": [
+      71
+     ],
+     "used": [
+      36,
+      217
+     ],
+     "useful": [
+      197
+     ],
+     "vectors": [
+      32
+     ],
+     "we": [
+      73,
+      118,
+      181
+     ],
+     "well": [
+      177
+     ],
+     "which": [
+      33
+     ],
+     "while": [
+      141,
+      193
+     ],
+     "widespread": [
+      70
+     ],
+     "with": [
+      21
+     ],
+     "without": [
+      220
+     ],
+     "word": [
+      22,
+      50,
+      95,
+      113
+     ],
+     "words": [
+      100,
+      110,
+      137,
+      149
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I111088046"
+        ],
+        "raw_affiliation_string": "Boston University , 8 Saint Mary's Street , Boston , MA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I111088046"
+        ],
+        "raw_affiliation_string": "Boston University Boston, MA"
+       }
+      ],
+      "author": {
+       "display_name": "Tolga Bolukbasi",
+       "id": "https://openalex.org/A5082178510",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Boston University",
+        "id": "https://openalex.org/I111088046",
+        "lineage": [
+         "https://openalex.org/I111088046"
+        ],
+        "ror": "https://ror.org/05qwgg493",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Boston University , 8 Saint Mary's Street , Boston , MA",
+       "Boston University Boston, MA"
+      ],
+      "raw_author_name": "Bolukbasi, Tolga",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "[Microsoft Research New England, Cambridge, MA]"
+       }
+      ],
+      "author": {
+       "display_name": "Kai-Wei Chang",
+       "id": "https://openalex.org/A5087096372",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5365-0072"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5365-0072",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft Research New England (United States)",
+        "id": "https://openalex.org/I4400600948",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4400600948"
+        ],
+        "ror": "https://ror.org/010wkqn50",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA",
+       "[Microsoft Research New England, Cambridge, MA]"
+      ],
+      "raw_author_name": "Chang, Kai-Wei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "[Microsoft Research New England, Cambridge, MA]"
+       }
+      ],
+      "author": {
+       "display_name": "James Zou",
+       "id": "https://openalex.org/A5005779176",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8880-4764"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8880-4764",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft Research New England (United States)",
+        "id": "https://openalex.org/I4400600948",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4400600948"
+        ],
+        "ror": "https://ror.org/010wkqn50",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA",
+       "[Microsoft Research New England, Cambridge, MA]"
+      ],
+      "raw_author_name": "Zou, James",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I111088046"
+        ],
+        "raw_affiliation_string": "Boston University , 8 Saint Mary's Street , Boston , MA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I111088046",
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "Boston University, Boston, MA and Microsoft Research New England, Cambridge, MA"
+       }
+      ],
+      "author": {
+       "display_name": "Venkatesh Saligrama",
+       "id": "https://openalex.org/A5048704387",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0675-2268"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0675-2268",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Boston University",
+        "id": "https://openalex.org/I111088046",
+        "lineage": [
+         "https://openalex.org/I111088046"
+        ],
+        "ror": "https://ror.org/05qwgg493",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Microsoft Research New England (United States)",
+        "id": "https://openalex.org/I4400600948",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4400600948"
+        ],
+        "ror": "https://ror.org/010wkqn50",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Boston University , 8 Saint Mary's Street , Boston , MA",
+       "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA",
+       "Boston University, Boston, MA and Microsoft Research New England, Cambridge, MA"
+      ],
+      "raw_author_name": "Saligrama, Venkatesh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400600948"
+        ],
+        "raw_affiliation_string": "[Microsoft Research New England, Cambridge, MA]"
+       }
+      ],
+      "author": {
+       "display_name": "Adam Tauman Kalai",
+       "id": "https://openalex.org/A5086904495",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4559-8574"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4559-8574",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft Research New England (United States)",
+        "id": "https://openalex.org/I4400600948",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4400600948"
+        ],
+        "ror": "https://ror.org/010wkqn50",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research New England , 1 Memorial Drive , Cambridge , MA",
+       "[Microsoft Research New England, Cambridge, MA]"
+      ],
+      "raw_author_name": "Kalai, Adam",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1607.06520",
+    "id": "https://openalex.org/W2483215953",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.neurips.cc:2016/a486cd07e4ac3d270571622f4f316ec5",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/a486cd07e4ac3d270571622f4f316ec5-Abstract.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 29",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2016,
+    "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(oral": [
+      68
+     ],
+     "By": [
+      20
+     ],
+     "CaBeRnet,": [
+      54
+     ],
+     "ELMO.": [
+      19
+     ],
+     "French": [
+      32
+     ],
+     "POS-tagging": [
+      39
+     ],
+     "The": [
+      45
+     ],
+     "This": [
+      0
+     ],
+     "We": [
+      83
+     ],
+     "a": [
+      51,
+      56,
+      63,
+      86,
+      104
+     ],
+     "academic": [
+      76
+     ],
+     "allow": [
+      93
+     ],
+     "and": [
+      3,
+      10,
+      40,
+      80,
+      89,
+      101,
+      107,
+      117
+     ],
+     "asking": [
+      21
+     ],
+     "balanced": [
+      64,
+      90
+     ],
+     "be": [
+      98
+     ],
+     "better": [
+      110
+     ],
+     "compares": [
+      4
+     ],
+     "corpora": [
+      14,
+      33,
+      91
+     ],
+     "corpus,": [
+      53
+     ],
+     "describes": [
+      2
+     ],
+     "different": [
+      8,
+      114
+     ],
+     "downstream": [
+      43
+     ],
+     "efficient": [
+      100
+     ],
+     "evaluate": [
+      30
+     ],
+     "evaluation": [
+      111,
+      115
+     ],
+     "featuring": [
+      55
+     ],
+     "fiction,": [
+      75
+     ],
+     "for": [
+      34
+     ],
+     "four": [
+      31
+     ],
+     "fundamental": [
+      23
+     ],
+     "genres": [
+      67
+     ],
+     "given": [
+      105
+     ],
+     "hypothesize": [
+      84
+     ],
+     "impact": [
+      6
+     ],
+     "in": [
+      78
+     ],
+     "including": [
+      62
+     ],
+     "language": [
+      16,
+      60,
+      95,
+      106
+     ],
+     "like": [
+      18
+     ],
+     "linguistically": [
+      87
+     ],
+     "magazines,": [
+      72
+     ],
+     "model": [
+      96
+     ],
+     "models": [
+      17
+     ],
+     "more": [
+      99
+     ],
+     "named-entities": [
+      41
+     ],
+     "new": [
+      52
+     ],
+     "newspapers,": [
+      70
+     ],
+     "of": [
+      7,
+      12,
+      25,
+      50,
+      59,
+      66,
+      103
+     ],
+     "on": [
+      15,
+      36,
+      113
+     ],
+     "oral": [
+      79
+     ],
+     "paper": [
+      1,
+      46
+     ],
+     "parsing": [
+      37
+     ],
+     "popular": [
+      71
+     ],
+     "quality": [
+      26
+     ],
+     "quantity": [
+      28
+     ],
+     "question": [
+      24
+     ],
+     "range": [
+      58
+     ],
+     "recognition": [
+      42
+     ],
+     "relevance": [
+      49
+     ],
+     "reports,": [
+      74
+     ],
+     "representative": [
+      57,
+      88,
+      102
+     ],
+     "scores": [
+      112
+     ],
+     "scores,": [
+      38
+     ],
+     "sets": [
+      116
+     ],
+     "size": [
+      11
+     ],
+     "studies": [
+      47
+     ],
+     "styles.": [
+      82
+     ],
+     "tasks.": [
+      44,
+      118
+     ],
+     "technical": [
+      73
+     ],
+     "texts),": [
+      77
+     ],
+     "that": [
+      85
+     ],
+     "the": [
+      5,
+      22,
+      48,
+      94
+     ],
+     "therefore": [
+      108
+     ],
+     "to": [
+      97
+     ],
+     "training": [
+      13,
+      35
+     ],
+     "transcriptions,": [
+      69
+     ],
+     "types": [
+      9
+     ],
+     "usage,": [
+      61
+     ],
+     "variety": [
+      65
+     ],
+     "versus": [
+      27
+     ],
+     "we": [
+      29
+     ],
+     "will": [
+      92
+     ],
+     "written": [
+      81
+     ],
+     "yield": [
+      109
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405261730"
+        ],
+        "raw_affiliation_string": "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114212"
+        ],
+        "raw_affiliation_string": "LLF - UMR7110 - Laboratoire de Linguistique Formelle (8 Rue Albert Einstein, 75013 Paris - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Murielle Fabre",
+       "id": "https://openalex.org/A5018966829",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire de Linguistique Formelle",
+        "id": "https://openalex.org/I4210114212",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I204730241",
+         "https://openalex.org/I4210114212",
+         "https://openalex.org/I4210150854"
+        ],
+        "ror": "https://ror.org/0223bz716",
+        "type": "facility"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "ALMANACH: Modélisation et analyse linguistique automatique et humanités computationnelles",
+        "id": "https://openalex.org/I4405261730",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405261730"
+        ],
+        "ror": "https://ror.org/05rnwy495",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)",
+       "LLF - UMR7110 - Laboratoire de Linguistique Formelle (8 Rue Albert Einstein, 75013 Paris - France)"
+      ],
+      "raw_author_name": "Fabre, Murielle",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405261730"
+        ],
+        "raw_affiliation_string": "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I39804081"
+        ],
+        "raw_affiliation_string": "SU - Sorbonne Université (21 rue de l’École de médecine - 75006 Paris - France)"
+       }
+      ],
+      "author": {
+       "display_name": "Pedro Ortiz Suárez",
+       "id": "https://openalex.org/A5054913492",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0343-8852"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0343-8852",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Sorbonne Université",
+        "id": "https://openalex.org/I39804081",
+        "lineage": [
+         "https://openalex.org/I39804081"
+        ],
+        "ror": "https://ror.org/02en5vm52",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "ALMANACH: Modélisation et analyse linguistique automatique et humanités computationnelles",
+        "id": "https://openalex.org/I4405261730",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405261730"
+        ],
+        "ror": "https://ror.org/05rnwy495",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)",
+       "SU - Sorbonne Université (21 rue de l’École de médecine - 75006 Paris - France)"
+      ],
+      "raw_author_name": "Ortiz Suárez, Pedro Javier",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405261730"
+        ],
+        "raw_affiliation_string": "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)"
+       }
+      ],
+      "author": {
+       "display_name": "Benoît Sagot",
+       "id": "https://openalex.org/A5077663332",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0107-8526"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0107-8526",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "ALMANACH: Modélisation et analyse linguistique automatique et humanités computationnelles",
+        "id": "https://openalex.org/I4405261730",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405261730"
+        ],
+        "ror": "https://ror.org/05rnwy495",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)"
+      ],
+      "raw_author_name": "Sagot, Benoît",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405261730"
+        ],
+        "raw_affiliation_string": "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)"
+       }
+      ],
+      "author": {
+       "display_name": "Éric Villemonte de la Clergerie",
+       "id": "https://openalex.org/A5037164199",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6428-9219"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6428-9219",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "ALMANACH: Modélisation et analyse linguistique automatique et humanités computationnelles",
+        "id": "https://openalex.org/I4405261730",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405261730"
+        ],
+        "ror": "https://ror.org/05rnwy495",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "ALMAnaCH - Automatic Language Modelling and ANAlysis & Computational Humanities (France)"
+      ],
+      "raw_author_name": "Villemonte de La Clergerie, Éric",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W3034070466",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:HAL:hal-02678358v1",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://inria.hal.science/hal-02678358",
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "pdf_url": "https://inria.hal.science/hal-02678358v1/file/LREC_Fabre_Ortiz.pdf",
+     "raw_source_name": "https://lrec2020.lrec-conf.org/media/proceedings/Workshops/Books/CMLC-8book.pdf",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "HAL",
+      "host_organization": "https://openalex.org/I4405252976",
+      "host_organization_lineage": [
+       "https://openalex.org/I4405252976"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "Centre pour la Communication Scientifique Directe",
+      "id": "https://openalex.org/S4306402512",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "French Contextualized Word-Embeddings with a sip of CaBeRnet: a New French Balanced Reference Corpus"
+   },
+   {
+    "abstract_inverted_index": {
+     "(e.g.": [
+      106
+     ],
+     "Czech": [
+      41,
+      54,
+      62
+     ],
+     "DeriNet,": [
+      52
+     ],
+     "Derivation": [
+      0
+     ],
+     "For": [
+      67
+     ],
+     "In": [
+      21
+     ],
+     "Our": [
+      90
+     ],
+     "We": [
+      43
+     ],
+     "a": [
+      2,
+      5,
+      53,
+      115
+     ],
+     "adding,": [
+      16
+     ],
+     "affixes.": [
+      20
+     ],
+     "almost": [
+      59
+     ],
+     "and": [
+      82,
+      114
+     ],
+     "annotated": [
+      99
+     ],
+     "as": [
+      124
+     ],
+     "belongs": [
+      110
+     ],
+     "between": [
+      47
+     ],
+     "by": [
+      15
+     ],
+     "categories": [
+      101
+     ],
+     "category": [
+      112
+     ],
+     "changing": [
+      17
+     ],
+     "cluster": [
+      123
+     ],
+     "clustering": [
+      85,
+      117
+     ],
+     "clusters": [
+      95
+     ],
+     "compute": [
+      72
+     ],
+     "correct": [
+      116
+     ],
+     "creates": [
+      9
+     ],
+     "deleting": [
+      19
+     ],
+     "derivational": [
+      45,
+      65,
+      104
+     ],
+     "derivations": [
+      36
+     ],
+     "difference": [
+      74
+     ],
+     "each": [
+      68
+     ],
+     "embeddings": [
+      30,
+      77
+     ],
+     "existing": [
+      13
+     ],
+     "explore": [
+      25
+     ],
+     "extract": [
+      44
+     ],
+     "from": [
+      12,
+      51
+     ],
+     "identify": [
+      32
+     ],
+     "in": [
+      37
+     ],
+     "into": [
+      64,
+      120
+     ],
+     "is": [
+      1
+     ],
+     "it": [
+      119
+     ],
+     "language.": [
+      42
+     ],
+     "largely": [
+      96
+     ],
+     "lemmas": [
+      63
+     ],
+     "lexical": [
+      55
+     ],
+     "manually": [
+      98
+     ],
+     "match": [
+      97
+     ],
+     "million": [
+      61
+     ],
+     "morphologically": [
+      39
+     ],
+     "network,": [
+      56
+     ],
+     "new": [
+      10
+     ],
+     "of": [
+      4,
+      28,
+      34,
+      49,
+      75,
+      78,
+      86,
+      102
+     ],
+     "one": [
+      60
+     ],
+     "ones": [
+      14
+     ],
+     "or": [
+      18
+     ],
+     "organizes": [
+      58
+     ],
+     "pair,": [
+      70
+     ],
+     "pairs": [
+      48
+     ],
+     "paper,": [
+      23
+     ],
+     "perform": [
+      83
+     ],
+     "potential": [
+      27
+     ],
+     "process": [
+      7
+     ],
+     "properties": [
+      33
+     ],
+     "puts": [
+      118
+     ],
+     "relation": [
+      108
+     ],
+     "relations": [
+      46,
+      105
+     ],
+     "resulting": [
+      88
+     ],
+     "results": [
+      91
+     ],
+     "rich": [
+      40
+     ],
+     "same": [
+      122
+     ],
+     "semantic": [
+      100
+     ],
+     "show": [
+      92
+     ],
+     "such": [
+      69
+     ],
+     "that": [
+      93
+     ],
+     "the": [
+      26,
+      38,
+      73,
+      76,
+      79,
+      87,
+      103,
+      107,
+      121
+     ],
+     "these": [
+      94
+     ],
+     "this": [
+      22
+     ],
+     "to": [
+      31,
+      111
+     ],
+     "trees.": [
+      66
+     ],
+     "two": [
+      80
+     ],
+     "type": [
+      3
+     ],
+     "unsupervised": [
+      84
+     ],
+     "vectors.": [
+      89
+     ],
+     "we": [
+      24,
+      71
+     ],
+     "which": [
+      8,
+      57
+     ],
+     "word": [
+      29,
+      35
+     ],
+     "word-formation": [
+      6
+     ],
+     "words": [
+      11,
+      50
+     ],
+     "words,": [
+      81
+     ],
+     "‘actor’,": [
+      113
+     ],
+     "‘bake–baker’": [
+      109
+     ],
+     "‘govern–governor’).": [
+      125
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University , Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics Malostranské náměstí 25 , 118 00 Prague , Czech Republic"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University in Prague"
+       }
+      ],
+      "author": {
+       "display_name": "Tomáš Musil",
+       "id": "https://openalex.org/A5006698091",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4013-560X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4013-560X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University , Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics Malostranské náměstí 25 , 118 00 Prague , Czech Republic",
+       "Charles University in Prague"
+      ],
+      "raw_author_name": "Tomáš Musil",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University , Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics Malostranské náměstí 25 , 118 00 Prague , Czech Republic"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University in Prague"
+       }
+      ],
+      "author": {
+       "display_name": "Jonáš Vidra",
+       "id": "https://openalex.org/A5034232969",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1470-9005"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1470-9005",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University , Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics Malostranské náměstí 25 , 118 00 Prague , Czech Republic",
+       "Charles University in Prague"
+      ],
+      "raw_author_name": "Jonáš Vidra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University , Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics Malostranské náměstí 25 , 118 00 Prague , Czech Republic"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I21250087"
+        ],
+        "raw_affiliation_string": "Charles University in Prague"
+       }
+      ],
+      "author": {
+       "display_name": "David Mareček",
+       "id": "https://openalex.org/A5066030227",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5327-488X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5327-488X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CZ"
+      ],
+      "institutions": [
+       {
+        "country_code": "CZ",
+        "display_name": "Charles University",
+        "id": "https://openalex.org/I21250087",
+        "lineage": [
+         "https://openalex.org/I21250087"
+        ],
+        "ror": "https://ror.org/024d6js02",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Charles University , Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics Malostranské náměstí 25 , 118 00 Prague , Czech Republic",
+       "Charles University in Prague"
+      ],
+      "raw_author_name": "David Mareček",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/w19-4818",
+    "id": "https://openalex.org/W2948123771",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/w19-4818",
+     "id": "doi:10.18653/v1/w19-4818",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/w19-4818",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/W19-4818.pdf",
+     "raw_source_name": "Proceedings of the 2019 ACL Workshop BlackboxNLP: Analyzing and Interpreting Neural Networks for NLP",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407088969",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Derivational Morphological Relations in Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "Conventional": [
+      15
+     ],
+     "Dirichlet": [
+      139
+     ],
+     "Gibbs": [
+      137
+     ],
+     "However,": [
+      32
+     ],
+     "In": [
+      58
+     ],
+     "Inspired": [
+      83
+     ],
+     "Meanwhile,": [
+      121
+     ],
+     "Mixture": [
+      141
+     ],
+     "Multinomial": [
+      140
+     ],
+     "Sampling": [
+      138
+     ],
+     "TRNMF": [
+      143,
+      173
+     ],
+     "TRNMF.": [
+      101
+     ],
+     "The": [
+      102
+     ],
+     "Through": [
+      160
+     ],
+     "Topic": [
+      0
+     ],
+     "a": [
+      3,
+      28,
+      65,
+      90
+     ],
+     "achieve": [
+      175
+     ],
+     "and": [
+      7,
+      51,
+      70,
+      150,
+      188
+     ],
+     "background": [
+      81
+     ],
+     "based": [
+      18
+     ],
+     "better": [
+      176
+     ],
+     "both": [
+      146
+     ],
+     "by": [
+      84,
+      135
+     ],
+     "can": [
+      174
+     ],
+     "causes": [
+      52
+     ],
+     "classification": [
+      190
+     ],
+     "clustering": [
+      126
+     ],
+     "co-occurrence": [
+      148
+     ],
+     "co-occurrences": [
+      21
+     ],
+     "coherence": [
+      186
+     ],
+     "constructed": [
+      164
+     ],
+     "contains": [
+      64
+     ],
+     "content": [
+      73
+     ],
+     "conventional": [
+      48
+     ],
+     "corpus": [
+      29
+     ],
+     "corpus,": [
+      168
+     ],
+     "data": [
+      41,
+      115
+     ],
+     "distributional": [
+      107
+     ],
+     "distributions": [
+      130
+     ],
+     "document-to-topic": [
+      129
+     ],
+     "documents.": [
+      31
+     ],
+     "domains.": [
+      14
+     ],
+     "due": [
+      33
+     ],
+     "during": [
+      131
+     ],
+     "each": [
+      60
+     ],
+     "employs": [
+      124
+     ],
+     "experimental": [
+      169
+     ],
+     "experiments": [
+      162
+     ],
+     "extensive": [
+      161
+     ],
+     "fact,": [
+      59
+     ],
+     "factorization": [
+      94
+     ],
+     "for": [
+      97,
+      157
+     ],
+     "foundational": [
+      6
+     ],
+     "from": [
+      27
+     ],
+     "hidden": [
+      24
+     ],
+     "impedes": [
+      43
+     ],
+     "in": [
+      10,
+      182
+     ],
+     "infer": [
+      22
+     ],
+     "inference": [
+      45,
+      134
+     ],
+     "information,": [
+      87
+     ],
+     "integrates": [
+      144
+     ],
+     "interesting": [
+      8
+     ],
+     "into": [
+      154
+     ],
+     "is": [
+      2
+     ],
+     "knowledge.": [
+      82
+     ],
+     "length": [
+      37
+     ],
+     "leverages": [
+      105
+     ],
+     "limited": [
+      36,
+      66
+     ],
+     "matrix": [
+      93
+     ],
+     "measure": [
+      187
+     ],
+     "mechanism": [
+      127
+     ],
+     "method": [
+      123
+     ],
+     "methods": [
+      181
+     ],
+     "mining": [
+      13
+     ],
+     "model": [
+      96,
+      104
+     ],
+     "model.": [
+      142
+     ],
+     "modeling": [
+      1,
+      156
+     ],
+     "models": [
+      17,
+      50
+     ],
+     "named": [
+      100
+     ],
+     "needs": [
+      77
+     ],
+     "non-negative": [
+      92
+     ],
+     "number": [
+      67
+     ],
+     "observed": [
+      86
+     ],
+     "of": [
+      30,
+      38,
+      47,
+      68,
+      74,
+      110,
+      118,
+      184
+     ],
+     "on": [
+      19,
+      55,
+      163
+     ],
+     "overcome": [
+      113
+     ],
+     "pre-trained": [
+      106
+     ],
+     "problem": [
+      9,
+      117
+     ],
+     "process": [
+      46
+     ],
+     "propose": [
+      89
+     ],
+     "proposed": [
+      103
+     ],
+     "real-world": [
+      165
+     ],
+     "regularization": [
+      149,
+      153
+     ],
+     "regularized": [
+      91
+     ],
+     "relevant": [
+      80
+     ],
+     "representation": [
+      109
+     ],
+     "results": [
+      54,
+      170,
+      177
+     ],
+     "semantic": [
+      25,
+      72
+     ],
+     "sentence": [
+      151
+     ],
+     "short": [
+      39,
+      56,
+      61,
+      75,
+      98,
+      119,
+      158,
+      166
+     ],
+     "show": [
+      171
+     ],
+     "similarity": [
+      152
+     ],
+     "sparsity": [
+      42,
+      116
+     ],
+     "state-of-the-art": [
+      180
+     ],
+     "structure": [
+      26
+     ],
+     "studied": [
+      5
+     ],
+     "successfully": [
+      145
+     ],
+     "task.": [
+      191
+     ],
+     "term": [
+      183
+     ],
+     "text": [
+      12,
+      62,
+      76,
+      167,
+      189
+     ],
+     "text,": [
+      40
+     ],
+     "texts,": [
+      99
+     ],
+     "texts.": [
+      57,
+      120,
+      159
+     ],
+     "than": [
+      178
+     ],
+     "that": [
+      172
+     ],
+     "the": [
+      11,
+      23,
+      35,
+      44,
+      79,
+      85,
+      114,
+      122,
+      125,
+      132,
+      179
+     ],
+     "to": [
+      34,
+      78,
+      112
+     ],
+     "topic": [
+      16,
+      49,
+      95,
+      133,
+      155,
+      185
+     ],
+     "topics,": [
+      69
+     ],
+     "under": [
+      128
+     ],
+     "understanding": [
+      71
+     ],
+     "unsatisfactory": [
+      53
+     ],
+     "using": [
+      136
+     ],
+     "usually": [
+      63
+     ],
+     "vector": [
+      108
+     ],
+     "we": [
+      88
+     ],
+     "widely": [
+      4
+     ],
+     "word": [
+      20,
+      147
+     ],
+     "words": [
+      111
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I150229711",
+         "https://openalex.org/I4405281499"
+        ],
+        "raw_affiliation_string": "School of Computer Science, Zhongshan Institute, University of Electronic Science and Technology of China, Zhongshan, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yi Feng",
+       "id": "https://openalex.org/A5101716126",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3253-5232"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3253-5232",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "University of Electronic Science and Technology of China",
+        "id": "https://openalex.org/I150229711",
+        "lineage": [
+         "https://openalex.org/I150229711"
+        ],
+        "ror": "https://ror.org/04qr3zq92",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "University of Electronic Science and Technology of China, Zhongshan Institute",
+        "id": "https://openalex.org/I4405281499",
+        "lineage": [
+         "https://openalex.org/I4405281499"
+        ],
+        "ror": "https://ror.org/04egean62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Computer Science, Zhongshan Institute, University of Electronic Science and Technology of China, Zhongshan, China"
+      ],
+      "raw_author_name": "Feng Yi",
+      "raw_orcid": "https://orcid.org/0000-0002-3253-5232"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I19820366",
+         "https://openalex.org/I4210156404"
+        ],
+        "raw_affiliation_string": "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Bo Jiang",
+       "id": "https://openalex.org/A5102920589",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7185-990X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7185-990X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Chinese Academy of Sciences",
+        "id": "https://openalex.org/I19820366",
+        "lineage": [
+         "https://openalex.org/I19820366"
+        ],
+        "ror": "https://ror.org/034t30j35",
+        "type": "government"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Institute of Information Engineering",
+        "id": "https://openalex.org/I4210156404",
+        "lineage": [
+         "https://openalex.org/I19820366",
+         "https://openalex.org/I4210156404"
+        ],
+        "ror": "https://ror.org/04r53se39",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "raw_author_name": "Bo Jiang",
+      "raw_orcid": "https://orcid.org/0000-0002-7185-990X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405281338"
+        ],
+        "raw_affiliation_string": "Beijing College of Politics and Law, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jianjun Wu",
+       "id": "https://openalex.org/A5013763725",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7801-0773"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7801-0773",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing College of Politics and Law",
+        "id": "https://openalex.org/I4405281338",
+        "lineage": [
+         "https://openalex.org/I4405281338"
+        ],
+        "ror": "https://ror.org/047nnfb38",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing College of Politics and Law, Beijing, China"
+      ],
+      "raw_author_name": "Jianjun Wu",
+      "raw_orcid": "https://orcid.org/0000-0002-7801-0773"
+     }
+    ],
+    "doi": "https://doi.org/10.1109/access.2020.2973207",
+    "id": "https://openalex.org/W3005792683",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/access.2020.2973207",
+     "id": "doi:10.1109/access.2020.2973207",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/access.2020.2973207",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08993771.pdf",
+     "raw_source_name": "IEEE Access",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "IEEE Access",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S2485537415",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2169-3536"
+      ],
+      "issn_l": "2169-3536",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Topic Modeling for Short Texts via Word Embedding and Document Correlation"
+   }
+  ]
+ }
+}

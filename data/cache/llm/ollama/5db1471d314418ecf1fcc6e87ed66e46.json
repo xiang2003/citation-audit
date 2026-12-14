@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Several studies have explored the use of pretrained encoders for abstractive text summarization, including [R1, R3, R8, R16]. [R1] introduced Text Summarization with Pretrained Encoders, demonstrating the effectiveness of pretrained encoders in this task. [R3] proposed DeltaLM, which augments pretrained multilingual encoders with a decoder for abstractive summarization, showing improvements in this area. [R8] further explored efficient adaptation of pretrained transformers for abstractive summarization, proposing source embeddings and domain-adaptive training. [R16] provides a comprehensive survey of BERT-based pre-training models for abstractive summaries, highlighting their advancements and challenges.\"\"\"\n\nCited paper:\nTitle: DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders\nAbstract: While pretrained encoders have achieved success in various natural language understanding (NLU) tasks, there is a gap between these pretrained encoders and natural language generation (NLG). NLG tasks are often based on the encoder-decoder framework, where the pretrained encoders can only benefit part of it. To reduce this gap, we introduce DeltaLM, a pretrained multilingual encoder-decoder model that regards the decoder as the task layer of off-the-shelf pretrained encoders. Specifically, we augment the pretrained multilingual encoder with a decoder and pre-train it in a self-supervised way. To take advantage of both the large-scale monolingual data and bilingual data, we adopt the span corruption and translation span corruption as the pre-training tasks. Experiments show that DeltaLM outperforms various strong baselines on both natural language generation and translation tasks, including machine translation, abstractive text summarization, data-to-text, and question generation. The code and pretrained models are available at \\url{https://aka.ms/deltalm}.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 43,
+   "model": "phi4:14b",
+   "prompt_eval_count": 577
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract clearly states that DeltaLM augments pretrained multilingual encoders with a decoder for abstractive summarization and shows improvements in this area.\"}"
+ }
+}

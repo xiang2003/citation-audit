@@ -1,0 +1,63 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "MiniViT: Compressing Vision Transformers with Weight Multiplexing"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Vision Transformer (ViT) models have recently drawn much attention in computer vision due to their high model capability. However, ViT models suffer from huge number of parameters, restricting their applicability on devices with limited memory. To alleviate this problem, we propose MiniViT, a new compression framework, which achieves parameter reduction in vision transformers while retaining the same performance. The central idea of MiniViT is to multiplex the weights of consecutive transformer blocks. More specifically, we make the weights shared across layers, while imposing a transformation on the weights to increase diversity. Weight distillation over self-attention is also applied to transfer knowledge from large-scale ViT models to weight-multiplexed compact models. Comprehensive experiments demonstrate the efficacy of MiniViT, showing that it can reduce the size of the pre-trained Swin-B transformer by 48%, while achieving an increase of 1.0% in Top-1 accuracy on ImageNet. Moreover, using a single-layer of parameters, MiniViT is able to compress DeiT-B by 9.7 times from 86M to 9M parameters, without seriously compromising the performance. Finally, we verify the transferability of MiniViT by reporting its performance on downstream benchmarks. Code and models are available at here.",
+    "authors": [
+     {
+      "authorId": "3431885",
+      "name": "Jinnian Zhang"
+     },
+     {
+      "authorId": "2484788",
+      "name": "Hou-Wen Peng"
+     },
+     {
+      "authorId": "2115597973",
+      "name": "Kan Wu"
+     },
+     {
+      "authorId": "2152968847",
+      "name": "Meng-Chen Liu"
+     },
+     {
+      "authorId": "2054421528",
+      "name": "Bin Xiao"
+     },
+     {
+      "authorId": "3247966",
+      "name": "Jian-Long Fu"
+     },
+     {
+      "authorId": "2150687325",
+      "name": "Lu Yuan"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2204.07154",
+     "CorpusId": 248177918,
+     "DBLP": "conf/cvpr/ZhangPWLXFY22",
+     "DOI": "10.1109/CVPR52688.2022.01183"
+    },
+    "matchScore": 218.86627,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2204.07154, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "https://arxiv.org/pdf/2204.07154"
+    },
+    "paperId": "58c486ad4020177f5ed3d9f2883f3fc327b55770",
+    "title": "MiniViT: Compressing Vision Transformers with Weight Multiplexing",
+    "venue": "Computer Vision and Pattern Recognition",
+    "year": 2022
+   }
+  ]
+ }
+}

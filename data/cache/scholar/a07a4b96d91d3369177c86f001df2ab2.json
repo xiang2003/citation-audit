@@ -1,0 +1,2402 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Contrastive Learning of Sentence Representations for Text Classification",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 163543,
+   "db_response_time_ms": 214,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Contrastive Learning of Sentence Representations for Text Classification) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Contrastive Learning of Sentence Representations for Text Classification"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Contrastive Learning of Sentence Representations for Text Classification&per_page=5",
+    "x_new_oql": "get works with (Contrastive Learning of Sentence Representations for Text Classification) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Drawing": [
+      17
+     ],
+     "Given": [
+      47
+     ],
+     "In": [
+      0
+     ],
+     "NLP": [
+      105
+     ],
+     "This": [
+      67
+     ],
+     "We": [
+      88
+     ],
+     "a": [
+      5,
+      40,
+      44,
+      48,
+      53
+     ],
+     "achieving": [
+      113
+     ],
+     "allows": [
+      68
+     ],
+     "an": [
+      114
+     ],
+     "and": [
+      7,
+      23,
+      50,
+      78,
+      97
+     ],
+     "appears": [
+      42
+     ],
+     "as": [
+      43
+     ],
+     "based": [
+      62
+     ],
+     "classification": [
+      45
+     ],
+     "classifier": [
+      54
+     ],
+     "context": [
+      37,
+      56
+     ],
+     "context,": [
+      52
+     ],
+     "contrastive": [
+      60
+     ],
+     "data.": [
+      16
+     ],
+     "demonstrate": [
+      89
+     ],
+     "different": [
+      73
+     ],
+     "distinguishes": [
+      55
+     ],
+     "distributional": [
+      21
+     ],
+     "downstream": [
+      104
+     ],
+     "efficient": [
+      8
+     ],
+     "efficiently": [
+      71
+     ],
+     "encoding": [
+      76
+     ],
+     "for": [
+      10
+     ],
+     "framework": [
+      9
+     ],
+     "from": [
+      14,
+      19,
+      58
+     ],
+     "functions,": [
+      77
+     ],
+     "high-quality": [
+      85
+     ],
+     "hypothesis": [
+      22
+     ],
+     "in": [
+      38,
+      119
+     ],
+     "inspiration": [
+      18
+     ],
+     "involve": [
+      108
+     ],
+     "its": [
+      51
+     ],
+     "learn": [
+      72
+     ],
+     "learning": [
+      11,
+      27,
+      100
+     ],
+     "learns": [
+      84
+     ],
+     "magnitude": [
+      117
+     ],
+     "methods": [
+      101
+     ],
+     "model": [
+      83
+     ],
+     "of": [
+      34,
+      75,
+      116
+     ],
+     "on": [
+      26,
+      63,
+      102
+     ],
+     "order": [
+      115
+     ],
+     "other": [
+      59
+     ],
+     "our": [
+      91
+     ],
+     "outperform": [
+      94
+     ],
+     "predicting": [
+      35
+     ],
+     "problem": [
+      33
+     ],
+     "problem.": [
+      46
+     ],
+     "propose": [
+      4
+     ],
+     "recent": [
+      24
+     ],
+     "reformulate": [
+      31
+     ],
+     "representation": [
+      99
+     ],
+     "representations": [
+      13,
+      93
+     ],
+     "representations,": [
+      29
+     ],
+     "representations.": [
+      66,
+      87
+     ],
+     "semantics": [
+      111
+     ],
+     "sentence": [
+      12,
+      28,
+      41,
+      49,
+      86,
+      92,
+      110
+     ],
+     "sentences": [
+      57,
+      61
+     ],
+     "several": [
+      103
+     ],
+     "show": [
+      80
+     ],
+     "simple": [
+      6
+     ],
+     "speedup": [
+      118
+     ],
+     "state-of-the-art": [
+      95
+     ],
+     "supervised": [
+      98
+     ],
+     "tasks": [
+      106
+     ],
+     "that": [
+      81,
+      90,
+      107
+     ],
+     "the": [
+      20,
+      32,
+      36,
+      82
+     ],
+     "their": [
+      64
+     ],
+     "this": [
+      1
+     ],
+     "time.": [
+      121
+     ],
+     "to": [
+      70
+     ],
+     "training": [
+      120
+     ],
+     "types": [
+      74
+     ],
+     "understanding": [
+      109
+     ],
+     "unlabelled": [
+      15
+     ],
+     "unsupervised": [
+      96
+     ],
+     "us": [
+      69
+     ],
+     "vector": [
+      65
+     ],
+     "we": [
+      3,
+      30,
+      79
+     ],
+     "which": [
+      39
+     ],
+     "while": [
+      112
+     ],
+     "work": [
+      2,
+      25
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I27837315"
+        ],
+        "raw_affiliation_string": "University of Michigan , Ann Arbor , MI , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Lajanugen Logeswaran",
+       "id": "https://openalex.org/A5003257470",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Michigan",
+        "id": "https://openalex.org/I27837315",
+        "lineage": [
+         "https://openalex.org/I27837315"
+        ],
+        "ror": "https://ror.org/00jmfr291",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Michigan , Ann Arbor , MI , USA"
+      ],
+      "raw_author_name": "Logeswaran, Lajanugen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Honglak Lee",
+       "id": "https://openalex.org/A5108652283",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4109-327X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4109-327X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Lee, Honglak",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1803.02893",
+    "id": "https://openalex.org/W2786464815",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1803.02893",
+     "id": "pmh:oai:arXiv.org:1803.02893",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1803.02893",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1803.02893",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "An efficient framework for learning sentence representations"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Debiased": [
+      98
+     ],
+     "(PLM)": [
+      14
+     ],
+     "(false": [
+      69
+     ],
+     ".": [
+      166
+     ],
+     "Contrastive": [
+      99
+     ],
+     "DCLR": [
+      97
+     ],
+     "DCLR,": [
+      114
+     ],
+     "Experiments": [
+      137
+     ],
+     "However,": [
+      44
+     ],
+     "In": [
+      113
+     ],
+     "It": [
+      20
+     ],
+     "Learning": [
+      100
+     ],
+     "Our": [
+      154
+     ],
+     "Recently,": [
+      0
+     ],
+     "Representations)": [
+      104
+     ],
+     "Such": [
+      58
+     ],
+     "To": [
+      89
+     ],
+     "a": [
+      59,
+      94
+     ],
+     "address": [
+      90
+     ],
+     "adopt": [
+      48
+     ],
+     "aims": [
+      21
+     ],
+     "alignment": [
+      30
+     ],
+     "alleviate": [
+      106
+     ],
+     "an": [
+      117
+     ],
+     "and": [
+      71,
+      125,
+      156
+     ],
+     "anisotropy": [
+      72
+     ],
+     "apart": [
+      33
+     ],
+     "approach": [
+      147
+     ],
+     "are": [
+      74,
+      158
+     ],
+     "at": [
+      56,
+      161
+     ],
+     "available": [
+      160
+     ],
+     "baselines.": [
+      153
+     ],
+     "be": [
+      7
+     ],
+     "been": [
+      4
+     ],
+     "bias": [
+      65
+     ],
+     "blue": [
+      164
+     ],
+     "cause": [
+      62
+     ],
+     "close": [
+      24
+     ],
+     "code": [
+      155
+     ],
+     "competitive": [
+      152
+     ],
+     "contrastive": [
+      1
+     ],
+     "data": [
+      55,
+      157
+     ],
+     "derive": [
+      16
+     ],
+     "design": [
+      116
+     ],
+     "effective": [
+      8,
+      150
+     ],
+     "enhance": [
+      28
+     ],
+     "examples": [
+      26
+     ],
+     "false": [
+      123
+     ],
+     "for": [
+      36
+     ],
+     "framework": [
+      96
+     ],
+     "from": [
+      53
+     ],
+     "generate": [
+      126
+     ],
+     "guarantee": [
+      130
+     ],
+     "has": [
+      3
+     ],
+     "high-quality": [
+      17
+     ],
+     "https://github.com/RUCAIBox/DCLR": [
+      165
+     ],
+     "hurt": [
+      82
+     ],
+     "improper": [
+      67,
+      111
+     ],
+     "improving": [
+      10
+     ],
+     "in": [
+      9
+     ],
+     "in-batch": [
+      49
+     ],
+     "influence": [
+      108
+     ],
+     "instance": [
+      118
+     ],
+     "irrelevant": [
+      34
+     ],
+     "is": [
+      148
+     ],
+     "it,": [
+      91
+     ],
+     "language": [
+      12
+     ],
+     "learn": [
+      77
+     ],
+     "learning": [
+      2
+     ],
+     "link:": [
+      163
+     ],
+     "may": [
+      61
+     ],
+     "method": [
+      120
+     ],
+     "models": [
+      13
+     ],
+     "more": [
+      149
+     ],
+     "mostly": [
+      47
+     ],
+     "negatives": [
+      35,
+      50,
+      68,
+      70,
+      124,
+      128
+     ],
+     "negatives.": [
+      112
+     ],
+     "new": [
+      95
+     ],
+     "noise-based": [
+      127
+     ],
+     "of": [
+      39,
+      85,
+      101,
+      109,
+      133
+     ],
+     "on": [
+      138
+     ],
+     "or": [
+      51
+     ],
+     "our": [
+      146
+     ],
+     "positive": [
+      25
+     ],
+     "pre-trained": [
+      11
+     ],
+     "present": [
+      93
+     ],
+     "previous": [
+      45
+     ],
+     "publicly": [
+      159
+     ],
+     "pull": [
+      23
+     ],
+     "punish": [
+      122
+     ],
+     "push": [
+      32
+     ],
+     "random.": [
+      57
+     ],
+     "representation": [
+      42,
+      87,
+      135
+     ],
+     "representations)": [
+      73
+     ],
+     "representations,": [
+      79
+     ],
+     "representations.": [
+      19
+     ],
+     "sample": [
+      52
+     ],
+     "sampling": [
+      64
+     ],
+     "semantic": [
+      140
+     ],
+     "sentence": [
+      18,
+      78,
+      103
+     ],
+     "seven": [
+      139
+     ],
+     "show": [
+      144
+     ],
+     "shown": [
+      5
+     ],
+     "similarity": [
+      142
+     ],
+     "space.": [
+      43,
+      88,
+      136
+     ],
+     "tasks": [
+      143
+     ],
+     "textual": [
+      141
+     ],
+     "than": [
+      151
+     ],
+     "that": [
+      66,
+      145
+     ],
+     "the": [
+      29,
+      37,
+      40,
+      63,
+      83,
+      86,
+      107,
+      131,
+      134,
+      162
+     ],
+     "these": [
+      110
+     ],
+     "to": [
+      6,
+      15,
+      22,
+      27,
+      76,
+      105,
+      121,
+      129
+     ],
+     "training": [
+      54
+     ],
+     "uniformity": [
+      38,
+      84,
+      132
+     ],
+     "unsupervised": [
+      102
+     ],
+     "used": [
+      75
+     ],
+     "way": [
+      60
+     ],
+     "we": [
+      92,
+      115
+     ],
+     "weighting": [
+      119
+     ],
+     "which": [
+      80
+     ],
+     "while": [
+      31
+     ],
+     "whole": [
+      41
+     ],
+     "will": [
+      81
+     ],
+     "works": [
+      46
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Kun Zhou",
+       "id": "https://openalex.org/A5063459528",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0650-9521"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0650-9521",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kun Zhou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Beichen Zhang",
+       "id": "https://openalex.org/A5101849100",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5030-0632"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5030-0632",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Beichen Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Xin Tong Zhao",
+       "id": "https://openalex.org/A5100668752",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2176-7537"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2176-7537",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Xin Zhao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Ji-Rong Wen",
+       "id": "https://openalex.org/A5025631695",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9777-9676"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9777-9676",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ji-Rong Wen",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2022.acl-long.423",
+    "id": "https://openalex.org/W4225385501",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2022.acl-long.423",
+     "id": "doi:10.18653/v1/2022.acl-long.423",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2022.acl-long.423",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Debiased Contrastive Learning of Unsupervised Sentence Representations"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I43337087"
+        ],
+        "raw_affiliation_string": "School of Cyber Security and Computer, Hebei University, Baoding, China"
+       }
+      ],
+      "author": {
+       "display_name": "Shaokang Zhang",
+       "id": "https://openalex.org/A5041990548",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7482-940X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7482-940X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hebei University",
+        "id": "https://openalex.org/I43337087",
+        "lineage": [
+         "https://openalex.org/I43337087"
+        ],
+        "ror": "https://ror.org/01p884a79",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Cyber Security and Computer, Hebei University, Baoding, China"
+      ],
+      "raw_author_name": "Shaokang Zhang",
+      "raw_orcid": "https://orcid.org/0000-0001-7482-940X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I43337087"
+        ],
+        "raw_affiliation_string": "College of Electronic & Information Engineering, Hebei University, Baoding, China"
+       }
+      ],
+      "author": {
+       "display_name": "Ning Ran",
+       "id": "https://openalex.org/A5000666025",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5097-7173"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5097-7173",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Hebei University",
+        "id": "https://openalex.org/I43337087",
+        "lineage": [
+         "https://openalex.org/I43337087"
+        ],
+        "ror": "https://ror.org/01p884a79",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Electronic & Information Engineering, Hebei University, Baoding, China"
+      ],
+      "raw_author_name": "Ning Ran",
+      "raw_orcid": "https://orcid.org/0000-0002-5097-7173"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.neucom.2024.128084",
+    "id": "https://openalex.org/W4399914009",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.neucom.2024.128084",
+     "id": "doi:10.1016/j.neucom.2024.128084",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.neucom.2024.128084",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Neurocomputing",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Neurocomputing",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S45693802",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0925-2312",
+       "1872-8286"
+      ],
+      "issn_l": "0925-2312",
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-c",
+       "cwts-core",
+       "dongbi-b",
+       "doyens",
+       "jufo-2",
+       "ki-jl-2",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Fine-grained and coarse-grained contrastive learning for text classification"
+   },
+   {
+    "abstract_inverted_index": {
+     "(BERT)": [
+      39
+     ],
+     "BERT": [
+      65
+     ],
+     "BERT-like": [
+      113
+     ],
+     "But": [
+      121
+     ],
+     "Furthermore,": [
+      165
+     ],
+     "However,": [
+      56
+     ],
+     "It": [
+      78
+     ],
+     "Sentence": [
+      0
+     ],
+     "Therefore,": [
+      96
+     ],
+     "To": [
+      135
+     ],
+     "Transformer-based": [
+      28
+     ],
+     "a": [
+      4,
+      100
+     ],
+     "achieving": [
+      69
+     ],
+     "alleviate": [
+      86
+     ],
+     "analysis.": [
+      27
+     ],
+     "and": [
+      25,
+      50,
+      90,
+      142,
+      161
+     ],
+     "anisotropy": [
+      58,
+      88
+     ],
+     "applied": [
+      43
+     ],
+     "article": [
+      140
+     ],
+     "as": [
+      11,
+      22,
+      33
+     ],
+     "assessing": [
+      155
+     ],
+     "based": [
+      147
+     ],
+     "been": [
+      41,
+      80,
+      99,
+      133
+     ],
+     "bidirectional": [
+      34
+     ],
+     "can": [
+      85
+     ],
+     "categorizes": [
+      143
+     ],
+     "classification": [
+      24
+     ],
+     "common": [
+      151
+     ],
+     "conducted.": [
+      134
+     ],
+     "contrastive": [
+      83,
+      109,
+      126,
+      145
+     ],
+     "crucial": [
+      5
+     ],
+     "development": [
+      104
+     ],
+     "directions.": [
+      164
+     ],
+     "directly": [
+      17
+     ],
+     "downstream": [
+      19
+     ],
+     "embedding": [
+      62
+     ],
+     "embeddings": [
+      67
+     ],
+     "encoder": [
+      35
+     ],
+     "evaluation": [
+      152
+     ],
+     "exhaustive": [
+      172
+     ],
+     "exhibited": [
+      52
+     ],
+     "experiments": [
+      173
+     ],
+     "extensively": [
+      42
+     ],
+     "fill": [
+      136
+     ],
+     "fine-tune": [
+      112
+     ],
+     "for": [
+      129,
+      154,
+      171
+     ],
+     "from": [
+      37,
+      68
+     ],
+     "future": [
+      162
+     ],
+     "gap,": [
+      138
+     ],
+     "good": [
+      54,
+      70
+     ],
+     "has": [
+      79,
+      98,
+      132
+     ],
+     "have": [
+      40,
+      51
+     ],
+     "illustrate": [
+      175
+     ],
+     "improve": [
+      92
+     ],
+     "improvement": [
+      178
+     ],
+     "in": [
+      7,
+      72,
+      102
+     ],
+     "influences": [
+      18
+     ],
+     "is": [
+      3
+     ],
+     "language": [
+      9,
+      30,
+      47,
+      115
+     ],
+     "learn": [
+      118
+     ],
+     "learned": [
+      15,
+      61,
+      159
+     ],
+     "learning": [
+      2,
+      84,
+      110,
+      127,
+      146
+     ],
+     "models": [
+      31,
+      106,
+      116,
+      128,
+      170
+     ],
+     "models,": [
+      150
+     ],
+     "moderately": [
+      53
+     ],
+     "natural": [
+      8,
+      46
+     ],
+     "no": [
+      122
+     ],
+     "of": [
+      14,
+      59,
+      105,
+      125,
+      158,
+      179
+     ],
+     "on": [
+      182
+     ],
+     "performance.": [
+      55,
+      95
+     ],
+     "pretrained": [
+      29,
+      114
+     ],
+     "prevents": [
+      64
+     ],
+     "problem": [
+      89
+     ],
+     "processing": [
+      48
+     ],
+     "processing,": [
+      10
+     ],
+     "quality": [
+      13,
+      157
+     ],
+     "quantitative": [
+      177
+     ],
+     "representation": [
+      1,
+      94,
+      149
+     ],
+     "representations": [
+      16,
+      36,
+      131
+     ],
+     "representations,": [
+      160
+     ],
+     "representations.": [
+      120,
+      184
+     ],
+     "representative": [
+      169
+     ],
+     "research": [
+      163
+     ],
+     "results": [
+      71
+     ],
+     "review": [
+      124
+     ],
+     "select": [
+      167
+     ],
+     "semantic": [
+      74
+     ],
+     "sentence": [
+      23,
+      66,
+      93,
+      119,
+      130,
+      148,
+      183
+     ],
+     "sentiment": [
+      26
+     ],
+     "several": [
+      168
+     ],
+     "shown": [
+      81
+     ],
+     "significantly": [
+      91
+     ],
+     "similarity": [
+      76
+     ],
+     "space": [
+      63
+     ],
+     "strategies": [
+      181
+     ],
+     "such": [
+      21,
+      32
+     ],
+     "summarizes": [
+      141
+     ],
+     "surge": [
+      101
+     ],
+     "systematic": [
+      123
+     ],
+     "task": [
+      6
+     ],
+     "tasks": [
+      153
+     ],
+     "tasks,": [
+      20,
+      49
+     ],
+     "tasks.": [
+      77
+     ],
+     "textual": [
+      75
+     ],
+     "that": [
+      82,
+      107
+     ],
+     "the": [
+      12,
+      57,
+      60,
+      73,
+      87,
+      103,
+      144,
+      156,
+      176
+     ],
+     "there": [
+      97
+     ],
+     "this": [
+      137,
+      139
+     ],
+     "to": [
+      44,
+      111,
+      117,
+      174
+     ],
+     "transformers": [
+      38
+     ],
+     "utilize": [
+      108
+     ],
+     "various": [
+      45,
+      180
+     ],
+     "we": [
+      166
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8679417"
+        ],
+        "raw_affiliation_string": "Hong Kong Metropolitan University, Hong Kong SAR"
+       }
+      ],
+      "author": {
+       "display_name": "Lingling Xu",
+       "id": "https://openalex.org/A5100424044",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0530-3505"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0530-3505",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Metropolitan University",
+        "id": "https://openalex.org/I8679417",
+        "lineage": [
+         "https://openalex.org/I8679417"
+        ],
+        "ror": "https://ror.org/0349bsm71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hong Kong Metropolitan University, Hong Kong SAR"
+      ],
+      "raw_author_name": "Lingling Xu",
+      "raw_orcid": "https://orcid.org/0000-0003-0530-3505"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165488957"
+        ],
+        "raw_affiliation_string": "Lingnan University, Hong Kong SAR"
+       }
+      ],
+      "author": {
+       "display_name": "Haoran Xie",
+       "id": "https://openalex.org/A5013151488",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0965-3617"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0965-3617",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Lingnan University",
+        "id": "https://openalex.org/I165488957",
+        "lineage": [
+         "https://openalex.org/I165488957"
+        ],
+        "ror": "https://ror.org/0563pg902",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Lingnan University, Hong Kong SAR"
+      ],
+      "raw_author_name": "Haoran Xie",
+      "raw_orcid": "https://orcid.org/0000-0003-0965-3617"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8679417"
+        ],
+        "raw_affiliation_string": "Hong Kong Metropolitan University, Hong Kong SAR"
+       }
+      ],
+      "author": {
+       "display_name": "Zongxi Li",
+       "id": "https://openalex.org/A5076059022",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1708-7099"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1708-7099",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Metropolitan University",
+        "id": "https://openalex.org/I8679417",
+        "lineage": [
+         "https://openalex.org/I8679417"
+        ],
+        "ror": "https://ror.org/0349bsm71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hong Kong Metropolitan University, Hong Kong SAR"
+      ],
+      "raw_author_name": "Zongxi Li",
+      "raw_orcid": "https://orcid.org/0000-0002-1708-7099"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8679417"
+        ],
+        "raw_affiliation_string": "Hong Kong Metropolitan University, Hong Kong SAR"
+       }
+      ],
+      "author": {
+       "display_name": "Fu Lee Wang",
+       "id": "https://openalex.org/A5072482402",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3976-0053"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3976-0053",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Metropolitan University",
+        "id": "https://openalex.org/I8679417",
+        "lineage": [
+         "https://openalex.org/I8679417"
+        ],
+        "ror": "https://ror.org/0349bsm71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hong Kong Metropolitan University, Hong Kong SAR"
+      ],
+      "raw_author_name": "Fu Lee Wang",
+      "raw_orcid": "https://orcid.org/0000-0002-3976-0053"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8679417"
+        ],
+        "raw_affiliation_string": "Hong Kong Metropolitan University, Hong Kong SAR"
+       }
+      ],
+      "author": {
+       "display_name": "Weiming Wang",
+       "id": "https://openalex.org/A5100342181",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9068-0227"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9068-0227",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Metropolitan University",
+        "id": "https://openalex.org/I8679417",
+        "lineage": [
+         "https://openalex.org/I8679417"
+        ],
+        "ror": "https://ror.org/0349bsm71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Hong Kong Metropolitan University, Hong Kong SAR"
+      ],
+      "raw_author_name": "Weiming Wang",
+      "raw_orcid": "https://orcid.org/0000-0002-9068-0227"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ],
+        "raw_affiliation_string": "The Hong Kong Polytechnic University, Hong Kong SAR"
+       }
+      ],
+      "author": {
+       "display_name": "Qing Li",
+       "id": "https://openalex.org/A5100404176",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3370-471X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3370-471X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Polytechnic University",
+        "id": "https://openalex.org/I14243506",
+        "lineage": [
+         "https://openalex.org/I14243506"
+        ],
+        "ror": "https://ror.org/0030zas98",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "raw_author_name": "Qing Li",
+      "raw_orcid": "https://orcid.org/0000-0003-3370-471X"
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3593590",
+    "id": "https://openalex.org/W4367680667",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3593590",
+     "id": "doi:10.1145/3593590",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3593590",
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3593590",
+     "raw_source_name": "ACM Transactions on Intelligent Systems and Technology",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ACM Transactions on Intelligent Systems and Technology",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S2492086750",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2157-6904",
+       "2157-6912"
+      ],
+      "issn_l": "2157-6904",
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-c",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Contrastive Learning Models for Sentence Representations"
+   },
+   {
+    "abstract_inverted_index": {
+     "\"Paris\"": [
+      58
+     ],
+     "\"powerful,\"": [
+      55
+     ],
+     "\"strong\"": [
+      56
+     ],
+     "Despite": [
+      29
+     ],
+     "Empirical": [
+      120
+     ],
+     "Finally,": [
+      137
+     ],
+     "For": [
+      53
+     ],
+     "In": [
+      62
+     ],
+     "Its": [
+      106
+     ],
+     "Many": [
+      0
+     ],
+     "Our": [
+      88
+     ],
+     "Paragraph": [
+      67,
+      124
+     ],
+     "Vector,": [
+      68
+     ],
+     "Vectors": [
+      125
+     ],
+     "When": [
+      15
+     ],
+     "a": [
+      11,
+      94
+     ],
+     "achieve": [
+      139
+     ],
+     "algorithm": [
+      71,
+      89,
+      110
+     ],
+     "algorithms": [
+      3
+     ],
+     "also": [
+      47
+     ],
+     "an": [
+      69
+     ],
+     "analysis": [
+      149
+     ],
+     "and": [
+      45,
+      57,
+      86,
+      147
+     ],
+     "are": [
+      59
+     ],
+     "as": [
+      10,
+      83,
+      129,
+      131
+     ],
+     "bag-of-words": [
+      32,
+      118,
+      127
+     ],
+     "bag-of-words.": [
+      28
+     ],
+     "be": [
+      8
+     ],
+     "by": [
+      93
+     ],
+     "classification": [
+      146
+     ],
+     "comes": [
+      17
+     ],
+     "common": [
+      24
+     ],
+     "construction": [
+      107
+     ],
+     "dense": [
+      95
+     ],
+     "distant.": [
+      61
+     ],
+     "document": [
+      92
+     ],
+     "document.": [
+      105
+     ],
+     "documents.": [
+      87
+     ],
+     "each": [
+      91
+     ],
+     "equally": [
+      60
+     ],
+     "example,": [
+      54
+     ],
+     "feature": [
+      13,
+      75
+     ],
+     "features": [
+      26,
+      33
+     ],
+     "fixed-length": [
+      12,
+      25,
+      74
+     ],
+     "for": [
+      134
+     ],
+     "from": [
+      77
+     ],
+     "gives": [
+      108
+     ],
+     "have": [
+      34
+     ],
+     "ignore": [
+      48
+     ],
+     "in": [
+      103
+     ],
+     "input": [
+      6
+     ],
+     "is": [
+      27,
+      98
+     ],
+     "it": [
+      16
+     ],
+     "learning": [
+      2
+     ],
+     "learns": [
+      73
+     ],
+     "lose": [
+      39
+     ],
+     "machine": [
+      1
+     ],
+     "major": [
+      36
+     ],
+     "models": [
+      128
+     ],
+     "models.": [
+      119
+     ],
+     "most": [
+      23
+     ],
+     "new": [
+      140
+     ],
+     "of": [
+      21,
+      42,
+      50,
+      80,
+      117
+     ],
+     "on": [
+      143
+     ],
+     "one": [
+      20
+     ],
+     "ordering": [
+      41
+     ],
+     "other": [
+      132
+     ],
+     "our": [
+      109
+     ],
+     "outperform": [
+      126
+     ],
+     "overcome": [
+      114
+     ],
+     "paper,": [
+      64
+     ],
+     "paragraphs,": [
+      85
+     ],
+     "pieces": [
+      79
+     ],
+     "popularity,": [
+      31
+     ],
+     "potential": [
+      112
+     ],
+     "predict": [
+      101
+     ],
+     "propose": [
+      66
+     ],
+     "representations": [
+      76
+     ],
+     "representations.": [
+      136
+     ],
+     "represented": [
+      9
+     ],
+     "represents": [
+      90
+     ],
+     "require": [
+      4
+     ],
+     "results": [
+      121,
+      142
+     ],
+     "semantics": [
+      49
+     ],
+     "sentences,": [
+      84
+     ],
+     "sentiment": [
+      148
+     ],
+     "several": [
+      144
+     ],
+     "show": [
+      122
+     ],
+     "state-of-the-art": [
+      141
+     ],
+     "such": [
+      82
+     ],
+     "tasks.": [
+      150
+     ],
+     "techniques": [
+      133
+     ],
+     "text": [
+      135,
+      145
+     ],
+     "texts,": [
+      19,
+      81
+     ],
+     "that": [
+      72,
+      123
+     ],
+     "the": [
+      5,
+      22,
+      40,
+      43,
+      51,
+      104,
+      111,
+      115
+     ],
+     "their": [
+      30
+     ],
+     "they": [
+      38,
+      46
+     ],
+     "this": [
+      63
+     ],
+     "to": [
+      7,
+      18,
+      100,
+      113
+     ],
+     "trained": [
+      99
+     ],
+     "two": [
+      35
+     ],
+     "unsupervised": [
+      70
+     ],
+     "variable-length": [
+      78
+     ],
+     "vector": [
+      96
+     ],
+     "vector.": [
+      14
+     ],
+     "we": [
+      65,
+      138
+     ],
+     "weaknesses": [
+      116
+     ],
+     "weaknesses:": [
+      37
+     ],
+     "well": [
+      130
+     ],
+     "which": [
+      97
+     ],
+     "words": [
+      44,
+      102
+     ],
+     "words.": [
+      52
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "COM Google Inc , 1600 Amphitheatre Parkway , Mountain View , CA 94043"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Inc. 1600 Amphitheatre Parkway, Mountain View, CA 94043"
+       }
+      ],
+      "author": {
+       "display_name": "Quoc Viet Le",
+       "id": "https://openalex.org/A5088551093",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1087-2844"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1087-2844",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "COM Google Inc , 1600 Amphitheatre Parkway , Mountain View , CA 94043",
+       "Google Inc. 1600 Amphitheatre Parkway, Mountain View, CA 94043"
+      ],
+      "raw_author_name": "Le, Quoc V.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "COM Google Inc , 1600 Amphitheatre Parkway , Mountain View , CA 94043"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Inc. 1600 Amphitheatre Parkway, Mountain View, CA 94043"
+       }
+      ],
+      "author": {
+       "display_name": "Tomáš Mikolov",
+       "id": "https://openalex.org/A5020917394",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6938-5426"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6938-5426",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "COM Google Inc , 1600 Amphitheatre Parkway , Mountain View , CA 94043",
+       "Google Inc. 1600 Amphitheatre Parkway, Mountain View, CA 94043"
+      ],
+      "raw_author_name": "Mikolov, Tomas",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1405.4053",
+    "id": "https://openalex.org/W2131744502",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.mlr.press:v32/le14",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.mlr.press/v32/le14.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.mlr.press/v32/le14.pdf",
+     "raw_source_name": "Proceedings of the 31st International Conference on Machine Learning",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Machine Learning",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419644",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2014,
+    "title": "Distributed Representations of Sentences and Documents"
+   }
+  ]
+ }
+}

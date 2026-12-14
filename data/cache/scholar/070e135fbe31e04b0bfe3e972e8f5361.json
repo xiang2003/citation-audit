@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "SPP: Sparsity-Preserved Parameter-Efficient Fine-Tuning for Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large Language Models (LLMs) have become pivotal in advancing the field of artificial intelligence, yet their immense sizes pose significant challenges for both fine-tuning and deployment. Current post-training pruning methods, while reducing the sizes of LLMs, often fail to maintain their original performance. To address these challenges, this paper introduces SPP, a Sparsity-Preserved Parameter-efficient fine-tuning method. Different from existing post-training pruning approaches that struggle with performance retention, SPP proposes to employ lightweight learnable column and row matrices to optimize sparse LLM weights, keeping the structure and sparsity of pruned pre-trained models intact. By element-wise multiplication and residual addition, SPP ensures the consistency of model sparsity pattern and ratio during both training and weight-merging processes. We demonstrate the effectiveness of SPP by applying it to the LLaMA and LLaMA-2 model families with recent post-training pruning methods. Our results show that SPP significantly enhances the performance of models with different sparsity patterns (i.e. unstructured and N:M sparsity), especially for those with high sparsity ratios (e.g. 75%), making it a promising solution for the efficient fine-tuning of sparse LLMs. Code will be made available at https://github.com/Lucky-Lance/SPP.",
+    "authors": [
+     {
+      "authorId": "2238395310",
+      "name": "Xudong Lu"
+     },
+     {
+      "authorId": "2276425017",
+      "name": "Ao-Jun Zhou"
+     },
+     {
+      "authorId": "48615640",
+      "name": "Yuhui Xu"
+     },
+     {
+      "authorId": "2274929565",
+      "name": "Ren-Rui Zhang"
+     },
+     {
+      "authorId": "2279706151",
+      "name": "Peng Gao"
+     },
+     {
+      "authorId": "2285017444",
+      "name": "Hongsheng Li"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2405.16057",
+     "CorpusId": 270063400,
+     "DBLP": "conf/icml/LuZXZ0024",
+     "DOI": "10.48550/arXiv.2405.16057"
+    },
+    "matchScore": 279.32928,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.16057, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "df4a51fd8fae13cac60c5f3a71b589c92a1a58c0",
+    "title": "SPP: Sparsity-Preserved Parameter-Efficient Fine-Tuning for Large Language Models",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024
+   }
+  ]
+ }
+}

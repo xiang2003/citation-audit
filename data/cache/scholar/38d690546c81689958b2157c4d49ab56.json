@@ -1,0 +1,68 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Parameter-Efficient Transfer Learning for NLP"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Fine-tuning large pre-trained models is an effective transfer mechanism in NLP. However, in the presence of many downstream tasks, fine-tuning is parameter inefficient: an entire new model is required for every task. As an alternative, we propose transfer with adapter modules. Adapter modules yield a compact and extensible model; they add only a few trainable parameters per task, and new tasks can be added without revisiting previous ones. The parameters of the original network remain fixed, yielding a high degree of parameter sharing. To demonstrate adapter's effectiveness, we transfer the recently proposed BERT Transformer model to 26 diverse text classification tasks, including the GLUE benchmark. Adapters attain near state-of-the-art performance, whilst adding only a few parameters per task. On GLUE, we attain within 0.4% of the performance of full fine-tuning, adding only 3.6% parameters per task. By contrast, fine-tuning trains 100% of the parameters per task.",
+    "authors": [
+     {
+      "authorId": "2815290",
+      "name": "N. Houlsby"
+     },
+     {
+      "authorId": "1911881",
+      "name": "A. Giurgiu"
+     },
+     {
+      "authorId": "40569328",
+      "name": "Stanislaw Jastrzebski"
+     },
+     {
+      "authorId": "68973833",
+      "name": "Bruna Morrone"
+     },
+     {
+      "authorId": "51985388",
+      "name": "Quentin de Laroussilhe"
+     },
+     {
+      "authorId": "2813347",
+      "name": "Andrea Gesmundo"
+     },
+     {
+      "authorId": "2809991",
+      "name": "Mona Attariyan"
+     },
+     {
+      "authorId": "1802148",
+      "name": "S. Gelly"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1902.00751",
+     "CorpusId": 59599816,
+     "DBLP": "conf/icml/HoulsbyGJMLGAG19",
+     "DOI": "10.48550/arXiv.1902.00751",
+     "MAG": "2964303773"
+    },
+    "matchScore": 164.31929,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1902.00751, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "29ddc1f43f28af7c846515e32cc167bc66886d0c",
+    "title": "Parameter-Efficient Transfer Learning for NLP",
+    "venue": "International Conference on Machine Learning",
+    "year": 2019
+   }
+  ]
+ }
+}

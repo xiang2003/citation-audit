@@ -1,0 +1,330 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Fine-Tuning Pretrained Transformers for Abstractive Summarization Yang Liu",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1109/easct59475.2023.10393603",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+        }
+       ],
+       "family": "G",
+       "given": "Bharathi Mohan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+        }
+       ],
+       "family": "R",
+       "given": "Prasanna Kumar",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Birla Institute of Technology and Science (School of Computing),Computer Science and Engineering,Dubai,UAE"
+        }
+       ],
+       "family": "R",
+       "given": "Elakkiya",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+        }
+       ],
+       "family": "B",
+       "given": "Siva Jyothi Natha Reddy",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Amrita Vishwa Vidyapeetham (School of Computing),Computer Science and Engineering,Chennai,India"
+        }
+       ],
+       "family": "Anvitha",
+       "given": "Vemireddy",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Anna Administrative Staff College,Chennai,India"
+        }
+       ],
+       "family": "Sulochana",
+       "given": "V",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2023 International Conference on Evolutionary Algorithms and Soft Computing Techniques (EASCT)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        20
+       ]
+      ]
+     },
+     "title": [
+      "Fine Tuning Pretrained Transformers for Abstractive News Summarization"
+     ]
+    },
+    {
+     "DOI": "10.36227/techrxiv.175070194.44018899/v1",
+     "abstract": "<jats:p>This paper investigates the effectiveness of extractive and abstractive techniques in automatic text summarization, a core task in Natural Language Processing (NLP) that aims to condense large volumes of textual data into concise, meaningful summaries. To address the growing need for scalable content processing solutions in digital environments, we analyze both traditional and neural networkbased summarization approaches, with a focus on transformer models. Extractive methods operate by identifying and selecting salient sentences from the input, whereas abstractive methods generate summaries through learned representations that allow for paraphrasing and syntactic restructuring. The study benchmarks statistical models such as TF-IDF, TextRank, and LexRank against state-of-the-art transformer-based architectures, particularly the fine-tuned BART model. Performance is evaluated based on fluency, informativeness, and content preservation using standard metrics. The results provide insights into the trade-offs involved in each approach and highlight the potential of deep learning-based abstractive models for generating semantically accurate and context-aware summaries in real-world applications.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0008-3825-3085",
+       "affiliation": [
+        {
+         "name": "Student of Department of Electronics and Communication Engineering, Maharaja Vijayaram Gajapathi Raj College of Engineering (MVGRCE)"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "RAMESH",
+       "given": "UGGINA",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        23
+       ]
+      ]
+     },
+     "title": [
+      "Fine-Tuning BART for Abstractive Text Summarization: Performance Benchmark Against Traditional Methods"
+     ]
+    },
+    {
+     "DOI": "10.18173/2354-1059.2026-0030",
+     "abstract": "<jats:p>Automatic Short Answer Grading (ASAG) can return immediate, consistent scores and explanations at a scale that individual instructors cannot match, yet a single general-purpose encoder cannot produce open-ended feedback at all. This paper fine-tunes separate pretrained models for each task: MathBERT, a mathematics-education encoder (110M parameters), for binary grading, and FLAN-T5-base, an instruction-tuned encoder-decoder (248M parameters), for feedback generation, reporting the Matthews Correlation Coefficient (MCC) alongside accuracy and macro-F1 to ensure reliable evaluation under class imbalance. We evaluated the same experimental pipeline on BERT-base and SciBERT across three seeds to test whether mathematics-specific pretraining improves performance. It does not: averaged over seeds, MathBERT ranks last of the three on five of six test splits and ties on the sixth, and on the LaTeX-dense PRM800K dataset, where it should demonstrate the strongest performance, it trails BERT-base by 0.034 in macro-F1 (0.599 vs. 0.634). Performance is usable on answers to seen questions (macro-F1 0.864 on Beetle and 0.764 on SciEntsBank) and collapses on unseen questions and domains (0.508-0.555). A zero-shot Qwen2.5-1.5B-Instruct baseline outperforms the fine-tuned encoders precisely where they collapse, surpassing them by 0.114 and 0.105 macro-F1 on unseen questions and unseen domains while losing by up to 0.329 on seen questions. Additionally, it outscores the fine-tuned feedback branch (ROUGE-L 23.82 vs. 18.75). Composing the two branches end to end on PRM800K routes 67% of explanations to steps that were already correct. These findings suggest that, for these benchmarks, the choice of pretraining corpus matters far less than the difficulty of the generalization setting.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Nguyen Nam",
+       "given": "Nguyen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3736-5957",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Dinh Phong",
+       "given": "Pham",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Journal of Science Natural Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        30
+       ]
+      ]
+     },
+     "title": [
+      "FINE-TUNING DOMAIN-SPECIFIC PRETRAINED TRANSFORMERS FOR AUTOMATED SHORT ANSWER GRADING AND FEEDBACK GENERATION"
+     ]
+    },
+    {
+     "DOI": "10.33039/ami.2022.11.002",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Kahla",
+       "given": "Mram",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Novák",
+       "given": "Attila",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Yang",
+       "given": "Zijian Győző",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Annales Mathematicae et Informaticae"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "title": [
+      "Fine-tuning and multilingual pre-training for abstractive summarization task for the Arabic language"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.4408356",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Yang",
+       "given": "Wei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Liu",
+       "given": "Chun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Zheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "title": [
+      "Lightweight Fine-Tuning a Pretrained Protein Language Model for Protein Secondary Structure Prediction"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 6401462
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "LLMs Can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Self-correction is emerging as a promising approach to mitigate the issue of hallucination in Large Language Models (LLMs). To facilitate effective self-correction, recent research has proposed mistake detection as its initial step. However, current literature suggests that LLMs often struggle with reliably identifying reasoning mistakes when using simplistic prompting strategies. To address this challenge, we introduce a unique prompting strategy, termed the Pedagogical Chain-of-Thought (PedCoT), which is specifically designed to guide the identification of reasoning mistakes, particularly mathematical reasoning mistakes. PedCoT consists of pedagogical principles for prompts (PPP) design, two-stage interaction process (TIP) and grounded PedCoT prompts, all inspired by the educational theory of the Bloom Cognitive Model (BCM). We evaluate our approach on two public datasets featuring math problems of varying difficulty levels. The experiments demonstrate that our zero-shot prompting strategy significantly outperforms strong baselines. The proposed method can achieve the goal of reliable mathematical mistake identification and provide a foundation for automatic math answer grading. The results underscore the significance of educational theory, serving as domain knowledge, in guiding prompting strategy design for addressing challenging tasks with LLMs effectively.",
+    "authors": [
+     {
+      "authorId": "3435199",
+      "name": "Zhuo-Xuan Jiang"
+     },
+     {
+      "authorId": "2385321939",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2106226996",
+      "name": "Shan-Shan Feng"
+     },
+     {
+      "authorId": "2301180775",
+      "name": "Fan Li"
+     },
+     {
+      "authorId": "2330364184",
+      "name": "Dongsheng Li"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2405.06705",
+     "CorpusId": 269757785,
+     "DBLP": "journals/corr/abs-2405-06705",
+     "DOI": "10.48550/arXiv.2405.06705"
+    },
+    "matchScore": 308.6244,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.06705, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "e9aef5349df9eaf151b6cbdb60a2e269206e70b7",
+    "title": "LLMs can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought",
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "year": 2024
+   }
+  ]
+ }
+}

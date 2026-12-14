@@ -1,0 +1,42 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Detecting Citation Hallucinations in Large Language Model Outputs (Student Abstract)"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large Language Models (LLMs) are increasingly employed for literature reviews, academic drafting, and scholarly writing. While their fluency accelerates knowledge synthesis, they frequently produce fabricated or erroneous references, known as citation hallucinations (CHs). Recent studies report hallucination rates ranging from 18% in GPT-4 to over 70% in other frontier models, with domain-specific rates as high as 88% in legal contexts. Benchmarks such as CiteME further highlight the gap between LLMs (4.2–18.5% accuracy) and human annotators (69.7%), while retrieval-augmented systems like CiteAgent demonstrate partial progress. This study examines methods for automatically detecting hallucinated citations. We present a benchmark of machine-generated references labelled with three fine-grained categories (valid, partially valid, and hallucinated), and propose a hybrid detection pipeline combining bibliographic retrieval, fuzzy similarity, and LLM-based verification. Preliminary experiments indicate improvements over exact matching baselines. We argue that scalable, real-time citation verification is a crucial step toward developing trustworthy LLM-based scholarly assistants and generating reproducible scientific knowledge, and outline directions for multilingual and domain-specific extensions.",
+    "authors": [
+     {
+      "authorId": "2067480938",
+      "name": "Nipun Misra"
+     },
+     {
+      "authorId": "2302340605",
+      "name": "Vikranth Udandarao"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 286675040,
+     "DBLP": "conf/aaai/MisraU26",
+     "DOI": "10.1609/aaai.v40i48.42257"
+    },
+    "matchScore": 267.3385,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aaai.v40i48.42257?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aaai.v40i48.42257, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GOLD",
+     "url": "https://ojs.aaai.org/index.php/AAAI/article/download/42257/46218"
+    },
+    "paperId": "710f3ea3e2dc09e5410bc27906333993bf82f416",
+    "title": "Detecting Citation Hallucinations in Large Language Model Outputs (Student Abstract)",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2026
+   }
+  ]
+ }
+}

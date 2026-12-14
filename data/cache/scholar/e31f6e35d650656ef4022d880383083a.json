@@ -1,0 +1,284 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Exploring Parameter-Efficient Fine-Tuning Techniques for Code Generation with Large Language Models Martin Weyssow",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1145/3714461",
+     "abstract": "<jats:p>Large language models (LLMs) demonstrate impressive capabilities to generate accurate code snippets given natural language intents in a zero-shot manner, i.e., without the need for specific fine-tuning. While prior studies have highlighted the advantages of fine-tuning LLMs, this process incurs high computational costs, making it impractical in resource-scarce environments, particularly for models with billions of parameters. To address these challenges, previous research explored in-context learning (ICL) and retrieval-augmented generation (RAG) as strategies to guide the LLM generative process with task-specific prompt examples. However, ICL and RAG introduce inconveniences, such as the need for designing contextually relevant prompts and the absence of learning task-specific parameters, thereby limiting downstream task performance. In this context, we foresee parameter-efficient fine-tuning (PEFT) as a promising approach to efficiently specialize LLMs to task-specific data while maintaining reasonable resource consumption. In this article, we deliver a comprehensive study of PEFT techniques for LLMs in the context of automated code generation. Our comprehensive investigation of PEFT techniques for LLMs reveals their superiority and potential over ICL and RAG across a diverse set of LLMs and three representative Python code generation datasets: Conala, CodeAlpacaPy, and APPS. Furthermore, our study highlights the potential for tuning larger LLMs and significant reductions in memory usage by combining PEFT with quantization. Therefore, this study opens opportunities for broader applications of PEFT in software engineering scenarios.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-5987-850X",
+       "affiliation": [
+        {
+         "name": "DIRO, University of Montreal, Montreal, Quebec, Canada"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Weyssow",
+       "given": "Martin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4558-0622",
+       "affiliation": [
+        {
+         "name": "Singapore Management University, Singapore, Singapore"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhou",
+       "given": "Xin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4462-6916",
+       "affiliation": [
+        {
+         "name": "Singapore Management University, Singapore, Singapore"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Kim",
+       "given": "Kisub",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4367-7201",
+       "affiliation": [
+        {
+         "name": "Singapore Management University, Singapore, Singapore"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Lo",
+       "given": "David",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6304-9926",
+       "affiliation": [
+        {
+         "name": "DIRO, University of Montreal, Montreal, Quebec, Canada"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Sahraoui",
+       "given": "Houari",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "ACM Transactions on Software Engineering and Methodology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        17
+       ]
+      ]
+     },
+     "title": [
+      "Exploring Parameter-Efficient Fine-Tuning Techniques for Code Generation with Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.2196/preprints.82545",
+     "abstract": "<sec>\n                    <title>UNSTRUCTURED</title>\n                        <p>Background: Clinical note documentation is a vital yet time-intensive aspect of healthcare. While advancements in natural language processing (NLP) have transformed many domains, generating accurate summaries of doctor-patient conversations remains underexplored due to the limited availability of open-source datasets. Large Language Models (LLMs), with their training on vast datasets, present a promising solution to this challenge.\n\nObjective: Precision in clinical summarization is crucial as it directly impacts patient care and safety. This study evaluates the effectiveness of decoder-only LLMs compared to traditional encoder-decoder architectures in generating clinical notes from doctor-patient dialogues, focusing on maintaining medical accuracy and complying with healthcare privacy standards.\n\nMethods: We utilized the MTS-DIALOG dataset, containing 1,700 doctor-patient conversations paired with clinical notes. Our experiments involved fine-tuning several decoder-only LLMs, including Mistral, Meditron, and Llama, using a parameter-efficient fine-tuning approach.\n\nResults: Model performance was evaluated using ROUGE and BERT scores, demonstrating that Meditron-7B and Llama3-8B achieved state-of-the-art results, with Mistral-7B also performing competitively. The findings indicate that decoder-only LLMs, particularly Llama variants, outperform traditional models. Moreover, fine-tuning with higher quantization has the potential to further enhance performance.\n\nConclusions: This study underscores the potential of decoder-only LLMs to transform clinical workflows by streamlining medical documentation, thereby enabling healthcare professionals to dedicate more time to patient care.</p>\n                </sec>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0000-7204-8378",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Ahmed",
+       "given": "Saib",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6797-7826",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Yousuf Sadeque",
+       "given": "Farig",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        17
+       ]
+      ]
+     },
+     "title": [
+      "Clinical Note Generation from Doctor-Patient Conversations by Parameter-Efficient Fine-Tuning Large Language Models (Preprint)"
+     ]
+    },
+    {
+     "DOI": "10.1109/iccsie65832.2025.00012",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "University of the Pacific,School of Computer Science,Stockton,CA,America"
+        }
+       ],
+       "family": "Yao",
+       "given": "Honglin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "2025 10th International Conference on Cyber Security and Information Engineering (ICCSIE)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        23
+       ]
+      ]
+     },
+     "title": [
+      "Efficient Fine-tuning of Large Language Models Based on Parameter-efficient LoRA Techniques"
+     ]
+    },
+    {
+     "DOI": "10.21275/sr24228092614",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Vangalapat",
+       "given": "Tharakesavulu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "International Journal of Science and Research (IJSR)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        1
+       ]
+      ]
+     },
+     "title": [
+      "Fine-Tuning Large Language Models with Domain-Specific Data: A Comprehensive Analysis of Parameter-Efficient Methods and Performance Optimization"
+     ]
+    },
+    {
+     "DOI": "10.66693/mathai.1009",
+     "abstract": "<jats:p>Parameter-Efficient Fine-Tuning (PEFT) is essential for adapting Large Language Models (LLMs) under resource constraints, yet existing methods often treat initialization and optimization as separate concerns. This paper introduces OLoRA+, a novel hybrid approach that synergistically combines the structural stability of Orthonormal Low-Rank Adaptation (OLoRA) with the accelerated convergence of LoRA+. By initializing adapter matrices via QR decomposition of pre-trained weights and applying differential learning rates to the upstream and downstream projection matrices, OLoRA+ aims to enhance both stability and feature learning speed. We evaluated the method on the LLMs models using a subset of the Alpaca instruction-following dataset. Empirical results demonstrate that OLoRA+ consistently outperforms the standard OLoRA baseline across Evaluation Loss, BLEU, and ROUGE metrics without incurring additional computational costs. Crucially important that our analysis uncovers two distinct effective learning regimes: a ”Refinement” strategy (learning rate ratio λ &lt; 1) that optimizes the initial orthonormal basis, and an ”Exploration” strategy (λ&gt;1) that seeks new parameter directions. These findings suggest that OLoRA+ offers a more versatile and robust framework for efficient LLM adaptation than its predecessors.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Samariddin",
+       "given": "Samariddin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Mathematics &amp; AI"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        22
+       ]
+      ]
+     },
+     "title": [
+      "OLORA+: A HYBRID APPROACH TO PARAMETER- EFFICIENT FINE-TUNING OF LARGE LANGUAGE MODELS"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 300187
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

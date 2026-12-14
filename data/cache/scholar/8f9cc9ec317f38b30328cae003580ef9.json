@@ -1,0 +1,75 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Detecting and Evaluating Medical Hallucinations in Large Vision Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large Vision Language Models (LVLMs) are increasingly integral to healthcare applications, including medical visual question answering and imaging report generation. While these models inherit the robust capabilities of foundational Large Language Models (LLMs), they also inherit susceptibility to hallucinations-a significant concern in high-stakes medical contexts where the margin for error is minimal. However, currently, there are no dedicated methods or benchmarks for hallucination detection and evaluation in the medical field. To bridge this gap, we introduce Med-HallMark, the first benchmark specifically designed for hallucination detection and evaluation within the medical multimodal domain. This benchmark provides multi-tasking hallucination support, multifaceted hallucination data, and hierarchical hallucination categorization. Furthermore, we propose the MediHall Score, a new medical evaluative metric designed to assess LVLMs'hallucinations through a hierarchical scoring system that considers the severity and type of hallucination, thereby enabling a granular assessment of potential clinical impacts. We also present MediHallDetector, a novel Medical LVLM engineered for precise hallucination detection, which employs multitask training for hallucination detection. Through extensive experimental evaluations, we establish baselines for popular LVLMs using our benchmark. The findings indicate that MediHall Score provides a more nuanced understanding of hallucination impacts compared to traditional metrics and demonstrate the enhanced performance of MediHallDetector. We hope this work can significantly improve the reliability of LVLMs in medical applications. All resources of this work have been released at https://github.com/ydk122024/Med-HallMark.",
+    "authors": [
+     {
+      "authorId": "2279095231",
+      "name": "Jia-Wei Chen"
+     },
+     {
+      "authorId": "2143920085",
+      "name": "Ding-Kang Yang"
+     },
+     {
+      "authorId": "2303800807",
+      "name": "Tong Wu"
+     },
+     {
+      "authorId": "2278886236",
+      "name": "Yue Jiang"
+     },
+     {
+      "authorId": "2298268194",
+      "name": "Xiaolu Hou"
+     },
+     {
+      "authorId": "2188978724",
+      "name": "Ming-Cheng Li"
+     },
+     {
+      "authorId": "2108655879",
+      "name": "Shun-Li Wang"
+     },
+     {
+      "authorId": "2290487037",
+      "name": "Dongling Xiao"
+     },
+     {
+      "authorId": "2290657971",
+      "name": "Ke Li"
+     },
+     {
+      "authorId": "2278978362",
+      "name": "Li-Hua Zhang"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2406.10185",
+     "CorpusId": 270521409,
+     "DBLP": "journals/corr/abs-2406-10185",
+     "DOI": "10.48550/arXiv.2406.10185"
+    },
+    "matchScore": 224.01482,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.10185, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "c910c8f715d8231ed824caff13952d6946de1e59",
+    "title": "Detecting and Evaluating Medical Hallucinations in Large Vision Language Models",
+    "venue": "arXiv.org",
+    "year": 2024
+   }
+  ]
+ }
+}

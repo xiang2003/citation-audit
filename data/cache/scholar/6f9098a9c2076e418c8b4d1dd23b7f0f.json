@@ -1,0 +1,46 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Low-Rank Adaptation serves as the predominant framework for parameter-efficient fine-tuning of large language models. Despite its effectiveness, standard implementations introduce considerable storage and parameter requirements that may be prohibitive in resource-constrained environments. This work introduces Shared Low-Rank Adaptation, an approach designed to facilitate global parameter sharing across homogeneous modules situated in distinct layers. The methodology involves the construction of a shared weight pool dedicated to modules of identical types. Through the application of selection and splice operators, the framework synthesizes layer-specific matrix pairs characterized by diverse effective ranks derived from the common pool. This architectural design substantially diminishes the total parameter budget while maintaining robust adaptation performance. Comprehensive empirical evaluations indicate that the proposed method achieves a more favorable balance between parameter economy and fine-tuning efficacy than previous variants.",
+    "authors": [
+     {
+      "authorId": "2287727907",
+      "name": "Qing-Jun Zhang"
+     },
+     {
+      "authorId": "2497032693",
+      "name": "Feng Ji"
+     },
+     {
+      "authorId": "9295730",
+      "name": "Rui-Sheng Ran"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 293816784,
+     "DBLP": "conf/ijcnn/ZhangJR26",
+     "DOI": "10.1109/IJCNN69854.2026.11729517"
+    },
+    "matchScore": 247.26718,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IJCNN69854.2026.11729517?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IJCNN69854.2026.11729517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "9cf80d963771b70a00a0de985a7f11f432885f7d",
+    "title": "SLoRA: Shared Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models",
+    "venue": "IEEE International Joint Conference on Neural Network",
+    "year": 2026
+   }
+  ]
+ }
+}

@@ -1,0 +1,2941 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Parameter-Efficient Transfer Learning for Neural Networks",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 794346,
+   "db_response_time_ms": 363,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Parameter-Efficient Transfer Learning for Neural Networks) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Parameter-Efficient Transfer Learning for Neural Networks"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Parameter-Efficient Transfer Learning for Neural Networks&per_page=5",
+    "x_new_oql": "get works with (Parameter-Efficient Transfer Learning for Neural Networks) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154549908"
+        ],
+        "raw_affiliation_string": "Department of Chemical Engineering, Indian Institute of Technology Jodhpur, Nagaur Road, Karwar, Jodhpur, 342030, Rajasthan, India"
+       }
+      ],
+      "author": {
+       "display_name": "Nisargendu H. Bhatt",
+       "id": "https://openalex.org/A5159482505",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Jodhpur",
+        "id": "https://openalex.org/I154549908",
+        "lineage": [
+         "https://openalex.org/I154549908"
+        ],
+        "ror": "https://ror.org/03yacj906",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Chemical Engineering, Indian Institute of Technology Jodhpur, Nagaur Road, Karwar, Jodhpur, 342030, Rajasthan, India"
+      ],
+      "raw_author_name": "Nisargendu H. Bhatt",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154549908"
+        ],
+        "raw_affiliation_string": "Department of Chemical Engineering, Indian Institute of Technology Jodhpur, Nagaur Road, Karwar, Jodhpur, 342030, Rajasthan, India"
+       }
+      ],
+      "author": {
+       "display_name": "Niranjan Jangir",
+       "id": "https://openalex.org/A5159497035",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-5362-5351"
+       ],
+       "orcid": "https://orcid.org/0009-0004-5362-5351",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Jodhpur",
+        "id": "https://openalex.org/I154549908",
+        "lineage": [
+         "https://openalex.org/I154549908"
+        ],
+        "ror": "https://ror.org/03yacj906",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Chemical Engineering, Indian Institute of Technology Jodhpur, Nagaur Road, Karwar, Jodhpur, 342030, Rajasthan, India"
+      ],
+      "raw_author_name": "Niranjan Jangir",
+      "raw_orcid": "https://orcid.org/0009-0004-5362-5351"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I154549908"
+        ],
+        "raw_affiliation_string": "Department of Chemical Engineering, Indian Institute of Technology Jodhpur, Nagaur Road, Karwar, Jodhpur, 342030, Rajasthan, India"
+       }
+      ],
+      "author": {
+       "display_name": "Santhosh Kumar Varanasi",
+       "id": "https://openalex.org/A5024419412",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8181-1582"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8181-1582",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Jodhpur",
+        "id": "https://openalex.org/I154549908",
+        "lineage": [
+         "https://openalex.org/I154549908"
+        ],
+        "ror": "https://ror.org/03yacj906",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Chemical Engineering, Indian Institute of Technology Jodhpur, Nagaur Road, Karwar, Jodhpur, 342030, Rajasthan, India"
+      ],
+      "raw_author_name": "Santhosh Kumar Varanasi",
+      "raw_orcid": "https://orcid.org/0000-0001-8181-1582"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.jwpe.2026.111131",
+    "id": "https://openalex.org/W7223548738",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.jwpe.2026.111131",
+     "id": "doi:10.1016/j.jwpe.2026.111131",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.jwpe.2026.111131",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Journal of Water Process Engineering",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Journal of Water Process Engineering",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S2764434589",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2214-7144"
+      ],
+      "issn_l": "2214-7144",
+      "listed_in": [
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Parameter-efficient structural transfer learning of wavelet neural network control-action predictors for BSM1 wastewater treatment processes"
+   },
+   {
+    "abstract_inverted_index": {
+     "0.4%": [
+      123
+     ],
+     "100%": [
+      140
+     ],
+     "26": [
+      96
+     ],
+     "3.6%": [
+      132
+     ],
+     "Adapter": [
+      41
+     ],
+     "Adapters": [
+      105
+     ],
+     "As": [
+      32
+     ],
+     "BERT": [
+      92
+     ],
+     "By": [
+      136
+     ],
+     "Fine-tuning": [
+      0
+     ],
+     "GLUE": [
+      103
+     ],
+     "GLUE,": [
+      119
+     ],
+     "However,": [
+      11
+     ],
+     "NLP.": [
+      10
+     ],
+     "On": [
+      118
+     ],
+     "The": [
+      68
+     ],
+     "To": [
+      83
+     ],
+     "Transformer": [
+      93
+     ],
+     "a": [
+      44,
+      52,
+      77,
+      113
+     ],
+     "adapter": [
+      39
+     ],
+     "adapter's": [
+      85
+     ],
+     "add": [
+      50
+     ],
+     "added": [
+      63
+     ],
+     "adding": [
+      111,
+      130
+     ],
+     "alternative,": [
+      34
+     ],
+     "an": [
+      5,
+      23,
+      33
+     ],
+     "and": [
+      46,
+      58
+     ],
+     "attain": [
+      106,
+      121
+     ],
+     "be": [
+      62
+     ],
+     "benchmark.": [
+      104
+     ],
+     "can": [
+      61
+     ],
+     "classification": [
+      99
+     ],
+     "compact": [
+      45
+     ],
+     "contrast,": [
+      137
+     ],
+     "degree": [
+      79
+     ],
+     "demonstrate": [
+      84
+     ],
+     "diverse": [
+      97
+     ],
+     "downstream": [
+      17
+     ],
+     "effective": [
+      6
+     ],
+     "effectiveness,": [
+      86
+     ],
+     "entire": [
+      24
+     ],
+     "every": [
+      30
+     ],
+     "extensible": [
+      47
+     ],
+     "few": [
+      53,
+      114
+     ],
+     "fine-tuning": [
+      19,
+      138
+     ],
+     "fine-tuning,": [
+      129
+     ],
+     "fixed,": [
+      75
+     ],
+     "for": [
+      29
+     ],
+     "full": [
+      128
+     ],
+     "high": [
+      78
+     ],
+     "in": [
+      9,
+      12
+     ],
+     "including": [
+      101
+     ],
+     "inefficient:": [
+      22
+     ],
+     "is": [
+      4,
+      20,
+      27
+     ],
+     "large": [
+      1
+     ],
+     "many": [
+      16
+     ],
+     "mechanism": [
+      8
+     ],
+     "model": [
+      26,
+      94
+     ],
+     "model;": [
+      48
+     ],
+     "models": [
+      3
+     ],
+     "modules": [
+      42
+     ],
+     "modules.": [
+      40
+     ],
+     "near": [
+      107
+     ],
+     "network": [
+      73
+     ],
+     "new": [
+      25,
+      59
+     ],
+     "of": [
+      15,
+      70,
+      80,
+      124,
+      127,
+      141
+     ],
+     "ones.": [
+      67
+     ],
+     "only": [
+      51,
+      112,
+      131
+     ],
+     "original": [
+      72
+     ],
+     "parameter": [
+      21,
+      81
+     ],
+     "parameters": [
+      55,
+      69,
+      115,
+      133,
+      143
+     ],
+     "per": [
+      56,
+      116,
+      134,
+      144
+     ],
+     "performance": [
+      126
+     ],
+     "performance,": [
+      109
+     ],
+     "pre-trained": [
+      2
+     ],
+     "presence": [
+      14
+     ],
+     "previous": [
+      66
+     ],
+     "propose": [
+      36
+     ],
+     "proposed": [
+      91
+     ],
+     "recently": [
+      90
+     ],
+     "remain": [
+      74
+     ],
+     "required": [
+      28
+     ],
+     "revisiting": [
+      65
+     ],
+     "sharing.": [
+      82
+     ],
+     "state-of-the-art": [
+      108
+     ],
+     "task,": [
+      57
+     ],
+     "task.": [
+      31,
+      117,
+      135,
+      145
+     ],
+     "tasks": [
+      60
+     ],
+     "tasks,": [
+      18,
+      100
+     ],
+     "text": [
+      98
+     ],
+     "the": [
+      13,
+      71,
+      89,
+      102,
+      125,
+      142
+     ],
+     "they": [
+      49
+     ],
+     "to": [
+      95
+     ],
+     "trainable": [
+      54
+     ],
+     "trains": [
+      139
+     ],
+     "transfer": [
+      7,
+      37,
+      88
+     ],
+     "we": [
+      35,
+      87,
+      120
+     ],
+     "whilst": [
+      110
+     ],
+     "with": [
+      38
+     ],
+     "within": [
+      122
+     ],
+     "without": [
+      64
+     ],
+     "yield": [
+      43
+     ],
+     "yielding": [
+      76
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google,,,,,"
+       }
+      ],
+      "author": {
+       "display_name": "Neil Houlsby",
+       "id": "https://openalex.org/A5068878643",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research",
+       "Google,,,,,"
+      ],
+      "raw_author_name": "Houlsby, Neil",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       }
+      ],
+      "author": {
+       "display_name": "Andrei Giurgiu",
+       "id": "https://openalex.org/A5054397051",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research"
+      ],
+      "raw_author_name": "Giurgiu, Andrei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I126596746"
+        ],
+        "raw_affiliation_string": "Jagiellonian University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "Université de Montréal, Montreal, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Stanisław Jastrzȩbski",
+       "id": "https://openalex.org/A5024552077",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4138-1818"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4138-1818",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA",
+       "PL"
+      ],
+      "institutions": [
+       {
+        "country_code": "PL",
+        "display_name": "Jagiellonian University",
+        "id": "https://openalex.org/I126596746",
+        "lineage": [
+         "https://openalex.org/I126596746"
+        ],
+        "ror": "https://ror.org/03bqmcz70",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Université de Montréal",
+        "id": "https://openalex.org/I70931966",
+        "lineage": [
+         "https://openalex.org/I70931966"
+        ],
+        "ror": "https://ror.org/0161xgx34",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Jagiellonian University",
+       "Université de Montréal, Montreal, Canada"
+      ],
+      "raw_author_name": "Jastrzebski, Stanislaw",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       }
+      ],
+      "author": {
+       "display_name": "Bruna Morrone",
+       "id": "https://openalex.org/A5039013679",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research"
+      ],
+      "raw_author_name": "Morrone, Bruna",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google (United States), Mountain View, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Quentin de Laroussilhe",
+       "id": "https://openalex.org/A5072327085",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research",
+       "Google (United States), Mountain View, United States"
+      ],
+      "raw_author_name": "de Laroussilhe, Quentin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google (United States), Mountain View, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Andréa Gesmundo",
+       "id": "https://openalex.org/A5069086621",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research",
+       "Google (United States), Mountain View, United States"
+      ],
+      "raw_author_name": "Gesmundo, Andrea",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       }
+      ],
+      "author": {
+       "display_name": "Mona Attariyan",
+       "id": "https://openalex.org/A5022868755",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research"
+      ],
+      "raw_author_name": "Attariyan, Mona",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google (United States), Mountain View, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Sylvain Gelly",
+       "id": "https://openalex.org/A5041958651",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Research",
+       "Google (United States), Mountain View, United States"
+      ],
+      "raw_author_name": "Gelly, Sylvain",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1902.00751",
+    "id": "https://openalex.org/W2913946806",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.mlr.press:v97/houlsby19a",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.mlr.press/v97/houlsby19a.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.mlr.press/v97/houlsby19a/houlsby19a.pdf",
+     "raw_source_name": "Proceedings of the 36th International Conference on Machine Learning",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Machine Learning",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419644",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Parameter-Efficient Transfer Learning for NLP"
+   },
+   {
+    "abstract_inverted_index": {
+     "0.5%": [
+      127
+     ],
+     "As": [
+      61
+     ],
+     "Diff": [
+      17,
+      111
+     ],
+     "GLUE": [
+      122
+     ],
+     "L0-norm": [
+      56
+     ],
+     "Since": [
+      83
+     ],
+     "The": [
+      0,
+      29
+     ],
+     "This": [
+      42
+     ],
+     "a": [
+      32,
+      51,
+      76
+     ],
+     "access": [
+      88
+     ],
+     "adaptively": [
+      46
+     ],
+     "all": [
+      90
+     ],
+     "and": [
+      135
+     ],
+     "approach": [
+      30
+     ],
+     "approaches.": [
+      143
+     ],
+     "approximation": [
+      53
+     ],
+     "arrive": [
+      103
+     ],
+     "as": [
+      71
+     ],
+     "attractive": [
+      96
+     ],
+     "baselines": [
+      119
+     ],
+     "benchmark": [
+      123
+     ],
+     "can": [
+      113
+     ],
+     "comparison": [
+      139
+     ],
+     "deploy": [
+      10
+     ],
+     "deployment": [
+      99
+     ],
+     "diff": [
+      43,
+      67,
+      78
+     ],
+     "different": [
+      109
+     ],
+     "differentiable": [
+      52
+     ],
+     "difficult": [
+      8
+     ],
+     "does": [
+      85
+     ],
+     "during": [
+      48,
+      92
+     ],
+     "each": [
+      81
+     ],
+     "enables": [
+      19
+     ],
+     "encourage": [
+      59
+     ],
+     "even": [
+      107
+     ],
+     "extends": [
+      37
+     ],
+     "favorably": [
+      137
+     ],
+     "finetuned": [
+      118
+     ],
+     "for": [
+      11,
+      80
+     ],
+     "from": [
+      108
+     ],
+     "in": [
+      14,
+      97,
+      104,
+      138
+     ],
+     "increases,": [
+      66
+     ],
+     "is": [
+      45,
+      95
+     ],
+     "it": [
+      72,
+      84,
+      94
+     ],
+     "large": [
+      1
+     ],
+     "learning": [
+      22
+     ],
+     "learns": [
+      31
+     ],
+     "makes": [
+      6
+     ],
+     "match": [
+      114
+     ],
+     "model’s": [
+      131
+     ],
+     "modifying": [
+      126
+     ],
+     "multiple": [
+      12
+     ],
+     "networks": [
+      5
+     ],
+     "new": [
+      27
+     ],
+     "not": [
+      86
+     ],
+     "number": [
+      63
+     ],
+     "of": [
+      3,
+      64,
+      117,
+      128
+     ],
+     "on": [
+      120
+     ],
+     "on-device": [
+      98
+     ],
+     "only": [
+      75,
+      125
+     ],
+     "or": [
+      106
+     ],
+     "original": [
+      39
+     ],
+     "parameter-efficient": [
+      20
+     ],
+     "parameter-efficient,": [
+      70
+     ],
+     "parameters": [
+      132
+     ],
+     "parameters.": [
+      41
+     ],
+     "penalty": [
+      57
+     ],
+     "per": [
+      133
+     ],
+     "performance": [
+      116
+     ],
+     "popular": [
+      141
+     ],
+     "pretrained": [
+      4,
+      40,
+      130
+     ],
+     "providers.": [
+      110
+     ],
+     "pruned": [
+      47
+     ],
+     "pruning": [
+      18,
+      68,
+      112,
+      142
+     ],
+     "remains": [
+      69
+     ],
+     "require": [
+      87
+     ],
+     "requires": [
+      73
+     ],
+     "scales": [
+      24,
+      136
+     ],
+     "settings": [
+      100
+     ],
+     "settings.": [
+      16
+     ],
+     "size": [
+      2
+     ],
+     "small": [
+      77
+     ],
+     "sparsity.": [
+      60
+     ],
+     "storage-constrained": [
+      15
+     ],
+     "storing": [
+      74
+     ],
+     "stream": [
+      105
+     ],
+     "task": [
+      134
+     ],
+     "task-specific": [
+      33
+     ],
+     "task.": [
+      82
+     ],
+     "tasks": [
+      13,
+      65,
+      91,
+      102
+     ],
+     "tasks.": [
+      28
+     ],
+     "that": [
+      23,
+      36
+     ],
+     "the": [
+      38,
+      55,
+      62,
+      115,
+      121,
+      129
+     ],
+     "them": [
+      7
+     ],
+     "to": [
+      9,
+      54,
+      58,
+      89,
+      140
+     ],
+     "training": [
+      49
+     ],
+     "training,": [
+      93
+     ],
+     "transfer": [
+      21
+     ],
+     "vector": [
+      35,
+      44,
+      79
+     ],
+     "well": [
+      25
+     ],
+     "where": [
+      101
+     ],
+     "while": [
+      124
+     ],
+     "with": [
+      26,
+      50
+     ],
+     "“diff”": [
+      34
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ],
+        "raw_affiliation_string": "Harvard University"
+       }
+      ],
+      "author": {
+       "display_name": "Demi Guo",
+       "id": "https://openalex.org/A5049260750",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Harvard University",
+        "id": "https://openalex.org/I136199984",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ],
+        "ror": "https://ror.org/03vek6s52",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Harvard University"
+      ],
+      "raw_author_name": "Demi Guo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University"
+       }
+      ],
+      "author": {
+       "display_name": "Alexander M. Rush",
+       "id": "https://openalex.org/A5062546146",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9900-1606"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9900-1606",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University"
+      ],
+      "raw_author_name": "Alexander Rush",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4405258931",
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "MIT CSAIL MIT - IBM Watson AI"
+       }
+      ],
+      "author": {
+       "display_name": "Yoon Kim",
+       "id": "https://openalex.org/A5100693798",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4837-8411"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4837-8411",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "MIT Computer Science and Artificial Intelligence Laboratory",
+        "id": "https://openalex.org/I4405258931",
+        "lineage": [
+         "https://openalex.org/I4405258931",
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/01e85r662",
+        "type": "facility"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MIT CSAIL MIT - IBM Watson AI"
+      ],
+      "raw_author_name": "Yoon Kim",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.acl-long.378",
+    "id": "https://openalex.org/W3174702398",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.acl-long.378",
+     "id": "doi:10.18653/v1/2021.acl-long.378",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.acl-long.378",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2021.acl-long.378.pdf",
+     "raw_source_name": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": null,
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Parameter-Efficient Transfer Learning with Diff Pruning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CNN)": [
+      3
+     ],
+     "(ILSVRC2012).": [
+      18
+     ],
+     "2007": [
+      169
+     ],
+     "2012": [
+      171
+     ],
+     "CNNs": [
+      22,
+      71,
+      88
+     ],
+     "CNNs,": [
+      47
+     ],
+     "Convolutional": [
+      0
+     ],
+     "ImageNet": [
+      118
+     ],
+     "In": [
+      78
+     ],
+     "Learning": [
+      46
+     ],
+     "PASCAL": [
+      129
+     ],
+     "Pascal": [
+      167
+     ],
+     "The": [
+      19
+     ],
+     "This": [
+      65
+     ],
+     "VOC": [
+      130,
+      168
+     ],
+     "We": [
+      108,
+      132,
+      173
+     ],
+     "a": [
+      57,
+      110
+     ],
+     "ability": [
+      27
+     ],
+     "action": [
+      157,
+      181
+     ],
+     "also": [
+      174
+     ],
+     "amount": [
+      104
+     ],
+     "amounts": [
+      49
+     ],
+     "and": [
+      55,
+      140,
+      156,
+      170,
+      180
+     ],
+     "annotated": [
+      62,
+      91
+     ],
+     "application": [
+      69
+     ],
+     "art": [
+      165
+     ],
+     "as": [
+      34
+     ],
+     "attributed": [
+      24
+     ],
+     "be": [
+      94
+     ],
+     "can": [
+      93
+     ],
+     "challenge": [
+      17
+     ],
+     "classification": [
+      9,
+      44
+     ],
+     "classification,": [
+      158
+     ],
+     "compute": [
+      121
+     ],
+     "current": [
+      161
+     ],
+     "currently": [
+      67
+     ],
+     "data.": [
+      77,
+      107
+     ],
+     "dataset": [
+      119
+     ],
+     "dataset.": [
+      131
+     ],
+     "datasets": [
+      92
+     ],
+     "datasets,": [
+      145
+     ],
+     "datasets.": [
+      172
+     ],
+     "design": [
+      109
+     ],
+     "despite": [
+      135
+     ],
+     "differences": [
+      136
+     ],
+     "efficiently": [
+      95
+     ],
+     "estimating": [
+      51
+     ],
+     "features": [
+      39
+     ],
+     "for": [
+      125,
+      154,
+      178
+     ],
+     "hand-designed": [
+      37
+     ],
+     "have": [
+      4
+     ],
+     "how": [
+      83
+     ],
+     "however,": [
+      48
+     ],
+     "image": [
+      8,
+      32,
+      43,
+      63,
+      84,
+      123,
+      138
+     ],
+     "images": [
+      126
+     ],
+     "improved": [
+      152
+     ],
+     "in": [
+      11,
+      41,
+      127,
+      137,
+      142
+     ],
+     "is": [
+      23
+     ],
+     "large": [
+      59
+     ],
+     "large-": [
+      13
+     ],
+     "large-scale": [
+      90
+     ],
+     "layers": [
+      114
+     ],
+     "leads": [
+      149
+     ],
+     "learn": [
+      29
+     ],
+     "learned": [
+      86
+     ],
+     "limited": [
+      75,
+      103
+     ],
+     "localization.": [
+      182
+     ],
+     "low-level": [
+      38
+     ],
+     "method": [
+      111
+     ],
+     "methods.": [
+      45
+     ],
+     "mid-level": [
+      31,
+      122
+     ],
+     "millions": [
+      52
+     ],
+     "networks": [
+      2
+     ],
+     "neural": [
+      1
+     ],
+     "number": [
+      60
+     ],
+     "object": [
+      155,
+      179
+     ],
+     "of": [
+      21,
+      53,
+      61,
+      70,
+      105,
+      163
+     ],
+     "on": [
+      89,
+      116,
+      166
+     ],
+     "opposed": [
+      35
+     ],
+     "other": [
+      42,
+      98
+     ],
+     "outperforming": [
+      159
+     ],
+     "outstanding": [
+      7
+     ],
+     "parameters": [
+      54
+     ],
+     "performance": [
+      10
+     ],
+     "prevents": [
+      68
+     ],
+     "problems": [
+      73
+     ],
+     "promising": [
+      176
+     ],
+     "property": [
+      66
+     ],
+     "recently": [
+      5
+     ],
+     "recognition": [
+      16,
+      100
+     ],
+     "representation": [
+      124,
+      148
+     ],
+     "representations": [
+      33,
+      85
+     ],
+     "requires": [
+      56
+     ],
+     "results": [
+      153,
+      177
+     ],
+     "reuse": [
+      113
+     ],
+     "rich": [
+      30
+     ],
+     "samples.": [
+      64
+     ],
+     "scale": [
+      14
+     ],
+     "show": [
+      82,
+      133,
+      175
+     ],
+     "shown": [
+      6
+     ],
+     "significantly": [
+      151
+     ],
+     "state": [
+      162
+     ],
+     "statistics": [
+      139
+     ],
+     "success": [
+      20
+     ],
+     "tasks": [
+      101,
+      141
+     ],
+     "that": [
+      134
+     ],
+     "the": [
+      12,
+      117,
+      128,
+      143,
+      146,
+      160,
+      164
+     ],
+     "their": [
+      26
+     ],
+     "this": [
+      79
+     ],
+     "to": [
+      25,
+      28,
+      36,
+      50,
+      72,
+      97,
+      112,
+      120,
+      150
+     ],
+     "trained": [
+      115
+     ],
+     "training": [
+      76,
+      106
+     ],
+     "transferred": [
+      96,
+      147
+     ],
+     "two": [
+      144
+     ],
+     "used": [
+      40
+     ],
+     "very": [
+      58
+     ],
+     "visual": [
+      15,
+      99
+     ],
+     "we": [
+      81
+     ],
+     "with": [
+      74,
+      87,
+      102
+     ],
+     "work": [
+      80
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1326498283"
+        ],
+        "raw_affiliation_string": "INRIA, Paris, France"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I29607241",
+         "https://openalex.org/I4210161954",
+         "https://openalex.org/I4405260846"
+        ],
+        "raw_affiliation_string": "WILLOW project-team, ENS/Inria/CNRS UMR 8548, Paris, France"
+       }
+      ],
+      "author": {
+       "display_name": "Maxime Oquab",
+       "id": "https://openalex.org/A5033265682",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Centre National de la Recherche Scientifique",
+        "id": "https://openalex.org/I1294671590",
+        "lineage": [
+         "https://openalex.org/I1294671590"
+        ],
+        "ror": "https://ror.org/02feahw73",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Institut national de recherche en sciences et technologies du numérique",
+        "id": "https://openalex.org/I1326498283",
+        "lineage": [
+         "https://openalex.org/I1326498283"
+        ],
+        "ror": "https://ror.org/02kvxyf05",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "École Normale Supérieure - PSL",
+        "id": "https://openalex.org/I29607241",
+        "lineage": [
+         "https://openalex.org/I2746051580",
+         "https://openalex.org/I29607241"
+        ],
+        "ror": "https://ror.org/05a0dhs15",
+        "type": "other"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Département d'Informatique",
+        "id": "https://openalex.org/I4210161954",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I2746051580",
+         "https://openalex.org/I29607241",
+         "https://openalex.org/I4210159245",
+         "https://openalex.org/I4210161954"
+        ],
+        "ror": "https://ror.org/05y6rqs46",
+        "type": "facility"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "WILLOW: Vision par ordinateur incarnée",
+        "id": "https://openalex.org/I4405260846",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405260846"
+        ],
+        "ror": "https://ror.org/04c96ng72",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "INRIA, Paris, France",
+       "WILLOW project-team, ENS/Inria/CNRS UMR 8548, Paris, France"
+      ],
+      "raw_author_name": "Maxime Oquab",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "MSR, New York, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Léon Bottou",
+       "id": "https://openalex.org/A5019206666",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9894-8128"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9894-8128",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MSR, New York, USA"
+      ],
+      "raw_author_name": "Leon Bottou",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1326498283"
+        ],
+        "raw_affiliation_string": "INRIA, Paris, France"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I29607241",
+         "https://openalex.org/I4210161954",
+         "https://openalex.org/I4405260846"
+        ],
+        "raw_affiliation_string": "WILLOW project-team, ENS/Inria/CNRS UMR 8548, Paris, France"
+       }
+      ],
+      "author": {
+       "display_name": "Ivan Laptev",
+       "id": "https://openalex.org/A5087781064",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7072-3325"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7072-3325",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Centre National de la Recherche Scientifique",
+        "id": "https://openalex.org/I1294671590",
+        "lineage": [
+         "https://openalex.org/I1294671590"
+        ],
+        "ror": "https://ror.org/02feahw73",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Institut national de recherche en sciences et technologies du numérique",
+        "id": "https://openalex.org/I1326498283",
+        "lineage": [
+         "https://openalex.org/I1326498283"
+        ],
+        "ror": "https://ror.org/02kvxyf05",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "École Normale Supérieure - PSL",
+        "id": "https://openalex.org/I29607241",
+        "lineage": [
+         "https://openalex.org/I2746051580",
+         "https://openalex.org/I29607241"
+        ],
+        "ror": "https://ror.org/05a0dhs15",
+        "type": "other"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Département d'Informatique",
+        "id": "https://openalex.org/I4210161954",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I2746051580",
+         "https://openalex.org/I29607241",
+         "https://openalex.org/I4210159245",
+         "https://openalex.org/I4210161954"
+        ],
+        "ror": "https://ror.org/05y6rqs46",
+        "type": "facility"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "WILLOW: Vision par ordinateur incarnée",
+        "id": "https://openalex.org/I4405260846",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405260846"
+        ],
+        "ror": "https://ror.org/04c96ng72",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "INRIA, Paris, France",
+       "WILLOW project-team, ENS/Inria/CNRS UMR 8548, Paris, France"
+      ],
+      "raw_author_name": "Ivan Laptev",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1326498283"
+        ],
+        "raw_affiliation_string": "INRIA, Paris, France"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I29607241",
+         "https://openalex.org/I4210161954",
+         "https://openalex.org/I4405260846"
+        ],
+        "raw_affiliation_string": "WILLOW project-team, ENS/Inria/CNRS UMR 8548, Paris, France"
+       }
+      ],
+      "author": {
+       "display_name": "Josef Šivic",
+       "id": "https://openalex.org/A5025398783",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2554-5301"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2554-5301",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Centre National de la Recherche Scientifique",
+        "id": "https://openalex.org/I1294671590",
+        "lineage": [
+         "https://openalex.org/I1294671590"
+        ],
+        "ror": "https://ror.org/02feahw73",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Institut national de recherche en sciences et technologies du numérique",
+        "id": "https://openalex.org/I1326498283",
+        "lineage": [
+         "https://openalex.org/I1326498283"
+        ],
+        "ror": "https://ror.org/02kvxyf05",
+        "type": "government"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "École Normale Supérieure - PSL",
+        "id": "https://openalex.org/I29607241",
+        "lineage": [
+         "https://openalex.org/I2746051580",
+         "https://openalex.org/I29607241"
+        ],
+        "ror": "https://ror.org/05a0dhs15",
+        "type": "other"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Département d'Informatique",
+        "id": "https://openalex.org/I4210161954",
+        "lineage": [
+         "https://openalex.org/I1294671590",
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I2746051580",
+         "https://openalex.org/I29607241",
+         "https://openalex.org/I4210159245",
+         "https://openalex.org/I4210161954"
+        ],
+        "ror": "https://ror.org/05y6rqs46",
+        "type": "facility"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "WILLOW: Vision par ordinateur incarnée",
+        "id": "https://openalex.org/I4405260846",
+        "lineage": [
+         "https://openalex.org/I1326498283",
+         "https://openalex.org/I4405257605",
+         "https://openalex.org/I4405260846"
+        ],
+        "ror": "https://ror.org/04c96ng72",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "INRIA, Paris, France",
+       "WILLOW project-team, ENS/Inria/CNRS UMR 8548, Paris, France"
+      ],
+      "raw_author_name": "Josef Sivic",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/cvpr.2014.222",
+    "id": "https://openalex.org/W2161381512",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/cvpr.2014.222",
+     "id": "doi:10.1109/cvpr.2014.222",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/cvpr.2014.222",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2014 IEEE Conference on Computer Vision and Pattern Recognition",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210176548",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1063-6919",
+       "2332-564X",
+       "2575-7075"
+      ],
+      "issn_l": "1063-6919",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2014,
+    "title": "Learning and Transferring Mid-level Image Representations Using Convolutional Neural Networks"
+   },
+   {
+    "abstract_inverted_index": {
+     "(SSD)": [
+      81
+     ],
+     "(e.g.": [
+      74
+     ],
+     "(multi-task)": [
+      129
+     ],
+     "(such": [
+      107
+     ],
+     "-": [
+      25,
+      31
+     ],
+     "1000-class": [
+      85
+     ],
+     "98%": [
+      91
+     ],
+     "Detection": [
+      80
+     ],
+     "For": [
+      48
+     ],
+     "In": [
+      136
+     ],
+     "MultiBox": [
+      79
+     ],
+     "Our": [
+      124
+     ],
+     "SSD": [
+      96
+     ],
+     "Shot": [
+      78
+     ],
+     "Similarly,": [
+      99
+     ],
+     "Single": [
+      77
+     ],
+     "The": [
+      16
+     ],
+     "We": [
+      0
+     ],
+     "a": [
+      2,
+      22,
+      26,
+      54,
+      64,
+      76,
+      84
+     ],
+     "accuracy": [
+      122
+     ],
+     "allows": [
+      126
+     ],
+     "also": [
+      119
+     ],
+     "and": [
+      9,
+      58
+     ],
+     "approach": [
+      18,
+      125
+     ],
+     "as": [
+      108,
+      130,
+      132
+     ],
+     "basic": [
+      17
+     ],
+     "biases": [
+      59
+     ],
+     "both": [
+      127
+     ],
+     "classification": [
+      87
+     ],
+     "convert": [
+      63
+     ],
+     "converting": [
+      75
+     ],
+     "convolutions)": [
+      110
+     ],
+     "deep": [
+      13
+     ],
+     "depth-wise": [
+      109
+     ],
+     "despite": [
+      141
+     ],
+     "different": [
+      72
+     ],
+     "each": [
+      36
+     ],
+     "enables": [
+      6
+     ],
+     "entire": [
+      46
+     ],
+     "existing": [
+      104
+     ],
+     "extractor).": [
+      98
+     ],
+     "feature": [
+      97
+     ],
+     "fewer": [
+      144
+     ],
+     "fine-tuning": [
+      40
+     ],
+     "fine-tuning,": [
+      149
+     ],
+     "frozen": [
+      118
+     ],
+     "image": [
+      86
+     ],
+     "improves": [
+      120
+     ],
+     "instance,": [
+      49
+     ],
+     "instead": [
+      38
+     ],
+     "into": [
+      83
+     ],
+     "introduce": [
+      1
+     ],
+     "is": [
+      19,
+      60
+     ],
+     "keeping": [
+      112
+     ],
+     "last": [
+      42
+     ],
+     "layer": [
+      43
+     ],
+     "layers": [
+      106
+     ],
+     "learn": [
+      21
+     ],
+     "learning": [
+      11,
+      53,
+      139
+     ],
+     "learning.": [
+      135
+     ],
+     "logits-only": [
+      148
+     ],
+     "low-parameter": [
+      105
+     ],
+     "match": [
+      151
+     ],
+     "method": [
+      4
+     ],
+     "model": [
+      23,
+      82,
+      88
+     ],
+     "much": [
+      143
+     ],
+     "multi-task": [
+      10,
+      138
+     ],
+     "network": [
+      66,
+      117
+     ],
+     "network.": [
+      47
+     ],
+     "networks.": [
+      15
+     ],
+     "neural": [
+      14
+     ],
+     "novel": [
+      3
+     ],
+     "of": [
+      29,
+      39,
+      56,
+      92,
+      94,
+      115
+     ],
+     "on": [
+      70
+     ],
+     "or": [
+      44
+     ],
+     "parameter-efficient": [
+      7
+     ],
+     "parameters": [
+      30,
+      93,
+      145
+     ],
+     "patch": [
+      24
+     ],
+     "perform": [
+      68
+     ],
+     "performance.": [
+      153
+     ],
+     "pretrained": [
+      65
+     ],
+     "problems": [
+      73
+     ],
+     "problems,": [
+      140
+     ],
+     "qualitatively": [
+      71
+     ],
+     "re-learning": [
+      103
+     ],
+     "rest": [
+      114
+     ],
+     "reusing": [
+      90
+     ],
+     "scales": [
+      57
+     ],
+     "sequential": [
+      133
+     ],
+     "set": [
+      28,
+      55
+     ],
+     "several": [
+      137
+     ],
+     "show": [
+      51,
+      101
+     ],
+     "significantly.": [
+      123
+     ],
+     "simultaneous": [
+      128
+     ],
+     "single-task": [
+      152
+     ],
+     "small": [
+      27
+     ],
+     "specialize": [
+      34
+     ],
+     "sufficient": [
+      61
+     ],
+     "task,": [
+      37
+     ],
+     "than": [
+      146
+     ],
+     "that": [
+      5,
+      32,
+      52,
+      102
+     ],
+     "the": [
+      41,
+      45,
+      95,
+      113,
+      116
+     ],
+     "to": [
+      20,
+      35,
+      62,
+      67
+     ],
+     "traditional": [
+      147
+     ],
+     "transfer": [
+      8,
+      134
+     ],
+     "transfer-learning": [
+      121
+     ],
+     "using": [
+      142
+     ],
+     "we": [
+      50,
+      100,
+      150
+     ],
+     "well": [
+      69,
+      131
+     ],
+     "while": [
+      89,
+      111
+     ],
+     "will": [
+      33
+     ],
+     "with": [
+      12
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I40347166"
+        ],
+        "raw_affiliation_string": "University of Chicago (  )"
+       }
+      ],
+      "author": {
+       "display_name": "Pramod Kaushik Mudrakarta",
+       "id": "https://openalex.org/A5019814805",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Chicago",
+        "id": "https://openalex.org/I40347166",
+        "lineage": [
+         "https://openalex.org/I40347166"
+        ],
+        "ror": "https://ror.org/024mw5h28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Chicago (  )"
+      ],
+      "raw_author_name": "Mudrakarta, Pramod Kaushik",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Inc"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google,,,,,"
+       }
+      ],
+      "author": {
+       "display_name": "Sandler, Mark",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Inc",
+       "Google,,,,,"
+      ],
+      "raw_author_name": "Sandler, Mark",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Inc"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google,,,,,"
+       }
+      ],
+      "author": {
+       "display_name": "Andrey Zhmoginov",
+       "id": "https://openalex.org/A5113984302",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Inc",
+       "Google,,,,,"
+      ],
+      "raw_author_name": "Zhmoginov, Andrey",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Inc"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google,,,,,"
+       }
+      ],
+      "author": {
+       "display_name": "Andrew Howard",
+       "id": "https://openalex.org/A5037015491",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Inc",
+       "Google,,,,,"
+      ],
+      "raw_author_name": "Howard, Andrew",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1810.10703",
+    "id": "https://openalex.org/W2898200114",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1810.10703",
+     "id": "pmh:oai:arXiv.org:1810.10703",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1810.10703",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1810.10703",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "K for the Price of 1: Parameter-efficient Multi-task and Transfer Learning"
+   }
+  ]
+ }
+}

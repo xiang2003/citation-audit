@@ -1,0 +1,569 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.52202/068431-1800",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 10,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.52202/068431-1800",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.52202/068431-1800"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.52202%2F068431-1800",
+    "x_new_oql": "get works where DOI is https://doi.org/10.52202/068431-1800"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "--": [
+      8,
+      15
+     ],
+     "540B-parameter": [
+      99
+     ],
+     "Experiments": [
+      65
+     ],
+     "For": [
+      95
+     ],
+     "GPT-3": [
+      126
+     ],
+     "GSM8K": [
+      117
+     ],
+     "In": [
+      28
+     ],
+     "The": [
+      89
+     ],
+     "We": [
+      0
+     ],
+     "a": [
+      4,
+      9,
+      44,
+      53,
+      80,
+      98,
+      128
+     ],
+     "abilities": [
+      35
+     ],
+     "ability": [
+      19
+     ],
+     "accuracy": [
+      114
+     ],
+     "achieves": [
+      109
+     ],
+     "and": [
+      85
+     ],
+     "are": [
+      59
+     ],
+     "arithmetic,": [
+      83
+     ],
+     "art": [
+      113
+     ],
+     "as": [
+      61
+     ],
+     "be": [
+      93
+     ],
+     "benchmark": [
+      118
+     ],
+     "called": [
+      47
+     ],
+     "can": [
+      92
+     ],
+     "chain": [
+      5,
+      48,
+      55,
+      73,
+      105
+     ],
+     "commonsense,": [
+      84
+     ],
+     "complex": [
+      26
+     ],
+     "demonstrations": [
+      58
+     ],
+     "eight": [
+      104
+     ],
+     "emerge": [
+      36
+     ],
+     "empirical": [
+      90
+     ],
+     "even": [
+      124
+     ],
+     "exemplars": [
+      62,
+      108
+     ],
+     "explore": [
+      1
+     ],
+     "few": [
+      54
+     ],
+     "finetuned": [
+      125
+     ],
+     "gains": [
+      91
+     ],
+     "generating": [
+      3
+     ],
+     "how": [
+      2,
+      32
+     ],
+     "improves": [
+      17,
+      77
+     ],
+     "in": [
+      38,
+      63
+     ],
+     "instance,": [
+      96
+     ],
+     "intermediate": [
+      12
+     ],
+     "just": [
+      103
+     ],
+     "language": [
+      22,
+      41,
+      69,
+      100
+     ],
+     "large": [
+      21,
+      40,
+      68
+     ],
+     "math": [
+      120
+     ],
+     "method": [
+      46
+     ],
+     "model": [
+      101
+     ],
+     "models": [
+      23,
+      42,
+      70
+     ],
+     "naturally": [
+      37
+     ],
+     "of": [
+      6,
+      11,
+      20,
+      49,
+      56,
+      74,
+      82,
+      106,
+      111,
+      119
+     ],
+     "on": [
+      66,
+      79,
+      115
+     ],
+     "particular,": [
+      29
+     ],
+     "perform": [
+      25
+     ],
+     "performance": [
+      78
+     ],
+     "problems,": [
+      122
+     ],
+     "prompting": [
+      76,
+      97
+     ],
+     "prompting,": [
+      51
+     ],
+     "prompting.": [
+      64
+     ],
+     "provided": [
+      60
+     ],
+     "range": [
+      81
+     ],
+     "reasoning": [
+      13,
+      34,
+      87
+     ],
+     "reasoning.": [
+      27
+     ],
+     "series": [
+      10
+     ],
+     "show": [
+      31,
+      71
+     ],
+     "significantly": [
+      16
+     ],
+     "simple": [
+      45
+     ],
+     "state": [
+      110
+     ],
+     "steps": [
+      14
+     ],
+     "striking.": [
+      94
+     ],
+     "such": [
+      33
+     ],
+     "sufficiently": [
+      39
+     ],
+     "surpassing": [
+      123
+     ],
+     "symbolic": [
+      86
+     ],
+     "tasks.": [
+      88
+     ],
+     "that": [
+      72
+     ],
+     "the": [
+      18,
+      112,
+      116
+     ],
+     "thought": [
+      7,
+      50,
+      57,
+      75,
+      107
+     ],
+     "three": [
+      67
+     ],
+     "to": [
+      24
+     ],
+     "verifier.": [
+      129
+     ],
+     "via": [
+      43
+     ],
+     "we": [
+      30
+     ],
+     "where": [
+      52
+     ],
+     "with": [
+      102,
+      127
+     ],
+     "word": [
+      121
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jason Wei",
+       "id": "https://openalex.org/A5078446912",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Jason Wei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Xuezhi Wang",
+       "id": "https://openalex.org/A5127857043",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Xuezhi Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Dale Schuurmans",
+       "id": "https://openalex.org/A5010575626",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Dale Schuurmans",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Maarten Bosma",
+       "id": "https://openalex.org/A5074322007",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Maarten Bosma",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Brian Ichter",
+       "id": "https://openalex.org/A5018507768",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6955-6432"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6955-6432",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Brian Ichter",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Fei Xia",
+       "id": "https://openalex.org/A5100676785",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4343-1444"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4343-1444",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Fei Xia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Ed H. Chi",
+       "id": "https://openalex.org/A5127820429",
+       "observed_orcids": [
+        "https://orcid.org/0009-0009-5416-0310"
+       ],
+       "orcid": "https://orcid.org/0009-0009-5416-0310",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Ed Chi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Quoc Viet Le",
+       "id": "https://openalex.org/A5088551093",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1087-2844"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1087-2844",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Quoc V Le",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Denny Zhou",
+       "id": "https://openalex.org/A5061512999",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Denny Zhou",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.52202/068431-1800",
+    "id": "https://openalex.org/W7133224126",
+    "primary_location": {
+     "doi": "https://doi.org/10.52202/068431-1800",
+     "id": "doi:10.52202/068431-1800",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.52202/068431-1800",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Advances in Neural Information Processing Systems 35",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "neural information processing systems",
+      "host_organization": "https://openalex.org/P4404678063",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404678063"
+      ],
+      "host_organization_lineage_names": [
+       "Neural Information Processing Systems Foundation"
+      ],
+      "host_organization_name": "Neural Information Processing Systems Foundation",
+      "id": "https://openalex.org/S4363606243",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1049-5258"
+      ],
+      "issn_l": "1049-5258",
+      "listed_in": [
+       "cwts-core",
+       "norway-2"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models"
+   }
+  ]
+ }
+}

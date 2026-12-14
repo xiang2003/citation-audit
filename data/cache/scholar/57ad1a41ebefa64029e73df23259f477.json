@@ -1,0 +1,2894 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 117,
+   "db_response_time_ms": 82,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture&per_page=5",
+    "x_new_oql": "get works with (AdapterFusion: Achieving Highly Competitive Performance on Adversarial Robustness with Adapter-based Architecture) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(Code-LLMs),": [
+      129
+     ],
+     "(Code-LMs)": [
+      27
+     ],
+     "(LoRA,": [
+      161
+     ],
+     "(PEFT)": [
+      22
+     ],
+     "AdapterFusion": [
+      35,
+      92,
+      155,
+      169,
+      198
+     ],
+     "AdvFusion": [
+      90,
+      123,
+      153,
+      194
+     ],
+     "AdvFusion,": [
+      67,
+      173
+     ],
+     "Code": [
+      24,
+      125
+     ],
+     "Code-LLMs/tasks": [
+      146
+     ],
+     "Code-LMs": [
+      100
+     ],
+     "Compacter,": [
+      162
+     ],
+     "Efficient": [
+      20
+     ],
+     "Fine-Tuning": [
+      21
+     ],
+     "Full": [
+      16
+     ],
+     "However,": [
+      211
+     ],
+     "In": [
+      61,
+      114,
+      150,
+      165,
+      191
+     ],
+     "Language": [
+      25,
+      127
+     ],
+     "Large": [
+      126
+     ],
+     "LoRA,": [
+      94
+     ],
+     "Models": [
+      26,
+      128
+     ],
+     "PEFT": [
+      38,
+      159,
+      184,
+      217
+     ],
+     "PEFT-based": [
+      70
+     ],
+     "Parameter": [
+      19
+     ],
+     "Programming": [
+      0
+     ],
+     "TaskAdapter).": [
+      164
+     ],
+     "Though": [
+      85
+     ],
+     "We": [
+      142
+     ],
+     "a": [
+      9,
+      37,
+      68
+     ],
+     "adapting": [
+      80
+     ],
+     "aims": [
+      41
+     ],
+     "and": [
+      18,
+      93,
+      101,
+      110,
+      121,
+      138,
+      163,
+      174
+     ],
+     "another": [
+      6
+     ],
+     "applied": [
+      97
+     ],
+     "approach": [
+      71
+     ],
+     "architecture": [
+      39
+     ],
+     "as": [
+      206
+     ],
+     "been": [
+      29
+     ],
+     "before": [
+      79
+     ],
+     "benefit": [
+      3
+     ],
+     "better": [
+      171,
+      189,
+      220
+     ],
+     "but": [
+      53,
+      156
+     ],
+     "by": [
+      7,
+      46
+     ],
+     "can": [
+      2
+     ],
+     "characteristics.": [
+      149
+     ],
+     "code": [
+      108,
+      134,
+      136,
+      151,
+      177,
+      192,
+      214
+     ],
+     "commit": [
+      139,
+      166
+     ],
+     "considering": [
+      130
+     ],
+     "consistent": [
+      212
+     ],
+     "contrary": [
+      175
+     ],
+     "different": [
+      145,
+      148
+     ],
+     "do": [
+      186
+     ],
+     "effectively": [
+      73
+     ],
+     "engineering": [
+      14
+     ],
+     "enhance": [
+      43
+     ],
+     "exhibit": [
+      147
+     ],
+     "expanded": [
+      118
+     ],
+     "experiments": [
+      87
+     ],
+     "explored": [
+      30
+     ],
+     "fine-tuning": [
+      17
+     ],
+     "focuses": [
+      55
+     ],
+     "for": [
+      12,
+      31
+     ],
+     "found": [
+      180
+     ],
+     "from": [
+      4,
+      49,
+      75
+     ],
+     "gap": [
+      203
+     ],
+     "generation,": [
+      135,
+      152,
+      168,
+      178,
+      215
+     ],
+     "generation.": [
+      141
+     ],
+     "has": [
+      28
+     ],
+     "have": [
+      188
+     ],
+     "increases.": [
+      210
+     ],
+     "information": [
+      48
+     ],
+     "investigated": [
+      122
+     ],
+     "is": [
+      36
+     ],
+     "it": [
+      95
+     ],
+     "knowledge": [
+      33
+     ],
+     "language": [
+      10
+     ],
+     "language.": [
+      60
+     ],
+     "languages": [
+      1,
+      78
+     ],
+     "languages,": [
+      52
+     ],
+     "learns": [
+      74
+     ],
+     "leveraging": [
+      47
+     ],
+     "limited": [
+      103
+     ],
+     "marginally": [
+      204
+     ],
+     "message": [
+      140,
+      167
+     ],
+     "method": [
+      111
+     ],
+     "methods": [
+      160,
+      185,
+      218
+     ],
+     "model": [
+      11,
+      208
+     ],
+     "multilingual": [
+      32
+     ],
+     "multiple": [
+      50
+     ],
+     "name": [
+      112
+     ],
+     "new": [
+      132
+     ],
+     "not": [
+      157,
+      187
+     ],
+     "novel": [
+      69
+     ],
+     "observed": [
+      143
+     ],
+     "of": [
+      23
+     ],
+     "on": [
+      56,
+      98,
+      124
+     ],
+     "one": [
+      5
+     ],
+     "only": [
+      105
+     ],
+     "other": [
+      76,
+      158,
+      183,
+      216
+     ],
+     "our": [
+      62,
+      119
+     ],
+     "outperformed": [
+      91,
+      154
+     ],
+     "overall,": [
+      199
+     ],
+     "performance": [
+      45,
+      202
+     ],
+     "performance.": [
+      190,
+      221
+     ],
+     "performed": [
+      170,
+      195
+     ],
+     "pre-trained": [
+      99
+     ],
+     "prediction.": [
+      113
+     ],
+     "previous": [
+      63,
+      86
+     ],
+     "primarily": [
+      54
+     ],
+     "programming": [
+      51,
+      59,
+      77
+     ],
+     "proposed": [
+      66
+     ],
+     "showed": [
+      88,
+      219
+     ],
+     "size": [
+      209
+     ],
+     "software": [
+      13
+     ],
+     "study,": [
+      116
+     ],
+     "summarization": [
+      109
+     ],
+     "target": [
+      58,
+      83
+     ],
+     "task": [
+      44
+     ],
+     "task.": [
+      84
+     ],
+     "tasks,": [
+      107
+     ],
+     "tasks.": [
+      15
+     ],
+     "tasks:": [
+      133
+     ],
+     "than": [
+      172,
+      197
+     ],
+     "that": [
+      40,
+      72,
+      89,
+      144,
+      181
+     ],
+     "the": [
+      57,
+      82,
+      182,
+      201,
+      207
+     ],
+     "this": [
+      115
+     ],
+     "three": [
+      131
+     ],
+     "to": [
+      42,
+      81,
+      104,
+      176
+     ],
+     "transfer.": [
+      34
+     ],
+     "translation,": [
+      137,
+      193
+     ],
+     "two": [
+      106
+     ],
+     "utilizing": [
+      8
+     ],
+     "was": [
+      96,
+      102
+     ],
+     "we": [
+      65,
+      117,
+      179
+     ],
+     "widening": [
+      205
+     ],
+     "with": [
+      200,
+      213
+     ],
+     "work": [
+      120
+     ],
+     "work,": [
+      64
+     ],
+     "worse": [
+      196
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405260628"
+        ],
+        "raw_affiliation_string": "University of British Columbia 3333 University Way , Kelowna , BC V1V 1V7 , Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Amirreza Esmaeili",
+       "id": "https://openalex.org/A5108320126",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-5459-8559"
+       ],
+       "orcid": "https://orcid.org/0009-0005-5459-8559",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of British Columbia",
+        "id": "https://openalex.org/I141945490",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ],
+        "ror": "https://ror.org/03rmrcq20",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "University of British Columbia, Okanagan Campus",
+        "id": "https://openalex.org/I4405260628",
+        "lineage": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405260628"
+        ],
+        "ror": "https://ror.org/04241wz75",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of British Columbia 3333 University Way , Kelowna , BC V1V 1V7 , Canada"
+      ],
+      "raw_author_name": "Esmaeili, Amirreza",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405260628"
+        ],
+        "raw_affiliation_string": "University of British Columbia 3333 University Way , Kelowna , BC V1V 1V7 , Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Fahd Seddik",
+       "id": "https://openalex.org/A5094015470",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-9365-1096"
+       ],
+       "orcid": "https://orcid.org/0009-0000-9365-1096",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of British Columbia",
+        "id": "https://openalex.org/I141945490",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ],
+        "ror": "https://ror.org/03rmrcq20",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "University of British Columbia, Okanagan Campus",
+        "id": "https://openalex.org/I4405260628",
+        "lineage": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405260628"
+        ],
+        "ror": "https://ror.org/04241wz75",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of British Columbia 3333 University Way , Kelowna , BC V1V 1V7 , Canada"
+      ],
+      "raw_author_name": "Seddik, Fahd",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I153648349"
+        ],
+        "raw_affiliation_string": "University of Leicester, University Rd, Leicester LE1 7RH, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Yongyi Ji",
+       "id": "https://openalex.org/A5102691690",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-4777-8467"
+       ],
+       "orcid": "https://orcid.org/0009-0000-4777-8467",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Leicester",
+        "id": "https://openalex.org/I153648349",
+        "lineage": [
+         "https://openalex.org/I153648349"
+        ],
+        "ror": "https://ror.org/04h699437",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Leicester, University Rd, Leicester LE1 7RH, United Kingdom"
+      ],
+      "raw_author_name": "Ji, Yongyi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405260628"
+        ],
+        "raw_affiliation_string": "University of British Columbia 3333 University Way , Kelowna , BC V1V 1V7 , Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Fatemeh H. Fard",
+       "id": "https://openalex.org/A5029327446",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4505-6257"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4505-6257",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of British Columbia",
+        "id": "https://openalex.org/I141945490",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ],
+        "ror": "https://ror.org/03rmrcq20",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "University of British Columbia, Okanagan Campus",
+        "id": "https://openalex.org/I4405260628",
+        "lineage": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405260628"
+        ],
+        "ror": "https://ror.org/04241wz75",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of British Columbia 3333 University Way , Kelowna , BC V1V 1V7 , Canada"
+      ],
+      "raw_author_name": "Fard, Fatemeh",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I153648349"
+        ],
+        "raw_affiliation_string": "University of Leicester, University Rd, Leicester LE1 7RH, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Fuxiang Chen",
+       "id": "https://openalex.org/A5004470429",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4093-2676"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4093-2676",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Leicester",
+        "id": "https://openalex.org/I153648349",
+        "lineage": [
+         "https://openalex.org/I153648349"
+        ],
+        "ror": "https://ror.org/04h699437",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Leicester, University Rd, Leicester LE1 7RH, United Kingdom"
+      ],
+      "raw_author_name": "Chen, Fuxiang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2511.02869",
+    "id": "https://openalex.org/W4416017823",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2511.02869",
+     "id": "pmh:oai:arXiv.org:2511.02869",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2511.02869",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2511.02869",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Analysis of AdvFusion: Adapter-based Multilingual Learning for Code Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PETuning)": [
+      95
+     ],
+     "(PTMs).": [
+      49
+     ],
+     "(a)": [
+      104
+     ],
+     "(b)": [
+      115
+     ],
+     "Adapter": [
+      33,
+      87
+     ],
+     "Extensive": [
+      81
+     ],
+     "First,": [
+      50
+     ],
+     "GDNAS": [
+      76
+     ],
+     "In": [
+      26,
+      61
+     ],
+     "Learned": [
+      32,
+      86
+     ],
+     "Moreover:": [
+      103
+     ],
+     "Recently,": [
+      0
+     ],
+     "Understandably,": [
+      19
+     ],
+     "We": [
+      116
+     ],
+     "a": [
+      1,
+      53,
+      73
+     ],
+     "across": [
+      113
+     ],
+     "adaptation": [
+      45
+     ],
+     "adapter": [
+      17,
+      40,
+      58,
+      107
+     ],
+     "adapter-based": [
+      11
+     ],
+     "and": [
+      111
+     ],
+     "architecture": [
+      59,
+      79,
+      120
+     ],
+     "architectures": [
+      41,
+      108
+     ],
+     "architectures.": [
+      18
+     ],
+     "are": [
+      24,
+      109
+     ],
+     "automatically": [
+      36
+     ],
+     "baselines": [
+      96
+     ],
+     "better": [
+      16,
+      43,
+      78
+     ],
+     "by": [
+      13
+     ],
+     "can": [
+      89
+     ],
+     "comparable": [
+      99
+     ],
+     "construct": [
+      52
+     ],
+     "demonstrate": [
+      117
+     ],
+     "design": [
+      123
+     ],
+     "designed": [
+      22
+     ],
+     "designing": [
+      15
+     ],
+     "designs.": [
+      60
+     ],
+     "experiments": [
+      82
+     ],
+     "explainable": [
+      110
+     ],
+     "fewer": [
+      101
+     ],
+     "for": [
+      42,
+      57,
+      77
+     ],
+     "framework": [
+      34,
+      88
+     ],
+     "further": [
+      8
+     ],
+     "have": [
+      5
+     ],
+     "improving": [
+      9
+     ],
+     "into": [
+      7
+     ],
+     "is": [
+      124
+     ],
+     "learn": [
+      37
+     ],
+     "learned": [
+      106
+     ],
+     "looked": [
+      6
+     ],
+     "manually": [
+      14,
+      21
+     ],
+     "method": [
+      66
+     ],
+     "method,": [
+      75
+     ],
+     "models": [
+      48
+     ],
+     "of": [
+      3,
+      46,
+      63
+     ],
+     "on": [
+      67
+     ],
+     "optimal": [
+      39
+     ],
+     "optimization": [
+      65
+     ],
+     "optimization.": [
+      80
+     ],
+     "or": [
+      100
+     ],
+     "our": [
+      85,
+      119
+     ],
+     "outperform": [
+      90
+     ],
+     "parameter-efficient": [
+      93
+     ],
+     "parameters.": [
+      102
+     ],
+     "pre-trained": [
+      47
+     ],
+     "previous": [
+      92
+     ],
+     "propose": [
+      30,
+      72
+     ],
+     "search": [
+      55,
+      69,
+      121
+     ],
+     "series": [
+      2
+     ],
+     "show": [
+      83
+     ],
+     "simple-yet-effective": [
+      74
+     ],
+     "solutions": [
+      23
+     ],
+     "space": [
+      56,
+      122
+     ],
+     "space,": [
+      70
+     ],
+     "sub-optimal.": [
+      25
+     ],
+     "task": [
+      44
+     ],
+     "tasks.": [
+      114
+     ],
+     "terms": [
+      62
+     ],
+     "that": [
+      84,
+      118
+     ],
+     "the": [
+      10,
+      31,
+      38,
+      64,
+      68,
+      91,
+      105
+     ],
+     "these": [
+      20
+     ],
+     "this": [
+      27
+     ],
+     "to": [
+      35
+     ],
+     "transferable": [
+      112
+     ],
+     "tuning": [
+      12,
+      94,
+      98
+     ],
+     "unified": [
+      54
+     ],
+     "valid.": [
+      125
+     ],
+     "we": [
+      29,
+      51,
+      71
+     ],
+     "while": [
+      97
+     ],
+     "work,": [
+      28
+     ],
+     "works": [
+      4
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I180726961"
+        ],
+        "raw_affiliation_string": "College of Computer Science and Software Engineering, Shenzhen University"
+       }
+      ],
+      "author": {
+       "display_name": "Yuming Zhang",
+       "id": "https://openalex.org/A5101435876",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8206-7457"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8206-7457",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shenzhen University",
+        "id": "https://openalex.org/I180726961",
+        "lineage": [
+         "https://openalex.org/I180726961"
+        ],
+        "ror": "https://ror.org/01vy4gh70",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Computer Science and Software Engineering, Shenzhen University"
+      ],
+      "raw_author_name": "Yuming Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Tomorrow Advancing Life"
+       }
+      ],
+      "author": {
+       "display_name": "Peng Wang",
+       "id": "https://openalex.org/A5100629567",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0865-5856"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0865-5856",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tomorrow Advancing Life"
+      ],
+      "raw_author_name": "Peng Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I3045169105"
+        ],
+        "raw_affiliation_string": "Southern University of Science and Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Tan",
+       "id": "https://openalex.org/A5113541520",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7184-0494"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7184-0494",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Southern University of Science and Technology",
+        "id": "https://openalex.org/I3045169105",
+        "lineage": [
+         "https://openalex.org/I3045169105"
+        ],
+        "ror": "https://ror.org/049tv2d57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Southern University of Science and Technology"
+      ],
+      "raw_author_name": "Ming Tan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I66867065"
+        ],
+        "raw_affiliation_string": "East China Normal University"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Zhu",
+       "id": "https://openalex.org/A5100339289",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6389-6866"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6389-6866",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "East China Normal University",
+        "id": "https://openalex.org/I66867065",
+        "lineage": [
+         "https://openalex.org/I66867065"
+        ],
+        "ror": "https://ror.org/02n96ep67",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "East China Normal University"
+      ],
+      "raw_author_name": "Wei Zhu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.findings-acl.468",
+    "id": "https://openalex.org/W4385571108",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.findings-acl.468",
+     "id": "doi:10.18653/v1/2023.findings-acl.468",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.findings-acl.468",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.findings-acl.468.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: ACL 2023",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363605144",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Learned Adapters Are Better Than Manually Designed Adapters"
+   },
+   {
+    "abstract_inverted_index": {
+     "(AED)": [
+      11
+     ],
+     "(clean": [
+      44
+     ],
+     "(cross-entropy": [
+      36
+     ],
+     "AED.": [
+      72
+     ],
+     "D3Adapter": [
+      15,
+      56,
+      104
+     ],
+     "D3Adapter,": [
+      2
+     ],
+     "During": [
+      54
+     ],
+     "ResNet": [
+      26
+     ],
+     "The": [
+      73
+     ],
+     "We": [
+      0,
+      102
+     ],
+     "a": [
+      3,
+      17,
+      24
+     ],
+     "achieved": [
+      131
+     ],
+     "across": [
+      115
+     ],
+     "adapter": [
+      86
+     ],
+     "adapters": [
+      22,
+      29
+     ],
+     "adapters.": [
+      140
+     ],
+     "adaptive": [
+      108
+     ],
+     "adversarial": [
+      8,
+      47,
+      89
+     ],
+     "agreement-based": [
+      64
+     ],
+     "also": [
+      76
+     ],
+     "an": [
+      63,
+      88
+     ],
+     "and": [
+      12,
+      37,
+      41,
+      46,
+      96,
+      107,
+      111,
+      126
+     ],
+     "any": [
+      68
+     ],
+     "are": [
+      30
+     ],
+     "attaches": [
+      16
+     ],
+     "attacks,": [
+      110
+     ],
+     "backbone;": [
+      27
+     ],
+     "be": [
+      130
+     ],
+     "behaviors.": [
+      53
+     ],
+     "by": [
+      80
+     ],
+     "can": [
+      129
+     ],
+     "classes,": [
+      121
+     ],
+     "complementary": [
+      42
+     ],
+     "computation.": [
+      101
+     ],
+     "cross-entropy)": [
+      40
+     ],
+     "datasets": [
+      116
+     ],
+     "defense": [
+      97
+     ],
+     "detected,": [
+      92
+     ],
+     "detection": [
+      10,
+      95,
+      125
+     ],
+     "detector": [
+      70
+     ],
+     "distinct": [
+      51
+     ],
+     "divergence": [
+      60
+     ],
+     "evaluate": [
+      103
+     ],
+     "example": [
+      9,
+      90
+     ],
+     "external": [
+      69
+     ],
+     "for": [
+      71
+     ],
+     "forward": [
+      100
+     ],
+     "framework": [
+      5
+     ],
+     "from": [
+      83
+     ],
+     "frozen": [
+      25
+     ],
+     "functions": [
+      35
+     ],
+     "inference": [
+      79,
+      128
+     ],
+     "inference,": [
+      55
+     ],
+     "inference.": [
+      14
+     ],
+     "intentionally": [
+      50
+     ],
+     "inter-adapter": [
+      58
+     ],
+     "into": [
+      98
+     ],
+     "is": [
+      91
+     ],
+     "library": [
+      19
+     ],
+     "lightweight": [
+      21
+     ],
+     "logit": [
+      52,
+      59
+     ],
+     "loss": [
+      34
+     ],
+     "number": [
+      138
+     ],
+     "numbers": [
+      119
+     ],
+     "objectives": [
+      43
+     ],
+     "of": [
+      20,
+      120,
+      139
+     ],
+     "optimized": [
+      38
+     ],
+     "outputting": [
+      81
+     ],
+     "overhead": [
+      134
+     ],
+     "pass": [
+      75
+     ],
+     "performs": [
+      77
+     ],
+     "predictable": [
+      133
+     ],
+     "prediction": [
+      82
+     ],
+     "present": [
+      1
+     ],
+     "produce": [
+      62
+     ],
+     "proportional": [
+      135
+     ],
+     "quantifies": [
+      57
+     ],
+     "reverse": [
+      39
+     ],
+     "robust": [
+      13,
+      78,
+      127
+     ],
+     "same": [
+      74
+     ],
+     "scalability": [
+      114
+     ],
+     "score": [
+      66
+     ],
+     "selected": [
+      85
+     ],
+     "showing": [
+      122
+     ],
+     "single-pass": [
+      99
+     ],
+     "small": [
+      18
+     ],
+     "study": [
+      113
+     ],
+     "that": [
+      6,
+      123
+     ],
+     "the": [
+      28,
+      84,
+      137
+     ],
+     "therefore": [
+      93
+     ],
+     "threat": [
+      65
+     ],
+     "threat-aware": [
+      4
+     ],
+     "to": [
+      23,
+      61,
+      136
+     ],
+     "trained": [
+      31
+     ],
+     "training": [
+      45
+     ],
+     "training),": [
+      48
+     ],
+     "transfer-based": [
+      106
+     ],
+     "two": [
+      33
+     ],
+     "under": [
+      32,
+      105
+     ],
+     "unified": [
+      124
+     ],
+     "unifies": [
+      7
+     ],
+     "unifying": [
+      94
+     ],
+     "varying": [
+      118
+     ],
+     "we": [
+      112
+     ],
+     "when": [
+      87
+     ],
+     "white-box": [
+      109
+     ],
+     "with": [
+      117,
+      132
+     ],
+     "without": [
+      67
+     ],
+     "yielding": [
+      49
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I121934306"
+        ],
+        "raw_affiliation_string": "Tufts University"
+       }
+      ],
+      "author": {
+       "display_name": "Zirui Fu",
+       "id": "https://openalex.org/A5101084087",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-9314-8262",
+        "https://orcid.org/0009-0008-4334-2031",
+        "https://orcid.org/0009-0003-1977-5308"
+       ],
+       "orcid": "https://orcid.org/0009-0004-9314-8262",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Tufts University",
+        "id": "https://openalex.org/I121934306",
+        "lineage": [
+         "https://openalex.org/I121934306"
+        ],
+        "ror": "https://ror.org/05wvpxv85",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tufts University"
+      ],
+      "raw_author_name": "Zirui Fu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I121934306"
+        ],
+        "raw_affiliation_string": "Tufts University"
+       }
+      ],
+      "author": {
+       "display_name": "Marco Donato",
+       "id": "https://openalex.org/A5102005543",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9354-3447"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9354-3447",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Tufts University",
+        "id": "https://openalex.org/I121934306",
+        "lineage": [
+         "https://openalex.org/I121934306"
+        ],
+        "ror": "https://ror.org/05wvpxv85",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tufts University"
+      ],
+      "raw_author_name": "Marco Donato",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.24963/ijcai.2026/122",
+    "id": "https://openalex.org/W7213423751",
+    "primary_location": {
+     "doi": "https://doi.org/10.24963/ijcai.2026/122",
+     "id": "doi:10.24963/ijcai.2026/122",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.24963/ijcai.2026/122",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://www.ijcai.org/proceedings/2026/0122.pdf",
+     "raw_source_name": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Joint Conference on Artificial Intelligence",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419999",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Parameter-Efficient Dual-Loss Adaptation with Logit Divergence: A Unified Approach for Adversarial Example Detection and Robust Inference"
+   },
+   {
+    "abstract_inverted_index": {
+     "(ADEPT).": [
+      86
+     ],
+     "0.02%": [
+      136
+     ],
+     "98%": [
+      128
+     ],
+     "Adapter-based": [
+      81
+     ],
+     "Efficient": [
+      82
+     ],
+     "Fine-tuning": [
+      0
+     ],
+     "However,": [
+      33
+     ],
+     "In": [
+      11,
+      87
+     ],
+     "Our": [
+      123
+     ],
+     "Prompt": [
+      83
+     ],
+     "To": [
+      61
+     ],
+     "Tuning": [
+      84
+     ],
+     "a": [
+      79,
+      112
+     ],
+     "achieves": [
+      125
+     ],
+     "adapter": [
+      20,
+      100
+     ],
+     "alternatives": [
+      18
+     ],
+     "and": [
+      21,
+      46,
+      70
+     ],
+     "applying": [
+      34
+     ],
+     "approach": [
+      85
+     ],
+     "be": [
+      8,
+      111
+     ],
+     "been": [
+      42
+     ],
+     "can": [
+      7,
+      110
+     ],
+     "done": [
+      51
+     ],
+     "downstream": [
+      5,
+      121
+     ],
+     "effective": [
+      43
+     ],
+     "efficiency": [
+      65
+     ],
+     "expensive.": [
+      10
+     ],
+     "far": [
+      45
+     ],
+     "fine-tuning": [
+      132
+     ],
+     "for": [
+      4,
+      24,
+      36,
+      57,
+      120
+     ],
+     "forward": [
+      54
+     ],
+     "frozen": [
+      109
+     ],
+     "full": [
+      131
+     ],
+     "has": [
+      40
+     ],
+     "have": [
+      15
+     ],
+     "improve": [
+      62
+     ],
+     "in": [
+      52
+     ],
+     "is": [
+      50
+     ],
+     "keeping": [
+      103
+     ],
+     "language": [
+      28,
+      38,
+      68,
+      118
+     ],
+     "large": [
+      1,
+      27
+     ],
+     "like": [
+      19
+     ],
+     "method": [
+      114,
+      124
+     ],
+     "methods": [
+      23
+     ],
+     "minimal": [
+      31
+     ],
+     "model": [
+      108,
+      139
+     ],
+     "models": [
+      3,
+      29,
+      39,
+      69,
+      119
+     ],
+     "models.": [
+      60
+     ],
+     "modules": [
+      101
+     ],
+     "much": [
+      48
+     ],
+     "not": [
+      41,
+      47
+     ],
+     "novel": [
+      80
+     ],
+     "of": [
+      66,
+      74,
+      96,
+      106,
+      130,
+      137
+     ],
+     "only": [
+      135
+     ],
+     "optimize": [
+      116
+     ],
+     "paper,": [
+      89
+     ],
+     "parameters": [
+      95
+     ],
+     "parameters,": [
+      76
+     ],
+     "parameters.": [
+      32,
+      140
+     ],
+     "past,": [
+      13
+     ],
+     "performance": [
+      129
+     ],
+     "pre-trained": [
+      2
+     ],
+     "promising": [
+      113
+     ],
+     "prompt-based": [
+      22
+     ],
+     "prompt-tuning": [
+      35
+     ],
+     "prompting": [
+      56
+     ],
+     "prompts": [
+      98
+     ],
+     "propose": [
+      78
+     ],
+     "proposed": [
+      16
+     ],
+     "pushing": [
+      53
+     ],
+     "really": [
+      9
+     ],
+     "reduce": [
+      71
+     ],
+     "researchers": [
+      14
+     ],
+     "rest": [
+      105
+     ],
+     "show": [
+      91
+     ],
+     "size": [
+      73
+     ],
+     "smaller": [
+      37,
+      59,
+      117
+     ],
+     "so": [
+      44
+     ],
+     "soft": [
+      55,
+      97
+     ],
+     "tasks": [
+      6
+     ],
+     "tasks.": [
+      122
+     ],
+     "that": [
+      92
+     ],
+     "the": [
+      12,
+      63,
+      67,
+      72,
+      94,
+      104,
+      107
+     ],
+     "these": [
+      26,
+      58
+     ],
+     "this": [
+      88
+     ],
+     "to": [
+      115,
+      127
+     ],
+     "total": [
+      138
+     ],
+     "training": [
+      64
+     ],
+     "tuned": [
+      75
+     ],
+     "tuning": [
+      25,
+      93
+     ],
+     "up": [
+      126
+     ],
+     "using": [
+      30,
+      134
+     ],
+     "various": [
+      17
+     ],
+     "we": [
+      77,
+      90
+     ],
+     "while": [
+      102,
+      133
+     ],
+     "with": [
+      99
+     ],
+     "work": [
+      49
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Virginia Tech"
+       }
+      ],
+      "author": {
+       "display_name": "Aditya Shah",
+       "id": "https://openalex.org/A5101485102",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-4611-2489"
+       ],
+       "orcid": "https://orcid.org/0009-0003-4611-2489",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Virginia Tech"
+      ],
+      "raw_author_name": "Aditya Shah",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Virginia Tech"
+       }
+      ],
+      "author": {
+       "display_name": "Surendrabikram Thapa",
+       "id": "https://openalex.org/A5020807509",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4119-8239"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4119-8239",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Virginia Tech"
+      ],
+      "raw_author_name": "Surendrabikram Thapa",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Virginia Tech"
+       }
+      ],
+      "author": {
+       "display_name": "Aneesh Jain",
+       "id": "https://openalex.org/A5067111844",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Virginia Tech"
+      ],
+      "raw_author_name": "Aneesh Jain",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Virginia Tech"
+       }
+      ],
+      "author": {
+       "display_name": "Lifu Huang",
+       "id": "https://openalex.org/A5042819803",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2743-7718"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2743-7718",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Virginia Tech",
+        "id": "https://openalex.org/I859038795",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ],
+        "ror": "https://ror.org/02smfhw86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Virginia Tech"
+      ],
+      "raw_author_name": "Lifu Huang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.sustainlp-1.8",
+    "id": "https://openalex.org/W4385571322",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.sustainlp-1.8",
+     "id": "doi:10.18653/v1/2023.sustainlp-1.8",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.sustainlp-1.8",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.sustainlp-1.8.pdf",
+     "raw_source_name": "Proceedings of The Fourth Workshop on Simple and Efficient Natural Language Processing (SustaiNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Workshop on Simple and Efficient Natural Language Processing (SustaiNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407107969",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "ADEPT: Adapter-based Efficient Prompt Tuning Approach for Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(KELMs)": [
+      3
+     ],
+     "(KGs).": [
+      33
+     ],
+     "(SLR)": [
+      60
+     ],
+     "In": [
+      51
+     ],
+     "KELMs": [
+      20
+     ],
+     "KELMs.": [
+      65,
+      129
+     ],
+     "Knowledge-enhanced": [
+      0
+     ],
+     "They": [
+      34
+     ],
+     "We": [
+      66,
+      92,
+      112,
+      130
+     ],
+     "a": [
+      56,
+      68
+     ],
+     "accuracy": [
+      25
+     ],
+     "achieve": [
+      22
+     ],
+     "adapter": [
+      39,
+      107
+     ],
+     "adapter-based": [
+      62
+     ],
+     "along": [
+      104
+     ],
+     "an": [
+      123
+     ],
+     "analysis": [
+      81
+     ],
+     "and": [
+      17,
+      26,
+      46,
+      79,
+      82,
+      86,
+      97,
+      109,
+      135
+     ],
+     "approaches": [
+      63,
+      99
+     ],
+     "approaches.": [
+      91
+     ],
+     "architectures": [
+      108
+     ],
+     "are": [
+      35
+     ],
+     "as": [
+      6
+     ],
+     "been": [
+      101
+     ],
+     "between": [
+      13
+     ],
+     "biomedical": [
+      118
+     ],
+     "bridge": [
+      10
+     ],
+     "by": [
+      29
+     ],
+     "can": [
+      21
+     ],
+     "catastrophic": [
+      49
+     ],
+     "combined": [
+      37
+     ],
+     "comparison": [
+      126
+     ],
+     "computational": [
+      44
+     ],
+     "conduct": [
+      55
+     ],
+     "directions.": [
+      139
+     ],
+     "domain,": [
+      119
+     ],
+     "domain-specific": [
+      18,
+      98
+     ],
+     "downstream": [
+      110
+     ],
+     "emerged": [
+      5
+     ],
+     "existing": [
+      72,
+      128
+     ],
+     "explore": [
+      83
+     ],
+     "explored": [
+      103
+     ],
+     "factual": [
+      24
+     ],
+     "field": [
+      76
+     ],
+     "focused": [
+      114
+     ],
+     "forgetting.": [
+      50
+     ],
+     "frequently": [
+      36,
+      102
+     ],
+     "future": [
+      138
+     ],
+     "gap": [
+      12
+     ],
+     "general": [
+      95
+     ],
+     "graphs": [
+      32
+     ],
+     "hallucinations": [
+      28
+     ],
+     "have": [
+      4,
+      100
+     ],
+     "higher": [
+      23
+     ],
+     "in": [
+      74
+     ],
+     "individual": [
+      90
+     ],
+     "insightful": [
+      124
+     ],
+     "knowledge": [
+      31,
+      96
+     ],
+     "knowledge.": [
+      19
+     ],
+     "language": [
+      1,
+      15
+     ],
+     "large-scale": [
+      14
+     ],
+     "leveraging": [
+      30
+     ],
+     "literature": [
+      58
+     ],
+     "load": [
+      45
+     ],
+     "main": [
+      133
+     ],
+     "methodologies": [
+      73
+     ],
+     "mitigate": [
+      27
+     ],
+     "models": [
+      2,
+      16
+     ],
+     "modules": [
+      40
+     ],
+     "of": [
+      48,
+      71,
+      89,
+      127
+     ],
+     "on": [
+      61,
+      115
+     ],
+     "outline": [
+      131
+     ],
+     "overview": [
+      70
+     ],
+     "paper,": [
+      53
+     ],
+     "particularly": [
+      113
+     ],
+     "performance": [
+      125
+     ],
+     "popular": [
+      117
+     ],
+     "potential": [
+      87
+     ],
+     "promising": [
+      7,
+      137
+     ],
+     "propose": [
+      136
+     ],
+     "provide": [
+      67
+     ],
+     "provided": [
+      122
+     ],
+     "qualitative": [
+      80
+     ],
+     "quantitative": [
+      78
+     ],
+     "reduce": [
+      42
+     ],
+     "review": [
+      59
+     ],
+     "risk": [
+      47
+     ],
+     "shortcomings": [
+      88
+     ],
+     "show": [
+      93
+     ],
+     "strengths": [
+      85
+     ],
+     "structured": [
+      69
+     ],
+     "systematic": [
+      57
+     ],
+     "tasks.": [
+      111
+     ],
+     "that": [
+      94
+     ],
+     "the": [
+      11,
+      43,
+      75,
+      84,
+      116,
+      132
+     ],
+     "this": [
+      52
+     ],
+     "through": [
+      77
+     ],
+     "to": [
+      9,
+      41,
+      64
+     ],
+     "tools": [
+      8
+     ],
+     "trends": [
+      134
+     ],
+     "various": [
+      106
+     ],
+     "we": [
+      54,
+      121
+     ],
+     "where": [
+      120
+     ],
+     "with": [
+      38,
+      105
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "Social Computing Research Group, Technical University of Munich, Boltzmannstße 3, 85748, Garching, Germany, --- Select a Country ---"
+       }
+      ],
+      "author": {
+       "display_name": "Alexander M. Fichtl",
+       "id": "https://openalex.org/A5093567838",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-9875-0197"
+       ],
+       "orcid": "https://orcid.org/0009-0001-9875-0197",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Social Computing Research Group, Technical University of Munich, Boltzmannstße 3, 85748, Garching, Germany, --- Select a Country ---"
+      ],
+      "raw_author_name": "Alexander Fichtl",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "SEBIS, Technical University of Munich, Boltzmannstraße 3, 85748, Garching, Germany, --- Select a Country ---"
+       }
+      ],
+      "author": {
+       "display_name": "Juraj Vladika",
+       "id": "https://openalex.org/A5041263555",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4941-9166"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4941-9166",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "SEBIS, Technical University of Munich, Boltzmannstraße 3, 85748, Garching, Germany, --- Select a Country ---"
+      ],
+      "raw_author_name": "Juraj Vladika",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I62916508"
+        ],
+        "raw_affiliation_string": "Social Computing Research Group, Technical University of Munich, Boltzmannstße 3, 85748, Garching, Germany, --- Select a Country ---"
+       }
+      ],
+      "author": {
+       "display_name": "Georg Groh",
+       "id": "https://openalex.org/A5004398345",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5942-2297"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5942-2297",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Technical University of Munich",
+        "id": "https://openalex.org/I62916508",
+        "lineage": [
+         "https://openalex.org/I62916508"
+        ],
+        "ror": "https://ror.org/02kkvpp62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Social Computing Research Group, Technical University of Munich, Boltzmannstße 3, 85748, Garching, Germany, --- Select a Country ---"
+      ],
+      "raw_author_name": "Georg Groh",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.5220/0013058500003838",
+    "id": "https://openalex.org/W4404579283",
+    "primary_location": {
+     "doi": "https://doi.org/10.5220/0013058500003838",
+     "id": "doi:10.5220/0013058500003838",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.5220/0013058500003838",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 16th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306420005",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Adapter-Based Approaches to Knowledge-Enhanced Language Models: A Survey"
+   }
+  ]
+ }
+}

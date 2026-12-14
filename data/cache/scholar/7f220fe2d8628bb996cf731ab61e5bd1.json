@@ -1,0 +1,3204 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Retrieval-Augmented Generation for Text-to-Text Generation Tasks",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 164930,
+   "db_response_time_ms": 226,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Retrieval-Augmented Generation for Text-to-Text Generation Tasks) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Retrieval-Augmented Generation for Text-to-Text Generation Tasks"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Retrieval-Augmented Generation for Text-to-Text Generation Tasks&per_page=5",
+    "x_new_oql": "get works with (Retrieval-Augmented Generation for Text-to-Text Generation Tasks) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(FiD)": [
+      67
+     ],
+     "Furthermore,": [
+      109
+     ],
+     "Fusion-in-Decoder": [
+      66
+     ],
+     "KILT": [
+      75,
+      134
+     ],
+     "The": [
+      27,
+      77
+     ],
+     "This": [
+      0
+     ],
+     "We": [
+      12,
+      38,
+      62
+     ],
+     "a": [
+      21,
+      43,
+      52,
+      64
+     ],
+     "achieves": [
+      126
+     ],
+     "and": [
+      96,
+      125
+     ],
+     "answerable": [
+      55
+     ],
+     "approach": [
+      86
+     ],
+     "base": [
+      59
+     ],
+     "base.": [
+      37
+     ],
+     "baselines": [
+      90
+     ],
+     "benchmark.": [
+      76
+     ],
+     "by": [
+      19,
+      56
+     ],
+     "capacity": [
+      124
+     ],
+     "clean": [
+      15
+     ],
+     "combined": [
+      71
+     ],
+     "competitive": [
+      89
+     ],
+     "confidence": [
+      46
+     ],
+     "connection": [
+      28
+     ],
+     "demonstrate": [
+      111
+     ],
+     "distinct": [
+      22
+     ],
+     "effective": [
+      85
+     ],
+     "either": [
+      98
+     ],
+     "examples": [
+      41
+     ],
+     "experimental": [
+      78
+     ],
+     "filter": [
+      39
+     ],
+     "five": [
+      130
+     ],
+     "for": [
+      9
+     ],
+     "generation": [
+      7
+     ],
+     "generation:": [
+      26
+     ],
+     "generator": [
+      68
+     ],
+     "imbalanced": [
+      94
+     ],
+     "improvements": [
+      100
+     ],
+     "improves": [
+      88
+     ],
+     "in": [
+      34,
+      129
+     ],
+     "increased": [
+      122
+     ],
+     "is": [
+      54
+     ],
+     "items": [
+      33
+     ],
+     "knowledge": [
+      36,
+      58
+     ],
+     "knowledge-intensive": [
+      10,
+      25
+     ],
+     "label": [
+      117
+     ],
+     "labels,": [
+      50
+     ],
+     "model": [
+      123
+     ],
+     "models": [
+      8
+     ],
+     "multi-task": [
+      3,
+      113
+     ],
+     "no": [
+      102
+     ],
+     "not.": [
+      61
+     ],
+     "of": [
+      5,
+      24,
+      29,
+      45,
+      73,
+      132
+     ],
+     "on": [
+      47,
+      69,
+      91,
+      105
+     ],
+     "or": [
+      60,
+      101
+     ],
+     "our": [
+      82,
+      112
+     ],
+     "out": [
+      131
+     ],
+     "pair": [
+      53
+     ],
+     "pairs": [
+      31
+     ],
+     "paper": [
+      1
+     ],
+     "property": [
+      23
+     ],
+     "propose": [
+      13
+     ],
+     "query-answer": [
+      30
+     ],
+     "regression": [
+      104
+     ],
+     "relevance": [
+      49,
+      116
+     ],
+     "remaining": [
+      107
+     ],
+     "results": [
+      79,
+      128
+     ],
+     "retrieval-augmented": [
+      6
+     ],
+     "sampling": [
+      118
+     ],
+     "scales": [
+      119
+     ],
+     "set": [
+      18
+     ],
+     "seven": [
+      70,
+      133
+     ],
+     "shows": [
+      97
+     ],
+     "significant": [
+      103
+     ],
+     "simple": [
+      83
+     ],
+     "single": [
+      65
+     ],
+     "smaller": [
+      99
+     ],
+     "state-of-the-art": [
+      127
+     ],
+     "strongly": [
+      93
+     ],
+     "studies": [
+      2
+     ],
+     "substantially": [
+      87
+     ],
+     "suggest": [
+      80
+     ],
+     "tasks": [
+      72
+     ],
+     "tasks.": [
+      11,
+      108,
+      135
+     ],
+     "tasks;": [
+      95
+     ],
+     "that": [
+      81
+     ],
+     "the": [
+      16,
+      35,
+      48,
+      57,
+      74,
+      106
+     ],
+     "threshold": [
+      44
+     ],
+     "to": [
+      14,
+      32
+     ],
+     "train": [
+      63
+     ],
+     "training": [
+      4,
+      17,
+      40,
+      114
+     ],
+     "two": [
+      92
+     ],
+     "utilizing": [
+      20
+     ],
+     "via": [
+      42
+     ],
+     "we": [
+      110
+     ],
+     "well": [
+      120
+     ],
+     "whether": [
+      51
+     ],
+     "with": [
+      115,
+      121
+     ],
+     "yet": [
+      84
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Sebastian Hofstätter",
+       "id": "https://openalex.org/A5089466895",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-1229-2612"
+       ],
+       "orcid": "https://orcid.org/0009-0006-1229-2612",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Hofstätter, Sebastian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jiecao Chen",
+       "id": "https://openalex.org/A5015842400",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-2512-4861"
+       ],
+       "orcid": "https://orcid.org/0009-0006-2512-4861",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Chen, Jiecao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Karthik Raman",
+       "id": "https://openalex.org/A5011489319",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9311-7093"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9311-7093",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Raman, Karthik",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Hamed Zamani",
+       "id": "https://openalex.org/A5101457713",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0800-3340"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0800-3340",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Zamani, Hamed",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2207.03030",
+    "id": "https://openalex.org/W4284967471",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2207.03030",
+     "id": "pmh:oai:arXiv.org:2207.03030",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2207.03030",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2207.03030",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Multi-Task Retrieval-Augmented Text Generation with Relevance Sampling"
+   },
+   {
+    "abstract_inverted_index": {
+     "Compared": [
+      12
+     ],
+     "Finally,": [
+      73
+     ],
+     "It": [
+      44
+     ],
+     "NLP": [
+      31
+     ],
+     "Recently,": [
+      0
+     ],
+     "This": [
+      33
+     ],
+     "a": [
+      38
+     ],
+     "about": [
+      40
+     ],
+     "according": [
+      59
+     ],
+     "achieved": [
+      26
+     ],
+     "advantages": [
+      22
+     ],
+     "aims": [
+      35
+     ],
+     "and": [
+      23,
+      53,
+      69
+     ],
+     "approaches": [
+      58
+     ],
+     "attention": [
+      6
+     ],
+     "attracted": [
+      4
+     ],
+     "community.": [
+      11
+     ],
+     "computational": [
+      9
+     ],
+     "conduct": [
+      37
+     ],
+     "conventional": [
+      14
+     ],
+     "dialogue": [
+      64
+     ],
+     "different": [
+      61
+     ],
+     "directions": [
+      79
+     ],
+     "facilitate": [
+      86
+     ],
+     "firstly": [
+      45
+     ],
+     "future": [
+      87
+     ],
+     "generation": [
+      3,
+      15,
+      19,
+      71
+     ],
+     "generation,": [
+      52,
+      66
+     ],
+     "generation.": [
+      43
+     ],
+     "generic": [
+      48
+     ],
+     "has": [
+      20,
+      25
+     ],
+     "highlights": [
+      46
+     ],
+     "important": [
+      78
+     ],
+     "in": [
+      29
+     ],
+     "including": [
+      63
+     ],
+     "increasing": [
+      5
+     ],
+     "it": [
+      55,
+      74
+     ],
+     "linguistics": [
+      10
+     ],
+     "machine": [
+      67
+     ],
+     "many": [
+      30
+     ],
+     "methods": [
+      84
+     ],
+     "models,": [
+      16
+     ],
+     "notable": [
+      57
+     ],
+     "of": [
+      7,
+      50,
+      82
+     ],
+     "on": [
+      80
+     ],
+     "other": [
+      70
+     ],
+     "out": [
+      76
+     ],
+     "paper": [
+      34
+     ],
+     "paradigm": [
+      49
+     ],
+     "particularly": [
+      24
+     ],
+     "performance": [
+      28
+     ],
+     "points": [
+      75
+     ],
+     "recent": [
+      83
+     ],
+     "remarkable": [
+      21
+     ],
+     "research.": [
+      88
+     ],
+     "response": [
+      65
+     ],
+     "retrieval-augmented": [
+      1,
+      17,
+      41,
+      51
+     ],
+     "reviews": [
+      56
+     ],
+     "some": [
+      77
+     ],
+     "state-of-the-art": [
+      27
+     ],
+     "survey": [
+      39
+     ],
+     "tasks": [
+      62
+     ],
+     "tasks.": [
+      32,
+      72
+     ],
+     "text": [
+      2,
+      18,
+      42
+     ],
+     "the": [
+      8,
+      47
+     ],
+     "then": [
+      54
+     ],
+     "to": [
+      36,
+      60,
+      85
+     ],
+     "top": [
+      81
+     ],
+     "translation,": [
+      68
+     ],
+     "with": [
+      13
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177725633",
+         "https://openalex.org/I2250653659",
+         "https://openalex.org/I241749",
+         "https://openalex.org/I75917431"
+        ],
+        "raw_affiliation_string": "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Huayang Li",
+       "id": "https://openalex.org/A5101425369",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3539-8648"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3539-8648",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "GB",
+       "HK",
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Chinese University of Hong Kong",
+        "id": "https://openalex.org/I177725633",
+        "lineage": [
+         "https://openalex.org/I177725633"
+        ],
+        "ror": "https://ror.org/00t33hh48",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       },
+       {
+        "country_code": "JP",
+        "display_name": "Nara Institute of Science and Technology",
+        "id": "https://openalex.org/I75917431",
+        "lineage": [
+         "https://openalex.org/I75917431"
+        ],
+        "ror": "https://ror.org/05bhada84",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+      ],
+      "raw_author_name": "Li, Huayang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177725633",
+         "https://openalex.org/I2250653659",
+         "https://openalex.org/I241749",
+         "https://openalex.org/I75917431"
+        ],
+        "raw_affiliation_string": "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Yixuan Su",
+       "id": "https://openalex.org/A5080253330",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1472-7791"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1472-7791",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "GB",
+       "HK",
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Chinese University of Hong Kong",
+        "id": "https://openalex.org/I177725633",
+        "lineage": [
+         "https://openalex.org/I177725633"
+        ],
+        "ror": "https://ror.org/00t33hh48",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       },
+       {
+        "country_code": "JP",
+        "display_name": "Nara Institute of Science and Technology",
+        "id": "https://openalex.org/I75917431",
+        "lineage": [
+         "https://openalex.org/I75917431"
+        ],
+        "ror": "https://ror.org/05bhada84",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+      ],
+      "raw_author_name": "Su, Yixuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177725633",
+         "https://openalex.org/I2250653659",
+         "https://openalex.org/I241749",
+         "https://openalex.org/I75917431"
+        ],
+        "raw_affiliation_string": "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Deng Cai",
+       "id": "https://openalex.org/A5061528283",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3444-8383"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3444-8383",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "GB",
+       "HK",
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Chinese University of Hong Kong",
+        "id": "https://openalex.org/I177725633",
+        "lineage": [
+         "https://openalex.org/I177725633"
+        ],
+        "ror": "https://ror.org/00t33hh48",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       },
+       {
+        "country_code": "JP",
+        "display_name": "Nara Institute of Science and Technology",
+        "id": "https://openalex.org/I75917431",
+        "lineage": [
+         "https://openalex.org/I75917431"
+        ],
+        "ror": "https://ror.org/05bhada84",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+      ],
+      "raw_author_name": "Cai, Deng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177725633",
+         "https://openalex.org/I2250653659",
+         "https://openalex.org/I241749",
+         "https://openalex.org/I75917431"
+        ],
+        "raw_affiliation_string": "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Wang, Yan",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "GB",
+       "HK",
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Chinese University of Hong Kong",
+        "id": "https://openalex.org/I177725633",
+        "lineage": [
+         "https://openalex.org/I177725633"
+        ],
+        "ror": "https://ror.org/00t33hh48",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       },
+       {
+        "country_code": "JP",
+        "display_name": "Nara Institute of Science and Technology",
+        "id": "https://openalex.org/I75917431",
+        "lineage": [
+         "https://openalex.org/I75917431"
+        ],
+        "ror": "https://ror.org/05bhada84",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+      ],
+      "raw_author_name": "Wang, Yan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177725633",
+         "https://openalex.org/I2250653659",
+         "https://openalex.org/I241749",
+         "https://openalex.org/I75917431"
+        ],
+        "raw_affiliation_string": "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+       }
+      ],
+      "author": {
+       "display_name": "Lemao Liu",
+       "id": "https://openalex.org/A5005411806",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3804-5768"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3804-5768",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "GB",
+       "HK",
+       "JP"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Chinese University of Hong Kong",
+        "id": "https://openalex.org/I177725633",
+        "lineage": [
+         "https://openalex.org/I177725633"
+        ],
+        "ror": "https://ror.org/00t33hh48",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       },
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       },
+       {
+        "country_code": "JP",
+        "display_name": "Nara Institute of Science and Technology",
+        "id": "https://openalex.org/I75917431",
+        "lineage": [
+         "https://openalex.org/I75917431"
+        ],
+        "ror": "https://ror.org/05bhada84",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Nara Institute of Science and Technology ♠ University of Cambridge ♦ The Chinese University of Hong Kong ♣ Tencent AI Lab"
+      ],
+      "raw_author_name": "Liu, Lemao",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2202.01110",
+    "id": "https://openalex.org/W4226069413",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2202.01110",
+     "id": "pmh:oai:arXiv.org:2202.01110",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2202.01110",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2202.01110",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2022,
+    "title": "A Survey on Retrieval-Augmented Text Generation"
+   },
+   {
+    "abstract_inverted_index": {
+     "IR": [
+      21
+     ],
+     "It": [
+      38
+     ],
+     "NLP": [
+      10,
+      19
+     ],
+     "Recently": [
+      0
+     ],
+     "achieved": [
+      5
+     ],
+     "advances": [
+      30
+     ],
+     "aims": [
+      26
+     ],
+     "and": [
+      12,
+      20,
+      36,
+      62,
+      66,
+      72
+     ],
+     "attention": [
+      16
+     ],
+     "attracted": [
+      14
+     ],
+     "community,": [
+      22
+     ],
+     "comparatively.": [
+      37
+     ],
+     "comprehensively": [
+      35
+     ],
+     "dialogue": [
+      58
+     ],
+     "different": [
+      53
+     ],
+     "facilitate": [
+      75
+     ],
+     "finally": [
+      67
+     ],
+     "firstly": [
+      39
+     ],
+     "for": [
+      52
+     ],
+     "future": [
+      76
+     ],
+     "generation": [
+      3,
+      34,
+      55,
+      64
+     ],
+     "generation,": [
+      47,
+      59
+     ],
+     "generic": [
+      42
+     ],
+     "has": [
+      4,
+      13
+     ],
+     "highlights": [
+      40
+     ],
+     "in": [
+      8,
+      31
+     ],
+     "including": [
+      57
+     ],
+     "increasing": [
+      15
+     ],
+     "limitations": [
+      71
+     ],
+     "machine": [
+      60
+     ],
+     "many": [
+      9
+     ],
+     "notable": [
+      50
+     ],
+     "of": [
+      17,
+      44
+     ],
+     "other": [
+      63
+     ],
+     "out": [
+      69
+     ],
+     "paradigm": [
+      43
+     ],
+     "performance": [
+      7
+     ],
+     "points": [
+      68
+     ],
+     "present": [
+      28
+     ],
+     "recent": [
+      29
+     ],
+     "research.": [
+      77
+     ],
+     "retrieval-augmented": [
+      1,
+      32,
+      45
+     ],
+     "reviews": [
+      49
+     ],
+     "shortcomings": [
+      73
+     ],
+     "some": [
+      70
+     ],
+     "state-of-the-art": [
+      6
+     ],
+     "tasks": [
+      11,
+      56
+     ],
+     "tasks,": [
+      65
+     ],
+     "text": [
+      2,
+      33,
+      46,
+      54
+     ],
+     "the": [
+      18,
+      41
+     ],
+     "then": [
+      48
+     ],
+     "thereby": [
+      25
+     ],
+     "this": [
+      23
+     ],
+     "to": [
+      27,
+      74
+     ],
+     "translation,": [
+      61
+     ],
+     "tutorial": [
+      24
+     ],
+     "works": [
+      51
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I177725633"
+        ],
+        "raw_affiliation_string": "The Chinese University of Hong Kong, Hong Kong, China"
+       }
+      ],
+      "author": {
+       "display_name": "Deng Cai",
+       "id": "https://openalex.org/A5061528283",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3444-8383"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3444-8383",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Chinese University of Hong Kong",
+        "id": "https://openalex.org/I177725633",
+        "lineage": [
+         "https://openalex.org/I177725633"
+        ],
+        "ror": "https://ror.org/00t33hh48",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Chinese University of Hong Kong, Hong Kong, China"
+      ],
+      "raw_author_name": "Deng Cai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent AI Lab, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yan Wang",
+       "id": "https://openalex.org/A5100322749",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6408-7366"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6408-7366",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab, Shenzhen, China"
+      ],
+      "raw_author_name": "Yan Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent AI Lab, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Lemao Liu",
+       "id": "https://openalex.org/A5005411806",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3804-5768"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3804-5768",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab, Shenzhen, China"
+      ],
+      "raw_author_name": "Lemao Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2250653659"
+        ],
+        "raw_affiliation_string": "Tencent AI Lab, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Shuming Shi",
+       "id": "https://openalex.org/A5087920747",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7018-0682"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7018-0682",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tencent (China)",
+        "id": "https://openalex.org/I2250653659",
+        "lineage": [
+         "https://openalex.org/I2250653659"
+        ],
+        "ror": "https://ror.org/00hhjss72",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab, Shenzhen, China"
+      ],
+      "raw_author_name": "Shuming Shi",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3477495.3532682",
+    "id": "https://openalex.org/W4284670538",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3477495.3532682",
+     "id": "doi:10.1145/3477495.3532682",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3477495.3532682",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608773",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Recent Advances in Retrieval-Augmented Text Generation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(FLARE),": [
+      112
+     ],
+     "(LMs)": [
+      8
+     ],
+     "4": [
+      157
+     ],
+     "Active": [
+      108
+     ],
+     "Augmenting": [
+      25
+     ],
+     "Despite": [
+      0
+     ],
+     "FLARE": [
+      151,
+      162
+     ],
+     "Forward-Looking": [
+      107
+     ],
+     "In": [
+      77
+     ],
+     "LMs": [
+      26,
+      42
+     ],
+     "Most": [
+      38
+     ],
+     "REtrieval": [
+      109
+     ],
+     "This": [
+      56
+     ],
+     "We": [
+      105,
+      149
+     ],
+     "a": [
+      16,
+      44,
+      82,
+      113,
+      119,
+      134
+     ],
+     "ability": [
+      3
+     ],
+     "achieves": [
+      163
+     ],
+     "across": [
+      99
+     ],
+     "active": [
+      86
+     ],
+     "actively": [
+      92
+     ],
+     "all": [
+      169
+     ],
+     "along": [
+      152
+     ],
+     "and": [
+      11,
+      20,
+      95
+     ],
+     "anticipate": [
+      126
+     ],
+     "as": [
+      133
+     ],
+     "augmented": [
+      41,
+      88,
+      110
+     ],
+     "based": [
+      52
+     ],
+     "baselines": [
+      154
+     ],
+     "by": [
+      27
+     ],
+     "competitive": [
+      166
+     ],
+     "comprehend": [
+      10
+     ],
+     "comprehensively": [
+      155
+     ],
+     "contains": [
+      146
+     ],
+     "content,": [
+      128
+     ],
+     "continually": [
+      70
+     ],
+     "course": [
+      101
+     ],
+     "create": [
+      21
+     ],
+     "decide": [
+      93
+     ],
+     "demonstrating": [
+      171
+     ],
+     "documents": [
+      139
+     ],
+     "effectiveness": [
+      173
+     ],
+     "employ": [
+      43
+     ],
+     "essential.": [
+      76
+     ],
+     "existing": [
+      39
+     ],
+     "external": [
+      31
+     ],
+     "factually": [
+      22
+     ],
+     "from": [
+      30
+     ],
+     "future": [
+      127
+     ],
+     "gathering": [
+      71
+     ],
+     "general": [
+      62
+     ],
+     "generalized": [
+      83
+     ],
+     "generate": [
+      12
+     ],
+     "generation": [
+      65,
+      74,
+      111,
+      160
+     ],
+     "generation,": [
+      89
+     ],
+     "generation.": [
+      104
+     ],
+     "generic": [
+      114
+     ],
+     "hallucinate": [
+      19
+     ],
+     "have": [
+      15
+     ],
+     "however,": [
+      59
+     ],
+     "if": [
+      144
+     ],
+     "in": [
+      60
+     ],
+     "inaccurate": [
+      23
+     ],
+     "information": [
+      29,
+      50,
+      72
+     ],
+     "input.": [
+      55
+     ],
+     "involving": [
+      64
+     ],
+     "is": [
+      34,
+      57,
+      75,
+      130
+     ],
+     "it": [
+      145
+     ],
+     "iteratively": [
+      117
+     ],
+     "knowledge": [
+      32
+     ],
+     "knowledge-intensive": [
+      159
+     ],
+     "language": [
+      6
+     ],
+     "language,": [
+      13
+     ],
+     "large": [
+      5
+     ],
+     "limiting,": [
+      58
+     ],
+     "long": [
+      67
+     ],
+     "long-form": [
+      158
+     ],
+     "low-confidence": [
+      147
+     ],
+     "method": [
+      115
+     ],
+     "method.": [
+      176
+     ],
+     "methods": [
+      90
+     ],
+     "models": [
+      7
+     ],
+     "more": [
+      61
+     ],
+     "of": [
+      4,
+      66,
+      85,
+      102,
+      121,
+      174
+     ],
+     "on": [
+      53,
+      168
+     ],
+     "once": [
+      51
+     ],
+     "one": [
+      35
+     ],
+     "only": [
+      48
+     ],
+     "or": [
+      165
+     ],
+     "our": [
+      175
+     ],
+     "output.": [
+      24
+     ],
+     "over": [
+      156
+     ],
+     "performance": [
+      167
+     ],
+     "prediction": [
+      120
+     ],
+     "promising": [
+      36
+     ],
+     "propose": [
+      106
+     ],
+     "provide": [
+      81
+     ],
+     "query": [
+      135
+     ],
+     "regenerate": [
+      141
+     ],
+     "relevant": [
+      138
+     ],
+     "remarkable": [
+      2
+     ],
+     "resources": [
+      33
+     ],
+     "retrieval": [
+      40,
+      87
+     ],
+     "retrieve": [
+      98,
+      137
+     ],
+     "retrieve-and-generate": [
+      45
+     ],
+     "retrieves": [
+      49
+     ],
+     "retrieving": [
+      28
+     ],
+     "scenarios": [
+      63
+     ],
+     "sentence": [
+      124,
+      143
+     ],
+     "setup": [
+      46
+     ],
+     "solution.": [
+      37
+     ],
+     "superior": [
+      164
+     ],
+     "tasks,": [
+      170
+     ],
+     "tasks/datasets.": [
+      161
+     ],
+     "tendency": [
+      17
+     ],
+     "test": [
+      150
+     ],
+     "texts,": [
+      68
+     ],
+     "that": [
+      47,
+      91
+     ],
+     "the": [
+      1,
+      54,
+      100,
+      103,
+      122,
+      142,
+      172
+     ],
+     "then": [
+      131
+     ],
+     "they": [
+      14
+     ],
+     "this": [
+      78
+     ],
+     "throughout": [
+      73
+     ],
+     "to": [
+      9,
+      18,
+      97,
+      125,
+      136,
+      140
+     ],
+     "tokens.": [
+      148
+     ],
+     "upcoming": [
+      123
+     ],
+     "uses": [
+      118
+     ],
+     "utilized": [
+      132
+     ],
+     "view": [
+      84
+     ],
+     "we": [
+      80
+     ],
+     "what": [
+      96
+     ],
+     "when": [
+      94
+     ],
+     "where": [
+      69
+     ],
+     "which": [
+      116,
+      129
+     ],
+     "with": [
+      153
+     ],
+     "work,": [
+      79
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhengbao Jiang",
+       "id": "https://openalex.org/A5043295774",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0315-6727"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0315-6727",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Zhengbao Jiang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Frank F. Xu",
+       "id": "https://openalex.org/A5038743835",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9662-7582"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9662-7582",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Frank Xu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Luyu Gao",
+       "id": "https://openalex.org/A5060885692",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-5806-3022"
+       ],
+       "orcid": "https://orcid.org/0009-0006-5806-3022",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Luyu Gao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhiqing Sun",
+       "id": "https://openalex.org/A5020049212",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1933-496X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1933-496X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Zhiqing Sun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Sea AI Lab 3 FAIR, Meta"
+       }
+      ],
+      "author": {
+       "display_name": "Qian Liu",
+       "id": "https://openalex.org/A5037327117",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3162-935X",
+        "https://orcid.org/0009-0007-2671-7498"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3162-935X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sea AI Lab 3 FAIR, Meta"
+      ],
+      "raw_author_name": "Qian Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Jane Dwivedi-Yu",
+       "id": "https://openalex.org/A5022730878",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Jane Dwivedi-Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Yiming Yang",
+       "id": "https://openalex.org/A5041434096",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1359-0364",
+        "https://orcid.org/0009-0000-3406-7252",
+        "https://orcid.org/0009-0008-4425-3356"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1359-0364",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Yiming Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Jamie Callan",
+       "id": "https://openalex.org/A5009879041",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1211-7754"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1211-7754",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Jamie Callan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Graham Neubig",
+       "id": "https://openalex.org/A5068811427",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2072-3789"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2072-3789",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Language Technologies Institute, Carnegie Mellon University"
+      ],
+      "raw_author_name": "Graham Neubig",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+    "id": "https://openalex.org/W4389519118",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+     "id": "doi:10.18653/v1/2023.emnlp-main.495",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2023.emnlp-main.495.pdf",
+     "raw_source_name": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Active Retrieval Augmented Generation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(CLAP)": [
+      89
+     ],
+     "(FAD)": [
+      142
+     ],
+     "(TTA)": [
+      5
+     ],
+     "1.37,": [
+      144
+     ],
+     "Audio": [
+      87,
+      140
+     ],
+     "AudioCaps": [
+      133
+     ],
+     "AudioCaps,": [
+      26
+     ],
+     "AudioLDM": [
+      118
+     ],
+     "AudioLDM,": [
+      15
+     ],
+     "Contrastive": [
+      85
+     ],
+     "Despite": [
+      0
+     ],
+     "Distance": [
+      141
+     ],
+     "Frechet": [
+      139
+     ],
+     "Furthermore,": [
+      153
+     ],
+     "Language": [
+      86
+     ],
+     "On": [
+      131
+     ],
+     "Pretraining": [
+      88
+     ],
+     "Re-AudioLDM": [
+      135,
+      157
+     ],
+     "Re-AudioLDM.": [
+      130
+     ],
+     "Specifically,": [
+      33,
+      75
+     ],
+     "TTA": [
+      73,
+      114,
+      177
+     ],
+     "The": [
+      96
+     ],
+     "To": [
+      62
+     ],
+     "We": [
+      53,
+      116
+     ],
+     "a": [
+      68,
+      84,
+      137,
+      150
+     ],
+     "achieves": [
+      136
+     ],
+     "additional": [
+      107
+     ],
+     "address": [
+      63
+     ],
+     "an": [
+      20,
+      77
+     ],
+     "and": [
+      123,
+      168
+     ],
+     "approach": [
+      71,
+      122
+     ],
+     "approaches": [
+      148
+     ],
+     "are": [
+      27,
+      103
+     ],
+     "as": [
+      14,
+      25,
+      58,
+      106,
+      129
+     ],
+     "audio": [
+      39,
+      161,
+      166,
+      171
+     ],
+     "audio-text": [
+      101
+     ],
+     "augmented": [
+      127
+     ],
+     "biased": [
+      28
+     ],
+     "by": [
+      149
+     ],
+     "can": [
+      158
+     ],
+     "class": [
+      22
+     ],
+     "classes": [
+      40
+     ],
+     "classes,": [
+      167
+     ],
+     "common": [
+      38
+     ],
+     "complex": [
+      163
+     ],
+     "conditions": [
+      108
+     ],
+     "data": [
+      102
+     ],
+     "dataset,": [
+      134
+     ],
+     "datasets": [
+      18
+     ],
+     "degrading": [
+      48
+     ],
+     "denote": [
+      124
+     ],
+     "distribution,": [
+      23
+     ],
+     "enhance": [
+      117
+     ],
+     "even": [
+      169
+     ],
+     "excel": [
+      35
+     ],
+     "existing": [
+      147
+     ],
+     "features": [
+      97
+     ],
+     "first": [
+      82
+     ],
+     "for": [
+      72,
+      162
+     ],
+     "generate": [
+      159
+     ],
+     "generating": [
+      37
+     ],
+     "generation": [
+      31,
+      51
+     ],
+     "generation,": [
+      6
+     ],
+     "generation.": [
+      61
+     ],
+     "given": [
+      76
+     ],
+     "guide": [
+      110
+     ],
+     "imbalanced": [
+      21
+     ],
+     "in": [
+      3,
+      29,
+      36,
+      43,
+      176
+     ],
+     "indicating": [
+      173
+     ],
+     "input": [
+      78
+     ],
+     "issue,": [
+      65
+     ],
+     "its": [
+      174
+     ],
+     "large": [
+      151
+     ],
+     "learning": [
+      112
+     ],
+     "leverage": [
+      83
+     ],
+     "long-tailed": [
+      59
+     ],
+     "margin.": [
+      152
+     ],
+     "model": [
+      90
+     ],
+     "models,": [
+      12
+     ],
+     "models.": [
+      74,
+      115
+     ],
+     "of": [
+      98,
+      113,
+      143
+     ],
+     "on": [
+      17
+     ],
+     "ones,": [
+      46
+     ],
+     "our": [
+      120
+     ],
+     "outperforming": [
+      145
+     ],
+     "overall": [
+      50
+     ],
+     "pairs.": [
+      95
+     ],
+     "performance.": [
+      32,
+      52
+     ],
+     "potential": [
+      175
+     ],
+     "problem": [
+      57
+     ],
+     "progress": [
+      2
+     ],
+     "prompt,": [
+      80
+     ],
+     "propose": [
+      67
+     ],
+     "proposed": [
+      121
+     ],
+     "rare": [
+      45,
+      165
+     ],
+     "realistic": [
+      160
+     ],
+     "recent": [
+      1
+     ],
+     "refer": [
+      54
+     ],
+     "relevant": [
+      93
+     ],
+     "resulting": [
+      126
+     ],
+     "retrieval-augmented": [
+      70
+     ],
+     "retrieve": [
+      92
+     ],
+     "retrieved": [
+      100
+     ],
+     "scenes,": [
+      164
+     ],
+     "show": [
+      8,
+      155
+     ],
+     "simple": [
+      69
+     ],
+     "state-of-the-art": [
+      11,
+      138
+     ],
+     "such": [
+      13,
+      24
+     ],
+     "system": [
+      128
+     ],
+     "tasks.": [
+      178
+     ],
+     "text": [
+      79
+     ],
+     "text-audio": [
+      94
+     ],
+     "text-to-audio": [
+      4,
+      60
+     ],
+     "that": [
+      9,
+      156
+     ],
+     "the": [
+      10,
+      44,
+      49,
+      99,
+      111,
+      125,
+      132,
+      146
+     ],
+     "their": [
+      30
+     ],
+     "then": [
+      104
+     ],
+     "they": [
+      34
+     ],
+     "this": [
+      56,
+      64
+     ],
+     "thus": [
+      47
+     ],
+     "to": [
+      55,
+      91,
+      109
+     ],
+     "trained": [
+      16
+     ],
+     "types,": [
+      172
+     ],
+     "underperforming": [
+      42
+     ],
+     "unseen": [
+      170
+     ],
+     "used": [
+      105
+     ],
+     "we": [
+      7,
+      66,
+      81,
+      154
+     ],
+     "while": [
+      41
+     ],
+     "with": [
+      19,
+      119
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "University of Surrey,School of Computer Science and Electronic Engineering,UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Yi Gao Yuan",
+       "id": "https://openalex.org/A5101889011",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7121-0983"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7121-0983",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Surrey",
+        "id": "https://openalex.org/I28290843",
+        "lineage": [
+         "https://openalex.org/I28290843"
+        ],
+        "ror": "https://ror.org/00ks66431",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Surrey,School of Computer Science and Electronic Engineering,UK",
+       "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+      ],
+      "raw_author_name": "Yi Yuan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "University of Surrey,School of Computer Science and Electronic Engineering,UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Haohe Liu",
+       "id": "https://openalex.org/A5089924305",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1036-7888"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1036-7888",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Surrey",
+        "id": "https://openalex.org/I28290843",
+        "lineage": [
+         "https://openalex.org/I28290843"
+        ],
+        "ror": "https://ror.org/00ks66431",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Surrey,School of Computer Science and Electronic Engineering,UK",
+       "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+      ],
+      "raw_author_name": "Haohe Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "University of Surrey,School of Computer Science and Electronic Engineering,UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Xubo Liu",
+       "id": "https://openalex.org/A5080214850",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2558-0959"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2558-0959",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Surrey",
+        "id": "https://openalex.org/I28290843",
+        "lineage": [
+         "https://openalex.org/I28290843"
+        ],
+        "ror": "https://ror.org/00ks66431",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Surrey,School of Computer Science and Electronic Engineering,UK",
+       "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+      ],
+      "raw_author_name": "Xubo Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "University of Surrey,School of Computer Science and Electronic Engineering,UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Qiushi Huang",
+       "id": "https://openalex.org/A5103097683",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-1441-7090"
+       ],
+       "orcid": "https://orcid.org/0009-0004-1441-7090",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Surrey",
+        "id": "https://openalex.org/I28290843",
+        "lineage": [
+         "https://openalex.org/I28290843"
+        ],
+        "ror": "https://ror.org/00ks66431",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Surrey,School of Computer Science and Electronic Engineering,UK",
+       "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+      ],
+      "raw_author_name": "Qiushi Huang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "University of Surrey,School of Computer Science and Electronic Engineering,UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Mark D. Plumbley",
+       "id": "https://openalex.org/A5066967599",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9708-1075"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9708-1075",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Surrey",
+        "id": "https://openalex.org/I28290843",
+        "lineage": [
+         "https://openalex.org/I28290843"
+        ],
+        "ror": "https://ror.org/00ks66431",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Surrey,School of Computer Science and Electronic Engineering,UK",
+       "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+      ],
+      "raw_author_name": "Mark D. Plumbley",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "University of Surrey,School of Computer Science and Electronic Engineering,UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I28290843"
+        ],
+        "raw_affiliation_string": "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+       }
+      ],
+      "author": {
+       "display_name": "Wenwu Wang",
+       "id": "https://openalex.org/A5100676721",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8393-5703"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8393-5703",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Surrey",
+        "id": "https://openalex.org/I28290843",
+        "lineage": [
+         "https://openalex.org/I28290843"
+        ],
+        "ror": "https://ror.org/00ks66431",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Surrey,School of Computer Science and Electronic Engineering,UK",
+       "School of Computer Science and Electronic Engineering, University of Surrey, UK"
+      ],
+      "raw_author_name": "Wenwu Wang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/icassp48485.2024.10447898",
+    "id": "https://openalex.org/W4392909615",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/icassp48485.2024.10447898",
+     "id": "doi:10.1109/icassp48485.2024.10447898",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/icassp48485.2024.10447898",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4363607879",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1520-6149",
+       "2379-190X"
+      ],
+      "issn_l": "1520-6149",
+      "listed_in": [
+       "jufo-2",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Retrieval-Augmented Text-to-Audio Generation"
+   }
+  ]
+ }
+}

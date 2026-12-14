@@ -1,0 +1,69 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "TinyBERT: Distilling BERT for Natural Language Understanding"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Language model pre-training, such as BERT, has significantly improved the performances of many natural language processing tasks. However, pre-trained language models are usually computationally expensive, so it is difficult to efficiently execute them on resource-restricted devices. To accelerate inference and reduce model size while maintaining accuracy, we first propose a novel Transformer distillation method that is specially designed for knowledge distillation (KD) of the Transformer-based models. By leveraging this new KD method, the plenty of knowledge encoded in a large “teacher” BERT can be effectively transferred to a small “student” TinyBERT. Then, we introduce a new two-stage learning framework for TinyBERT, which performs Transformer distillation at both the pre-training and task-specific learning stages. This framework ensures that TinyBERT can capture the general-domain as well as the task-specific knowledge in BERT. TinyBERT4 with 4 layers is empirically effective and achieves more than 96.8% the performance of its teacher BERT-Base on GLUE benchmark, while being 7.5x smaller and 9.4x faster on inference. TinyBERT4 is also significantly better than 4-layer state-of-the-art baselines on BERT distillation, with only ~28% parameters and ~31% inference time of them. Moreover, TinyBERT6 with 6 layers performs on-par with its teacher BERT-Base.",
+    "authors": [
+     {
+      "authorId": "39706649",
+      "name": "Xiaoqi Jiao"
+     },
+     {
+      "authorId": "1384668226",
+      "name": "Yi-Chun Yin"
+     },
+     {
+      "authorId": "50812138",
+      "name": "Li-Feng Shang"
+     },
+     {
+      "authorId": "145820291",
+      "name": "Xin Jiang"
+     },
+     {
+      "authorId": "2117025507",
+      "name": "Xiao Chen"
+     },
+     {
+      "authorId": "2111818678",
+      "name": "Linlin Li"
+     },
+     {
+      "authorId": "49451193",
+      "name": "F. Wang"
+     },
+     {
+      "authorId": "1688015",
+      "name": "Qun Liu"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2020.findings-emnlp.372",
+     "ArXiv": "1909.10351",
+     "CorpusId": 202719327,
+     "DBLP": "journals/corr/abs-1909-10351",
+     "DOI": "10.48550/arXiv.1909.10351",
+     "MAG": "3105966348"
+    },
+    "matchScore": 210.39389,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1909.10351, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "HYBRID",
+     "url": "https://www.aclweb.org/anthology/2020.findings-emnlp.372.pdf"
+    },
+    "paperId": "0cbf97173391b0430140117027edcaf1a37968c7",
+    "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+    "venue": "Findings",
+    "year": 2019
+   }
+  ]
+ }
+}

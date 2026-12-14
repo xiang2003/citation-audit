@@ -1,0 +1,3262 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Improving Question Answering with External Knowledge",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 1819050,
+   "db_response_time_ms": 473,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Improving Question Answering with External Knowledge) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Improving Question Answering with External Knowledge"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Improving Question Answering with External Knowledge&per_page=5",
+    "x_new_oql": "get works with (Improving Question Answering with External Knowledge) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(QA)": [
+      6
+     ],
+     "(i.e.,": [
+      66,
+      108
+     ],
+     "12.8%,": [
+      137
+     ],
+     "13.0%,": [
+      135
+     ],
+     "8.1%,": [
+      134
+     ],
+     "ARC-Challenge,": [
+      110
+     ],
+     "ARC-Easy,": [
+      109
+     ],
+     "As": [
+      79,
+      179
+     ],
+     "Experiments": [
+      100
+     ],
+     "In": [
+      30
+     ],
+     "OpenBookQA)": [
+      112
+     ],
+     "QA": [
+      82,
+      106,
+      155
+     ],
+     "QA,": [
+      192
+     ],
+     "QA.": [
+      48
+     ],
+     "The": [
+      49
+     ],
+     "We": [
+      0
+     ],
+     "While": [
+      139
+     ],
+     "Wikipedia)": [
+      67
+     ],
+     "Wikipedia,": [
+      149
+     ],
+     "a": [
+      169
+     ],
+     "absolute": [
+      127
+     ],
+     "accuracy": [
+      130
+     ],
+     "added": [
+      166
+     ],
+     "additional": [
+      96,
+      154
+     ],
+     "ambiguous": [
+      71
+     ],
+     "amount": [
+      90
+     ],
+     "an": [
+      63
+     ],
+     "and": [
+      21,
+      76,
+      111,
+      136,
+      198
+     ],
+     "answer": [
+      77
+     ],
+     "answering": [
+      5
+     ],
+     "appending": [
+      95
+     ],
+     "area.": [
+      212
+     ],
+     "areas": [
+      10
+     ],
+     "as": [
+      12
+     ],
+     "background": [
+      19
+     ],
+     "both": [
+      17
+     ],
+     "broad": [
+      18
+     ],
+     "by": [
+      94
+     ],
+     "challenging": [
+      103
+     ],
+     "comparison": [
+      120
+     ],
+     "concepts": [
+      72
+     ],
+     "consistent": [
+      142
+     ],
+     "corpus": [
+      56
+     ],
+     "corpus.": [
+      29
+     ],
+     "cover": [
+      69
+     ],
+     "data": [
+      93
+     ],
+     "data.": [
+      178
+     ],
+     "degrades": [
+      163
+     ],
+     "demonstrate": [
+      113
+     ],
+     "developments": [
+      209
+     ],
+     "difficulty": [
+      173
+     ],
+     "discussion": [
+      199
+     ],
+     "effective": [
+      37
+     ],
+     "effectiveness": [
+      115
+     ],
+     "employing": [
+      153
+     ],
+     "enriches": [
+      51
+     ],
+     "exhibit": [
+      168
+     ],
+     "exploiting": [
+      40,
+      186
+     ],
+     "explore": [
+      34
+     ],
+     "exposed": [
+      202
+     ],
+     "external": [
+      44,
+      188
+     ],
+     "extracted": [
+      61
+     ],
+     "facts": [
+      23
+     ],
+     "find": [
+      151
+     ],
+     "first": [
+      50,
+      183
+     ],
+     "focus": [
+      1
+     ],
+     "for": [
+      39,
+      46,
+      190
+     ],
+     "from": [
+      24,
+      62,
+      148
+     ],
+     "further": [
+      208
+     ],
+     "gains": [
+      128,
+      143
+     ],
+     "given": [
+      26
+     ],
+     "helpful:": [
+      161
+     ],
+     "higher": [
+      170
+     ],
+     "hope": [
+      194
+     ],
+     "in": [
+      8,
+      73,
+      80,
+      119,
+      129,
+      210
+     ],
+     "in-domain": [
+      97
+     ],
+     "increases": [
+      88
+     ],
+     "instances": [
+      157,
+      167
+     ],
+     "instances.": [
+      99
+     ],
+     "introduce": [
+      146
+     ],
+     "is": [
+      158
+     ],
+     "knowledge": [
+      20,
+      45,
+      147,
+      189
+     ],
+     "level": [
+      171
+     ],
+     "light": [
+      206
+     ],
+     "limitations": [
+      203
+     ],
+     "may": [
+      204
+     ],
+     "method": [
+      86
+     ],
+     "methods": [
+      38
+     ],
+     "methods,": [
+      196
+     ],
+     "methods:": [
+      118
+     ],
+     "multiple-choice": [
+      3,
+      104
+     ],
+     "not": [
+      159
+     ],
+     "observations,": [
+      197
+     ],
+     "observe": [
+      141
+     ],
+     "obtain": [
+      126
+     ],
+     "of": [
+      43,
+      91,
+      116,
+      131,
+      172,
+      181,
+      200
+     ],
+     "on": [
+      2,
+      101,
+      185,
+      207
+     ],
+     "one": [
+      180
+     ],
+     "open-domain": [
+      64
+     ],
+     "options.": [
+      78
+     ],
+     "original": [
+      53,
+      176
+     ],
+     "other": [
+      81
+     ],
+     "our": [
+      117,
+      195
+     ],
+     "performance": [
+      162
+     ],
+     "potentially": [
+      70
+     ],
+     "previous": [
+      123
+     ],
+     "question": [
+      4,
+      75
+     ],
+     "reference": [
+      28,
+      55
+     ],
+     "relevant": [
+      58
+     ],
+     "require": [
+      16
+     ],
+     "research,": [
+      83
+     ],
+     "resource": [
+      65
+     ],
+     "respectively.": [
+      138
+     ],
+     "science": [
+      105
+     ],
+     "science,": [
+      13
+     ],
+     "second": [
+      85
+     ],
+     "shed": [
+      205
+     ],
+     "simple": [
+      35
+     ],
+     "simply": [
+      87
+     ],
+     "snippets": [
+      60
+     ],
+     "sources": [
+      42
+     ],
+     "state-of-the-art,": [
+      124
+     ],
+     "studies": [
+      184
+     ],
+     "subject": [
+      9
+     ],
+     "subject-area": [
+      27,
+      47,
+      54,
+      98,
+      191
+     ],
+     "such": [
+      11
+     ],
+     "tasks": [
+      7,
+      107
+     ],
+     "text": [
+      59
+     ],
+     "than": [
+      174
+     ],
+     "that": [
+      68,
+      152
+     ],
+     "the": [
+      22,
+      25,
+      52,
+      74,
+      84,
+      89,
+      114,
+      122,
+      165,
+      175,
+      182,
+      201,
+      211
+     ],
+     "this": [
+      31
+     ],
+     "three": [
+      102
+     ],
+     "to": [
+      121,
+      133
+     ],
+     "training": [
+      92,
+      156,
+      177
+     ],
+     "two": [
+      41
+     ],
+     "uniformly": [
+      160
+     ],
+     "unstructured": [
+      187
+     ],
+     "up": [
+      132
+     ],
+     "we": [
+      15,
+      33,
+      125,
+      140,
+      145,
+      150,
+      193
+     ],
+     "when": [
+      144,
+      164
+     ],
+     "where": [
+      14
+     ],
+     "with": [
+      57
+     ],
+     "work,": [
+      32
+     ],
+     "yet": [
+      36
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ],
+        "raw_affiliation_string": "University of Illinois at Urbana-Champaign, Champaign, IL, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoman Pan",
+       "id": "https://openalex.org/A5022703491",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "id": "https://openalex.org/I157725225",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ],
+        "ror": "https://ror.org/047426m28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana-Champaign, Champaign, IL, USA"
+      ],
+      "raw_author_name": "Xiaoman Pan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University, Ithaca, NY, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Kai Sun",
+       "id": "https://openalex.org/A5053739372",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2281-5051"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2281-5051",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University, Ithaca, NY, USA"
+      ],
+      "raw_author_name": "Kai Sun",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Tencent AI Lab, Bellevue, WA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Dian Yu",
+       "id": "https://openalex.org/A5101834699",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8583-8931"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8583-8931",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab, Bellevue, WA, USA"
+      ],
+      "raw_author_name": "Dian Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Tencent AI Lab, Bellevue, WA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Jianshu Chen",
+       "id": "https://openalex.org/A5088339142",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8216-2756"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8216-2756",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab, Bellevue, WA, USA"
+      ],
+      "raw_author_name": "Jianshu Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ],
+        "raw_affiliation_string": "University of Illinois at Urbana-Champaign, Champaign, IL, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Heng Ji",
+       "id": "https://openalex.org/A5103178893",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7954-7994"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7954-7994",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "id": "https://openalex.org/I157725225",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ],
+        "ror": "https://ror.org/047426m28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana-Champaign, Champaign, IL, USA"
+      ],
+      "raw_author_name": "Heng Ji",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205783295"
+        ],
+        "raw_affiliation_string": "Cornell University, Ithaca, NY, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Claire Cardie",
+       "id": "https://openalex.org/A5070511738",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2061-6094"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2061-6094",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Cornell University",
+        "id": "https://openalex.org/I205783295",
+        "lineage": [
+         "https://openalex.org/I205783295"
+        ],
+        "ror": "https://ror.org/05bnh6r87",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Cornell University, Ithaca, NY, USA"
+      ],
+      "raw_author_name": "Claire Cardie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Tencent AI Lab, Bellevue, WA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Dong Yu",
+       "id": "https://openalex.org/A5034476404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0520-6844"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0520-6844",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tencent AI Lab, Bellevue, WA, USA"
+      ],
+      "raw_author_name": "Dong Yu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/d19-5804",
+    "id": "https://openalex.org/W3046423960",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/d19-5804",
+     "id": "doi:10.18653/v1/d19-5804",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/d19-5804",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/D19-5804.pdf",
+     "raw_source_name": "Proceedings of the 2nd Workshop on Machine Reading for Question Answering",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Workshop on Machine Reading for Question Answering (MRQA)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407105893",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Improving Subject-Area Question Answering with External Knowledge"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162868743"
+        ],
+        "raw_affiliation_string": "College of Intelligence and Computing, Tianjin University, Tianjin, China"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "State Key Laboratory of Communication Content Cognition, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Peiyun Wu",
+       "id": "https://openalex.org/A5037093361",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tianjin University",
+        "id": "https://openalex.org/I162868743",
+        "lineage": [
+         "https://openalex.org/I162868743"
+        ],
+        "ror": "https://ror.org/012tb2g32",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "College of Intelligence and Computing, Tianjin University, Tianjin, China",
+       "State Key Laboratory of Communication Content Cognition, Beijing, China"
+      ],
+      "raw_author_name": "Peiyun Wu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I162868743"
+        ],
+        "raw_affiliation_string": "College of Intelligence and Computing, Tianjin University, Tianjin, China"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "State Key Laboratory of Communication Content Cognition, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaowang Zhang",
+       "id": "https://openalex.org/A5030524599",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3931-3886"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3931-3886",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tianjin University",
+        "id": "https://openalex.org/I162868743",
+        "lineage": [
+         "https://openalex.org/I162868743"
+        ],
+        "ror": "https://ror.org/012tb2g32",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "College of Intelligence and Computing, Tianjin University, Tianjin, China",
+       "State Key Laboratory of Communication Content Cognition, Beijing, China"
+      ],
+      "raw_author_name": "Xiaowang Zhang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/978-981-16-1964-9_18",
+    "id": "https://openalex.org/W3158232458",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/978-981-16-1964-9_18",
+     "id": "doi:10.1007/978-981-16-1964-9_18",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/978-981-16-1964-9_18",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Communications in Computer and Information Science",
+     "raw_type": "book-chapter",
+     "source": {
+      "display_name": "Communications in computer and information science",
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Science+Business Media",
+      "id": "https://openalex.org/S2764900261",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1865-0929",
+       "1865-0937"
+      ],
+      "issn_l": "1865-0929",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "book series"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Improving Question Answering over Knowledge Base with External Linguistic Knowledge"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NLI)": [
+      3
+     ],
+     "(NLP)": [
+      11
+     ],
+     "Inference": [
+      2
+     ],
+     "Language": [
+      1,
+      9
+     ],
+     "NLI": [
+      20,
+      93,
+      112,
+      136,
+      169,
+      179
+     ],
+     "Natural": [
+      0,
+      8
+     ],
+     "Our": [
+      171
+     ],
+     "Present": [
+      35
+     ],
+     "Processing": [
+      10
+     ],
+     "SciTail": [
+      182
+     ],
+     "Surprisingly,": [
+      69
+     ],
+     "The": [
+      19
+     ],
+     "To": [
+      118
+     ],
+     "We": [
+      143
+     ],
+     "While": [
+      95
+     ],
+     "a": [
+      55,
+      66,
+      79,
+      123
+     ],
+     "achieves": [
+      173
+     ],
+     "address": [
+      119
+     ],
+     "and": [
+      16,
+      154,
+      158
+     ],
+     "answering.": [
+      18
+     ],
+     "applications": [
+      12
+     ],
+     "applying": [
+      148
+     ],
+     "approaches": [
+      36
+     ],
+     "are": [
+      97
+     ],
+     "artificial": [
+      83
+     ],
+     "attention": [
+      25,
+      90
+     ],
+     "based": [
+      74,
+      156
+     ],
+     "bases": [
+      101
+     ],
+     "been": [
+      115
+     ],
+     "central": [
+      80
+     ],
+     "challenging": [
+      33
+     ],
+     "classify": [
+      53
+     ],
+     "close": [
+      174
+     ],
+     "combination": [
+      124
+     ],
+     "contain": [
+      103
+     ],
+     "contradicts,": [
+      59
+     ],
+     "dataset.": [
+      185
+     ],
+     "datasets.": [
+      34
+     ],
+     "discuss": [
+      159
+     ],
+     "domain.": [
+      142
+     ],
+     "due": [
+      26
+     ],
+     "entails,": [
+      58
+     ],
+     "explored.": [
+      117
+     ],
+     "external": [
+      129,
+      164
+     ],
+     "focus": [
+      41
+     ],
+     "for": [
+      111,
+      178
+     ],
+     "fundamental": [
+      5
+     ],
+     "gained": [
+      23
+     ],
+     "given": [
+      56,
+      67
+     ],
+     "graph,": [
+      153
+     ],
+     "harness": [
+      128
+     ],
+     "has": [
+      22,
+      86,
+      113
+     ],
+     "hypothesis.": [
+      68
+     ],
+     "implications": [
+      161
+     ],
+     "improve": [
+      132
+     ],
+     "in": [
+      50,
+      82,
+      138
+     ],
+     "including": [
+      13
+     ],
+     "information": [
+      49
+     ],
+     "information,": [
+      108
+     ],
+     "intelligence": [
+      84
+     ],
+     "is": [
+      4,
+      61
+     ],
+     "knowledge": [
+      77,
+      100,
+      130,
+      165
+     ],
+     "large": [
+      31
+     ],
+     "largely": [
+      40
+     ],
+     "learning-based": [
+      43
+     ],
+     "many": [
+      7,
+      98
+     ],
+     "methods": [
+      44,
+      73
+     ],
+     "model": [
+      172
+     ],
+     "models;": [
+      157
+     ],
+     "much": [
+      89
+     ],
+     "neutral": [
+      62
+     ],
+     "not": [
+      87,
+      114
+     ],
+     "of": [
+      30,
+      72,
+      106,
+      125,
+      147,
+      162
+     ],
+     "on": [
+      42,
+      75,
+      134,
+      151,
+      180
+     ],
+     "only": [
+      47
+     ],
+     "open": [
+      99
+     ],
+     "or": [
+      60
+     ],
+     "order": [
+      51
+     ],
+     "our": [
+      149
+     ],
+     "performance": [
+      133,
+      177
+     ],
+     "premise": [
+      57
+     ],
+     "present": [
+      122,
+      144
+     ],
+     "problem": [
+      21,
+      39,
+      137
+     ],
+     "problem.": [
+      94,
+      170
+     ],
+     "question": [
+      17
+     ],
+     "questions": [
+      141,
+      184
+     ],
+     "reasoning": [
+      107
+     ],
+     "received": [
+      88
+     ],
+     "release": [
+      29
+     ],
+     "respect": [
+      64
+     ],
+     "results": [
+      146
+     ],
+     "scale,": [
+      32
+     ],
+     "science": [
+      140,
+      183
+     ],
+     "search": [
+      15
+     ],
+     "semantic": [
+      14
+     ],
+     "significant": [
+      24
+     ],
+     "solve": [
+      167
+     ],
+     "state-of-the-art": [
+      176
+     ],
+     "structured": [
+      76
+     ],
+     "techniques": [
+      126,
+      150
+     ],
+     "text,": [
+      152
+     ],
+     "text-and-graph": [
+      155
+     ],
+     "textual": [
+      48
+     ],
+     "that": [
+      45,
+      102,
+      127
+     ],
+     "the": [
+      28,
+      38,
+      70,
+      92,
+      135,
+      139,
+      145,
+      160,
+      168,
+      181
+     ],
+     "their": [
+      109
+     ],
+     "there": [
+      96
+     ],
+     "this,": [
+      120
+     ],
+     "to": [
+      6,
+      27,
+      37,
+      52,
+      65,
+      131,
+      166,
+      175
+     ],
+     "topic": [
+      81
+     ],
+     "types": [
+      105
+     ],
+     "use": [
+      46,
+      71,
+      110
+     ],
+     "using": [
+      163
+     ],
+     "various": [
+      104
+     ],
+     "vis-a-vis": [
+      91
+     ],
+     "we": [
+      121
+     ],
+     "well": [
+      116
+     ],
+     "whether": [
+      54
+     ],
+     "with": [
+      63
+     ],
+     "–": [
+      78,
+      85
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ],
+        "raw_affiliation_string": "University of Illinois at Urbana-Champaign"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoyan Wang",
+       "id": "https://openalex.org/A5100381772",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7997-8025"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7997-8025",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "id": "https://openalex.org/I157725225",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ],
+        "ror": "https://ror.org/047426m28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana-Champaign"
+      ],
+      "raw_author_name": "Xiaoyan Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Pavan Kapanipathi",
+       "id": "https://openalex.org/A5003720552",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0494-3279"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0494-3279",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Pavan Kapanipathi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ryan Musa",
+       "id": "https://openalex.org/A5086070288",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Ryan Musa",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Mo Yu",
+       "id": "https://openalex.org/A5101583277",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0949-6113"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0949-6113",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Mo Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Kartik Talamadupula",
+       "id": "https://openalex.org/A5060691179",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4628-3785"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4628-3785",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Kartik Talamadupula",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ibrahim Abdelaziz",
+       "id": "https://openalex.org/A5031546123",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1449-5115"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1449-5115",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Ibrahim Abdelaziz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Maria Chang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Maria Chang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Achille Fokoue",
+       "id": "https://openalex.org/A5062643837",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1137-1344"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1137-1344",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Achille Fokoue",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Bassem Makni",
+       "id": "https://openalex.org/A5035662829",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Bassem Makni",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Nicholas Mattei",
+       "id": "https://openalex.org/A5025297787",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3569-4335"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3569-4335",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Nicholas Mattei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Michael Witbrock",
+       "id": "https://openalex.org/A5057995059",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7554-0971"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7554-0971",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Michael Witbrock",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1609/aaai.v33i01.33017208",
+    "id": "https://openalex.org/W2963895422",
+    "primary_location": {
+     "doi": "https://doi.org/10.1609/aaai.v33i01.33017208",
+     "id": "doi:10.1609/aaai.v33i01.33017208",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1609/aaai.v33i01.33017208",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "host_organization": "https://openalex.org/P4310320058",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320058"
+      ],
+      "host_organization_lineage_names": [
+       "Association for the Advancement of Artificial Intelligence"
+      ],
+      "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+      "id": "https://openalex.org/S4210191458",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2159-5399",
+       "2374-3468"
+      ],
+      "issn_l": "2159-5399",
+      "listed_in": [
+       "jufo-2",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Improving Natural Language Inference Using External Knowledge in the Science Questions Domain"
+   },
+   {
+    "abstract_inverted_index": {
+     "(KEAG),": [
+      57
+     ],
+     "Answer": [
+      55
+     ],
+     "Commonsense": [
+      0
+     ],
+     "Different": [
+      15
+     ],
+     "During": [
+      82
+     ],
+     "Generator": [
+      56
+     ],
+     "In": [
+      45
+     ],
+     "KEAG": [
+      88,
+      140
+     ],
+     "Knowledge-Enriched": [
+      54
+     ],
+     "QA": [
+      8
+     ],
+     "QA,": [
+      21
+     ],
+     "The": [
+      129
+     ],
+     "This": [
+      104
+     ],
+     "a": [
+      7,
+      25,
+      40,
+      50,
+      63
+     ],
+     "able": [
+      60
+     ],
+     "adaptively": [
+      89
+     ],
+     "aggregating": [
+      69
+     ],
+     "all": [
+      72
+     ],
+     "allows": [
+      105
+     ],
+     "an": [
+      127
+     ],
+     "and": [
+      1,
+      68,
+      80,
+      96,
+      148
+     ],
+     "answer": [
+      11,
+      65,
+      86,
+      136,
+      142
+     ],
+     "answer.": [
+      128
+     ],
+     "answers": [
+      35
+     ],
+     "available:": [
+      76
+     ],
+     "background": [
+      2
+     ],
+     "benchmark": [
+      134
+     ],
+     "but": [
+      121
+     ],
+     "by": [
+      66
+     ],
+     "challenging": [
+      27
+     ],
+     "compose": [
+      62
+     ],
+     "confirming": [
+      152
+     ],
+     "context.": [
+      44
+     ],
+     "demonstrates": [
+      138
+     ],
+     "determines": [
+      90
+     ],
+     "effectiveness": [
+      154
+     ],
+     "empirical": [
+      130
+     ],
+     "evidence": [
+      70
+     ],
+     "existing": [
+      17,
+      149
+     ],
+     "explicitly": [
+      115
+     ],
+     "exploit": [
+      109
+     ],
+     "exploiting": [
+      67
+     ],
+     "external": [
+      31,
+      110
+     ],
+     "fact": [
+      98
+     ],
+     "focus": [
+      23
+     ],
+     "for": [
+      6,
+      39,
+      125
+     ],
+     "four": [
+      73
+     ],
+     "from": [
+      16,
+      71,
+      99
+     ],
+     "generate": [
+      34
+     ],
+     "generating": [
+      126
+     ],
+     "generation": [
+      137
+     ],
+     "generation,": [
+      87
+     ],
+     "given": [
+      41,
+      119
+     ],
+     "improves": [
+      141
+     ],
+     "in": [
+      36,
+      117,
+      155
+     ],
+     "information": [
+      74
+     ],
+     "is": [
+      4,
+      59,
+      102,
+      113,
+      123
+     ],
+     "its": [
+      153
+     ],
+     "knowledge": [
+      3,
+      32,
+      95,
+      101,
+      111,
+      147
+     ],
+     "knowledge-aware": [
+      20,
+      150
+     ],
+     "knowledge.": [
+      81,
+      157
+     ],
+     "language": [
+      38
+     ],
+     "leveraging": [
+      30,
+      156
+     ],
+     "many": [
+      12
+     ],
+     "model": [
+      9,
+      107
+     ],
+     "model,": [
+      53
+     ],
+     "models": [
+      145
+     ],
+     "models,": [
+      151
+     ],
+     "more": [
+      26
+     ],
+     "natural": [
+      37,
+      64
+     ],
+     "neural": [
+      52
+     ],
+     "new": [
+      51
+     ],
+     "nontrivial": [
+      13
+     ],
+     "not": [
+      114
+     ],
+     "of": [
+      29,
+      85,
+      135
+     ],
+     "on": [
+      19,
+      24,
+      132
+     ],
+     "over": [
+      144
+     ],
+     "paper,": [
+      47
+     ],
+     "passage,": [
+      78
+     ],
+     "process": [
+      84
+     ],
+     "propose": [
+      49
+     ],
+     "public": [
+      133
+     ],
+     "quality": [
+      143
+     ],
+     "question": [
+      42
+     ],
+     "question,": [
+      77
+     ],
+     "questions.": [
+      14
+     ],
+     "relevant": [
+      124
+     ],
+     "required": [
+      5
+     ],
+     "sources": [
+      75
+     ],
+     "stated": [
+      116
+     ],
+     "study": [
+      131
+     ],
+     "symbolic": [
+      94
+     ],
+     "task": [
+      28
+     ],
+     "text,": [
+      120
+     ],
+     "that": [
+      112,
+      122,
+      139
+     ],
+     "the": [
+      83,
+      100,
+      106,
+      118
+     ],
+     "this": [
+      46
+     ],
+     "to": [
+      10,
+      33,
+      61,
+      92,
+      108
+     ],
+     "useful.": [
+      103
+     ],
+     "utilize": [
+      93
+     ],
+     "vocabulary": [
+      79
+     ],
+     "we": [
+      22,
+      48
+     ],
+     "when": [
+      91
+     ],
+     "which": [
+      58,
+      97
+     ],
+     "with": [
+      43
+     ],
+     "without": [
+      146
+     ],
+     "work": [
+      18
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Bin Bi",
+       "id": "https://openalex.org/A5081108106",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2207-9146"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2207-9146",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Bin Bi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Chen Wu",
+       "id": "https://openalex.org/A5100707376",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6709-9496"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6709-9496",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Chen Wu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Ming Yan",
+       "id": "https://openalex.org/A5079627710",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5762-395X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5762-395X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Ming Yan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Wang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Wei Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Jiangnan Xia",
+       "id": "https://openalex.org/A5039331684",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-1733-4201"
+       ],
+       "orcid": "https://orcid.org/0009-0006-1733-4201",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Jiangnan Xia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Chenliang Li",
+       "id": "https://openalex.org/A5100734069",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3144-6374"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3144-6374",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Chenliang Li",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/d19-1255",
+    "id": "https://openalex.org/W2970782003",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/d19-1255",
+     "id": "doi:10.18653/v1/d19-1255",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/d19-1255",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/D19-1255.pdf",
+     "raw_source_name": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Incorporating External Knowledge into Machine Reading for Generative Question Answering"
+   },
+   {
+    "abstract_inverted_index": {
+     "(VQA)": [
+      3
+     ],
+     "14,000": [
+      107
+     ],
+     "AI": [
+      27
+     ],
+     "Answering": [
+      2
+     ],
+     "However,": [
+      32
+     ],
+     "In": [
+      64
+     ],
+     "OK-VQA,": [
+      81
+     ],
+     "Our": [
+      101,
+      131
+     ],
+     "Question": [
+      1
+     ],
+     "VQA": [
+      34,
+      123,
+      137,
+      148
+     ],
+     "Visual": [
+      0
+     ],
+     "We": [
+      115,
+      150
+     ],
+     "a": [
+      23,
+      78
+     ],
+     "address": [
+      68
+     ],
+     "analysis": [
+      132
+     ],
+     "and": [
+      18,
+      20,
+      48,
+      76,
+      142
+     ],
+     "answer": [
+      90
+     ],
+     "answer.": [
+      114
+     ],
+     "answering": [
+      75
+     ],
+     "are": [
+      38
+     ],
+     "as": [
+      22,
+      43
+     ],
+     "attributes,": [
+      47
+     ],
+     "avenues": [
+      161
+     ],
+     "benchmark,": [
+      79
+     ],
+     "benchmarks": [
+      35
+     ],
+     "beyond": [
+      58
+     ],
+     "called": [
+      80
+     ],
+     "compared": [
+      144
+     ],
+     "content": [
+      85
+     ],
+     "counting,": [
+      45
+     ],
+     "dataset": [
+      103,
+      154
+     ],
+     "datasets.": [
+      149
+     ],
+     "date": [
+      37
+     ],
+     "degrades": [
+      125
+     ],
+     "detection": [
+      50
+     ],
+     "difficult,": [
+      141
+     ],
+     "diverse,": [
+      140
+     ],
+     "do": [
+      52
+     ],
+     "domain.": [
+      166
+     ],
+     "drastically": [
+      126
+     ],
+     "enables": [
+      155
+     ],
+     "encouraging": [
+      93
+     ],
+     "external": [
+      98,
+      111
+     ],
+     "focused": [
+      39
+     ],
+     "for": [
+      25,
+      162
+     ],
+     "form": [
+      7
+     ],
+     "hope": [
+      151
+     ],
+     "ideal": [
+      6
+     ],
+     "image": [
+      84
+     ],
+     "image.": [
+      63
+     ],
+     "in": [
+      4,
+      12,
+      61,
+      127,
+      164
+     ],
+     "includes": [
+      104
+     ],
+     "is": [
+      60,
+      86,
+      139
+     ],
+     "its": [
+      5
+     ],
+     "joint": [
+      14
+     ],
+     "knowledge": [
+      57,
+      99,
+      112
+     ],
+     "knowledge-based": [
+      72,
+      136,
+      147
+     ],
+     "language": [
+      19
+     ],
+     "large": [
+      143
+     ],
+     "lets": [
+      8
+     ],
+     "methods": [
+      94
+     ],
+     "models": [
+      124
+     ],
+     "more": [
+      105
+     ],
+     "most": [
+      33
+     ],
+     "new": [
+      102,
+      129,
+      160
+     ],
+     "not": [
+      53,
+      87
+     ],
+     "object": [
+      49
+     ],
+     "of": [
+      16,
+      29,
+      71,
+      120
+     ],
+     "on": [
+      40,
+      97
+     ],
+     "open": [
+      158
+     ],
+     "or": [
+      56
+     ],
+     "our": [
+      135
+     ],
+     "paper,": [
+      66
+     ],
+     "performance": [
+      119
+     ],
+     "previous": [
+      146
+     ],
+     "provide": [
+      77
+     ],
+     "proxy": [
+      24
+     ],
+     "question": [
+      74
+     ],
+     "questions": [
+      41,
+      108
+     ],
+     "questions,": [
+      92
+     ],
+     "reasoning": [
+      11,
+      55
+     ],
+     "rely": [
+      96
+     ],
+     "require": [
+      54,
+      110
+     ],
+     "research": [
+      163
+     ],
+     "researchers": [
+      156
+     ],
+     "resources.": [
+      100
+     ],
+     "scene": [
+      30
+     ],
+     "serves": [
+      21
+     ],
+     "setting.": [
+      130
+     ],
+     "show": [
+      116
+     ],
+     "shows": [
+      133
+     ],
+     "simple": [
+      44
+     ],
+     "space": [
+      15
+     ],
+     "state-of-the-art": [
+      122
+     ],
+     "study": [
+      10
+     ],
+     "such": [
+      42
+     ],
+     "sufficient": [
+      88
+     ],
+     "task": [
+      28,
+      70,
+      138
+     ],
+     "than": [
+      106
+     ],
+     "that": [
+      51,
+      95,
+      109,
+      117,
+      134,
+      152
+     ],
+     "the": [
+      13,
+      26,
+      62,
+      69,
+      83,
+      91,
+      118,
+      121
+     ],
+     "this": [
+      65,
+      128,
+      153,
+      165
+     ],
+     "to": [
+      36,
+      89,
+      113,
+      145,
+      157
+     ],
+     "understanding.": [
+      31
+     ],
+     "up": [
+      159
+     ],
+     "us": [
+      9
+     ],
+     "vision": [
+      17
+     ],
+     "visual": [
+      46,
+      73
+     ],
+     "we": [
+      67
+     ],
+     "what": [
+      59
+     ],
+     "where": [
+      82
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon Univ"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University"
+       }
+      ],
+      "author": {
+       "display_name": "Kenneth Marino",
+       "id": "https://openalex.org/A5049334187",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Carnegie Mellon Univ",
+       "Carnegie Mellon University"
+      ],
+      "raw_author_name": "Kenneth Marino",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for Artificial Intelligence"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "PRIOR @ Allen Institute for AI"
+       }
+      ],
+      "author": {
+       "display_name": "Mohammad Rastegari",
+       "id": "https://openalex.org/A5056246621",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9606-3687"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9606-3687",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for Artificial Intelligence",
+       "PRIOR @ Allen Institute for AI"
+      ],
+      "raw_author_name": "Mohammad Rastegari",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701",
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Univ. of Washington, Allen Institute for Artificial Intelligence"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "PRIOR @ Allen Institute for AI"
+       }
+      ],
+      "author": {
+       "display_name": "Ali Farhadi",
+       "id": "https://openalex.org/A5101576595",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7249-2380"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7249-2380",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Univ. of Washington, Allen Institute for Artificial Intelligence",
+       "University of Washington",
+       "PRIOR @ Allen Institute for AI"
+      ],
+      "raw_author_name": "Ali Farhadi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "PRIOR @ Allen Institute for AI"
+       }
+      ],
+      "author": {
+       "display_name": "Roozbeh Mottaghi",
+       "id": "https://openalex.org/A5070375939",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Allen Institute for AI",
+       "PRIOR @ Allen Institute for AI"
+      ],
+      "raw_author_name": "Roozbeh Mottaghi",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/cvpr.2019.00331",
+    "id": "https://openalex.org/W2947312908",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/cvpr.2019.00331",
+     "id": "doi:10.1109/cvpr.2019.00331",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/cvpr.2019.00331",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210176548",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1063-6919",
+       "2332-564X",
+       "2575-7075"
+      ],
+      "issn_l": "1063-6919",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "OK-VQA: A Visual Question Answering Benchmark Requiring External Knowledge"
+   }
+  ]
+ }
+}

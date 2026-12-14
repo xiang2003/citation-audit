@@ -1,0 +1,472 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.18653/v1/p19-1162",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 12,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.18653/v1/p19-1162",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.18653/v1/p19-1162"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.18653%2Fv1%2Fp19-1162",
+    "x_new_oql": "get works where DOI is https://doi.org/10.18653/v1/p19-1162"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(Relative": [
+      99
+     ],
+     "(WEAT).": [
+      40
+     ],
+     "Association": [
+      38
+     ],
+     "Bias,": [
+      102
+     ],
+     "Embedding": [
+      37
+     ],
+     "In": [
+      74
+     ],
+     "Language": [
+      12
+     ],
+     "Most": [
+      22
+     ],
+     "NLP": [
+      72
+     ],
+     "Natural": [
+      11
+     ],
+     "Negative": [
+      100
+     ],
+     "Our": [
+      97
+     ],
+     "Processing": [
+      13
+     ],
+     "RNSB)": [
+      103
+     ],
+     "Sentiment": [
+      101
+     ],
+     "Test": [
+      39
+     ],
+     "We": [
+      123
+     ],
+     "While": [
+      41
+     ],
+     "Word": [
+      0,
+      36
+     ],
+     "a": [
+      5,
+      79
+     ],
+     "across": [
+      87
+     ],
+     "an": [
+      60
+     ],
+     "analysis": [
+      132
+     ],
+     "and": [
+      82,
+      128
+     ],
+     "applications.": [
+      73
+     ],
+     "approaches": [
+      23,
+      43
+     ],
+     "associated": [
+      114
+     ],
+     "based": [
+      32
+     ],
+     "bias": [
+      135
+     ],
+     "bias.": [
+      96
+     ],
+     "biases": [
+      27,
+      50
+     ],
+     "biases.": [
+      21
+     ],
+     "cause": [
+      68
+     ],
+     "community,": [
+      14
+     ],
+     "could": [
+      67
+     ],
+     "demographic": [
+      20,
+      116
+     ],
+     "discrimination": [
+      69,
+      86
+     ],
+     "downstream": [
+      71
+     ],
+     "embedding": [
+      1,
+      53,
+      95
+     ],
+     "embeddings": [
+      66,
+      108
+     ],
+     "embeddings.": [
+      138
+     ],
+     "enable": [
+      130
+     ],
+     "evaluate": [
+      25
+     ],
+     "evaluating": [
+      85
+     ],
+     "fail": [
+      57
+     ],
+     "fairness": [
+      105
+     ],
+     "for": [
+      63,
+      84
+     ],
+     "framework": [
+      81,
+      127
+     ],
+     "from": [
+      18,
+      119
+     ],
+     "gained": [
+      4
+     ],
+     "geometric": [
+      46
+     ],
+     "great": [
+      45
+     ],
+     "groups": [
+      89
+     ],
+     "groups.": [
+      122
+     ],
+     "have": [
+      3
+     ],
+     "how": [
+      64
+     ],
+     "however,": [
+      15
+     ],
+     "identity": [
+      117
+     ],
+     "in": [
+      9,
+      51,
+      70,
+      106,
+      136
+     ],
+     "insights": [
+      47
+     ],
+     "interpretable": [
+      61
+     ],
+     "into": [
+      48,
+      133
+     ],
+     "like": [
+      34
+     ],
+     "lot": [
+      6
+     ],
+     "meaning": [
+      62
+     ],
+     "measures": [
+      104
+     ],
+     "metric": [
+      83,
+      98,
+      129
+     ],
+     "metrics": [
+      33
+     ],
+     "models": [
+      2
+     ],
+     "negative": [
+      112
+     ],
+     "of": [
+      7
+     ],
+     "offer": [
+      44,
+      59
+     ],
+     "on": [
+      29
+     ],
+     "our": [
+      126
+     ],
+     "present": [
+      78
+     ],
+     "protected": [
+      88,
+      121
+     ],
+     "relative": [
+      111
+     ],
+     "rely": [
+      28
+     ],
+     "respect": [
+      91
+     ],
+     "sentiment": [
+      113
+     ],
+     "show": [
+      124
+     ],
+     "space": [
+      31
+     ],
+     "space,": [
+      55
+     ],
+     "suffer": [
+      17
+     ],
+     "terms": [
+      118
+     ],
+     "that": [
+      125
+     ],
+     "the": [
+      10,
+      35,
+      52,
+      65,
+      110,
+      134
+     ],
+     "their": [
+      93
+     ],
+     "these": [
+      26,
+      42
+     ],
+     "they": [
+      16,
+      56
+     ],
+     "this": [
+      75
+     ],
+     "to": [
+      24,
+      58,
+      92
+     ],
+     "traction": [
+      8
+     ],
+     "transparent": [
+      80
+     ],
+     "unintended": [
+      19,
+      49
+     ],
+     "useful": [
+      131
+     ],
+     "various": [
+      120
+     ],
+     "vector": [
+      30,
+      54
+     ],
+     "via": [
+      109
+     ],
+     "we": [
+      77
+     ],
+     "with": [
+      90,
+      115
+     ],
+     "word": [
+      94,
+      107,
+      137
+     ],
+     "work,": [
+      76
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Chris Sweeney",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Chris Sweeney",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Maryam Najafian",
+       "id": "https://openalex.org/A5112035956",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-0438-7737"
+       ],
+       "orcid": "https://orcid.org/0009-0005-0438-7737",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Maryam Najafian",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/p19-1162",
+    "id": "https://openalex.org/W2952929029",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/p19-1162",
+     "id": "doi:10.18653/v1/p19-1162",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/p19-1162",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "A Transparent Framework for Evaluating Unintended Demographic Bias in Word Embeddings"
+   }
+  ]
+ }
+}

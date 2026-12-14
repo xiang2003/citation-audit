@@ -1,0 +1,65 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Parameter-efficient fine-tuning of large language models using semantic knowledge tuning"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large Language Models (LLMs) are gaining significant popularity in recent years for specialized tasks using prompts due to their low computational cost. Standard methods like prefix tuning utilize special, modifiable tokens that lack semantic meaning and require extensive training for best performance, often falling short. In this context, we propose a novel method called Semantic Knowledge Tuning (SK-Tuning) for prompt and prefix tuning that employs meaningful words instead of random tokens. This method involves using a fixed LLM to understand and process the semantic content of the prompt through zero-shot capabilities. Following this, it integrates the processed prompt with the input text to improve the model’s performance on particular tasks. Our experimental results show that SK-Tuning exhibits faster training times, fewer parameters, and superior performance on tasks such as text classification and understanding compared to other tuning methods. This approach offers a promising method for optimizing the efficiency and effectiveness of LLMs in processing language tasks.",
+    "authors": [
+     {
+      "authorId": "1585247906",
+      "name": "Nusrat Jahan Prottasha"
+     },
+     {
+      "authorId": "2282541076",
+      "name": "Asif Mahmud"
+     },
+     {
+      "authorId": "2130033356",
+      "name": "Md. Shohanur Islam Sobuj"
+     },
+     {
+      "authorId": "2282541490",
+      "name": "Prakash Bhat"
+     },
+     {
+      "authorId": "2106259718",
+      "name": "Md. Kowsher"
+     },
+     {
+      "authorId": "2235080",
+      "name": "Niloofar Yousefi"
+     },
+     {
+      "authorId": "2986738",
+      "name": "O. Garibay"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2410.08598",
+     "CorpusId": 273323811,
+     "DBLP": "journals/corr/abs-2410-08598",
+     "DOI": "10.1038/s41598-024-75599-4",
+     "PubMed": "39730415",
+     "PubMedCentral": "11681215"
+    },
+    "matchScore": 239.4277,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.08598, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBY",
+     "status": "GOLD",
+     "url": "https://www.nature.com/articles/s41598-024-75599-4.pdf"
+    },
+    "paperId": "7613e3b52b5a66f0e229320d1b632a22883a3583",
+    "title": "Parameter-efficient fine-tuning of large language models using semantic knowledge tuning",
+    "venue": "Scientific Reports",
+    "year": 2024
+   }
+  ]
+ }
+}

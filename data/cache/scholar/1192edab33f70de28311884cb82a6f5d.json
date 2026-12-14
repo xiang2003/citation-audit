@@ -1,0 +1,239 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Syntactic Structure Analysis for Detecting Hallucinations in Language Models Robert Brown",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.66669/cineforum.v66is8.2127",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "X-\tMAV: Cross-Modal Attention Verification for Detecting and Correcting Visual Hallucinations in Vision-Language Models"
+     ]
+    },
+    {
+     "DOI": "10.70675/8820bcc0za273z4d55zbaabz98f8b5af7d7e",
+     "abstract": "<jats:title>Hallucinations dans les grands modèles linguistiques : analyse et cadres modulaires pour leur mitigation</jats:title>\n                <jats:p xml:lang=\"fr\">Les grands modèles de langage ont démontré des capacités remarquables dans les domaines de la compréhension et de la génération du langage naturel, voire dans l'utilisation d'outils. Cependant, ils souffrent d'hallucinations, un phénomène qui consiste pour le modèle à générer des résultats qui ne reposent ni sur la vérité, ni sur le contexte, ni sur le sens. Dans cette thèse, nous soutenons qu'il ne s'agit pas d'erreurs de prédiction accidentelles, mais plutôt de manifestations de déficiences plus profondes en matière de représentation et de raisonnement. Nous montrons que les modèles actuels basés sur des transformateurs s'appuient implicitement sur un \" mécanisme de raisonnement uniforme \" dans lequel tous les tokens sont traités de manière symétrique par la fonction objective, les opérateurs logiques ne bénéficient d'aucun statut privilégié sur le plan sémantique et le modèle est censé interpréter et raisonner sur des entrées arbitrairement complexes en un seul passage. Nous démontrons, grâce à notre analyse théorique et à des expériences empiriques contrôlées, que cette hypothèse est irréaliste et conduit à des échecs persistants et prévisibles, même dans les systèmes de pointe. Nous adaptons un cadre hybride sémantique-probabiliste fondé sur la logique formelle et la théorie de la représentation du discours (DRT). Nous instancions ce cadre via la méthode dollarLambdadollar, dans laquelle nous corrigeons la distribution de sortie du modèle afin d'imposer un comportement sémantique correcte en présence d'un opérateur logique. Nous menons des expériences sur trois tâches distinctes, la réponse à des questions binaires, la recherche de connaissances masquées et l'inférence en langage naturel, afin de démontrer l'efficacité de ce cadre. Nous présentons également un cadre appelé extbf{Co-Coreli}, qui est une architecture modulaire agentique pour l'instruction collaborative dans un environnement physique en grille (CoCoBots). Nous décomposons l'interaction en plusieurs composants, à savoir l'analyse syntaxique, l'ancrage, la clarification, la mémoire et l'exécution, au lieu de nous appuyer sur une génération de sortie monolithique de bout en bout. Pour les instructions sous-spécifiées, nous produisons des représentations sémantiques avec des lacunes explicites qui déclenchent à leur tour des questions de clarification. Nous montrons que cette conception permet d'obtenir un comportement plus interprétable, plus fiable et plus robuste lorsqu'elle est confrontée à des entrées corrompues ou sous-spécifiées. Nous effectuons une évaluation approfondie d'une série de tâches dans ce cadre afin de démontrer l'efficacité de cette conception et de montrer que la décomposition modulaire améliore la fiabilité par rapport aux grands modèles monolithiques. Une autre contribution du cadre Co-Coreli c'est le développement d'une \" mémoire externe abstraite \", qui préconise l'utilisation de schémas paramétrés capturant des modèles structurels réutilisables plutôt que le stockage de compétences statiques et entièrement instanciées. La transférabilité de cette conception de mémoire est également testée en l'adaptant à un autre environnement d'appel d'API ToolBench. Des systèmes antérieurs tels que Voyager ont démontré que la mémoire améliore les performances. Nous nous concentrons sur la question de savoir si notre emph{mémoire externe abstraite} peut être transférée d'un domaine à l'autre. Ma thèse présente une perspective unifiée selon laquelle les hallucinations proviennent de lacunes structurelles dans la représentation du sens linguistique par le modèle. Les tentatives d'atténuation nécessitent une décomposition fondamentale, sémantique et architecturale du processus d'inférence du modèle plutôt que des corrections ad hoc ou une simple mise à l'échelle. Nous utilisons la sémantique formelle et la conception modulaire agentique pour des systèmes plus fiables, interprétables et fidèles sur le plan linguistique.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "id": [
+          {
+           "asserted-by": "publisher",
+           "id": "https://ror.org/01ahyrz84",
+           "id-type": "ROR"
+          }
+         ],
+         "name": "Université de Toulouse (EPE ; 2025-...)"
+        }
+       ],
+       "family": "Bhar",
+       "given": "Swarnadeep",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Hallucinations in large language models : an analysis and modular frameworks for their mitigation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.6225235",
+     "abstract": "<jats:p>The significant contributions of Large Language Models (LLMs) have influenced various domains. For example, in the legal field, LLMs providing help in tasks such as contract review and legal question answering. Even with these advancements, LLMs frequently produce hallucinations. Answers seem fluent but incorrect or unsupported outputs, which pose severe risks in high stakes domains like law. In order to overcome this critical limitation, our study introduces LEGALscore, a new hallucination detection method specifically adapted for legal applications. LEGALscore combines multiple internal model signals, including logit entropy, window entropy, law perplexity, and standard perplexity, to accurately detect and help mitigating hallucinated content in LLM outputs. Our experiments used the CUAD-QA dataset and diverse models such as LLaMA-3, Qwen, and Mistral to indicate the effectiveness and robustness of our proposed approach. The results show that LEGALscore significantly provide precise detection capabilities. Therefor it can enhance trustworthiness and reliability in AI-assisted legal decision-making systems. This research not only advances theoretical understanding of LLM uncertainty signals but also provides practical frameworks for safer application of AI into the legal domain.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Dang",
+       "given": "Anh",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Tran",
+       "given": "Vu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Le Minh",
+       "given": "Nguyen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Detecting and Understanding Hallucinations in Legal Language Models: A Multi-Method Study of Uncertainty and Internal Signals"
+     ]
+    },
+    {
+     "DOI": "10.1109/icetes68504.2026.11518602",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Al-Ahliyya Amman University,Department of Data Science and AI,Amman,Jordan"
+        }
+       ],
+       "family": "Alhawarat",
+       "given": "Mohammad",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "2026 1st International Conference on Emerging Technologies and Engineering Systems (ICETES)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        7
+       ]
+      ]
+     },
+     "title": [
+      "Detecting Hallucinations in Arabic Large Language Models Using Automatic Fact-Verification Signals"
+     ]
+    },
+    {
+     "DOI": "10.1038/s41586-024-07421-0",
+     "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Large language model (LLM) systems, such as ChatGPT\n                    <jats:sup>1</jats:sup>\n                    or Gemini\n                    <jats:sup>2</jats:sup>\n                    , can show impressive reasoning and question-answering capabilities but often ‘hallucinate’ false outputs and unsubstantiated answers\n                    <jats:sup>3,4</jats:sup>\n                    . Answering unreliably or without the necessary information prevents adoption in diverse fields, with problems including fabrication of legal precedents\n                    <jats:sup>5</jats:sup>\n                    or untrue facts in news articles\n                    <jats:sup>6</jats:sup>\n                    and even posing a risk to human life in medical domains such as radiology\n                    <jats:sup>7</jats:sup>\n                    . Encouraging truthfulness through supervision or reinforcement has been only partially successful\n                    <jats:sup>8</jats:sup>\n                    . Researchers need a general method for detecting hallucinations in LLMs that works even with new and unseen questions to which humans might not know the answer. Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations. Our method addresses the fact that one idea can be expressed in many ways by computing uncertainty at the level of meaning rather than specific sequences of words. Our method works across datasets and tasks without a priori knowledge of the task, requires no task-specific data and robustly generalizes to new tasks not seen before. By detecting when a prompt is likely to produce a confabulation, our method helps users understand when they must take extra care with LLMs and opens up new possibilities for using LLMs that are otherwise prevented by their unreliability.\n                  </jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9185-6415",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Farquhar",
+       "given": "Sebastian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Kossen",
+       "given": "Jannik",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Kuhn",
+       "given": "Lorenz",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2733-2078",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gal",
+       "given": "Yarin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Nature"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        19
+       ]
+      ]
+     },
+     "title": [
+      "Detecting hallucinations in large language models using semantic entropy"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 11812792
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

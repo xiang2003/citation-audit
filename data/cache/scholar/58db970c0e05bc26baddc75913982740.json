@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Compressing Visual-linguistic Model via Knowledge Distillation"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Despite exciting progress in pre-training for visual-linguistic (VL) representations, very few aspire to a small VL model. In this paper, we study knowledge distillation (KD) to effectively compress a transformer based large VL model into a small VL model. The major challenge arises from the inconsistent regional visual tokens extracted from different detectors of Teacher and Student, resulting in the misalignment of hidden representations and attention distributions. To address the problem, we retrain and adapt the Teacher by using the same region proposals from Student’s detector while the features are from Teacher’s own object detector. With aligned network inputs, the adapted Teacher is capable of transferring the knowledge through the intermediate representations. Specifically, we use the mean square error loss to mimic the attention distribution inside the transformer block, and present a token-wise noise contrastive loss to align the hidden state by contrasting with negative representations stored in a sample queue. To this end, we show that our proposed distillation significantly improves the performance of small VL models on image captioning and visual question answering tasks. It reaches 120.8 in CIDEr score on COCO captioning, an improvement of 5.1 over its non-distilled counterpart; and an accuracy of 69.8 on VQA 2.0, a 0.8 gain from the baseline. Our extensive experiments and ablations confirm the effectiveness of VL distillation in both pre-training and fine-tuning stages.",
+    "authors": [
+     {
+      "authorId": "2113601486",
+      "name": "Zhi-Yuan Fang"
+     },
+     {
+      "authorId": "2110257737",
+      "name": "Jianfeng Wang"
+     },
+     {
+      "authorId": "2148941781",
+      "name": "Xiaowei Hu"
+     },
+     {
+      "authorId": "29957038",
+      "name": "Li-Juan Wang"
+     },
+     {
+      "authorId": "1784500",
+      "name": "Ye-Zhou Yang"
+     },
+     {
+      "authorId": "2145253136",
+      "name": "Zi-Cheng Liu"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2104.02096",
+     "CorpusId": 233033712,
+     "DBLP": "conf/iccv/FangW0WY021",
+     "DOI": "10.1109/ICCV48922.2021.00146"
+    },
+    "matchScore": 221.49124,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2104.02096, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "CLOSED",
+     "url": ""
+    },
+    "paperId": "889c9c37634766b3543424ac6955811f83f260e0",
+    "title": "Compressing Visual-linguistic Model via Knowledge Distillation",
+    "venue": "IEEE International Conference on Computer Vision",
+    "year": 2021
+   }
+  ]
+ }
+}

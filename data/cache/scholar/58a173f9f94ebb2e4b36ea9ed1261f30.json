@@ -1,0 +1,227 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Training Data Analysis for Detecting Hallucinations in Language Models David Black",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.66669/cineforum.v66is8.2127",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "X-\tMAV: Cross-Modal Attention Verification for Detecting and Correcting Visual Hallucinations in Vision-Language Models"
+     ]
+    },
+    {
+     "DOI": "10.31276/ict.2025.0092",
+     "container-title": [
+      "Ministry of Science and Technology, Vietnam"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        5
+       ]
+      ]
+     },
+     "title": [
+      "Probing the hidden memory: Detecting training data inclusion in language models"
+     ]
+    },
+    {
+     "DOI": "10.1109/access.2026.3704057",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-1802-4725",
+       "affiliation": [
+        {
+         "name": "Google Cloud, Google LLC, Sunnyvale, CA, USA"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Messenger",
+       "given": "Glen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "IEEE Access"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Detecting Safety Training Modification in Language Models via Activation Analysis"
+     ]
+    },
+    {
+     "DOI": "10.47772/ijriss.2026.100900924",
+     "abstract": "<jats:p>Large language models (LLMs) and vision-language models (VLMs) produce fluent statements that neither the evidence nor the image supports, and most users encounter them through hosted application programming interfaces (APIs) that expose only text. This structured narrative review of work published between 2016 and 2025 asks what evidence each hallucination detection method needs and how much of it a typical user can obtain. Literature was drawn from six databases using documented search strings and explicit inclusion and exclusion criteria. We organize detectors by the access and evidence they require: white-box methods using model-internal signals, grey-box methods using token probabilities, black-box methods using generated text alone (sampling-based consistency, self-verification and LLM-as-judge), and methods that add retrieval against external sources. We compare these families on access, reported performance, computational cost, limitations and applicability, and review benchmarks, natural language inference (NLI) judges, VLM-specific detection and mitigation, CLIP as a visual signal whose errors may be partly independent of the VLM’s, and false-premise questions as a failure case. Headline figures are quoted from the original studies and are not comparable across studies. The comparison indicates that internal-signal and retrieval methods are strong only where their resources exist; that sampling-based consistency scored by an entailment model is the most portable option for black-box users, although direct evidence of its relative accuracy is limited; and that consistency is not correctness, since errors repeated on every sample, including those induced by leading questions, go undetected. We close with findings, practical recommendations and open problems: transfer to images, claim-level explanations, calibration of combined scores, evaluation of complete tools, and benchmarks for leading questions.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Department of CSE (Artificial Intelligence and Machine Learning), East Point College of Engineering and Technology, Karnataka"
+        },
+        {
+         "name": "India"
+        }
+       ],
+       "family": "C",
+       "given": "Prof. Emilin Shyni",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Department of CSE (Artificial Intelligence and Machine Learning), East Point College of Engineering and Technology, Karnataka"
+        },
+        {
+         "name": "India"
+        }
+       ],
+       "family": "Maru",
+       "given": "Tanishka",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Department of CSE (Artificial Intelligence and Machine Learning), East Point College of Engineering and Technology, Karnataka"
+        },
+        {
+         "name": "India"
+        }
+       ],
+       "family": "S",
+       "given": "Unnathi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Department of CSE (Artificial Intelligence and Machine Learning), East Point College of Engineering and Technology, Karnataka"
+        },
+        {
+         "name": "India"
+        }
+       ],
+       "family": "Pragathi",
+       "given": "D",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "International Journal of Research and Innovation in Social Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Detecting Hallucinations in Large Language and Vision-Language Models: A Review of Black-Box Detection Approaches"
+     ]
+    },
+    {
+     "DOI": "10.70675/8820bcc0za273z4d55zbaabz98f8b5af7d7e",
+     "abstract": "<jats:title>Hallucinations dans les grands modèles linguistiques : analyse et cadres modulaires pour leur mitigation</jats:title>\n                <jats:p xml:lang=\"fr\">Les grands modèles de langage ont démontré des capacités remarquables dans les domaines de la compréhension et de la génération du langage naturel, voire dans l'utilisation d'outils. Cependant, ils souffrent d'hallucinations, un phénomène qui consiste pour le modèle à générer des résultats qui ne reposent ni sur la vérité, ni sur le contexte, ni sur le sens. Dans cette thèse, nous soutenons qu'il ne s'agit pas d'erreurs de prédiction accidentelles, mais plutôt de manifestations de déficiences plus profondes en matière de représentation et de raisonnement. Nous montrons que les modèles actuels basés sur des transformateurs s'appuient implicitement sur un \" mécanisme de raisonnement uniforme \" dans lequel tous les tokens sont traités de manière symétrique par la fonction objective, les opérateurs logiques ne bénéficient d'aucun statut privilégié sur le plan sémantique et le modèle est censé interpréter et raisonner sur des entrées arbitrairement complexes en un seul passage. Nous démontrons, grâce à notre analyse théorique et à des expériences empiriques contrôlées, que cette hypothèse est irréaliste et conduit à des échecs persistants et prévisibles, même dans les systèmes de pointe. Nous adaptons un cadre hybride sémantique-probabiliste fondé sur la logique formelle et la théorie de la représentation du discours (DRT). Nous instancions ce cadre via la méthode dollarLambdadollar, dans laquelle nous corrigeons la distribution de sortie du modèle afin d'imposer un comportement sémantique correcte en présence d'un opérateur logique. Nous menons des expériences sur trois tâches distinctes, la réponse à des questions binaires, la recherche de connaissances masquées et l'inférence en langage naturel, afin de démontrer l'efficacité de ce cadre. Nous présentons également un cadre appelé extbf{Co-Coreli}, qui est une architecture modulaire agentique pour l'instruction collaborative dans un environnement physique en grille (CoCoBots). Nous décomposons l'interaction en plusieurs composants, à savoir l'analyse syntaxique, l'ancrage, la clarification, la mémoire et l'exécution, au lieu de nous appuyer sur une génération de sortie monolithique de bout en bout. Pour les instructions sous-spécifiées, nous produisons des représentations sémantiques avec des lacunes explicites qui déclenchent à leur tour des questions de clarification. Nous montrons que cette conception permet d'obtenir un comportement plus interprétable, plus fiable et plus robuste lorsqu'elle est confrontée à des entrées corrompues ou sous-spécifiées. Nous effectuons une évaluation approfondie d'une série de tâches dans ce cadre afin de démontrer l'efficacité de cette conception et de montrer que la décomposition modulaire améliore la fiabilité par rapport aux grands modèles monolithiques. Une autre contribution du cadre Co-Coreli c'est le développement d'une \" mémoire externe abstraite \", qui préconise l'utilisation de schémas paramétrés capturant des modèles structurels réutilisables plutôt que le stockage de compétences statiques et entièrement instanciées. La transférabilité de cette conception de mémoire est également testée en l'adaptant à un autre environnement d'appel d'API ToolBench. Des systèmes antérieurs tels que Voyager ont démontré que la mémoire améliore les performances. Nous nous concentrons sur la question de savoir si notre emph{mémoire externe abstraite} peut être transférée d'un domaine à l'autre. Ma thèse présente une perspective unifiée selon laquelle les hallucinations proviennent de lacunes structurelles dans la représentation du sens linguistique par le modèle. Les tentatives d'atténuation nécessitent une décomposition fondamentale, sémantique et architecturale du processus d'inférence du modèle plutôt que des corrections ad hoc ou une simple mise à l'échelle. Nous utilisons la sémantique formelle et la conception modulaire agentique pour des systèmes plus fiables, interprétables et fidèles sur le plan linguistique.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "id": [
+          {
+           "asserted-by": "publisher",
+           "id": "https://ror.org/01ahyrz84",
+           "id-type": "ROR"
+          }
+         ],
+         "name": "Université de Toulouse (EPE ; 2025-...)"
+        }
+       ],
+       "family": "Bhar",
+       "given": "Swarnadeep",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Hallucinations in large language models : an analysis and modular frameworks for their mitigation"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 13145746
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

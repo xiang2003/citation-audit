@@ -1,0 +1,296 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Detecting hallucinations in large language models using semantic entropy Sebastian Farquhar",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1038/s41586-024-07421-0",
+     "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Large language model (LLM) systems, such as ChatGPT\n                    <jats:sup>1</jats:sup>\n                    or Gemini\n                    <jats:sup>2</jats:sup>\n                    , can show impressive reasoning and question-answering capabilities but often ‘hallucinate’ false outputs and unsubstantiated answers\n                    <jats:sup>3,4</jats:sup>\n                    . Answering unreliably or without the necessary information prevents adoption in diverse fields, with problems including fabrication of legal precedents\n                    <jats:sup>5</jats:sup>\n                    or untrue facts in news articles\n                    <jats:sup>6</jats:sup>\n                    and even posing a risk to human life in medical domains such as radiology\n                    <jats:sup>7</jats:sup>\n                    . Encouraging truthfulness through supervision or reinforcement has been only partially successful\n                    <jats:sup>8</jats:sup>\n                    . Researchers need a general method for detecting hallucinations in LLMs that works even with new and unseen questions to which humans might not know the answer. Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations. Our method addresses the fact that one idea can be expressed in many ways by computing uncertainty at the level of meaning rather than specific sequences of words. Our method works across datasets and tasks without a priori knowledge of the task, requires no task-specific data and robustly generalizes to new tasks not seen before. By detecting when a prompt is likely to produce a confabulation, our method helps users understand when they must take extra care with LLMs and opens up new possibilities for using LLMs that are otherwise prevented by their unreliability.\n                  </jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9185-6415",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Farquhar",
+       "given": "Sebastian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Kossen",
+       "given": "Jannik",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Kuhn",
+       "given": "Lorenz",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2733-2078",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gal",
+       "given": "Yarin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Nature"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        19
+       ]
+      ]
+     },
+     "title": [
+      "Detecting hallucinations in large language models using semantic entropy"
+     ]
+    },
+    {
+     "DOI": "10.20944/preprints202503.1735.v1",
+     "abstract": "<jats:p>Determining whether a piece of text was used to pretrain a large language model (LLM) is a critical challenge in understanding model behavior and ensuring data privacy. In this paper, I propose a novel Semantic Echo Analysis approach to detect pretraining text usage by analyzing the LLM’s output for semantic and stylistic \"echoes\" of the input text. My method is manual, requiring no access to the model’s internals, and leverages statistical and linguistic analysis to identify overfamiliarity in the LLM’s responses. I compare my approach to existing methods like membership inference attacks, watermarking, and text memorization detection, highlighting its unique focus on semantic patterns. A detailed experimental evaluation, theoretical analysis, and practical insights demonstrate the feasibility of my method for academic and ethical applications, such as data privacy audits and intellectual property protection.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-6736-7812",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gosar",
+       "given": "Parth",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "Detecting Pretraining Text Usage in Large Language Models Using Semantic Echo Analysis"
+     ]
+    },
+    {
+     "DOI": "10.1109/icetes68504.2026.11518602",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Al-Ahliyya Amman University,Department of Data Science and AI,Amman,Jordan"
+        }
+       ],
+       "family": "Alhawarat",
+       "given": "Mohammad",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "2026 1st International Conference on Emerging Technologies and Engineering Systems (ICETES)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        7
+       ]
+      ]
+     },
+     "title": [
+      "Detecting Hallucinations in Arabic Large Language Models Using Automatic Fact-Verification Signals"
+     ]
+    },
+    {
+     "DOI": "10.1145/3767308.3835345",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-1782-6433",
+       "affiliation": [
+        {
+         "name": "School of Information and Intelligent Science, Donghua University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Song",
+       "given": "Jiale",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8484-9989",
+       "affiliation": [
+        {
+         "name": "School of Information and Intelligent Science, Donghua University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Luo",
+       "given": "Jiaxin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7594-2241",
+       "affiliation": [
+        {
+         "name": "School of Information and Intelligent Science, Donghua University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Tang",
+       "given": "Xue-song",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9672-6161",
+       "affiliation": [
+        {
+         "name": "School of Information and Intelligent Science, Donghua University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Hao",
+       "given": "Kuangrong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0381-4360",
+       "affiliation": [
+        {
+         "name": "School of Information and Intelligent Science, Donghua University, Shanghai, China"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Zhao",
+       "given": "Mingbo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 34th ACM International Conference on Multimedia"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        9
+       ]
+      ]
+     },
+     "title": [
+      "Segmentation-Based Attention Entropy: Detecting and Mitigating Object Hallucinations in Large Vision-Language Models"
+     ]
+    },
+    {
+     "DOI": "10.33140/eoa.01.02.10",
+     "abstract": "<jats:p>The proliferation of media channels as a result of the information age has ushered in a new era of communication and access to information. However, this increased accessibility has also opened up new avenues for propaganda and the manipulation of public opinion. With the recent release of OpenAI's artificial intelligence chatbot, ChatGPT, users and the media are increasingly discovering and reporting on its range of novel capabilities. The most notable of these, such as answering technical questions, stem from its ability to perform advanced natural language processing and text generation. In this paper, we aim to assess the feasibility of using the underlying technology behind ChatGPT, Large Language Models (LLMs), to detect features of propaganda in news articles. The features we consider leverage the work of Martino et al., who define a list of 18 distinct propaganda techniques. For example, they outline the 'straw man' technique, which refers to the use of 'refuting an argument that was not presented' [1]. Based on these techniques, we develop a refined prompt that is coupled with news articles from Russia Today (RT), a prominent state-controlled news network, and from the labelled SemEval-2020 Task 11 dataset [2]. The prompt and article content are then sent to OpenAI’s gpt-3.5-turbo model to determine which propaganda techniques are present and to make a final judgement on whether the article is propaganda or not. We then qualitatively analyse a subset of the resulting output to determine whether LLMs can be used effectively in this way. With the results of the study, we aim to uncover whether such technologies show promise in detecting propaganda, and what sort of prompts lead to the most useful output. This has the potential to be useful for media consumers, for example, who could use our prompts to detect signs of propaganda in the articles they read.</jats:p>",
+     "container-title": [
+      "Engineering: Open Access"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        13
+       ]
+      ]
+     },
+     "title": [
+      "Detecting Propaganda in News Articles Using Large Language Models"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 360428
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

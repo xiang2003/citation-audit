@@ -1,0 +1,60 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "DEMETR: Diagnosing Evaluation Metrics for Translation"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "While machine translation evaluation metrics based on string overlap (e.g., BLEU) have their limitations, their computations are transparent: the BLEU score assigned to a particular candidate translation can be traced back to the presence or absence of certain words. The operations of newer learned metrics (e.g., BLEURT, COMET), which leverage pretrained language models to achieve higher correlations with human quality judgments than BLEU, are opaque in comparison. In this paper, we shed light on the behavior of these learned metrics by creating DEMETR, a diagnostic dataset with 31K English examples (translated from 10 source languages) for evaluating the sensitivity of MT evaluation metrics to 35 different linguistic perturbations spanning semantic, syntactic, and morphological error categories. All perturbations were carefully designed to form minimal pairs with the actual translation (i.e., differ in only one aspect). We find that learned metrics perform substantially better than string-based metrics on DEMETR. Additionally, learned metrics differ in their sensitivity to various phenomena (e.g., BERTScore is sensitive to untranslated words but relatively insensitive to gender manipulation, while COMET is much more sensitive to word repetition than to aspectual changes). We publicly release DEMETR to spur more informed future development of machine translation evaluation metrics",
+    "authors": [
+     {
+      "authorId": "37796923",
+      "name": "Marzena Karpinska"
+     },
+     {
+      "authorId": "2542809029",
+      "name": "N. Raj"
+     },
+     {
+      "authorId": "1972292021",
+      "name": "Katherine Thai"
+     },
+     {
+      "authorId": "8280888",
+      "name": "Yixiao Song"
+     },
+     {
+      "authorId": "2110760579",
+      "name": "Ankita Gupta"
+     },
+     {
+      "authorId": "2136562",
+      "name": "M. Iyyer"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2022.emnlp-main.649",
+     "ArXiv": "2210.13746",
+     "CorpusId": 253107799,
+     "DBLP": "journals/corr/abs-2210-13746",
+     "DOI": "10.48550/arXiv.2210.13746"
+    },
+    "matchScore": 192.54515,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.13746, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/2210.13746"
+    },
+    "paperId": "9443a623d6e0d423adb9c61b5d225f0077f38767",
+    "title": "DEMETR: Diagnosing Evaluation Metrics for Translation",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2022
+   }
+  ]
+ }
+}

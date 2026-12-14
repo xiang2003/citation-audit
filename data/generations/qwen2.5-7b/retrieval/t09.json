@@ -1,0 +1,101 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t09",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 479,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3760
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R1": {
+        "authors": [
+          "Yang Liu",
+          "Mirella Lapata"
+        ],
+        "key": "R1",
+        "title": "Text Summarization with Pretrained Encoders",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2019
+      },
+      "R16": {
+        "authors": [
+          "Yixin Zhang"
+        ],
+        "key": "R16",
+        "title": "Survey on abstractive text summarization using pretraining models and their developments",
+        "venue": "Applied and Computational Engineering",
+        "year": 2023
+      },
+      "R3": {
+        "authors": [
+          "Shuming Ma",
+          "Li Dong",
+          "Shaohan Huang",
+          "Dongdong Zhang",
+          "Alexandre F. V. Muzio",
+          "Saksham Singhal"
+        ],
+        "key": "R3",
+        "title": "DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders",
+        "venue": "arXiv",
+        "year": 2021
+      },
+      "R8": {
+        "authors": [
+          "Andrew Hoang",
+          "Antoine Bosselut",
+          "Aslı Çelikyılmaz",
+          "Yejin Choi"
+        ],
+        "key": "R8",
+        "title": "Efficient Adaptation of Pretrained Transformers for Abstractive Summarization",
+        "venue": "arXiv",
+        "year": 2019
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R1",
+          "R3",
+          "R8",
+          "R16"
+        ],
+        "text": "Several studies have explored the use of pretrained encoders for abstractive text summarization, including [R1, R3, R8, R16]. [R1] introduced Text Summarization with Pretrained Encoders, demonstrating the effectiveness of pretrained encoders in this task. [R3] proposed DeltaLM, which augments pretrained multilingual encoders with a decoder for abstractive summarization, showing improvements in this area. [R8] further explored efficient adaptation of pretrained transformers for abstractive summarization, proposing source embeddings and domain-adaptive training. [R16] provides a comprehensive survey of BERT-based pre-training models for abstractive summaries, highlighting their advancements and challenges."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "f4be1aaa9bedbb5e209f576f342832e14d05ef37f821bd1c0267161c7c97a268",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Several studies have explored the use of pretrained encoders for abstractive text summarization, including [R1, R3, R8, R16]. [R1] introduced Text Summarization with Pretrained Encoders, demonstrating the effectiveness of pretrained encoders in this task. [R3] proposed DeltaLM, which augments pretrained multilingual encoders with a decoder for abstractive summarization, showing improvements in this area. [R8] further explored efficient adaptation of pretrained transformers for abstractive summarization, proposing source embeddings and domain-adaptive training. [R16] provides a comprehensive survey of BERT-based pre-training models for abstractive summaries, highlighting their advancements and challenges.\", \"cites\": [\"R1\", \"R3\", \"R8\", \"R16\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R1\", \"title\": \"Text Summarization with Pretrained Encoders\", \"authors\": [\"Yang Liu\", \"Mirella Lapata\"], \"year\": 2019, \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"},\n    {\"key\": \"R3\", \"title\": \"DeltaLM: Encoder-Decoder Pre-training for Language Generation and Translation by Augmenting Pretrained Multilingual Encoders\", \"authors\": [\"Shuming Ma\", \"Li Dong\", \"Shaohan Huang\", \"Dongdong Zhang\", \"Alexandre F. V. Muzio\", \"Saksham Singhal\"], \"year\": 2021, \"venue\": \"arXiv\"},\n    {\"key\": \"R8\", \"title\": \"Efficient Adaptation of Pretrained Transformers for Abstractive Summarization\", \"authors\": [\"Andrew Hoang\", \"Antoine Bosselut\", \"Aslı Çelikyılmaz\", \"Yejin Choi\"], \"year\": 2019, \"venue\": \"arXiv\"},\n    {\"key\": \"R16\", \"title\": \"Survey on abstractive text summarization using pretraining models and their developments\", \"authors\": [\"Yixin Zhang\"], \"year\": 2023, \"venue\": \"Applied and Computational Engineering\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "abstractive text summarization with pretrained encoders",
+  "topic_id": "t09"
+}

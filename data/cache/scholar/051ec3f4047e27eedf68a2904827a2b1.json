@@ -1,0 +1,3270 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Faithful Reasoning in Large Language Models",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 110152,
+   "db_response_time_ms": 229,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Faithful Reasoning in Large Language Models) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Faithful Reasoning in Large Language Models"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Faithful Reasoning in Large Language Models&per_page=5",
+    "x_new_oql": "get works with (Faithful Reasoning in Large Language Models) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(LMs)": [
+      5
+     ],
+     "Although": [
+      0
+     ],
+     "LMs": [
+      47
+     ],
+     "LMs,": [
+      87
+     ],
+     "Our": [
+      70,
+      101
+     ],
+     "This": [
+      23
+     ],
+     "To": [
+      40
+     ],
+     "We": [
+      118
+     ],
+     "a": [
+      17,
+      57,
+      97,
+      105
+     ],
+     "accuracy,": [
+      140
+     ],
+     "address": [
+      41
+     ],
+     "an": [
+      25
+     ],
+     "and": [
+      30,
+      91,
+      129,
+      141
+     ],
+     "answer": [
+      139
+     ],
+     "answers": [
+      11
+     ],
+     "approach": [
+      71
+     ],
+     "are": [
+      12,
+      37
+     ],
+     "baselines": [
+      136
+     ],
+     "be": [
+      49,
+      150
+     ],
+     "beam": [
+      106
+     ],
+     "by": [
+      73,
+      152
+     ],
+     "call": [
+      19
+     ],
+     "calls": [
+      83
+     ],
+     "can": [
+      48,
+      149
+     ],
+     "capabilities,": [
+      9
+     ],
+     "carries": [
+      103
+     ],
+     "causal": [
+      60
+     ],
+     "chaining": [
+      74
+     ],
+     "checked": [
+      151
+     ],
+     "compromises": [
+      31
+     ],
+     "contemporary": [
+      1
+     ],
+     "deduction": [
+      128
+     ],
+     "degree": [
+      27
+     ],
+     "demonstrate": [
+      6,
+      119
+     ],
+     "each": [
+      79
+     ],
+     "effectiveness": [
+      121
+     ],
+     "entails": [
+      24
+     ],
+     "especially": [
+      33
+     ],
+     "faithful": [
+      53
+     ],
+     "final": [
+      138
+     ],
+     "fine-tuned": [
+      86
+     ],
+     "for": [
+      89,
+      93
+     ],
+     "from": [
+      82
+     ],
+     "generates": [
+      142
+     ],
+     "how": [
+      46
+     ],
+     "humanly": [
+      143
+     ],
+     "impressive": [
+      7
+     ],
+     "improve": [
+      115
+     ],
+     "inference,": [
+      94
+     ],
+     "inherently": [
+      38
+     ],
+     "interpretable": [
+      144
+     ],
+     "it": [
+      134
+     ],
+     "language": [
+      3
+     ],
+     "large": [
+      2
+     ],
+     "limitations,": [
+      43
+     ],
+     "logical": [
+      65,
+      127
+     ],
+     "made": [
+      50
+     ],
+     "method": [
+      102
+     ],
+     "mirrors": [
+      62
+     ],
+     "model": [
+      124
+     ],
+     "model.": [
+      22
+     ],
+     "models": [
+      4
+     ],
+     "multi-step": [
+      54,
+      126
+     ],
+     "multi-step.": [
+      39
+     ],
+     "of": [
+      16,
+      28,
+      67,
+      111,
+      122
+     ],
+     "on": [
+      34,
+      125,
+      137
+     ],
+     "one": [
+      88,
+      92
+     ],
+     "opacity": [
+      29
+     ],
+     "our": [
+      123
+     ],
+     "out": [
+      104
+     ],
+     "outperforms": [
+      135
+     ],
+     "perform": [
+      52
+     ],
+     "performance,": [
+      32
+     ],
+     "problem.": [
+      69
+     ],
+     "problems": [
+      35
+     ],
+     "process": [
+      58
+     ],
+     "produce": [
+      96
+     ],
+     "product": [
+      15
+     ],
+     "quality.": [
+      117
+     ],
+     "question-answering": [
+      8
+     ],
+     "question-answering,": [
+      131
+     ],
+     "reasoning": [
+      55,
+      76,
+      99,
+      112,
+      116,
+      145
+     ],
+     "results": [
+      81
+     ],
+     "scientific": [
+      130
+     ],
+     "search": [
+      107
+     ],
+     "selection": [
+      90
+     ],
+     "show": [
+      45
+     ],
+     "showing": [
+      132
+     ],
+     "single": [
+      18
+     ],
+     "space": [
+      110
+     ],
+     "step": [
+      80
+     ],
+     "steps,": [
+      77
+     ],
+     "structure": [
+      61,
+      66
+     ],
+     "that": [
+      36,
+      133
+     ],
+     "the": [
+      14,
+      21,
+      63,
+      68,
+      109,
+      120,
+      153
+     ],
+     "their": [
+      10
+     ],
+     "these": [
+      42
+     ],
+     "through": [
+      108
+     ],
+     "to": [
+      20,
+      51,
+      84,
+      95,
+      114
+     ],
+     "together": [
+      75
+     ],
+     "trace.": [
+      100
+     ],
+     "traces": [
+      113,
+      146
+     ],
+     "two": [
+      85
+     ],
+     "typically": [
+      13
+     ],
+     "underlying": [
+      64
+     ],
+     "unwelcome": [
+      26
+     ],
+     "user.": [
+      154
+     ],
+     "valid": [
+      98
+     ],
+     "validity": [
+      148
+     ],
+     "via": [
+      56
+     ],
+     "we": [
+      44
+     ],
+     "where": [
+      78
+     ],
+     "whose": [
+      59,
+      147
+     ],
+     "works": [
+      72
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Antonia Creswell",
+       "id": "https://openalex.org/A5009239144",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1037-9395"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1037-9395",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Creswell, Antonia",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Murray Shanahan",
+       "id": "https://openalex.org/A5072322524",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5984-2964"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5984-2964",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Shanahan, Murray",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2208.14271",
+    "id": "https://openalex.org/W4293998609",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2208.14271",
+     "id": "pmh:oai:arXiv.org:2208.14271",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2208.14271",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2208.14271",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Faithful Reasoning Using Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(KGs)": [
+      21
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "Extensive": [
+      137
+     ],
+     "FiDeLiS,": [
+      60
+     ],
+     "Graphs": [
+      20
+     ],
+     "However,": [
+      32
+     ],
+     "In": [
+      52,
+      111
+     ],
+     "KG-enhanced": [
+      34
+     ],
+     "KGs": [
+      49
+     ],
+     "KGs.": [
+      78
+     ],
+     "Knowledge": [
+      19
+     ],
+     "LLM": [
+      67,
+      94
+     ],
+     "Language": [
+      1
+     ],
+     "Large": [
+      0
+     ],
+     "Leveraging": [
+      18
+     ],
+     "Models": [
+      2
+     ],
+     "Path-RAG": [
+      116
+     ],
+     "To": [
+      79
+     ],
+     "a": [
+      29,
+      57,
+      88,
+      115,
+      120,
+      144
+     ],
+     "accurately": [
+      43
+     ],
+     "achieve": [
+      80
+     ],
+     "across": [
+      159
+     ],
+     "addition,": [
+      112
+     ],
+     "agent-based,": [
+      39
+     ],
+     "allowing": [
+      92
+     ],
+     "also": [
+      153
+     ],
+     "anchoring": [
+      70
+     ],
+     "and": [
+      46,
+      102,
+      157
+     ],
+     "answers": [
+      71
+     ],
+     "are": [
+      4
+     ],
+     "as": [
+      22,
+      28,
+      143
+     ],
+     "at": [
+      50
+     ],
+     "beam": [
+      85,
+      126
+     ],
+     "benchmarks.": [
+      161
+     ],
+     "but": [
+      152
+     ],
+     "by": [
+      7,
+      69,
+      100,
+      132
+     ],
+     "candidate": [
+      122
+     ],
+     "challenged": [
+      6
+     ],
+     "complex": [
+      15
+     ],
+     "computational": [
+      130
+     ],
+     "costs": [
+      131
+     ],
+     "deducible.": [
+      110
+     ],
+     "deductive": [
+      89
+     ],
+     "designed": [
+      61
+     ],
+     "different": [
+      160
+     ],
+     "difficulties": [
+      41
+     ],
+     "each": [
+      125
+     ],
+     "efficiently": [
+      47
+     ],
+     "either": [
+      36
+     ],
+     "emerged": [
+      27
+     ],
+     "encounter": [
+      40
+     ],
+     "enhance": [
+      154
+     ],
+     "erroneous": [
+      9
+     ],
+     "especially": [
+      13
+     ],
+     "existing": [
+      33
+     ],
+     "experiments": [
+      138
+     ],
+     "external": [
+      23
+     ],
+     "factuality": [
+      65,
+      156
+     ],
+     "for": [
+      124
+     ],
+     "framework,": [
+      59,
+      146
+     ],
+     "from": [
+      77
+     ],
+     "function,": [
+      91
+     ],
+     "generating": [
+      8
+     ],
+     "hallucinated": [
+      11
+     ],
+     "halt": [
+      103
+     ],
+     "has": [
+      26
+     ],
+     "improve": [
+      63,
+      149
+     ],
+     "in": [
+      14,
+      42
+     ],
+     "interpretability": [
+      158
+     ],
+     "is": [
+      109
+     ],
+     "knowledge": [
+      24,
+      45
+     ],
+     "leverage": [
+      83
+     ],
+     "method,": [
+      142
+     ],
+     "methods,": [
+      35
+     ],
+     "module": [
+      117
+     ],
+     "narrowing": [
+      133
+     ],
+     "not": [
+      147
+     ],
+     "of": [
+      66
+     ],
+     "often": [
+      5
+     ],
+     "once": [
+      106
+     ],
+     "only": [
+      148
+     ],
+     "or": [
+      10,
+      38
+     ],
+     "our": [
+      141
+     ],
+     "paper,": [
+      54
+     ],
+     "performance": [
+      151
+     ],
+     "pre-select": [
+      119
+     ],
+     "process": [
+      98
+     ],
+     "propose": [
+      56,
+      114
+     ],
+     "question": [
+      108
+     ],
+     "reasoning": [
+      16,
+      74,
+      97
+     ],
+     "reducing": [
+      129
+     ],
+     "responses": [
+      68
+     ],
+     "responses,": [
+      12
+     ],
+     "retrieval-based": [
+      37
+     ],
+     "retrieved": [
+      76
+     ],
+     "retrieving": [
+      44
+     ],
+     "scale.": [
+      51
+     ],
+     "scoring": [
+      90
+     ],
+     "search": [
+      86,
+      105,
+      127,
+      135
+     ],
+     "set": [
+      123
+     ],
+     "show": [
+      139
+     ],
+     "smaller": [
+      121
+     ],
+     "solution.": [
+      31
+     ],
+     "sources": [
+      25
+     ],
+     "space.": [
+      136
+     ],
+     "step": [
+      99
+     ],
+     "step,": [
+      101,
+      128
+     ],
+     "step-wise": [
+      84
+     ],
+     "steps": [
+      75
+     ],
+     "tasks.": [
+      17
+     ],
+     "that": [
+      140
+     ],
+     "the": [
+      64,
+      93,
+      104,
+      107,
+      134,
+      150,
+      155
+     ],
+     "this": [
+      53
+     ],
+     "this,": [
+      81
+     ],
+     "to": [
+      62,
+      72,
+      95,
+      118
+     ],
+     "training-free": [
+      145
+     ],
+     "traversing": [
+      48
+     ],
+     "unified": [
+      58
+     ],
+     "validate": [
+      96
+     ],
+     "verifiable": [
+      73
+     ],
+     "viable": [
+      30
+     ],
+     "we": [
+      55,
+      82,
+      113
+     ],
+     "with": [
+      87
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165932596"
+        ],
+        "raw_affiliation_string": "National University of Singapore"
+       }
+      ],
+      "author": {
+       "display_name": "Yuan Sui",
+       "id": "https://openalex.org/A5101399147",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8559-831X"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8559-831X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "SG",
+        "display_name": "National University of Singapore",
+        "id": "https://openalex.org/I165932596",
+        "lineage": [
+         "https://openalex.org/I165932596"
+        ],
+        "ror": "https://ror.org/01tgyzw49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Singapore"
+      ],
+      "raw_author_name": "Yuan Sui",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165932596"
+        ],
+        "raw_affiliation_string": "National University of Singapore"
+       }
+      ],
+      "author": {
+       "display_name": "Yufei He",
+       "id": "https://openalex.org/A5102676899",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "SG",
+        "display_name": "National University of Singapore",
+        "id": "https://openalex.org/I165932596",
+        "lineage": [
+         "https://openalex.org/I165932596"
+        ],
+        "ror": "https://ror.org/01tgyzw49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Singapore"
+      ],
+      "raw_author_name": "Yufei He",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165932596"
+        ],
+        "raw_affiliation_string": "National University of Singapore"
+       }
+      ],
+      "author": {
+       "display_name": "Nian Liu",
+       "id": "https://openalex.org/A5100377352",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0825-6081"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0825-6081",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "SG",
+        "display_name": "National University of Singapore",
+        "id": "https://openalex.org/I165932596",
+        "lineage": [
+         "https://openalex.org/I165932596"
+        ],
+        "ror": "https://ror.org/01tgyzw49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Singapore"
+      ],
+      "raw_author_name": "Nian Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165932596"
+        ],
+        "raw_affiliation_string": "National University of Singapore"
+       }
+      ],
+      "author": {
+       "display_name": "X. He",
+       "id": "https://openalex.org/A5111408164",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "SG",
+        "display_name": "National University of Singapore",
+        "id": "https://openalex.org/I165932596",
+        "lineage": [
+         "https://openalex.org/I165932596"
+        ],
+        "ror": "https://ror.org/01tgyzw49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Singapore"
+      ],
+      "raw_author_name": "Xiaoxin He",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165932596"
+        ],
+        "raw_affiliation_string": "National University of Singapore"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I126520041"
+        ],
+        "raw_affiliation_string": "University of Science and Technology of China"
+       }
+      ],
+      "author": {
+       "display_name": "Kun Wang",
+       "id": "https://openalex.org/A5100366692",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9099-2781",
+        "https://orcid.org/0009-0003-1431-2857",
+        "https://orcid.org/0009-0007-9468-1458"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9099-2781",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "University of Science and Technology of China",
+        "id": "https://openalex.org/I126520041",
+        "lineage": [
+         "https://openalex.org/I126520041",
+         "https://openalex.org/I19820366"
+        ],
+        "ror": "https://ror.org/04c4dkn09",
+        "type": "education"
+       },
+       {
+        "country_code": "SG",
+        "display_name": "National University of Singapore",
+        "id": "https://openalex.org/I165932596",
+        "lineage": [
+         "https://openalex.org/I165932596"
+        ],
+        "ror": "https://ror.org/01tgyzw49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Singapore",
+       "University of Science and Technology of China"
+      ],
+      "raw_author_name": "Kun Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165932596"
+        ],
+        "raw_affiliation_string": "National University of Singapore"
+       }
+      ],
+      "author": {
+       "display_name": "Bryan Hooi",
+       "id": "https://openalex.org/A5065675832",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5645-1754"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5645-1754",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "SG"
+      ],
+      "institutions": [
+       {
+        "country_code": "SG",
+        "display_name": "National University of Singapore",
+        "id": "https://openalex.org/I165932596",
+        "lineage": [
+         "https://openalex.org/I165932596"
+        ],
+        "ror": "https://ror.org/01tgyzw49",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "National University of Singapore"
+      ],
+      "raw_author_name": "Bryan Hooi",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2025.findings-acl.436",
+    "id": "https://openalex.org/W4412888523",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2025.findings-acl.436",
+     "id": "doi:10.18653/v1/2025.findings-acl.436",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.findings-acl.436",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2025.findings-acl.436.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: ACL 2025",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363605144",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "FiDeLiS: Faithful Reasoning in Large Language Models for Knowledge Graph Question Answering"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "(e.g.,": [
+      65,
+      72,
+      82
+     ],
+     "However,": [
+      24
+     ],
+     "In": [
+      110
+     ],
+     "LLM": [
+      177
+     ],
+     "LLMs.": [
+      57
+     ],
+     "Language": [
+      1
+     ],
+     "Large": [
+      0
+     ],
+     "Models": [
+      2
+     ],
+     "This": [
+      43,
+      148
+     ],
+     "We": [
+      58,
+      86,
+      135
+     ],
+     "a": [
+      9,
+      46,
+      155,
+      162,
+      169
+     ],
+     "accuracy": [
+      117
+     ],
+     "across": [
+      8
+     ],
+     "adaptive": [
+      128
+     ],
+     "addition": [
+      111
+     ],
+     "advance": [
+      165
+     ],
+     "agents.": [
+      147
+     ],
+     "aims": [
+      150
+     ],
+     "also": [
+      87
+     ],
+     "an": [
+      40
+     ],
+     "and": [
+      21,
+      37,
+      69,
+      79,
+      91,
+      102,
+      118,
+      132,
+      141,
+      161
+     ],
+     "answering.": [
+      109
+     ],
+     "architectural": [
+      68
+     ],
+     "arithmetic": [
+      19
+     ],
+     "as": [
+      154,
+      168
+     ],
+     "benchmark": [
+      92
+     ],
+     "between": [
+      116
+     ],
+     "both": [
+      153
+     ],
+     "building": [
+      52
+     ],
+     "by": [
+      137
+     ],
+     "call": [
+      163
+     ],
+     "capture": [
+      95
+     ],
+     "categorize": [
+      59
+     ],
+     "chain-of-thought,": [
+      66
+     ],
+     "challenge.": [
+      42
+     ],
+     "challenges": [
+      140
+     ],
+     "characterizing": [
+      113
+     ],
+     "code": [
+      22
+     ],
+     "comprehensive": [
+      47
+     ],
+     "computation,": [
+      129
+     ],
+     "computational": [
+      35
+     ],
+     "conclude": [
+      136
+     ],
+     "cost,": [
+      120
+     ],
+     "curriculum": [
+      84
+     ],
+     "datasets": [
+      93
+     ],
+     "demonstrated": [
+      5
+     ],
+     "developments": [
+      160
+     ],
+     "directions": [
+      143
+     ],
+     "distillation,": [
+      83
+     ],
+     "diverse": [
+      96
+     ],
+     "efficiency": [
+      167
+     ],
+     "efficient": [
+      53
+     ],
+     "efficiently—achieving": [
+      30
+     ],
+     "emerging": [
+      123
+     ],
+     "enabling": [
+      25
+     ],
+     "enhancements": [
+      71
+     ],
+     "evaluation": [
+      89
+     ],
+     "first-class": [
+      170
+     ],
+     "for": [
+      51
+     ],
+     "from": [
+      14,
+      99
+     ],
+     "future": [
+      142
+     ],
+     "general-purpose": [
+      145
+     ],
+     "generation": [
+      175
+     ],
+     "generation,": [
+      74
+     ],
+     "generation.": [
+      23
+     ],
+     "have": [
+      4
+     ],
+     "high": [
+      31
+     ],
+     "highlight": [
+      122
+     ],
+     "identifying": [
+      138
+     ],
+     "in": [
+      125,
+      172
+     ],
+     "inference": [
+      119
+     ],
+     "integration,": [
+      127
+     ],
+     "interpretability—remains": [
+      39
+     ],
+     "interpretable": [
+      133
+     ],
+     "into": [
+      62
+     ],
+     "landscape": [
+      61
+     ],
+     "language": [
+      16
+     ],
+     "learning).": [
+      85
+     ],
+     "learning,": [
+      131
+     ],
+     "lifelong": [
+      130
+     ],
+     "logic": [
+      101
+     ],
+     "map": [
+      157
+     ],
+     "mathematical": [
+      103
+     ],
+     "maximal": [
+      38
+     ],
+     "memory": [
+      77
+     ],
+     "methodologies": [
+      50
+     ],
+     "methods": [
+      64
+     ],
+     "minimal": [
+      34
+     ],
+     "models": [
+      27,
+      55
+     ],
+     "multi-hop": [
+      107
+     ],
+     "natural": [
+      15
+     ],
+     "neuro-symbolic": [
+      126
+     ],
+     "next": [
+      174
+     ],
+     "objective": [
+      171
+     ],
+     "of": [
+      12,
+      49,
+      158,
+      176
+     ],
+     "open": [
+      41,
+      139
+     ],
+     "overhead": [
+      36
+     ],
+     "overview": [
+      48
+     ],
+     "performance": [
+      7,
+      32
+     ],
+     "presents": [
+      45
+     ],
+     "problem": [
+      104
+     ],
+     "program-aided": [
+      75
+     ],
+     "prompt-based": [
+      63
+     ],
+     "protocols": [
+      90
+     ],
+     "question": [
+      108
+     ],
+     "range": [
+      11
+     ],
+     "reason": [
+      29
+     ],
+     "reasoning": [
+      20,
+      54,
+      97,
+      146,
+      166
+     ],
+     "reasoning,": [
+      76
+     ],
+     "reasoning.": [
+      134
+     ],
+     "recent": [
+      159
+     ],
+     "remarkable": [
+      6
+     ],
+     "requirements,": [
+      98
+     ],
+     "research.": [
+      178
+     ],
+     "retrieval-augmented": [
+      73
+     ],
+     "review": [
+      88
+     ],
+     "self-consistency),": [
+      67
+     ],
+     "serve": [
+      152
+     ],
+     "solving": [
+      105
+     ],
+     "structured": [
+      156
+     ],
+     "survey": [
+      44,
+      149
+     ],
+     "symbolic": [
+      100
+     ],
+     "systems),": [
+      78
+     ],
+     "tasks,": [
+      13
+     ],
+     "techniques": [
+      81
+     ],
+     "that": [
+      94
+     ],
+     "the": [
+      60,
+      114,
+      173
+     ],
+     "these": [
+      26
+     ],
+     "to": [
+      18,
+      28,
+      106,
+      112,
+      151,
+      164
+     ],
+     "tool-augmented": [
+      70
+     ],
+     "toward": [
+      144
+     ],
+     "trade-offs": [
+      115
+     ],
+     "training-time": [
+      80
+     ],
+     "trends": [
+      124
+     ],
+     "understanding": [
+      17
+     ],
+     "we": [
+      121
+     ],
+     "wide": [
+      10
+     ],
+     "with": [
+      33,
+      56
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I102335020"
+        ],
+        "raw_affiliation_string": "Karlsruhe Institute of Technology , Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Lukas Schneider",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Karlsruhe Institute of Technology",
+        "id": "https://openalex.org/I102335020",
+        "lineage": [
+         "https://openalex.org/I102335020",
+         "https://openalex.org/I1305996414"
+        ],
+        "ror": "https://ror.org/04t3en479",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Karlsruhe Institute of Technology , Germany"
+      ],
+      "raw_author_name": "Lukas Schneider",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I102335020"
+        ],
+        "raw_affiliation_string": "Karlsruhe Institute of Technology , Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Anna Muller",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Karlsruhe Institute of Technology",
+        "id": "https://openalex.org/I102335020",
+        "lineage": [
+         "https://openalex.org/I102335020",
+         "https://openalex.org/I1305996414"
+        ],
+        "ror": "https://ror.org/04t3en479",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Karlsruhe Institute of Technology , Germany"
+      ],
+      "raw_author_name": "Anna Muller",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I102335020"
+        ],
+        "raw_affiliation_string": "Karlsruhe Institute of Technology , Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Mareike Gerhardt",
+       "id": "https://openalex.org/A5117596240",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-8117-3241"
+       ],
+       "orcid": "https://orcid.org/0009-0004-8117-3241",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "Karlsruhe Institute of Technology",
+        "id": "https://openalex.org/I102335020",
+        "lineage": [
+         "https://openalex.org/I102335020",
+         "https://openalex.org/I1305996414"
+        ],
+        "ror": "https://ror.org/04t3en479",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Karlsruhe Institute of Technology , Germany"
+      ],
+      "raw_author_name": "Mareike Gerhardt",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.20944/preprints202507.1531.v1",
+    "id": "https://openalex.org/W4412502508",
+    "primary_location": {
+     "doi": "https://doi.org/10.20944/preprints202507.1531.v1",
+     "id": "doi:10.20944/preprints202507.1531.v1",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://doi.org/10.20944/preprints202507.1531.v1",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.preprints.org/frontend/manuscript/74e3d8e6685b332d6ca391eb4d0b2e0e/download_pub",
+     "raw_source_name": null,
+     "raw_type": "posted-content",
+     "source": {
+      "display_name": "Preprints.org",
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "id": "https://openalex.org/S6309402219",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Toward Efficient and Faithful Reasoning in Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(KGs),": [
+      37
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "(RoG)": [
+      91
+     ],
+     "Extensive": [
+      168
+     ],
+     "Furthermore,": [
+      140
+     ],
+     "However,": [
+      12
+     ],
+     "In": [
+      79
+     ],
+     "KG": [
+      182
+     ],
+     "KG-based": [
+      58
+     ],
+     "KGQA": [
+      173
+     ],
+     "KGs": [
+      64,
+      96,
+      117,
+      133,
+      147
+     ],
+     "Knowledge": [
+      35
+     ],
+     "LLM": [
+      59
+     ],
+     "LLMs": [
+      94,
+      135,
+      154,
+      165
+     ],
+     "Large": [
+      0
+     ],
+     "Nevertheless,": [
+      56
+     ],
+     "RoG": [
+      110,
+      141,
+      177
+     ],
+     "Specifically,": [
+      103
+     ],
+     "These": [
+      121
+     ],
+     "a": [
+      45,
+      49,
+      84,
+      106
+     ],
+     "abilities": [
+      8
+     ],
+     "ability": [
+      152
+     ],
+     "achieves": [
+      178
+     ],
+     "allows": [
+      159
+     ],
+     "also": [
+      158
+     ],
+     "amounts": [
+      41
+     ],
+     "and": [
+      17,
+      29,
+      33,
+      69,
+      100,
+      185,
+      188
+     ],
+     "any": [
+      163
+     ],
+     "arbitrary": [
+      164
+     ],
+     "are": [
+      123
+     ],
+     "as": [
+      65,
+      118
+     ],
+     "bases": [
+      68
+     ],
+     "benchmark": [
+      172
+     ],
+     "but": [
+      157
+     ],
+     "by": [
+      116
+     ],
+     "called": [
+      87
+     ],
+     "can": [
+      23
+     ],
+     "capture": [
+      39
+     ],
+     "complex": [
+      10
+     ],
+     "conduct": [
+      137
+     ],
+     "datasets": [
+      174
+     ],
+     "demonstrate": [
+      175
+     ],
+     "demonstrated": [
+      5
+     ],
+     "diminish": [
+      30
+     ],
+     "distills": [
+      144
+     ],
+     "during": [
+      20,
+      166
+     ],
+     "enable": [
+      98
+     ],
+     "existing": [
+      57
+     ],
+     "experience": [
+      18
+     ],
+     "experiments": [
+      169
+     ],
+     "facts": [
+      43
+     ],
+     "factual": [
+      66
+     ],
+     "faithful": [
+      99,
+      119,
+      138,
+      187
+     ],
+     "first": [
+      111
+     ],
+     "for": [
+      54,
+      77,
+      134
+     ],
+     "format,": [
+      47
+     ],
+     "framework,": [
+      108
+     ],
+     "from": [
+      131,
+      146
+     ],
+     "generates": [
+      112,
+      186
+     ],
+     "graphs": [
+      36,
+      90
+     ],
+     "grounded": [
+      115
+     ],
+     "hallucinations": [
+      19
+     ],
+     "have": [
+      4
+     ],
+     "importance": [
+      72
+     ],
+     "impressive": [
+      6
+     ],
+     "improve": [
+      149
+     ],
+     "in": [
+      9,
+      44
+     ],
+     "incorrect": [
+      26
+     ],
+     "inference.": [
+      167
+     ],
+     "information": [
+      76
+     ],
+     "integration": [
+      161
+     ],
+     "interpretable": [
+      101,
+      189
+     ],
+     "knowledge": [
+      16,
+      53,
+      67,
+      145
+     ],
+     "lack": [
+      14
+     ],
+     "language": [
+      1
+     ],
+     "lead": [
+      24
+     ],
+     "method": [
+      86
+     ],
+     "methods": [
+      61
+     ],
+     "models": [
+      2
+     ],
+     "not": [
+      142
+     ],
+     "novel": [
+      85
+     ],
+     "of": [
+      42,
+      52,
+      73,
+      153
+     ],
+     "offer": [
+      48
+     ],
+     "on": [
+      89,
+      170,
+      181
+     ],
+     "only": [
+      62,
+      143
+     ],
+     "overlook": [
+      70
+     ],
+     "paper,": [
+      81
+     ],
+     "paths": [
+      114,
+      130
+     ],
+     "performance": [
+      32,
+      180
+     ],
+     "planning-retrieval-reasoning": [
+      107
+     ],
+     "plans": [
+      122
+     ],
+     "plans.": [
+      120
+     ],
+     "present": [
+      105
+     ],
+     "processes": [
+      28
+     ],
+     "propose": [
+      83
+     ],
+     "reasoning": [
+      7,
+      27,
+      60,
+      88,
+      129,
+      151,
+      183,
+      190
+     ],
+     "reasoning,": [
+      21
+     ],
+     "reasoning.": [
+      55,
+      78,
+      102,
+      139
+     ],
+     "relation": [
+      113
+     ],
+     "reliable": [
+      50
+     ],
+     "results.": [
+      191
+     ],
+     "retrieve": [
+      127
+     ],
+     "seamless": [
+      160
+     ],
+     "source": [
+      51
+     ],
+     "state-of-the-art": [
+      179
+     ],
+     "structural": [
+      75
+     ],
+     "structured": [
+      46
+     ],
+     "synergizes": [
+      93
+     ],
+     "tasks": [
+      184
+     ],
+     "tasks.": [
+      11
+     ],
+     "that": [
+      92,
+      176
+     ],
+     "the": [
+      71,
+      132,
+      150
+     ],
+     "their": [
+      31,
+      74
+     ],
+     "then": [
+      124
+     ],
+     "they": [
+      13
+     ],
+     "this": [
+      80
+     ],
+     "through": [
+      155
+     ],
+     "to": [
+      25,
+      97,
+      126,
+      136,
+      148
+     ],
+     "training": [
+      156
+     ],
+     "treat": [
+      63
+     ],
+     "trustworthiness.": [
+      34
+     ],
+     "two": [
+      171
+     ],
+     "up-to-date": [
+      15
+     ],
+     "used": [
+      125
+     ],
+     "valid": [
+      128
+     ],
+     "vast": [
+      40
+     ],
+     "we": [
+      82,
+      104
+     ],
+     "where": [
+      109
+     ],
+     "which": [
+      22,
+      38
+     ],
+     "with": [
+      95,
+      162
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ],
+        "raw_affiliation_string": "Monash University Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Linhao Luo",
+       "id": "https://openalex.org/A5007704896",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0027-942X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0027-942X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Monash University",
+        "id": "https://openalex.org/I56590836",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ],
+        "ror": "https://ror.org/02bfwt286",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Monash University Australia"
+      ],
+      "raw_author_name": "Luo, Linhao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ],
+        "raw_affiliation_string": "Monash University Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Yuan-Fang Li",
+       "id": "https://openalex.org/A5017943466",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4651-2821"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4651-2821",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Monash University",
+        "id": "https://openalex.org/I56590836",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ],
+        "ror": "https://ror.org/02bfwt286",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Monash University Australia"
+      ],
+      "raw_author_name": "Li, Yuan-Fang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ],
+        "raw_affiliation_string": "Monash University Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Gholamreza Haffari",
+       "id": "https://openalex.org/A5081525024",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7326-8380"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7326-8380",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Monash University",
+        "id": "https://openalex.org/I56590836",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ],
+        "ror": "https://ror.org/02bfwt286",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Monash University Australia"
+      ],
+      "raw_author_name": "Haffari, Gholamreza",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I11701301"
+        ],
+        "raw_affiliation_string": "Griffith University Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Shirui Pan",
+       "id": "https://openalex.org/A5008056593",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0794-527X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0794-527X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Griffith University",
+        "id": "https://openalex.org/I11701301",
+        "lineage": [
+         "https://openalex.org/I11701301"
+        ],
+        "ror": "https://ror.org/02sc3r913",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Griffith University Australia"
+      ],
+      "raw_author_name": "Pan, Shirui",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2310.01061",
+    "id": "https://openalex.org/W4387322659",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.iclr.cc:2024/3e2aeb66481dd63a32421bf032b70384",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/3e2aeb66481dd63a32421bf032b70384-Abstract-Conference.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3e2aeb66481dd63a32421bf032b70384-Paper-Conference.pdf",
+     "raw_source_name": "International Conference on Learning Representations 2024",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(GCR),": [
+      67
+     ],
+     "(KGs)": [
+      28
+     ],
+     "(LLMs)": [
+      3
+     ],
+     "Additionally,": [
+      129
+     ],
+     "Extensive": [
+      159
+     ],
+     "GCR": [
+      85,
+      130,
+      167
+     ],
+     "However,": [
+      40
+     ],
+     "In": [
+      60
+     ],
+     "KG": [
+      92,
+      106
+     ],
+     "KG-Trie": [
+      109
+     ],
+     "KG-Trie,": [
+      100
+     ],
+     "KG-enhanced": [
+      42
+     ],
+     "KG-grounded": [
+      88
+     ],
+     "KG-specialized": [
+      134
+     ],
+     "KGQA": [
+      163
+     ],
+     "KGs": [
+      57,
+      76,
+      178
+     ],
+     "KGs.": [
+      128
+     ],
+     "LLM": [
+      34,
+      96,
+      135,
+      143
+     ],
+     "LLMs": [
+      115
+     ],
+     "LLMs.": [
+      81
+     ],
+     "Large": [
+      0
+     ],
+     "To": [
+      22,
+      82
+     ],
+     "a": [
+      68,
+      101,
+      132,
+      140
+     ],
+     "abilities,": [
+      8
+     ],
+     "accurate": [
+      153
+     ],
+     "accurately": [
+      51
+     ],
+     "achieves": [
+      168
+     ],
+     "additional": [
+      180
+     ],
+     "address": [
+      23
+     ],
+     "agent-based,": [
+      47
+     ],
+     "allowing": [
+      114
+     ],
+     "alongside": [
+      139
+     ],
+     "and": [
+      20,
+      54,
+      121,
+      171
+     ],
+     "at": [
+      58
+     ],
+     "been": [
+      30
+     ],
+     "benchmarks": [
+      164
+     ],
+     "bridges": [
+      72
+     ],
+     "but": [
+      9
+     ],
+     "by": [
+      90
+     ],
+     "constrains": [
+      110
+     ],
+     "decoding": [
+      97,
+      112
+     ],
+     "demonstrate": [
+      165
+     ],
+     "demonstrated": [
+      5
+     ],
+     "difficulties": [
+      49
+     ],
+     "directly": [
+      117
+     ],
+     "due": [
+      16
+     ],
+     "efficiently": [
+      55
+     ],
+     "either": [
+      44
+     ],
+     "eliminate": [
+      83
+     ],
+     "encodes": [
+      105
+     ],
+     "encounter": [
+      48
+     ],
+     "enhance": [
+      33
+     ],
+     "ensures": [
+      86
+     ],
+     "exhibits": [
+      172
+     ],
+     "existing": [
+      41
+     ],
+     "experiments": [
+      160
+     ],
+     "faithful": [
+      14,
+      87,
+      123
+     ],
+     "for": [
+      136,
+      144
+     ],
+     "framework": [
+      70
+     ],
+     "gaps": [
+      19
+     ],
+     "general": [
+      142
+     ],
+     "generalizability": [
+      175
+     ],
+     "generate": [
+      122
+     ],
+     "graph-constrained": [
+      65,
+      137
+     ],
+     "graphs": [
+      27,
+      120
+     ],
+     "grounded": [
+      126
+     ],
+     "hallucination.": [
+      158
+     ],
+     "hallucinations,": [
+      84
+     ],
+     "hallucinations.": [
+      21
+     ],
+     "have": [
+      4,
+      29
+     ],
+     "impressive": [
+      6
+     ],
+     "in": [
+      50,
+      75,
+      80,
+      127,
+      152
+     ],
+     "index": [
+      103
+     ],
+     "inductive": [
+      145
+     ],
+     "integrating": [
+      91
+     ],
+     "into": [
+      94
+     ],
+     "introduce": [
+      64
+     ],
+     "issues,": [
+      25
+     ],
+     "knowledge": [
+      18,
+      26,
+      53,
+      74
+     ],
+     "knowledge.": [
+      39
+     ],
+     "language": [
+      1
+     ],
+     "leverages": [
+      131
+     ],
+     "lightweight": [
+      133
+     ],
+     "methods,": [
+      43
+     ],
+     "models": [
+      2
+     ],
+     "multiple": [
+      148
+     ],
+     "novel": [
+      69
+     ],
+     "on": [
+      119,
+      161
+     ],
+     "or": [
+      46
+     ],
+     "over": [
+      147
+     ],
+     "paths": [
+      125
+     ],
+     "paths,": [
+      150
+     ],
+     "paths.": [
+      108
+     ],
+     "performance": [
+      170
+     ],
+     "powerful": [
+      141
+     ],
+     "process": [
+      98
+     ],
+     "process,": [
+      113
+     ],
+     "reason": [
+      118
+     ],
+     "reasoning": [
+      7,
+      15,
+      35,
+      66,
+      79,
+      89,
+      107,
+      124,
+      138,
+      146,
+      149,
+      154,
+      157
+     ],
+     "resulting": [
+      151
+     ],
+     "retrieval-based": [
+      45
+     ],
+     "retrieving": [
+      52
+     ],
+     "scale.": [
+      59
+     ],
+     "several": [
+      162
+     ],
+     "state-of-the-art": [
+      169
+     ],
+     "still": [
+      11
+     ],
+     "strong": [
+      173
+     ],
+     "structure": [
+      93
+     ],
+     "structured": [
+      38,
+      73
+     ],
+     "struggle": [
+      12
+     ],
+     "that": [
+      71,
+      104,
+      166
+     ],
+     "the": [
+      95,
+      111
+     ],
+     "their": [
+      37
+     ],
+     "these": [
+      24
+     ],
+     "they": [
+      10
+     ],
+     "this": [
+      61
+     ],
+     "through": [
+      36,
+      99
+     ],
+     "to": [
+      17,
+      32,
+      116,
+      176
+     ],
+     "training.": [
+      181
+     ],
+     "traversing": [
+      56
+     ],
+     "trie-based": [
+      102
+     ],
+     "unseen": [
+      177
+     ],
+     "unstructured": [
+      78
+     ],
+     "utilized": [
+      31
+     ],
+     "we": [
+      63
+     ],
+     "with": [
+      13,
+      77,
+      155
+     ],
+     "without": [
+      179
+     ],
+     "work,": [
+      62
+     ],
+     "zero": [
+      156
+     ],
+     "zero-shot": [
+      174
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ],
+        "raw_affiliation_string": "Monash University"
+       }
+      ],
+      "author": {
+       "display_name": "Linhao Luo",
+       "id": "https://openalex.org/A5007704896",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0027-942X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0027-942X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Monash University",
+        "id": "https://openalex.org/I56590836",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ],
+        "ror": "https://ror.org/02bfwt286",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Monash University"
+      ],
+      "raw_author_name": "Luo, Linhao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I36399199"
+        ],
+        "raw_affiliation_string": "Nanjing University of Science and Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Zicheng Zhao",
+       "id": "https://openalex.org/A5027914950",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5195-6542"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5195-6542",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Nanjing University of Science and Technology",
+        "id": "https://openalex.org/I36399199",
+        "lineage": [
+         "https://openalex.org/I36399199"
+        ],
+        "ror": "https://ror.org/00xp9wg62",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Nanjing University of Science and Technology"
+      ],
+      "raw_author_name": "Zhao, Zicheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ],
+        "raw_affiliation_string": "Monash University"
+       }
+      ],
+      "author": {
+       "display_name": "Gholamreza Haffari",
+       "id": "https://openalex.org/A5081525024",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7326-8380"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7326-8380",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Monash University",
+        "id": "https://openalex.org/I56590836",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ],
+        "ror": "https://ror.org/02bfwt286",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Monash University"
+      ],
+      "raw_author_name": "Haffari, Gholamreza",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ],
+        "raw_affiliation_string": "Monash University"
+       }
+      ],
+      "author": {
+       "display_name": "Yuan-Fang Li",
+       "id": "https://openalex.org/A5017943466",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4651-2821"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4651-2821",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Monash University",
+        "id": "https://openalex.org/I56590836",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ],
+        "ror": "https://ror.org/02bfwt286",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Monash University"
+      ],
+      "raw_author_name": "Li, Yuan-Fang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I183067930"
+        ],
+        "raw_affiliation_string": "Shanghai Jiao Tong University"
+       }
+      ],
+      "author": {
+       "display_name": "Chen Gong",
+       "id": "https://openalex.org/A5100679026",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4092-9856"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4092-9856",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shanghai Jiao Tong University",
+        "id": "https://openalex.org/I183067930",
+        "lineage": [
+         "https://openalex.org/I183067930"
+        ],
+        "ror": "https://ror.org/0220qvk04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Shanghai Jiao Tong University"
+      ],
+      "raw_author_name": "Gong, Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I11701301"
+        ],
+        "raw_affiliation_string": "Griffith University "
+       }
+      ],
+      "author": {
+       "display_name": "Shirui Pan",
+       "id": "https://openalex.org/A5008056593",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0794-527X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0794-527X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "Griffith University",
+        "id": "https://openalex.org/I11701301",
+        "lineage": [
+         "https://openalex.org/I11701301"
+        ],
+        "ror": "https://ror.org/02sc3r913",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Griffith University "
+      ],
+      "raw_author_name": "Pan, Shirui",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2410.13080",
+    "id": "https://openalex.org/W4403579106",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.mlr.press:v267/luo25t",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.mlr.press/v267/luo25t.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/luo25t/luo25t.pdf",
+     "raw_source_name": "Proceedings of the 42nd International Conference on Machine Learning",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Machine Learning",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419644",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Graph-constrained Reasoning: Faithful Reasoning on Knowledge Graphs with Large Language Models"
+   }
+  ]
+ }
+}

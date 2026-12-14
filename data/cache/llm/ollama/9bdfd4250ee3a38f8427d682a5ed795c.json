@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"Several studies have explored the use of pretrained encoders for abstractive text summarization, including [R1, R3, R8, R16]. [R1] introduced Text Summarization with Pretrained Encoders, demonstrating the effectiveness of pretrained encoders in this task. [R3] proposed DeltaLM, which augments pretrained multilingual encoders with a decoder for abstractive summarization, showing improvements in this area. [R8] further explored efficient adaptation of pretrained transformers for abstractive summarization, proposing source embeddings and domain-adaptive training. [R16] provides a comprehensive survey of BERT-based pre-training models for abstractive summaries, highlighting their advancements and challenges.\"\"\"\n\nCited paper:\nTitle: Survey on abstractive text summarization using pretraining models and their developments\nAbstract: In these years, pre-training models gain a lot of attention in the summary generation area and demonstrate new possibilities for improving the sequence-to-sequence attention framework. This survey conducts a comprehensive overview of BERT-based pre-training models that can be used in abstractive summaries. Firstly, the BERT model is introduced as a typical pre-training model, followed by baseline models inspired by it. Then problems and developments of previous models are discussed including some recent SOTA approaches. Apart from that, some datasets used for models are demonstrated with main features. Besides, the commonly used evaluation methods are introduced. Last but not least, several potential research directions are suggested.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 67,
+   "model": "phi4:14b",
+   "prompt_eval_count": 488
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract clearly states that the paper provides a comprehensive overview of BERT-based pre-training models for abstractive summaries, which aligns with the sentence's claim about [R16] providing a comprehensive survey of BERT-based pre-training models for abstractive summaries.\"}"
+ }
+}

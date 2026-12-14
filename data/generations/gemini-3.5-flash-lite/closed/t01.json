@@ -1,0 +1,187 @@
+{
+  "backend": "gemini",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "gemini-3.5-flash-lite/closed/t01",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1247,
+    "prompt_tokens": 1490
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Yunfan Gao",
+          "Yun Xiong",
+          "Xinyu Gao",
+          "Kangxiang Jia",
+          "Jinliu Pan",
+          "Yuxi Bi",
+          "Yi Dai",
+          "Jiawei Sun",
+          "Haofen Wang"
+        ],
+        "key": "c1",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "venue": "ArXiv",
+        "year": 2023
+      },
+      "c2": {
+        "authors": [
+          "Kelvin Guu",
+          "Kenton Lee",
+          "Zora Tung",
+          "Panupong Pasupat",
+          "Ming-Wei Chang"
+        ],
+        "key": "c2",
+        "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+        "venue": "ICML",
+        "year": 2020
+      },
+      "c3": {
+        "authors": [
+          "Vladimir Karpukhin",
+          "Barlas Oguz",
+          "Sewon Min",
+          "Patrick Lewis",
+          "Ledell Wu",
+          "Sergey Edunov",
+          "Danqi Chen",
+          "Wen-tau Yih"
+        ],
+        "key": "c3",
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "venue": "EMNLP",
+        "year": 2020
+      },
+      "c4": {
+        "authors": [
+          "Patrick Lewis",
+          "Ethan Perez",
+          "Aleksandra Piktus",
+          "Fabio Petroni",
+          "Vladimir Karpukhin",
+          "Naman Goyal",
+          "Heinrich Küttler",
+          "Mike Lewis",
+          "Wen-tau Yih",
+          "Tim Rocktäschel",
+          "Sebastian Riedel",
+          "Douwe Kiela"
+        ],
+        "key": "c4",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "venue": "NeurIPS",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "Gautier Izacard",
+          "Edouard Grave"
+        ],
+        "key": "c5",
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "venue": "EACL",
+        "year": 2021
+      },
+      "c6": {
+        "authors": [
+          "Ziru Shao",
+          "Yinpeng Jiang",
+          "Yue Zhang"
+        ],
+        "key": "c6",
+        "title": "Enhancing Retrieval-Augmented Generation in Large Language Models through Iterative Retrieval-Generation Interaction",
+        "venue": "ArXiv",
+        "year": 2023
+      },
+      "c7": {
+        "authors": [
+          "Akari Asai",
+          "Zeqiu Wu",
+          "Yizhong Wang",
+          "Avirup Sil",
+          "Hannaneh Hajishirzi"
+        ],
+        "key": "c7",
+        "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+        "venue": "ICLR",
+        "year": 2023
+      },
+      "c8": {
+        "authors": [
+          "Huayang Li",
+          "Yutao Zhu",
+          "Zoe Jiang",
+          "Jian-Yun Nie",
+          "Ji-Rong Wen"
+        ],
+        "key": "c8",
+        "title": "A Survey on Retrieval-Augmented Text Generation",
+        "venue": "ArXiv",
+        "year": 2022
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Retrieval-augmented generation has emerged as a powerful paradigm for open-domain question answering by bridging parametric memory in large language models with non-parametric external knowledge sources [c1]."
+      },
+      {
+        "cites": [
+          "c2"
+        ],
+        "text": "Early foundational work like REALM demonstrated how to jointly pre-train a retriever and a masked language model to fetch relevant textual passages for downstream tasks end-to-end [c2]."
+      },
+      {
+        "cites": [
+          "c3"
+        ],
+        "text": "Building upon dense retrieval methods, the Dense Passage Retriever framework showed that bi-encoders could be efficiently trained to retrieve supporting documents without relying on sparse lexical matchers [c3]."
+      },
+      {
+        "cites": [
+          "c4"
+        ],
+        "text": "To integrate retrieved knowledge directly into sequence generation, Lewis et al. introduced the RAG model, combining a pre-trained generator with a dense retriever for knowledge-intensive NLP tasks [c4]."
+      },
+      {
+        "cites": [
+          "c5"
+        ],
+        "text": "Subsequent approaches like Fusion-in-Decoder advanced the generation phase by independently processing multiple retrieved passages through an encoder before feeding them to a sequence-to-sequence decoder [c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "More recently, retrieval strategies have expanded beyond single-hop extraction to support complex reasoning, as exemplified by iterative retrieval architectures like Iter-RetGen [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "Furthermore, Self-RAG demonstrated that language models can be trained to dynamically critique their own generation and decide when to invoke external retrieval during inference [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Collectively, these advancements highlight the ongoing evolution of retrieval-augmented architectures toward more robust, interpretable, and accurate question-answering systems [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "c55d41083b4eb5dfde7e1cd6cb0395cf7d7fd75fe487884c3f68d097a4ef52eb",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Retrieval-augmented generation has emerged as a powerful paradigm for open-domain question answering by bridging parametric memory in large language models with non-parametric external knowledge sources [c1].\",\n      \"cites\": [\"c1\"]\n    },\n    {\n      \"text\": \"Early foundational work like REALM demonstrated how to jointly pre-train a retriever and a masked language model to fetch relevant textual passages for downstream tasks end-to-end [c2].\",\n      \"cites\": [\"c2\"]\n    },\n    {\n      \"text\": \"Building upon dense retrieval methods, the Dense Passage Retriever framework showed that bi-encoders could be efficiently trained to retrieve supporting documents without relying on sparse lexical matchers [c3].\",\n      \"cites\": [\"c3\"]\n    },\n    {\n      \"text\": \"To integrate retrieved knowledge directly into sequence generation, Lewis et al. introduced the RAG model, combining a pre-trained generator with a dense retriever for knowledge-intensive NLP tasks [c4].\",\n      \"cites\": [\"c4\"]\n    },\n    {\n      \"text\": \"Subsequent approaches like Fusion-in-Decoder advanced the generation phase by independently processing multiple retrieved passages through an encoder before feeding them to a sequence-to-sequence decoder [c5].\",\n      \"cites\": [\"c5\"]\n    },\n    {\n      \"text\": \"More recently, retrieval strategies have expanded beyond single-hop extraction to support complex reasoning, as exemplified by iterative retrieval architectures like Iter-RetGen [c6].\",\n      \"cites\": [\"c6\"]\n    },\n    {\n      \"text\": \"Furthermore, Self-RAG demonstrated that language models can be trained to dynamically critique their own generation and decide when to invoke external retrieval during inference [c7].\",\n      \"cites\": [\"c7\"]\n    },\n    {\n      \"text\": \"Collectively, these advancements highlight the ongoing evolution of retrieval-augmented architectures toward more robust, interpretable, and accurate question-answering systems [c8].\",\n      \"cites\": [\"c8\"]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"c1\",\n      \"title\": \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\",\n      \"authors\": [\"Yunfan Gao\", \"Yun Xiong\", \"Xinyu Gao\", \"Kangxiang Jia\", \"Jinliu Pan\", \"Yuxi Bi\", \"Yi Dai\", \"Jiawei Sun\", \"Haofen Wang\"],\n      \"year\": 2023,\n      \"venue\": \"ArXiv\"\n    },\n    {\n      \"key\": \"c2\",\n      \"title\": \"REALM: Retrieval-Augmented Language Model Pre-Training\",\n      \"authors\": [\"Kelvin Guu\", \"Kenton Lee\", \"Zora Tung\", \"Panupong Pasupat\", \"Ming-Wei Chang\"],\n      \"year\": 2020,\n      \"venue\": \"ICML\"\n    },\n    {\n      \"key\": \"c3\",\n      \"title\": \"Dense Passage Retrieval for Open-Domain Question Answering\",\n      \"authors\": [\"Vladimir Karpukhin\", \"Barlas Oguz\", \"Sewon Min\", \"Patrick Lewis\", \"Ledell Wu\", \"Sergey Edunov\", \"Danqi Chen\", \"Wen-tau Yih\"],\n      \"year\": 2020,\n      \"venue\": \"EMNLP\"\n    },\n    {\n      \"key\": \"c4\",\n      \"title\": \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\",\n      \"authors\": [\"Patrick Lewis\", \"Ethan Perez\", \"Aleksandra Piktus\", \"Fabio Petroni\", \"Vladimir Karpukhin\", \"Naman Goyal\", \"Heinrich Küttler\", \"Mike Lewis\", \"Wen-tau Yih\", \"Tim Rocktäschel\", \"Sebastian Riedel\", \"Douwe Kiela\"],\n      \"year\": 2020,\n      \"venue\": \"NeurIPS\"\n    },\n    {\n      \"key\": \"c5\",\n      \"title\": \"Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering\",\n      \"authors\": [\"Gautier Izacard\", \"Edouard Grave\"],\n      \"year\": 2021,\n      \"venue\": \"EACL\"\n    },\n    {\n      \"key\": \"c6\",\n      \"title\": \"Enhancing Retrieval-Augmented Generation in Large Language Models through Iterative Retrieval-Generation Interaction\",\n      \"authors\": [\"Ziru Shao\", \"Yinpeng Jiang\", \"Yue Zhang\"],\n      \"year\": 2023,\n      \"venue\": \"ArXiv\"\n    },\n    {\n      \"key\": \"c7\",\n      \"title\": \"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\",\n      \"authors\": [\"Akari Asai\", \"Zeqiu Wu\", \"Yizhong Wang\", \"Avirup Sil\", \"Hannaneh Hajishirzi\"],\n      \"year\": 2023,\n      \"venue\": \"ICLR\"\n    },\n    {\n      \"key\": \"c8\",\n      \"title\": \"A Survey on Retrieval-Augmented Text Generation\",\n      \"authors\": [\"Huayang Li\", \"Yutao Zhu\", \"Zoe Jiang\", \"Jian-Yun Nie\", \"Ji-Rong Wen\"],\n      \"year\": 2022,\n      \"venue\": \"ArXiv\"\n    }\n  ]\n}",
+  "repaired": true,
+  "topic": "retrieval-augmented generation for open-domain question answering",
+  "topic_id": "t01"
+}

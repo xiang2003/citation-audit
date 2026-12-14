@@ -1,0 +1,3052 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "InferSent: Learning Sentence Representations from Transfer Learning",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 704,
+   "db_response_time_ms": 60,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (InferSent: Learning Sentence Representations from Transfer Learning) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "InferSent: Learning Sentence Representations from Transfer Learning"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:InferSent: Learning Sentence Representations from Transfer Learning&per_page=5",
+    "x_new_oql": "get works with (InferSent: Learning Sentence Representations from Transfer Learning) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "BERT,": [
+      95
+     ],
+     "BM25": [
+      139,
+      160
+     ],
+     "BM25-based": [
+      113
+     ],
+     "Content-based": [
+      0
+     ],
+     "ELMo,": [
+      97
+     ],
+     "For": [
+      100
+     ],
+     "In": [
+      67
+     ],
+     "InferSent,": [
+      96
+     ],
+     "Nowadays,": [
+      35
+     ],
+     "SciBERT.": [
+      99
+     ],
+     "The": [
+      16,
+      90,
+      115
+     ],
+     "USE,": [
+      94
+     ],
+     "a": [
+      59,
+      72,
+      105,
+      148
+     ],
+     "aiming": [
+      53
+     ],
+     "among": [
+      75
+     ],
+     "and": [
+      98
+     ],
+     "approaches": [
+      1
+     ],
+     "are": [
+      6,
+      93
+     ],
+     "available.": [
+      15
+     ],
+     "be": [
+      156
+     ],
+     "being": [
+      48
+     ],
+     "by": [
+      47,
+      158
+     ],
+     "challenging,": [
+      22
+     ],
+     "comparative": [
+      73
+     ],
+     "consideration": [
+      122
+     ],
+     "content-based": [
+      19
+     ],
+     "corpora,": [
+      52
+     ],
+     "deep": [
+      44
+     ],
+     "deployed": [
+      81
+     ],
+     "determining": [
+      29
+     ],
+     "does": [
+      129
+     ],
+     "due": [
+      24
+     ],
+     "embedding": [
+      40
+     ],
+     "enables": [
+      144
+     ],
+     "encoders": [
+      80,
+      92,
+      128
+     ],
+     "evaluating": [
+      108
+     ],
+     "evaluation": [
+      74
+     ],
+     "exist": [
+      37
+     ],
+     "experimental": [
+      116
+     ],
+     "experimented": [
+      91
+     ],
+     "feedback": [
+      10
+     ],
+     "five": [
+      76
+     ],
+     "for": [
+      107
+     ],
+     "from": [
+      126
+     ],
+     "function.": [
+      162
+     ],
+     "huge": [
+      51
+     ],
+     "important": [
+      7
+     ],
+     "improved": [
+      133
+     ],
+     "in": [
+      82,
+      111
+     ],
+     "information": [
+      125
+     ],
+     "integration": [
+      143
+     ],
+     "is": [
+      11,
+      21
+     ],
+     "language": [
+      64
+     ],
+     "lead": [
+      131
+     ],
+     "learn": [
+      43
+     ],
+     "learning": [
+      57
+     ],
+     "mainly": [
+      23
+     ],
+     "many": [
+      38
+     ],
+     "matching": [
+      20
+     ],
+     "may": [
+      154
+     ],
+     "methodology": [
+      106
+     ],
+     "models": [
+      41,
+      110
+     ],
+     "natural": [
+      63
+     ],
+     "not": [
+      14,
+      130,
+      155
+     ],
+     "of": [
+      18,
+      28,
+      33,
+      62,
+      85,
+      123,
+      147,
+      150
+     ],
+     "on": [
+      50
+     ],
+     "or": [
+      13
+     ],
+     "our": [
+      101
+     ],
+     "over": [
+      136
+     ],
+     "paper": [
+      4,
+      88
+     ],
+     "papers": [
+      152
+     ],
+     "performance": [
+      135
+     ],
+     "pipeline": [
+      84
+     ],
+     "pre-trained": [
+      78
+     ],
+     "present": [
+      71
+     ],
+     "problem": [
+      27
+     ],
+     "processing": [
+      65
+     ],
+     "propose": [
+      104
+     ],
+     "provide": [
+      55
+     ],
+     "ranking": [
+      161
+     ],
+     "recommendation": [
+      5,
+      134
+     ],
+     "recommendation.": [
+      89
+     ],
+     "recommendations.": [
+      114
+     ],
+     "relevant": [
+      151
+     ],
+     "representations": [
+      46
+     ],
+     "reranking": [
+      112
+     ],
+     "research": [
+      3,
+      87
+     ],
+     "results": [
+      117
+     ],
+     "retrieval": [
+      146
+     ],
+     "retrieved": [
+      157
+     ],
+     "semantic": [
+      31,
+      45,
+      124
+     ],
+     "sentence": [
+      39,
+      79
+     ],
+     "set": [
+      149
+     ],
+     "show": [
+      118
+     ],
+     "similarity": [
+      32
+     ],
+     "sole": [
+      121
+     ],
+     "sparse": [
+      12
+     ],
+     "study,": [
+      102
+     ],
+     "such": [
+      109
+     ],
+     "task": [
+      17
+     ],
+     "tasks.": [
+      66
+     ],
+     "technique,": [
+      140
+     ],
+     "texts.": [
+      34
+     ],
+     "that": [
+      42,
+      119,
+      153
+     ],
+     "the": [
+      26,
+      30,
+      83,
+      120,
+      137,
+      145,
+      159
+     ],
+     "their": [
+      142
+     ],
+     "there": [
+      36
+     ],
+     "these": [
+      127
+     ],
+     "this": [
+      68
+     ],
+     "title-based": [
+      86
+     ],
+     "to": [
+      2,
+      25,
+      54,
+      58,
+      132
+     ],
+     "traditional": [
+      138
+     ],
+     "trained": [
+      49
+     ],
+     "transfer": [
+      56
+     ],
+     "user": [
+      9
+     ],
+     "variety": [
+      61
+     ],
+     "we": [
+      70,
+      103
+     ],
+     "well-known": [
+      77
+     ],
+     "when": [
+      8
+     ],
+     "while": [
+      141
+     ],
+     "wide": [
+      60
+     ],
+     "work,": [
+      69
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I119003972"
+        ],
+        "raw_affiliation_string": "Roma Tre University, Rome, Italy"
+       }
+      ],
+      "author": {
+       "display_name": "Hebatallah A. Mohamed Hassan",
+       "id": "https://openalex.org/A5042509077",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IT"
+      ],
+      "institutions": [
+       {
+        "country_code": "IT",
+        "display_name": "Roma Tre University",
+        "id": "https://openalex.org/I119003972",
+        "lineage": [
+         "https://openalex.org/I119003972"
+        ],
+        "ror": "https://ror.org/05vf0dg29",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Roma Tre University, Rome, Italy"
+      ],
+      "raw_author_name": "Hebatallah A. Mohamed Hassan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I119003972"
+        ],
+        "raw_affiliation_string": "Roma Tre University, Rome, Italy"
+       }
+      ],
+      "author": {
+       "display_name": "Giuseppe Sansonetti",
+       "id": "https://openalex.org/A5089623580",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4953-1390"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4953-1390",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IT"
+      ],
+      "institutions": [
+       {
+        "country_code": "IT",
+        "display_name": "Roma Tre University",
+        "id": "https://openalex.org/I119003972",
+        "lineage": [
+         "https://openalex.org/I119003972"
+        ],
+        "ror": "https://ror.org/05vf0dg29",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Roma Tre University, Rome, Italy"
+      ],
+      "raw_author_name": "Giuseppe Sansonetti",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I119003972"
+        ],
+        "raw_affiliation_string": "Roma Tre University, Rome, Italy"
+       }
+      ],
+      "author": {
+       "display_name": "Fabio Gasparetti",
+       "id": "https://openalex.org/A5036332666",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0263-531X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0263-531X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IT"
+      ],
+      "institutions": [
+       {
+        "country_code": "IT",
+        "display_name": "Roma Tre University",
+        "id": "https://openalex.org/I119003972",
+        "lineage": [
+         "https://openalex.org/I119003972"
+        ],
+        "ror": "https://ror.org/05vf0dg29",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Roma Tre University, Rome, Italy"
+      ],
+      "raw_author_name": "Fabio Gasparetti",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I116067653"
+        ],
+        "raw_affiliation_string": "University of Rome Tor Vergata, Rome, Italy"
+       }
+      ],
+      "author": {
+       "display_name": "Alessandro Micarelli",
+       "id": "https://openalex.org/A5063633910",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0495-5272"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0495-5272",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IT"
+      ],
+      "institutions": [
+       {
+        "country_code": "IT",
+        "display_name": "University of Rome Tor Vergata",
+        "id": "https://openalex.org/I116067653",
+        "lineage": [
+         "https://openalex.org/I116067653"
+        ],
+        "ror": "https://ror.org/02p77k626",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Rome Tor Vergata, Rome, Italy"
+      ],
+      "raw_author_name": "Alessandro Micarelli",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Joeran Beel",
+       "id": "https://openalex.org/A5081348430",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4537-5573"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4537-5573",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Joeran Beel",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W2970930899",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:ceur-ws.org:Vol-2431/paper2",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://ceur-ws.org/Vol-2431/paper2.pdf",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ceur-ws.org/Vol-2431/paper2.pdf",
+     "raw_source_name": "CEUR Workshop Proceedings",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "CEUR Workshop Proceedings",
+      "host_organization": "https://openalex.org/I4210134436",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210134436"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "German Informatics Society",
+      "id": "https://openalex.org/S4210204615",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1613-0073"
+      ],
+      "issn_l": "1613-0073",
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "BERT, ELMo, use and infersent sentence encoders: The Panacea for research-paper recommendation?"
+   },
+   {
+    "abstract_inverted_index": {
+     "BERT.": [
+      120
+     ],
+     "Discourse": [
+      143
+     ],
+     "Existing": [
+      15
+     ],
+     "LSTM": [
+      98
+     ],
+     "Learning": [
+      0
+     ],
+     "Our": [
+      121
+     ],
+     "Penn": [
+      142
+     ],
+     "SentEval,": [
+      135
+     ],
+     "Treebank’s": [
+      144
+     ],
+     "We": [
+      33,
+      56,
+      88
+     ],
+     "a": [
+      20,
+      45,
+      96,
+      111,
+      129
+     ],
+     "achieve": [
+      125,
+      138
+     ],
+     "allows": [
+      95
+     ],
+     "amount": [
+      22
+     ],
+     "an": [
+      63
+     ],
+     "and": [
+      39,
+      107,
+      136
+     ],
+     "are": [
+      86
+     ],
+     "as": [
+      110,
+      119
+     ],
+     "automatically": [
+      92
+     ],
+     "be": [
+      78
+     ],
+     "bidirectional": [
+      97
+     ],
+     "by": [
+      51
+     ],
+     "can": [
+      43,
+      76,
+      108
+     ],
+     "combined.": [
+      87
+     ],
+     "core": [
+      9
+     ],
+     "corpus": [
+      94
+     ],
+     "costly,": [
+      27
+     ],
+     "curate": [
+      44
+     ],
+     "curated": [
+      29,
+      60,
+      93
+     ],
+     "dataset": [
+      61,
+      114
+     ],
+     "datasets.": [
+      32
+     ],
+     "demonstrate": [
+      89
+     ],
+     "dependency": [
+      37
+     ],
+     "determined": [
+      79
+     ],
+     "discourse": [
+      54
+     ],
+     "effective": [
+      1
+     ],
+     "either": [
+      17
+     ],
+     "embeddings": [
+      106,
+      124
+     ],
+     "encoder": [
+      100
+     ],
+     "excellent": [
+      64
+     ],
+     "explicit": [
+      53
+     ],
+     "fine-tuning": [
+      113
+     ],
+     "fixed": [
+      122
+     ],
+     "for": [
+      66,
+      115
+     ],
+     "high": [
+      46,
+      103,
+      126
+     ],
+     "implicit": [
+      145
+     ],
+     "including": [
+      134
+     ],
+     "is": [
+      5
+     ],
+     "language": [
+      13
+     ],
+     "larger": [
+      116
+     ],
+     "learning": [
+      67
+     ],
+     "leveraging": [
+      52
+     ],
+     "manually": [
+      28
+     ],
+     "meaning,": [
+      72
+     ],
+     "meanings": [
+      82
+     ],
+     "missions": [
+      10
+     ],
+     "models": [
+      16,
+      117
+     ],
+     "natural": [
+      12
+     ],
+     "of": [
+      3,
+      7,
+      11,
+      23,
+      70,
+      83,
+      131
+     ],
+     "on": [
+      19,
+      128,
+      141
+     ],
+     "one": [
+      6
+     ],
+     "only": [
+      77
+     ],
+     "or": [
+      25
+     ],
+     "our": [
+      59
+     ],
+     "parsing": [
+      38
+     ],
+     "performance": [
+      127
+     ],
+     "prediction": [
+      147
+     ],
+     "provides": [
+      62
+     ],
+     "quality": [
+      47,
+      104
+     ],
+     "relation": [
+      31,
+      49,
+      146
+     ],
+     "relations": [
+      74
+     ],
+     "relations.": [
+      55
+     ],
+     "representations": [
+      2,
+      69
+     ],
+     "representing": [
+      73
+     ],
+     "require": [
+      26
+     ],
+     "results": [
+      140
+     ],
+     "rubrics,": [
+      41
+     ],
+     "rule-based": [
+      40
+     ],
+     "sentence": [
+      30,
+      48,
+      71,
+      99,
+      105,
+      123
+     ],
+     "sentences": [
+      4,
+      85
+     ],
+     "serve": [
+      109
+     ],
+     "show": [
+      34,
+      57
+     ],
+     "signal": [
+      65
+     ],
+     "state-of-the-art": [
+      139
+     ],
+     "such": [
+      118
+     ],
+     "supervised": [
+      112
+     ],
+     "task": [
+      50
+     ],
+     "task.": [
+      148
+     ],
+     "tasks,": [
+      133
+     ],
+     "text,": [
+      24
+     ],
+     "that": [
+      35,
+      58,
+      75,
+      90
+     ],
+     "the": [
+      8,
+      81,
+      91
+     ],
+     "to": [
+      101
+     ],
+     "train": [
+      18
+     ],
+     "transfer": [
+      132
+     ],
+     "two": [
+      84
+     ],
+     "understanding.": [
+      14
+     ],
+     "variety": [
+      130
+     ],
+     "vast": [
+      21
+     ],
+     "vector": [
+      68
+     ],
+     "we": [
+      42,
+      137
+     ],
+     "when": [
+      80
+     ],
+     "with": [
+      36
+     ],
+     "yield": [
+      102
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Computer Science"
+       }
+      ],
+      "author": {
+       "display_name": "Allen Nie",
+       "id": "https://openalex.org/A5018535992",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6483-2111"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6483-2111",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science"
+      ],
+      "raw_author_name": "Allen Nie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Psychology Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Erin Bennett",
+       "id": "https://openalex.org/A5103795729",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Psychology Stanford University"
+      ],
+      "raw_author_name": "Erin Bennett",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Department of Computer Science"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ],
+        "raw_affiliation_string": "Department of Psychology Stanford University"
+       }
+      ],
+      "author": {
+       "display_name": "Noah D. Goodman",
+       "id": "https://openalex.org/A5001961716",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9176-8802"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9176-8802",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Stanford University",
+        "id": "https://openalex.org/I97018004",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ],
+        "ror": "https://ror.org/00f54p054",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science",
+       "Department of Psychology Stanford University"
+      ],
+      "raw_author_name": "Noah Goodman",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/p19-1442",
+    "id": "https://openalex.org/W2952750383",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/p19-1442",
+     "id": "doi:10.18653/v1/p19-1442",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/p19-1442",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/P19-1442.pdf",
+     "raw_source_name": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "DisSent: Learning Sentence Representations from Explicit Discourse Relations"
+   },
+   {
+    "abstract_inverted_index": {
+     "Drawing": [
+      17
+     ],
+     "Given": [
+      47
+     ],
+     "In": [
+      0
+     ],
+     "NLP": [
+      105
+     ],
+     "This": [
+      67
+     ],
+     "We": [
+      88
+     ],
+     "a": [
+      5,
+      40,
+      44,
+      48,
+      53
+     ],
+     "achieving": [
+      113
+     ],
+     "allows": [
+      68
+     ],
+     "an": [
+      114
+     ],
+     "and": [
+      7,
+      23,
+      50,
+      78,
+      97
+     ],
+     "appears": [
+      42
+     ],
+     "as": [
+      43
+     ],
+     "based": [
+      62
+     ],
+     "classification": [
+      45
+     ],
+     "classifier": [
+      54
+     ],
+     "context": [
+      37,
+      56
+     ],
+     "context,": [
+      52
+     ],
+     "contrastive": [
+      60
+     ],
+     "data.": [
+      16
+     ],
+     "demonstrate": [
+      89
+     ],
+     "different": [
+      73
+     ],
+     "distinguishes": [
+      55
+     ],
+     "distributional": [
+      21
+     ],
+     "downstream": [
+      104
+     ],
+     "efficient": [
+      8
+     ],
+     "efficiently": [
+      71
+     ],
+     "encoding": [
+      76
+     ],
+     "for": [
+      10
+     ],
+     "framework": [
+      9
+     ],
+     "from": [
+      14,
+      19,
+      58
+     ],
+     "functions,": [
+      77
+     ],
+     "high-quality": [
+      85
+     ],
+     "hypothesis": [
+      22
+     ],
+     "in": [
+      38,
+      119
+     ],
+     "inspiration": [
+      18
+     ],
+     "involve": [
+      108
+     ],
+     "its": [
+      51
+     ],
+     "learn": [
+      72
+     ],
+     "learning": [
+      11,
+      27,
+      100
+     ],
+     "learns": [
+      84
+     ],
+     "magnitude": [
+      117
+     ],
+     "methods": [
+      101
+     ],
+     "model": [
+      83
+     ],
+     "of": [
+      34,
+      75,
+      116
+     ],
+     "on": [
+      26,
+      63,
+      102
+     ],
+     "order": [
+      115
+     ],
+     "other": [
+      59
+     ],
+     "our": [
+      91
+     ],
+     "outperform": [
+      94
+     ],
+     "predicting": [
+      35
+     ],
+     "problem": [
+      33
+     ],
+     "problem.": [
+      46
+     ],
+     "propose": [
+      4
+     ],
+     "recent": [
+      24
+     ],
+     "reformulate": [
+      31
+     ],
+     "representation": [
+      99
+     ],
+     "representations": [
+      13,
+      93
+     ],
+     "representations,": [
+      29
+     ],
+     "representations.": [
+      66,
+      87
+     ],
+     "semantics": [
+      111
+     ],
+     "sentence": [
+      12,
+      28,
+      41,
+      49,
+      86,
+      92,
+      110
+     ],
+     "sentences": [
+      57,
+      61
+     ],
+     "several": [
+      103
+     ],
+     "show": [
+      80
+     ],
+     "simple": [
+      6
+     ],
+     "speedup": [
+      118
+     ],
+     "state-of-the-art": [
+      95
+     ],
+     "supervised": [
+      98
+     ],
+     "tasks": [
+      106
+     ],
+     "that": [
+      81,
+      90,
+      107
+     ],
+     "the": [
+      20,
+      32,
+      36,
+      82
+     ],
+     "their": [
+      64
+     ],
+     "this": [
+      1
+     ],
+     "time.": [
+      121
+     ],
+     "to": [
+      70
+     ],
+     "training": [
+      120
+     ],
+     "types": [
+      74
+     ],
+     "understanding": [
+      109
+     ],
+     "unlabelled": [
+      15
+     ],
+     "unsupervised": [
+      96
+     ],
+     "us": [
+      69
+     ],
+     "vector": [
+      65
+     ],
+     "we": [
+      3,
+      30,
+      79
+     ],
+     "which": [
+      39
+     ],
+     "while": [
+      112
+     ],
+     "work": [
+      2,
+      25
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I27837315"
+        ],
+        "raw_affiliation_string": "University of Michigan , Ann Arbor , MI , USA"
+       }
+      ],
+      "author": {
+       "display_name": "Lajanugen Logeswaran",
+       "id": "https://openalex.org/A5003257470",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Michigan",
+        "id": "https://openalex.org/I27837315",
+        "lineage": [
+         "https://openalex.org/I27837315"
+        ],
+        "ror": "https://ror.org/00jmfr291",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Michigan , Ann Arbor , MI , USA"
+      ],
+      "raw_author_name": "Logeswaran, Lajanugen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Honglak Lee",
+       "id": "https://openalex.org/A5108652283",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4109-327X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4109-327X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Lee, Honglak",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1803.02893",
+    "id": "https://openalex.org/W2786464815",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1803.02893",
+     "id": "pmh:oai:arXiv.org:1803.02893",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1803.02893",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1803.02893",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "An efficient framework for learning sentence representations"
+   },
+   {
+    "abstract_inverted_index": {
+     "Efforts": [
+      20
+     ],
+     "ImageNet": [
+      98
+     ],
+     "In": [
+      56
+     ],
+     "Inference": [
+      75
+     ],
+     "Language": [
+      74
+     ],
+     "Many": [
+      0
+     ],
+     "Much": [
+      92
+     ],
+     "NLP": [
+      2,
+      126
+     ],
+     "Natural": [
+      73
+     ],
+     "Our": [
+      128
+     ],
+     "Several": [
+      38
+     ],
+     "SkipThought": [
+      83
+     ],
+     "Stanford": [
+      72
+     ],
+     "a": [
+      86
+     ],
+     "adopted.": [
+      55
+     ],
+     "an": [
+      11
+     ],
+     "as": [
+      17,
+      30
+     ],
+     "at": [
+      40
+     ],
+     "attempts": [
+      39
+     ],
+     "available.": [
+      132
+     ],
+     "base": [
+      18
+     ],
+     "be": [
+      53,
+      105
+     ],
+     "been": [
+      35
+     ],
+     "can": [
+      77,
+      103
+     ],
+     "chunks": [
+      26
+     ],
+     "computer": [
+      95
+     ],
+     "consistently": [
+      78
+     ],
+     "corpora,": [
+      16
+     ],
+     "data": [
+      69
+     ],
+     "datasets": [
+      76
+     ],
+     "embeddings": [
+      23
+     ],
+     "embeddings,": [
+      7
+     ],
+     "encoder": [
+      129
+     ],
+     "enough": [
+      50
+     ],
+     "features,": [
+      101
+     ],
+     "features.": [
+      19
+     ],
+     "for": [
+      24,
+      121
+     ],
+     "have": [
+      32,
+      46
+     ],
+     "how": [
+      61,
+      94
+     ],
+     "however": [
+      33
+     ],
+     "in": [
+      10
+     ],
+     "indicate": [
+      114
+     ],
+     "inference": [
+      120
+     ],
+     "is": [
+      130
+     ],
+     "language": [
+      119
+     ],
+     "large": [
+      15
+     ],
+     "larger": [
+      25
+     ],
+     "learning": [
+      41,
+      123
+     ],
+     "like": [
+      82,
+      93
+     ],
+     "manner": [
+      13
+     ],
+     "methods": [
+      81
+     ],
+     "modern": [
+      1
+     ],
+     "natural": [
+      118
+     ],
+     "not": [
+      34,
+      47
+     ],
+     "obtain": [
+      22,
+      100
+     ],
+     "of": [
+      27,
+      44,
+      70,
+      89,
+      117
+     ],
+     "on": [
+      5,
+      14,
+      85
+     ],
+     "other": [
+      108,
+      125
+     ],
+     "our": [
+      110
+     ],
+     "outperform": [
+      79
+     ],
+     "paper,": [
+      58
+     ],
+     "performance": [
+      51
+     ],
+     "previously": [
+      8
+     ],
+     "publicly": [
+      131
+     ],
+     "range": [
+      88
+     ],
+     "reached": [
+      48
+     ],
+     "rely": [
+      4
+     ],
+     "representations": [
+      43,
+      64
+     ],
+     "satisfactory": [
+      49
+     ],
+     "sentence": [
+      63
+     ],
+     "sentences": [
+      45
+     ],
+     "sentences,": [
+      31
+     ],
+     "show": [
+      60
+     ],
+     "so": [
+      36
+     ],
+     "successful.": [
+      37
+     ],
+     "such": [
+      29
+     ],
+     "suitability": [
+      116
+     ],
+     "supervised": [
+      68
+     ],
+     "systems": [
+      3
+     ],
+     "tasks,": [
+      109
+     ],
+     "tasks.": [
+      91,
+      127
+     ],
+     "tends": [
+      112
+     ],
+     "text,": [
+      28
+     ],
+     "the": [
+      67,
+      71,
+      115
+     ],
+     "then": [
+      104
+     ],
+     "this": [
+      57
+     ],
+     "to": [
+      21,
+      52,
+      99,
+      107,
+      113,
+      124
+     ],
+     "trained": [
+      9,
+      65
+     ],
+     "transfer": [
+      90,
+      122
+     ],
+     "transferred": [
+      106
+     ],
+     "universal": [
+      62
+     ],
+     "unsupervised": [
+      12,
+      42,
+      80
+     ],
+     "uses": [
+      97
+     ],
+     "using": [
+      66
+     ],
+     "vectors": [
+      84
+     ],
+     "vision": [
+      96
+     ],
+     "we": [
+      59
+     ],
+     "which": [
+      102
+     ],
+     "wide": [
+      87
+     ],
+     "widely": [
+      54
+     ],
+     "word": [
+      6
+     ],
+     "work": [
+      111
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2252078561"
+        ],
+        "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel"
+       }
+      ],
+      "author": {
+       "display_name": "Alexis Conneau",
+       "id": "https://openalex.org/A5068394403",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Meta (Israel)",
+        "id": "https://openalex.org/I2252078561",
+        "lineage": [
+         "https://openalex.org/I2252078561",
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/02388em19",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Meta (Israel), Tel Aviv, Israel"
+      ],
+      "raw_author_name": "Alexis Conneau",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I241749"
+        ],
+        "raw_affiliation_string": "University of Cambridge, Cambridge, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Douwe Kiela",
+       "id": "https://openalex.org/A5016956470",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "GB",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research",
+       "University of Cambridge, Cambridge, United Kingdom"
+      ],
+      "raw_author_name": "Douwe Kiela",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405264971"
+        ],
+        "raw_affiliation_string": "Laboratoire d'Informatique de l'Université du Mans"
+       }
+      ],
+      "author": {
+       "display_name": "Holger Schwenk",
+       "id": "https://openalex.org/A5015857371",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire d’Informatique de l’Université du Mans",
+        "id": "https://openalex.org/I4405264971",
+        "lineage": [
+         "https://openalex.org/I4210108471",
+         "https://openalex.org/I4405264971"
+        ],
+        "ror": "https://ror.org/03gvgnv89",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research",
+       "Laboratoire d'Informatique de l'Université du Mans"
+      ],
+      "raw_author_name": "Holger Schwenk",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210108471",
+         "https://openalex.org/I4405264971"
+        ],
+        "raw_affiliation_string": "LIUM , Université Le Mans"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405264971"
+        ],
+        "raw_affiliation_string": "Laboratoire d'Informatique de l'Université du Mans"
+       }
+      ],
+      "author": {
+       "display_name": "Loïc Barrault",
+       "id": "https://openalex.org/A5043289060",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0634-6147"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0634-6147",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "FR"
+      ],
+      "institutions": [
+       {
+        "country_code": "FR",
+        "display_name": "Le Mans Université",
+        "id": "https://openalex.org/I4210108471",
+        "lineage": [
+         "https://openalex.org/I4210108471"
+        ],
+        "ror": "https://ror.org/01mtcc283",
+        "type": "education"
+       },
+       {
+        "country_code": "FR",
+        "display_name": "Laboratoire d’Informatique de l’Université du Mans",
+        "id": "https://openalex.org/I4405264971",
+        "lineage": [
+         "https://openalex.org/I4210108471",
+         "https://openalex.org/I4405264971"
+        ],
+        "ror": "https://ror.org/03gvgnv89",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "LIUM , Université Le Mans",
+       "Laboratoire d'Informatique de l'Université du Mans"
+      ],
+      "raw_author_name": "Loïc Barrault",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210114444"
+        ],
+        "raw_affiliation_string": "Facebook AI Research"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I2252078561"
+        ],
+        "raw_affiliation_string": "Meta (Israel), Tel Aviv, Israel"
+       }
+      ],
+      "author": {
+       "display_name": "Antoine Bordes",
+       "id": "https://openalex.org/A5052390500",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IL",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Meta (Israel)",
+        "id": "https://openalex.org/I2252078561",
+        "lineage": [
+         "https://openalex.org/I2252078561",
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/02388em19",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Meta (United States)",
+        "id": "https://openalex.org/I4210114444",
+        "lineage": [
+         "https://openalex.org/I4210114444"
+        ],
+        "ror": "https://ror.org/01zbnvs85",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Facebook AI Research",
+       "Meta (Israel), Tel Aviv, Israel"
+      ],
+      "raw_author_name": "Antoine Bordes",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/d17-1070",
+    "id": "https://openalex.org/W2612953412",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/d17-1070",
+     "id": "doi:10.18653/v1/d17-1070",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/d17-1070",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/D17-1070.pdf",
+     "raw_source_name": "Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4363608991",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2017,
+    "title": "Supervised Learning of Universal Sentence Representations from Natural Language Inference Data"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NLP)": [
+      10
+     ],
+     "100": [
+      128
+     ],
+     "A": [
+      0
+     ],
+     "Extensive": [
+      131
+     ],
+     "However,": [
+      47
+     ],
+     "In": [
+      87
+     ],
+     "NLP": [
+      45
+     ],
+     "Recent": [
+      65
+     ],
+     "These": [
+      30
+     ],
+     "We": [
+      114,
+      152
+     ],
+     "a": [
+      42,
+      92,
+      111,
+      136
+     ],
+     "across": [
+      41,
+      141
+     ],
+     "amounts": [
+      23
+     ],
+     "an": [
+      27,
+      62
+     ],
+     "and": [
+      162
+     ],
+     "are": [
+      32
+     ],
+     "as": [
+      35,
+      59,
+      70,
+      72
+     ],
+     "been": [
+      12
+     ],
+     "biases": [
+      105
+     ],
+     "by": [
+      14
+     ],
+     "combines": [
+      102
+     ],
+     "consistent": [
+      147
+     ],
+     "context": [
+      158
+     ],
+     "data": [
+      120
+     ],
+     "demonstrate": [
+      133
+     ],
+     "different": [
+      77
+     ],
+     "distributed": [
+      15
+     ],
+     "diverse": [
+      107
+     ],
+     "driven": [
+      13
+     ],
+     "effective": [
+      94
+     ],
+     "encoder": [
+      140
+     ],
+     "experiments": [
+      132
+     ],
+     "explored": [
+      68
+     ],
+     "extending": [
+      48
+     ],
+     "features": [
+      38
+     ],
+     "fixed-length": [
+      84
+     ],
+     "for": [
+      39,
+      98
+     ],
+     "framework": [
+      97
+     ],
+     "general": [
+      36,
+      82
+     ],
+     "general-purpose": [
+      168
+     ],
+     "has": [
+      11,
+      67
+     ],
+     "improvements": [
+      148,
+      155
+     ],
+     "in": [
+      6,
+      26,
+      110,
+      156
+     ],
+     "inductive": [
+      104
+     ],
+     "language": [
+      8
+     ],
+     "large": [
+      22
+     ],
+     "leads": [
+      145
+     ],
+     "learn": [
+      81
+     ],
+     "learned": [
+      167
+     ],
+     "learning": [
+      52,
+      74,
+      96,
+      161
+     ],
+     "lot": [
+      1
+     ],
+     "low-resource": [
+      163
+     ],
+     "manner.": [
+      29
+     ],
+     "methods.": [
+      151
+     ],
+     "million": [
+      129
+     ],
+     "model": [
+      117
+     ],
+     "model.": [
+      113
+     ],
+     "multi-task": [
+      95
+     ],
+     "multiple": [
+      123
+     ],
+     "natural": [
+      7
+     ],
+     "objectives": [
+      79,
+      109,
+      125
+     ],
+     "of": [
+      2,
+      18,
+      24,
+      44,
+      54,
+      56,
+      106,
+      159
+     ],
+     "on": [
+      21,
+      118,
+      126
+     ],
+     "open": [
+      63
+     ],
+     "our": [
+      166
+     ],
+     "over": [
+      127,
+      149
+     ],
+     "present": [
+      91,
+      153
+     ],
+     "previous": [
+      150
+     ],
+     "problem.": [
+      64
+     ],
+     "problems.": [
+      46
+     ],
+     "processing": [
+      9
+     ],
+     "purpose": [
+      37,
+      83
+     ],
+     "range": [
+      43
+     ],
+     "recent": [
+      4
+     ],
+     "recurrent": [
+      138
+     ],
+     "related": [
+      143
+     ],
+     "remains": [
+      61
+     ],
+     "representations": [
+      17,
+      31,
+      53,
+      100
+     ],
+     "representations.": [
+      86,
+      169
+     ],
+     "sentence": [
+      85,
+      99,
+      139
+     ],
+     "sentences,": [
+      60
+     ],
+     "sentences.": [
+      130
+     ],
+     "sequences": [
+      55
+     ],
+     "settings": [
+      164
+     ],
+     "several": [
+      119
+     ],
+     "sharing": [
+      135
+     ],
+     "simple,": [
+      93
+     ],
+     "single": [
+      112,
+      137
+     ],
+     "sources": [
+      121
+     ],
+     "substantial": [
+      154
+     ],
+     "success": [
+      5,
+      50
+     ],
+     "such": [
+      58
+     ],
+     "supervised": [
+      73
+     ],
+     "tasks": [
+      144
+     ],
+     "techniques": [
+      75
+     ],
+     "text": [
+      25
+     ],
+     "that": [
+      101,
+      134
+     ],
+     "the": [
+      3,
+      103,
+      157
+     ],
+     "this": [
+      49,
+      88,
+      116
+     ],
+     "to": [
+      51,
+      80,
+      146
+     ],
+     "train": [
+      115
+     ],
+     "trained": [
+      20
+     ],
+     "training": [
+      78,
+      108,
+      124
+     ],
+     "transfer": [
+      160
+     ],
+     "typically": [
+      33
+     ],
+     "unsupervised": [
+      28,
+      69
+     ],
+     "used": [
+      34
+     ],
+     "using": [
+      165
+     ],
+     "vector": [
+      16
+     ],
+     "we": [
+      90
+     ],
+     "weakly": [
+      142
+     ],
+     "well": [
+      71
+     ],
+     "with": [
+      76,
+      122
+     ],
+     "words": [
+      19,
+      40
+     ],
+     "words,": [
+      57
+     ],
+     "work": [
+      66
+     ],
+     "work,": [
+      89
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164802"
+        ],
+        "raw_affiliation_string": "Montréal Institute for Learning Algorithms (MILA)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "Université de Montréal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4402554038"
+        ],
+        "raw_affiliation_string": "Microsoft Research Montreal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I74973139"
+        ],
+        "raw_affiliation_string": "Carnegie Mellon University, Pittsburgh, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Sandeep Subramanian",
+       "id": "https://openalex.org/A5165940628",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Mila - Quebec Artificial Intelligence Institute",
+        "id": "https://openalex.org/I4210164802",
+        "lineage": [
+         "https://openalex.org/I4210164802"
+        ],
+        "ror": "https://ror.org/05c22rx21",
+        "type": "facility"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Microsoft Research Montréal (Canada)",
+        "id": "https://openalex.org/I4402554038",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4402554038"
+        ],
+        "ror": "https://ror.org/05xdft911",
+        "type": "company"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Université de Montréal",
+        "id": "https://openalex.org/I70931966",
+        "lineage": [
+         "https://openalex.org/I70931966"
+        ],
+        "ror": "https://ror.org/0161xgx34",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Carnegie Mellon University",
+        "id": "https://openalex.org/I74973139",
+        "lineage": [
+         "https://openalex.org/I74973139"
+        ],
+        "ror": "https://ror.org/05x2bcf33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Montréal Institute for Learning Algorithms (MILA)",
+       "Université de Montréal",
+       "Microsoft Research Montreal",
+       "Carnegie Mellon University, Pittsburgh, United States"
+      ],
+      "raw_author_name": "Subramanian, Sandeep",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4402554038"
+        ],
+        "raw_affiliation_string": "Microsoft Research Montreal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft (United States), Redmond, United States"
+       }
+      ],
+      "author": {
+       "display_name": "Adam Trischler",
+       "id": "https://openalex.org/A5072931308",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1118-8224"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1118-8224",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA",
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Microsoft Research Montréal (Canada)",
+        "id": "https://openalex.org/I4402554038",
+        "lineage": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I4402554038"
+        ],
+        "ror": "https://ror.org/05xdft911",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Research Montreal",
+       "Microsoft (United States), Redmond, United States"
+      ],
+      "raw_author_name": "Trischler, Adam",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164802"
+        ],
+        "raw_affiliation_string": "Montréal Institute for Learning Algorithms (MILA)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "Université de Montréal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I109736498"
+        ],
+        "raw_affiliation_string": "CIFAR Senior Fellow"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I70931966"
+        ],
+        "raw_affiliation_string": "Université de Montréal, Montreal, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Yoshua Bengio",
+       "id": "https://openalex.org/A5086198262",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9322-3515"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9322-3515",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Canadian Institute for Advanced Research",
+        "id": "https://openalex.org/I109736498",
+        "lineage": [
+         "https://openalex.org/I109736498"
+        ],
+        "ror": "https://ror.org/01sdtdd95",
+        "type": "facility"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Mila - Quebec Artificial Intelligence Institute",
+        "id": "https://openalex.org/I4210164802",
+        "lineage": [
+         "https://openalex.org/I4210164802"
+        ],
+        "ror": "https://ror.org/05c22rx21",
+        "type": "facility"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Université de Montréal",
+        "id": "https://openalex.org/I70931966",
+        "lineage": [
+         "https://openalex.org/I70931966"
+        ],
+        "ror": "https://ror.org/0161xgx34",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Montréal Institute for Learning Algorithms (MILA)",
+       "Université de Montréal",
+       "CIFAR Senior Fellow",
+       "Université de Montréal, Montreal, Canada"
+      ],
+      "raw_author_name": "Bengio, Yoshua",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210164802"
+        ],
+        "raw_affiliation_string": "Montréal Institute for Learning Algorithms ( MILA)"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I45683168"
+        ],
+        "raw_affiliation_string": "École Polytechnique de Montréal"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I45683168"
+        ],
+        "raw_affiliation_string": "Polytechnique Montréal, Montreal, Canada"
+       }
+      ],
+      "author": {
+       "display_name": "Christopher Pal",
+       "id": "https://openalex.org/A5075885606",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6534-2114"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6534-2114",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "Mila - Quebec Artificial Intelligence Institute",
+        "id": "https://openalex.org/I4210164802",
+        "lineage": [
+         "https://openalex.org/I4210164802"
+        ],
+        "ror": "https://ror.org/05c22rx21",
+        "type": "facility"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Polytechnique Montréal",
+        "id": "https://openalex.org/I45683168",
+        "lineage": [
+         "https://openalex.org/I45683168"
+        ],
+        "ror": "https://ror.org/05f8d4e86",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Montréal Institute for Learning Algorithms ( MILA)",
+       "École Polytechnique de Montréal",
+       "Polytechnique Montréal, Montreal, Canada"
+      ],
+      "raw_author_name": "Pal, Christopher J",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.1804.00079",
+    "id": "https://openalex.org/W2786685006",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.1804.00079",
+     "id": "pmh:oai:arXiv.org:1804.00079",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/1804.00079",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/1804.00079",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2018,
+    "title": "Learning General Purpose Distributed Sentence Representations via Large Scale Multi-task Learning"
+   }
+  ]
+ }
+}

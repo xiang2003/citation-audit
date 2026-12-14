@@ -1,0 +1,49 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "BLEURT: Learning Robust Metrics for Text Generation"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Text generation has made significant advances in the last few years. Yet, evaluation metrics have lagged behind, as the most popular choices (e.g., BLEU and ROUGE) may correlate poorly with human judgment. We propose BLEURT, a learned evaluation metric for English based on BERT. BLEURT can model human judgment with a few thousand possibly biased training examples. A key aspect of our approach is a novel pre-training scheme that uses millions of synthetic examples to help the model generalize. BLEURT provides state-of-the-art results on the last three years of the WMT Metrics shared task and the WebNLG data set. In contrast to a vanilla BERT-based approach, it yields superior results even when the training data is scarce and out-of-distribution.",
+    "authors": [
+     {
+      "authorId": "145450400",
+      "name": "T. Sellam"
+     },
+     {
+      "authorId": "143790066",
+      "name": "Dipanjan Das"
+     },
+     {
+      "authorId": "144729897",
+      "name": "Ankur P. Parikh"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2020.acl-main.704",
+     "ArXiv": "2004.04696",
+     "CorpusId": 215548699,
+     "DBLP": "conf/acl/SellamDP20",
+     "DOI": "10.48550/arXiv.2004.04696",
+     "MAG": "3016254928"
+    },
+    "matchScore": 208.69781,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.04696, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GOLD",
+     "url": "https://www.aclweb.org/anthology/2020.acl-main.704.pdf"
+    },
+    "paperId": "4ae52766028e69186052ea8f33a137fbbbdb986a",
+    "title": "BLEURT: Learning Robust Metrics for Text Generation",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2020
+   }
+  ]
+ }
+}

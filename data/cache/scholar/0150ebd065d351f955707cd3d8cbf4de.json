@@ -1,0 +1,209 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Using External Knowledge Bases to Detect Hallucinations in Language Models Emily White",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.37473/dac/10.1371/journal.pone.0242709",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Using lexical language models to detect borrowings in monolingual wordlists"
+     ]
+    },
+    {
+     "DOI": "10.37473/fic/10.1371/journal.pone.0242709",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Using lexical language models to detect borrowings in monolingual wordlists"
+     ]
+    },
+    {
+     "DOI": "10.18653/v1/2024.textgraphs-1.7",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Nonkes",
+       "given": "Noa",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Agaronian",
+       "given": "Sergei",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Kanoulas",
+       "given": "Evangelos",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Petcu",
+       "given": "Roxana",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of TextGraphs-17: Graph-based Methods for Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Leveraging Graph Structures to Detect Hallucinations in Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.7208261",
+     "abstract": "<jats:p>Multimodal large language models (MLLMs) are increasingly used in visual applications, making output faithfulness as important as fluency. However, a central reliability challenge is hallucination, including nonexistent objects, incorrect attributes, and erroneous relations. Existing methods largely focus on objects, require decoding-time intervention or retraining, and often assume that strong detection naturally leads to effective mitigation. To address these limitations, we propose a training-free framework that fuses hierarchical grounding evidence to detect object-, attribute-, and relation-level hallucinations and revise errors supported by sufficiently precise evidence. The framework assigns each hallucination type a granularity-matched signal: image--text similarity for objects, region-level contrast for attributes, and bounding-box geometry for relations. On public benchmarks, it achieves AUCs of $0.80$, $0.73$, and $0.71/0.62$ for object, attribute, and contact/directional relation detection, respectively, whereas a learned cross-modal alignment baseline remains near chance. A region-level detect-then-revise procedure reduces CHAIR-i by $20$--$41\\%$ across four backbones without degrading caption quality, and calibrated decision fusion improves POPE accuracy by up to $2.0$ percentage points at a matched yes-ratio. Besides, We identify and analyse a detection--mitigation gap: because grounding models and MLLMs share co-occurrence biases, only the residual evidence not already encoded by the backbone can provide corrective value. This explains why decoder guidance may fail while precise post-hoc revision succeeds. The proposed framework enhances the reliability of multimodal AI systems deployed in engineering vision applications, and operates as a plug-in wrapper around closed-source models. Furthermore, we release HalluProbe-VL, a leakage-resistant diagnostic for object, attribute, and relation hallucination detection.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Cao",
+       "given": "Qianyu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Xiaohong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Zhenzhang",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Weiran",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Detect, Then Revise: Training-Free Hierarchical Grounding Fusion against Object, Attribute, and Relation Hallucinations in Multimodal Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.14711/thesis-991013340455703412",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Do",
+       "given": "Van Quyet",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "ConstraintChecker : a plugin for large language models to reason on commonsense knowledge bases"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 343897
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,941 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.48550/arxiv.2303.10512",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 11,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.48550/arxiv.2303.10512",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.48550/arxiv.2303.10512"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.48550%2Farxiv.2303.10512",
+    "x_new_oql": "get works where DOI is https://doi.org/10.48550/arxiv.2303.10512"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     ".": [
+      202
+     ],
+     "AdaLoRA": [
+      115,
+      183
+     ],
+     "AdaLoRA,": [
+      98
+     ],
+     "AdaLoRA.": [
+      179
+     ],
+     "As": [
+      84
+     ],
+     "Fine-tuning": [
+      0
+     ],
+     "However,": [
+      15
+     ],
+     "In": [
+      113
+     ],
+     "NLP.": [
+      14
+     ],
+     "Our": [
+      195
+     ],
+     "Results": [
+      180
+     ],
+     "SVD": [
+      154
+     ],
+     "Such": [
+      127
+     ],
+     "Therefore,": [
+      39
+     ],
+     "These": [
+      60
+     ],
+     "To": [
+      92
+     ],
+     "We": [
+      156
+     ],
+     "a": [
+      24,
+      31,
+      53,
+      85,
+      128
+     ],
+     "according": [
+      108
+     ],
+     "across": [
+      70
+     ],
+     "adaptively": [
+      100
+     ],
+     "all": [
+      19,
+      71
+     ],
+     "allocates": [
+      101
+     ],
+     "allows": [
+      131
+     ],
+     "among": [
+      105
+     ],
+     "an": [
+      10
+     ],
+     "and": [
+      75,
+      170
+     ],
+     "answering,": [
+      169
+     ],
+     "approach": [
+      130
+     ],
+     "are": [
+      37,
+      43
+     ],
+     "at": [
+      200
+     ],
+     "available": [
+      199
+     ],
+     "baselines,": [
+      188
+     ],
+     "become": [
+      9
+     ],
+     "becomes": [
+      28
+     ],
+     "bridge": [
+      93
+     ],
+     "budget": [
+      66,
+      104,
+      149,
+      193
+     ],
+     "but": [
+      150
+     ],
+     "circumvent": [
+      151
+     ],
+     "code": [
+      196
+     ],
+     "common": [
+      16
+     ],
+     "computations.": [
+      155
+     ],
+     "conduct": [
+      157
+     ],
+     "consequence,": [
+      86
+     ],
+     "decomposition.": [
+      126
+     ],
+     "demonstrate": [
+      181
+     ],
+     "different": [
+      81
+     ],
+     "distribute": [
+      64
+     ],
+     "downstream": [
+      6,
+      35
+     ],
+     "e.g.,": [
+      57
+     ],
+     "effectively": [
+      134
+     ],
+     "effectiveness": [
+      177
+     ],
+     "efficient": [
+      55
+     ],
+     "especially": [
+      189
+     ],
+     "essentially": [
+      144
+     ],
+     "evenly": [
+      63
+     ],
+     "exact": [
+      153
+     ],
+     "experiments": [
+      159
+     ],
+     "extensive": [
+      158
+     ],
+     "fine-tunes": [
+      18
+     ],
+     "fine-tuning": [
+      41,
+      88
+     ],
+     "form": [
+      122
+     ],
+     "gap,": [
+      95
+     ],
+     "generation": [
+      173
+     ],
+     "has": [
+      8
+     ],
+     "https://github.com/QingruZhang/AdaLoRA": [
+      201
+     ],
+     "importance": [
+      79,
+      111
+     ],
+     "important": [
+      11
+     ],
+     "improvement": [
+      186
+     ],
+     "in": [
+      13,
+      23,
+      52,
+      120,
+      190
+     ],
+     "incremental": [
+      47,
+      68,
+      118
+     ],
+     "increments.": [
+      59
+     ],
+     "intensive": [
+      152
+     ],
+     "is": [
+      90,
+      143,
+      197
+     ],
+     "language": [
+      3,
+      166,
+      172
+     ],
+     "large": [
+      1,
+      32
+     ],
+     "learn": [
+      46
+     ],
+     "low": [
+      192
+     ],
+     "low-rank": [
+      58
+     ],
+     "manifests": [
+      184
+     ],
+     "many": [
+      40
+     ],
+     "matrices": [
+      107
+     ],
+     "matrices,": [
+      74
+     ],
+     "methods": [
+      42,
+      61
+     ],
+     "model,": [
+      26
+     ],
+     "models": [
+      4,
+      163
+     ],
+     "natural": [
+      165,
+      171
+     ],
+     "notable": [
+      185
+     ],
+     "novel": [
+      129
+     ],
+     "number": [
+      33
+     ],
+     "of": [
+      20,
+      34,
+      49,
+      67,
+      80,
+      123,
+      139,
+      178
+     ],
+     "often": [
+      62
+     ],
+     "on": [
+      5,
+      164
+     ],
+     "over": [
+      187
+     ],
+     "overlook": [
+      76
+     ],
+     "paradigm": [
+      12
+     ],
+     "parameter": [
+      54,
+      103,
+      148
+     ],
+     "parameterizes": [
+      116
+     ],
+     "parameters": [
+      22
+     ],
+     "parameters.": [
+      83
+     ],
+     "particular,": [
+      114
+     ],
+     "performance": [
+      89
+     ],
+     "practice": [
+      17
+     ],
+     "pre-trained": [
+      2,
+      25,
+      50,
+      72,
+      162
+     ],
+     "present.": [
+      38
+     ],
+     "processing,": [
+      167
+     ],
+     "prohibitive": [
+      29
+     ],
+     "propose": [
+      97
+     ],
+     "proposed": [
+      44
+     ],
+     "prune": [
+      135
+     ],
+     "publicly": [
+      198
+     ],
+     "question": [
+      168
+     ],
+     "reduce": [
+      146
+     ],
+     "score.": [
+      112
+     ],
+     "settings.": [
+      194
+     ],
+     "several": [
+      161
+     ],
+     "singular": [
+      124,
+      137
+     ],
+     "suboptimal.": [
+      91
+     ],
+     "tasks": [
+      7,
+      36
+     ],
+     "that": [
+      182
+     ],
+     "the": [
+      21,
+      65,
+      77,
+      87,
+      102,
+      117,
+      121,
+      136,
+      176,
+      191
+     ],
+     "their": [
+      110,
+      147
+     ],
+     "this": [
+      94
+     ],
+     "to": [
+      45,
+      109,
+      133,
+      145,
+      174
+     ],
+     "unimportant": [
+      140
+     ],
+     "updates": [
+      48,
+      69,
+      119
+     ],
+     "updates,": [
+      141
+     ],
+     "us": [
+      132
+     ],
+     "validate": [
+      175
+     ],
+     "value": [
+      125
+     ],
+     "values": [
+      138
+     ],
+     "varying": [
+      78
+     ],
+     "way,": [
+      56
+     ],
+     "we": [
+      96
+     ],
+     "weight": [
+      73,
+      82,
+      106
+     ],
+     "weights": [
+      51
+     ],
+     "when": [
+      30
+     ],
+     "which": [
+      27,
+      99,
+      142
+     ],
+     "with": [
+      160
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I130701444"
+        ],
+        "raw_affiliation_string": "Georgia Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Qingru Zhang",
+       "id": "https://openalex.org/A5059657111",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-2021-7939"
+       ],
+       "orcid": "https://orcid.org/0009-0002-2021-7939",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Georgia Institute of Technology",
+        "id": "https://openalex.org/I130701444",
+        "lineage": [
+         "https://openalex.org/I130701444"
+        ],
+        "ror": "https://ror.org/01zkghx44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Georgia Institute of Technology"
+      ],
+      "raw_author_name": "Zhang, Qingru",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University"
+       }
+      ],
+      "author": {
+       "display_name": "Minshuo Chen",
+       "id": "https://openalex.org/A5103116351",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-9924-7843"
+       ],
+       "orcid": "https://orcid.org/0009-0004-9924-7843",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University"
+      ],
+      "raw_author_name": "Chen, Minshuo",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I130701444"
+        ],
+        "raw_affiliation_string": "Georgia Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Alexander Bukharin",
+       "id": "https://openalex.org/A5053672689",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2913-5112"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2913-5112",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Georgia Institute of Technology",
+        "id": "https://openalex.org/I130701444",
+        "lineage": [
+         "https://openalex.org/I130701444"
+        ],
+        "ror": "https://ror.org/01zkghx44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Georgia Institute of Technology"
+      ],
+      "raw_author_name": "Bukharin, Alexander",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University ⋄ Microsoft Azure AI"
+       }
+      ],
+      "author": {
+       "display_name": "Nikos Karampatziakis",
+       "id": "https://openalex.org/A5087818723",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-2680-0473"
+       ],
+       "orcid": "https://orcid.org/0009-0005-2680-0473",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University ⋄ Microsoft Azure AI"
+      ],
+      "raw_author_name": "Karampatziakis, Nikos",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ],
+        "raw_affiliation_string": "Microsoft Azure AI"
+       }
+      ],
+      "author": {
+       "display_name": "Pengcheng He",
+       "id": "https://openalex.org/A5019259019",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7860-503X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7860-503X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Microsoft Azure AI"
+      ],
+      "raw_author_name": "He, Pengcheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University ⋄ Microsoft Azure AI"
+       }
+      ],
+      "author": {
+       "display_name": "Yu Cheng",
+       "id": "https://openalex.org/A5100622629",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4258-0499"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4258-0499",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University ⋄ Microsoft Azure AI"
+      ],
+      "raw_author_name": "Cheng, Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1290206253",
+         "https://openalex.org/I20089843"
+        ],
+        "raw_affiliation_string": "Princeton University ⋄ Microsoft Azure AI"
+       }
+      ],
+      "author": {
+       "display_name": "Weizhu Chen",
+       "id": "https://openalex.org/A5051745436",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4196-7229"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4196-7229",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Microsoft (United States)",
+        "id": "https://openalex.org/I1290206253",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ],
+        "ror": "https://ror.org/00d0nc645",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Princeton University",
+        "id": "https://openalex.org/I20089843",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ],
+        "ror": "https://ror.org/00hx57361",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Princeton University ⋄ Microsoft Azure AI"
+      ],
+      "raw_author_name": "Chen, Weizhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I130701444"
+        ],
+        "raw_affiliation_string": "Georgia Institute of Technology"
+       }
+      ],
+      "author": {
+       "display_name": "Tuo Zhao",
+       "id": "https://openalex.org/A5109592386",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-0966-2000"
+       ],
+       "orcid": "https://orcid.org/0009-0003-0966-2000",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Georgia Institute of Technology",
+        "id": "https://openalex.org/I130701444",
+        "lineage": [
+         "https://openalex.org/I130701444"
+        ],
+        "ror": "https://ror.org/01zkghx44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Georgia Institute of Technology"
+      ],
+      "raw_author_name": "Zhao, Tuo",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2303.10512",
+    "id": "https://openalex.org/W4330338093",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2303.10512",
+     "id": "pmh:oai:arXiv.org:2303.10512",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2303.10512",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2303.10512",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2023,
+    "title": "AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning"
+   }
+  ]
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.24451/arbor.11922",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 16,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.24451/arbor.11922",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.24451/arbor.11922"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.24451%2Farbor.11922",
+    "x_new_oql": "get works where DOI is https://doi.org/10.24451/arbor.11922"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "18th": [
+      111
+     ],
+     "Common": [
+      29
+     ],
+     "English": [
+      77,
+      134
+     ],
+     "French": [
+      97
+     ],
+     "Furthermore,": [
+      120
+     ],
+     "German": [
+      95,
+      128
+     ],
+     "However,": [
+      43
+     ],
+     "If": [
+      11
+     ],
+     "In": [
+      79,
+      100
+     ],
+     "Most": [
+      67
+     ],
+     "One": [
+      56
+     ],
+     "Smart": [
+      0
+     ],
+     "a": [
+      14,
+      87,
+      130
+     ],
+     "algorithm": [
+      48
+     ],
+     "analyzing": [
+      150
+     ],
+     "and": [
+      91,
+      96,
+      107,
+      135,
+      152
+     ],
+     "applications": [
+      1,
+      24
+     ],
+     "approach": [
+      58
+     ],
+     "are": [
+      113
+     ],
+     "be": [
+      27,
+      36,
+      147
+     ],
+     "been": [
+      33,
+      73
+     ],
+     "bias": [
+      15,
+      63,
+      88,
+      106,
+      126,
+      140
+     ],
+     "biased": [
+      37
+     ],
+     "both": [
+      94
+     ],
+     "century": [
+      112
+     ],
+     "considered": [
+      148
+     ],
+     "cultural": [
+      142
+     ],
+     "data": [
+      6,
+      31
+     ],
+     "data,": [
+      19
+     ],
+     "data.": [
+      55
+     ],
+     "decision": [
+      21
+     ],
+     "dedicated": [
+      74
+     ],
+     "determine": [
+      50
+     ],
+     "differences": [
+      143
+     ],
+     "different": [
+      39,
+      131,
+      156
+     ],
+     "embeddings": [
+      154
+     ],
+     "embeddings.": [
+      66,
+      99,
+      119
+     ],
+     "existing": [
+      57
+     ],
+     "fair.": [
+      28
+     ],
+     "fairness": [
+      52
+     ],
+     "field": [
+      71
+     ],
+     "form": [
+      8,
+      132
+     ],
+     "found": [
+      103
+     ],
+     "from": [
+      109,
+      133
+     ],
+     "gender": [
+      62,
+      90,
+      125
+     ],
+     "generic": [
+      47
+     ],
+     "groups": [
+      40
+     ],
+     "has": [
+      32,
+      72,
+      129,
+      141
+     ],
+     "identified": [
+      83
+     ],
+     "in": [
+      7,
+      16,
+      69,
+      93,
+      116,
+      127,
+      155
+     ],
+     "included": [
+      115
+     ],
+     "indication": [
+      138
+     ],
+     "is": [
+      13,
+      45,
+      59,
+      86,
+      137
+     ],
+     "language.": [
+      78
+     ],
+     "languages.": [
+      157
+     ],
+     "measure": [
+      61
+     ],
+     "might": [
+      25
+     ],
+     "minorities.": [
+      42
+     ],
+     "need": [
+      145
+     ],
+     "no": [
+      46
+     ],
+     "not": [
+      26
+     ],
+     "of": [
+      9,
+      22,
+      41,
+      53
+     ],
+     "often": [
+      2
+     ],
+     "on": [
+      4
+     ],
+     "origin": [
+      92
+     ],
+     "particular,": [
+      101
+     ],
+     "real-world": [
+      105
+     ],
+     "rely": [
+      3
+     ],
+     "research": [
+      68
+     ],
+     "show": [
+      122
+     ],
+     "shown": [
+      34
+     ],
+     "stereotypes": [
+      108
+     ],
+     "still": [
+      114
+     ],
+     "text.": [
+      10
+     ],
+     "texts": [
+      151
+     ],
+     "that": [
+      17,
+      84,
+      104,
+      123,
+      139,
+      144
+     ],
+     "the": [
+      20,
+      23,
+      51,
+      76,
+      110,
+      124
+     ],
+     "there": [
+      12,
+      44,
+      85,
+      136
+     ],
+     "this": [
+      70,
+      80
+     ],
+     "to": [
+      35,
+      49,
+      60,
+      75,
+      146
+     ],
+     "today’s": [
+      117
+     ],
+     "towards": [
+      38,
+      89
+     ],
+     "training": [
+      5,
+      18,
+      30,
+      54
+     ],
+     "using": [
+      64
+     ],
+     "we": [
+      82,
+      102,
+      121
+     ],
+     "when": [
+      149
+     ],
+     "word": [
+      65,
+      98,
+      118,
+      153
+     ],
+     "work,": [
+      81
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Mascha Kurpicz-Briki",
+       "id": "https://openalex.org/A5028244962",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5539-6370"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5539-6370",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Kurpicz-Briki, Mascha",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.24451/arbor.11922",
+    "id": "https://openalex.org/W3037387464",
+    "primary_location": {
+     "doi": null,
+     "id": "mag:3037387464",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "http://ceur-ws.org/Vol-2624/paper6.pdf",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": null,
+     "raw_type": null,
+     "source": {
+      "display_name": "CEUR Workshop Proceedings",
+      "host_organization": "https://openalex.org/I4210134436",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210134436"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "German Informatics Society",
+      "id": "https://openalex.org/S4210204615",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1613-0073"
+      ],
+      "issn_l": "1613-0073",
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Cultural Differences in Bias? Origin and Gender Bias in Pre-Trained German and French Word Embeddings"
+   }
+  ]
+ }
+}

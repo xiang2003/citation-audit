@@ -1,0 +1,56 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "MASS: Masked Sequence to Sequence Pre-training for Language Generation"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Pre-training and fine-tuning, e.g., BERT, have achieved great success in language understanding by transferring knowledge from rich-resource pre-training task to the low/zero-resource downstream tasks. Inspired by the success of BERT, we propose MAsked Sequence to Sequence pre-training (MASS) for the encoder-decoder based language generation tasks. MASS adopts the encoder-decoder framework to reconstruct a sentence fragment given the remaining part of the sentence: its encoder takes a sentence with randomly masked fragment (several consecutive tokens) as input, and its decoder tries to predict this masked fragment. In this way, MASS can jointly train the encoder and decoder to develop the capability of representation extraction and language modeling. By further fine-tuning on a variety of zero/low-resource language generation tasks, including neural machine translation, text summarization and conversational response generation (3 tasks and totally 8 datasets), MASS achieves significant improvements over the baselines without pre-training or with other pre-training methods. Specially, we achieve the state-of-the-art accuracy (37.5 in terms of BLEU score) on the unsupervised English-French translation, even beating the early attention-based supervised model.",
+    "authors": [
+     {
+      "authorId": "50982078",
+      "name": "Kai-Tao Song"
+     },
+     {
+      "authorId": "48391466",
+      "name": "Xu Tan"
+     },
+     {
+      "authorId": "143826491",
+      "name": "Tao Qin"
+     },
+     {
+      "authorId": "145313246",
+      "name": "Jianfeng Lu"
+     },
+     {
+      "authorId": "2110264337",
+      "name": "Tie-Yan Liu"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "1905.02450",
+     "CorpusId": 146808476,
+     "DBLP": "journals/corr/abs-1905-02450",
+     "DOI": "10.48550/arXiv.1905.02450",
+     "MAG": "2944815030"
+    },
+    "matchScore": 244.11018,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.02450, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "145b8b5d99a2beba6029418ca043585b90138d12",
+    "title": "MASS: Masked Sequence to Sequence Pre-training for Language Generation",
+    "venue": "International Conference on Machine Learning",
+    "year": 2019
+   }
+  ]
+ }
+}

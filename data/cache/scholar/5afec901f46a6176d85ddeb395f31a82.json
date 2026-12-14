@@ -1,0 +1,196 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Learning to Evaluate Machine Translation: A Neural Approach Yan Wang",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.21203/rs.3.rs-7612303/v1",
+     "abstract": "<title>Abstract</title>\n                <p>Currently, due to globalization, our world is moving into one village and human languages are being transnational. So far, human interpreters have been resolving communication gaps between two people who speak different languages. However, since human translation is costly and inconvenient, many kinds of research are being done to resolve this problem with Machine Translation (MT) techniques. MT is a process of automatically translating text or speech from one human language to another by computers. Neural Machine Translation uses Artificial Neural Networks such as Transformers, which are the state of the art models that shows promising result over the previous MT models.  Several ancient scripts written in the Ge’ez language that need to be translated are available in Ethiopia and abroad. Currently, youth and researchers are interested to learn and involve in research areas of Ge’ez and Amharic manuscripts. This thesis, therefore, aims to demonstrate the capabilities of deep learning algorithms on MT tasks for those morphologically rich languages. A bi-directional text-based Ge’ez-Amharic MT was tested on two main different deep learning models viz. Seq2Seq with attention, and Transformer. A total of 20,745 parallel corpora was used for the experiment, from which the 13,787 parallel sentences were collected from former researchers and a new 6958 parallel corpus was prepared. In addition, a Ge’ez Latin numeric corpus having 3,078 parallel lines has been added to handle numeric translation. We conducted four experiments, and the transformer outperforms other techniques by scoring 22.9 and 29.7 BLEU scores from Ge’ez to Amharic and vice versa using 20,745 parallel corpora. The typical Seq2Seq model improves the BLEU score of the SMT model, obtained by previous researchers with BLEU scores of +0.65 and +0.79 that is 2.46% and 4.66% increment from Ge’ez to Amharic and from Amharic to Ge’ez using 13,833 parallel sentences. Doing further researches with clean larger corpus size and pre-trained models may improve the result we have reported in this work. However, we faced a scarcity of corpus and pre-trained models for Amharic and Ge’ez languages to get better results.</p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Wollo University"
+        }
+       ],
+       "family": "Tesfaye",
+       "given": "Belete",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Wollo University"
+        }
+       ],
+       "family": "Assefa",
+       "given": "Amdework",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        12
+       ]
+      ]
+     },
+     "title": [
+      "A Bi-Directional Ge’ez-Amharic Neural Machine Translation:  a Deep Learning Approach "
+     ]
+    },
+    {
+     "DOI": "10.1017/9781108608480.011",
+     "container-title": [
+      "Neural Machine Translation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        6,
+        18
+       ]
+      ]
+     },
+     "title": [
+      "Machine Learning Tricks"
+     ]
+    },
+    {
+     "DOI": "10.31979/etd.rwkp-9vpa",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "San Jose State University"
+        }
+       ],
+       "family": "Vaid",
+       "given": "Abhishek",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Deep learning neural machine translation conversational agent"
+     ]
+    },
+    {
+     "DOI": "10.4995/thesis/10251/223390",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Carrión Ponz",
+       "given": "Salvador",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Continual Learning in Neural Machine Translation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.6344774",
+     "abstract": "<jats:p>Neural machine translation (NMT) faces persistent challenges in low-resource and morphologically complex languages, where syntactic ambiguity, rare words, and sparse data degrade its performance. This paper introduces a Graph-Enhanced Transformer (GET) architecture that systematically integrates six linguistically motivated graphs, including dependency parsing (DP), part-of-speech (POS), semantic similarity, contextual co-occurrence, keyword relevance, and EGCR to model hierarchical relationships in source texts. Our framework advances graph-based NMT through three key innovations. First, a Laplacian positional encoding (LPE) strategy that preserves spatial node relationships in graph embeddings, mitigating over-smoothing in graph convolutional networks (GCNs); Second, an adaptive attention mechanism that dynamically fuses graph and sequential token representations to resolve syntactic and semantic ambiguities; and third, the first comprehensive analysis of Persian machine translation using the ParsiNLU corpus, exposing dataset noise and the critical need for Persian-specific pre-trained resources. Evaluated on English-Persian (EN-PR), English-German (EN-DE), and English-French (EN-FR) datasets, our model achieves state-of-the-art BLEU scores of 46.87 (EN-DE) and 63.83 (EN-FR). The findings show that GET consistently surpasses both baseline NMT systems and recent LLMs. For English–German and English–French, syntactic, semantic, and contextual graphs markedly improve BLEU, CHRF, and COMET while reducing TER and WER, with POS and EGCR graphs delivering the strongest alignment gains. By contrast, English–Persian highlights the challenges of low-resource, morphologically rich languages, where only POS-based structures yield notable benefits. Overall, graph integration scales effectively in high-resource settings, while morphology-aware modeling and cross-lingual transfer are essential for under-resourced languages.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-8979-3781",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Mahmoudi",
+       "given": "Mohammad",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2872-0937",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Safari",
+       "given": "Leila",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "GET: A Hybrid Transformer Approach for Enhancing Neural Machine Translation by Multi-Graph Representation Learning"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 11836983
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

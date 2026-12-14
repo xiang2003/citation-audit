@@ -1,0 +1,4467 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 121411,
+   "db_response_time_ms": 337,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method&per_page=5",
+    "x_new_oql": "get works with (Efficient Fine-Tuning of Large Language Models using a Novel Parameter-Efficient Adaptation Method) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(PLMs)": [
+      7
+     ],
+     "100": [
+      192
+     ],
+     "Despite": [
+      97
+     ],
+     "Furthermore,": [
+      183
+     ],
+     "However,": [
+      25
+     ],
+     "In": [
+      79
+     ],
+     "PLMs": [
+      27
+     ],
+     "PLMs,": [
+      57
+     ],
+     "PLMs.": [
+      222
+     ],
+     "This": [
+      44
+     ],
+     "We": [
+      140,
+      161
+     ],
+     "With": [
+      0,
+      203
+     ],
+     "a": [
+      46,
+      60,
+      94,
+      109,
+      118,
+      147,
+      186
+     ],
+     "accessible": [
+      113
+     ],
+     "adaptation": [
+      55,
+      220
+     ],
+     "all": [
+      33
+     ],
+     "also": [
+      162
+     ],
+     "analyse": [
+      105
+     ],
+     "analysis,": [
+      207
+     ],
+     "and": [
+      8,
+      31,
+      39,
+      76,
+      104,
+      112,
+      145,
+      159,
+      172,
+      180,
+      197,
+      206,
+      213
+     ],
+     "approaches": [
+      107
+     ],
+     "are": [
+      136
+     ],
+     "as": [
+      26
+     ],
+     "aspects": [
+      200
+     ],
+     "be": [
+      87
+     ],
+     "becomes": [
+      41
+     ],
+     "been": [
+      14
+     ],
+     "better": [
+      23
+     ],
+     "borrowed": [
+      127
+     ],
+     "branch": [
+      48
+     ],
+     "by": [
+      90
+     ],
+     "categorization": [
+      149
+     ],
+     "changes,": [
+      125
+     ],
+     "comprehensive": [
+      204
+     ],
+     "computation": [
+      75
+     ],
+     "consistent": [
+      111
+     ],
+     "continuously": [
+      15
+     ],
+     "control.": [
+      182
+     ],
+     "correlations": [
+      158
+     ],
+     "costly": [
+      38
+     ],
+     "costs.": [
+      78
+     ],
+     "could": [
+      86
+     ],
+     "criterion": [
+      150
+     ],
+     "cutting": [
+      73
+     ],
+     "delta-tuning": [
+      153,
+      171,
+      217
+     ],
+     "delta-tuning.": [
+      202
+     ],
+     "demonstrates": [
+      82,
+      210
+     ],
+     "denote": [
+      124
+     ],
+     "describe": [
+      142
+     ],
+     "designs,": [
+      100
+     ],
+     "differences.": [
+      160
+     ],
+     "discuss": [
+      103,
+      163
+     ],
+     "down": [
+      74
+     ],
+     "drastically": [
+      72
+     ],
+     "during": [
+      138
+     ],
+     "effectively": [
+      88
+     ],
+     "effectiveness": [
+      169
+     ],
+     "empirical": [
+      188
+     ],
+     "eventually": [
+      40
+     ],
+     "existing": [
+      152
+     ],
+     "explore": [
+      156
+     ],
+     "few": [
+      95
+     ],
+     "fine-tuning": [
+      30
+     ],
+     "fixed,": [
+      71
+     ],
+     "focusing": [
+      51
+     ],
+     "for": [
+      151
+     ],
+     "formally": [
+      141
+     ],
+     "from": [
+      175
+     ],
+     "general,": [
+      80
+     ],
+     "has": [
+      13
+     ],
+     "here": [
+      101
+     ],
+     "holistic": [
+      187
+     ],
+     "in": [
+      218
+     ],
+     "infeasible.": [
+      43
+     ],
+     "interpret": [
+      173
+     ],
+     "investigate": [
+      198
+     ],
+     "is": [
+      36,
+      126
+     ],
+     "it": [
+      12,
+      81
+     ],
+     "keeping": [
+      68
+     ],
+     "language": [
+      5,
+      194
+     ],
+     "large-scale": [
+      84
+     ],
+     "larger": [
+      18
+     ],
+     "mathematical": [
+      119
+     ],
+     "methods": [
+      154
+     ],
+     "model": [
+      65
+     ],
+     "models": [
+      6,
+      19,
+      85
+     ],
+     "more": [
+      110
+     ],
+     "natural": [
+      193
+     ],
+     "necessitates": [
+      45
+     ],
+     "new": [
+      47
+     ],
+     "notation": [
+      120
+     ],
+     "of": [
+      3,
+      49,
+      56,
+      63,
+      93,
+      133,
+      170,
+      178,
+      201,
+      216,
+      221
+     ],
+     "often": [
+      121
+     ],
+     "on": [
+      52,
+      190
+     ],
+     "optimal": [
+      181
+     ],
+     "optimization": [
+      92,
+      179
+     ],
+     "optimizes": [
+      59
+     ],
+     "our": [
+      208
+     ],
+     "over": [
+      191
+     ],
+     "paradigm,": [
+      11
+     ],
+     "parameter-efficient": [
+      54
+     ],
+     "parameters": [
+      35,
+      66,
+      134
+     ],
+     "parameters.": [
+      96
+     ],
+     "performance.": [
+      24
+     ],
+     "perspectives": [
+      177
+     ],
+     "portion": [
+      62,
+      132
+     ],
+     "practical": [
+      214
+     ],
+     "practically": [
+      42
+     ],
+     "pre-trained": [
+      4
+     ],
+     "pre-training–fine-tuning": [
+      10
+     ],
+     "prevalence": [
+      2
+     ],
+     "principles": [
+      166
+     ],
+     "problem": [
+      144
+     ],
+     "processing": [
+      195
+     ],
+     "prohibitively": [
+      37
+     ],
+     "properties": [
+      215
+     ],
+     "propose": [
+      146
+     ],
+     "provide": [
+      185
+     ],
+     "refer": [
+      129
+     ],
+     "research": [
+      50,
+      209
+     ],
+     "rest": [
+      70
+     ],
+     "scale": [
+      28
+     ],
+     "shown": [
+      16
+     ],
+     "small": [
+      61
+     ],
+     "stimulated": [
+      89
+     ],
+     "storage": [
+      77
+     ],
+     "storing": [
+      32
+     ],
+     "study": [
+      189,
+      205
+     ],
+     "tasks": [
+      196
+     ],
+     "tend": [
+      20
+     ],
+     "term": [
+      114
+     ],
+     "that": [
+      17,
+      83,
+      135
+     ],
+     "the": [
+      1,
+      9,
+      34,
+      53,
+      64,
+      69,
+      91,
+      98,
+      106,
+      131,
+      143,
+      164,
+      168,
+      176,
+      211,
+      219
+     ],
+     "their": [
+      157
+     ],
+     "them": [
+      174
+     ],
+     "theoretical": [
+      165,
+      212
+     ],
+     "to": [
+      21,
+      123,
+      128,
+      130,
+      155
+     ],
+     "training.": [
+      139
+     ],
+     "under": [
+      108
+     ],
+     "underlying": [
+      167
+     ],
+     "unified": [
+      148
+     ],
+     "up,": [
+      29
+     ],
+     "used": [
+      122
+     ],
+     "various": [
+      99,
+      199
+     ],
+     "we": [
+      102,
+      184
+     ],
+     "where": [
+      116
+     ],
+     "which": [
+      58
+     ],
+     "while": [
+      67
+     ],
+     "yield": [
+      22
+     ],
+     "‘changed’": [
+      137
+     ],
+     "‘delta-tuning’,": [
+      115
+     ],
+     "‘delta’": [
+      117
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Ning Ding",
+       "id": "https://openalex.org/A5100660086",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8758-9484"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8758-9484",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Ning Ding",
+      "raw_orcid": "https://orcid.org/0000-0001-8758-9484"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yujia Qin",
+       "id": "https://openalex.org/A5102894085",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3608-5061"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3608-5061",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Yujia Qin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Guang Yang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Guang Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Fuchao Wei",
+       "id": "https://openalex.org/A5049088062",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Fuchao Wei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zonghan Yang",
+       "id": "https://openalex.org/A5042856545",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5774-5298"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5774-5298",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Zonghan Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yusheng Su",
+       "id": "https://openalex.org/A5101474800",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9509-9573"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9509-9573",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Yusheng Su",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Shengding Hu",
+       "id": "https://openalex.org/A5010557815",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-8037-2055"
+       ],
+       "orcid": "https://orcid.org/0009-0000-8037-2055",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Shengding Hu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405263052",
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yulin Chen",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua Shenzhen International Graduate School",
+        "id": "https://openalex.org/I4405263052",
+        "lineage": [
+         "https://openalex.org/I4405263052",
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/01vceef04",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "raw_author_name": "Yulin Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Chi-Min Chan",
+       "id": "https://openalex.org/A5044330945",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-0218-3412"
+       ],
+       "orcid": "https://orcid.org/0009-0006-0218-3412",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Chi-Min Chan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Weize Chen",
+       "id": "https://openalex.org/A5025388406",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-5882-8870"
+       ],
+       "orcid": "https://orcid.org/0009-0007-5882-8870",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Weize Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jing Yi",
+       "id": "https://openalex.org/A5017575883",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7424-9605"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7424-9605",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Jing Yi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Weilin Zhao",
+       "id": "https://openalex.org/A5035433961",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9352-6252",
+        "https://orcid.org/0000-0001-8016-1952"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9352-6252",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Weilin Zhao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaozhi Wang",
+       "id": "https://openalex.org/A5100775958",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5727-143X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5727-143X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Xiaozhi Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhiyuan Liu",
+       "id": "https://openalex.org/A5100320723",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7709-2543",
+        "https://orcid.org/0009-0002-0195-7114"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7709-2543",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Zhiyuan Liu",
+      "raw_orcid": "https://orcid.org/0000-0002-7709-2543"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4405263052",
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+       }
+      ],
+      "author": {
+       "display_name": "Hai-Tao Zheng",
+       "id": "https://openalex.org/A5022672030",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5128-5649"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5128-5649",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua Shenzhen International Graduate School",
+        "id": "https://openalex.org/I4405263052",
+        "lineage": [
+         "https://openalex.org/I4405263052",
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/01vceef04",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "raw_author_name": "Hai-Tao Zheng",
+      "raw_orcid": "https://orcid.org/0000-0001-5128-5649"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jianfei Chen",
+       "id": "https://openalex.org/A5100641283",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4107-5706"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4107-5706",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Jianfei Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yang Liu",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Yang Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Jie Tang",
+       "id": "https://openalex.org/A5044791875",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3487-4593"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3487-4593",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Jie Tang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Juanzi Li",
+       "id": "https://openalex.org/A5003324011",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6244-0664"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6244-0664",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Juanzi Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210100255"
+        ],
+        "raw_affiliation_string": "Beijing Academy of Artificial Intelligence, Beijing, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I99065089"
+        ],
+        "raw_affiliation_string": "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+       }
+      ],
+      "author": {
+       "display_name": "Maosong Sun",
+       "id": "https://openalex.org/A5046448314",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6011-6115"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6011-6115",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Beijing Academy of Artificial Intelligence",
+        "id": "https://openalex.org/I4210100255",
+        "lineage": [
+         "https://openalex.org/I4210100255"
+        ],
+        "ror": "https://ror.org/016a74861",
+        "type": "other"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Tsinghua University",
+        "id": "https://openalex.org/I99065089",
+        "lineage": [
+         "https://openalex.org/I99065089"
+        ],
+        "ror": "https://ror.org/03cve4549",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Beijing Academy of Artificial Intelligence, Beijing, China",
+       "Department of Computer Science and Technology, Tsinghua University, Beijing, China"
+      ],
+      "raw_author_name": "Maosong Sun",
+      "raw_orcid": "https://orcid.org/0000-0002-6011-6115"
+     }
+    ],
+    "doi": "https://doi.org/10.1038/s42256-023-00626-4",
+    "id": "https://openalex.org/W4322766882",
+    "primary_location": {
+     "doi": "https://doi.org/10.1038/s42256-023-00626-4",
+     "id": "doi:10.1038/s42256-023-00626-4",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1038/s42256-023-00626-4",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.nature.com/articles/s42256-023-00626-4.pdf",
+     "raw_source_name": "Nature Machine Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Nature Machine Intelligence",
+      "host_organization": "https://openalex.org/P4310319908",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319908",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Nature Portfolio",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Nature Portfolio",
+      "id": "https://openalex.org/S2912241403",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2522-5839"
+      ],
+      "issn_l": "2522-5839",
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "jufo-2",
+       "ki-jl-3",
+       "norway-2",
+       "poland-20",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Parameter-efficient fine-tuning of large-scale pre-trained language models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PEFT)": [
+      93
+     ],
+     "By": [
+      167
+     ],
+     "GPU": [
+      54,
+      85
+     ],
+     "However,": [
+      32
+     ],
+     "PEFT": [
+      113,
+      156,
+      180
+     ],
+     "PEFT,": [
+      148,
+      161
+     ],
+     "Specifically,": [
+      112
+     ],
+     "The": [
+      0
+     ],
+     "These": [
+      45
+     ],
+     "This": [
+      140
+     ],
+     "To": [
+      87
+     ],
+     "When": [
+      58
+     ],
+     "a": [
+      72,
+      95
+     ],
+     "accelerating": [
+      183
+     ],
+     "adapt": [
+      123
+     ],
+     "adapting": [
+      59
+     ],
+     "additional": [
+      133
+     ],
+     "address": [
+      88
+     ],
+     "adjusting": [
+      100
+     ],
+     "adjusts": [
+      114
+     ],
+     "algorithms,": [
+      157
+     ],
+     "and": [
+      42,
+      53,
+      84,
+      135,
+      152,
+      162,
+      186
+     ],
+     "applications": [
+      159
+     ],
+     "approached": [
+      26
+     ],
+     "as": [
+      4
+     ],
+     "believe": [
+      172
+     ],
+     "brings": [
+      39
+     ],
+     "by": [
+      6,
+      98
+     ],
+     "can": [
+      176
+     ],
+     "challenge": [
+      74
+     ],
+     "computational": [
+      41,
+      51,
+      82,
+      137
+     ],
+     "core": [
+      150
+     ],
+     "costs.": [
+      44
+     ],
+     "development": [
+      185
+     ],
+     "directions.": [
+      166
+     ],
+     "domains,": [
+      128
+     ],
+     "downstream": [
+      65,
+      110
+     ],
+     "efficiently": [
+      99
+     ],
+     "even": [
+      28
+     ],
+     "fields,": [
+      16
+     ],
+     "fine-tuning": [
+      76,
+      92
+     ],
+     "forecasts,": [
+      9
+     ],
+     "future": [
+      164
+     ],
+     "generation": [
+      21
+     ],
+     "grasp": [
+      178
+     ],
+     "groundbreaking": [
+      12
+     ],
+     "hardware": [
+      78
+     ],
+     "have": [
+      10,
+      25
+     ],
+     "human": [
+      30
+     ],
+     "ideas": [
+      151
+     ],
+     "in": [
+      14,
+      18,
+      75
+     ],
+     "innovation.": [
+      187
+     ],
+     "interested": [
+      174
+     ],
+     "introduces": [
+      143
+     ],
+     "introduction": [
+      131
+     ],
+     "issue,": [
+      90
+     ],
+     "its": [
+      184
+     ],
+     "knowledge": [
+      146
+     ],
+     "language": [
+      2,
+      20,
+      47,
+      61,
+      120
+     ],
+     "large": [
+      1,
+      46,
+      60,
+      104,
+      119
+     ],
+     "law": [
+      8
+     ],
+     "levels.": [
+      31
+     ],
+     "limited": [
+      81
+     ],
+     "made": [
+      11
+     ],
+     "mainly": [
+      142
+     ],
+     "many": [
+      15
+     ],
+     "massive": [
+      68
+     ],
+     "memory": [
+      55
+     ],
+     "memory.": [
+      86
+     ],
+     "methodology,": [
+      181
+     ],
+     "minimizing": [
+      129
+     ],
+     "models": [
+      48,
+      62,
+      106,
+      121
+     ],
+     "models,": [
+      3
+     ],
+     "natural": [
+      19
+     ],
+     "of": [
+      36,
+      103,
+      117,
+      132,
+      147,
+      154,
+      160
+     ],
+     "offers": [
+      94
+     ],
+     "on": [
+      77
+     ],
+     "operate.": [
+      57
+     ],
+     "or": [
+      27,
+      127
+     ],
+     "parameter": [
+      69
+     ],
+     "parameter-efficient": [
+      91
+     ],
+     "parameters": [
+      38,
+      102,
+      116,
+      134
+     ],
+     "particularly": [
+      17
+     ],
+     "parties": [
+      175
+     ],
+     "platforms": [
+      79
+     ],
+     "poses": [
+      71
+     ],
+     "potential": [
+      163
+     ],
+     "power": [
+      83
+     ],
+     "practical": [
+      96
+     ],
+     "pre-trained": [
+      105,
+      118
+     ],
+     "predicted": [
+      5
+     ],
+     "preliminary": [
+      145
+     ],
+     "principles": [
+      153
+     ],
+     "progress": [
+      13
+     ],
+     "quickly": [
+      177
+     ],
+     "reading": [
+      168
+     ],
+     "require": [
+      49
+     ],
+     "required.": [
+      139
+     ],
+     "research": [
+      165
+     ],
+     "resources": [
+      52,
+      138
+     ],
+     "review": [
+      141
+     ],
+     "review,": [
+      170
+     ],
+     "scale": [
+      35,
+      70
+     ],
+     "scaling": [
+      7
+     ],
+     "significant": [
+      40,
+      73
+     ],
+     "solution": [
+      97
+     ],
+     "specific": [
+      64,
+      125
+     ],
+     "storage": [
+      43
+     ],
+     "substantial": [
+      50
+     ],
+     "suit": [
+      108
+     ],
+     "surpassed": [
+      29
+     ],
+     "tasks": [
+      126
+     ],
+     "tasks,": [
+      22,
+      66
+     ],
+     "tasks.": [
+      111
+     ],
+     "that": [
+      173
+     ],
+     "the": [
+      33,
+      101,
+      115,
+      130,
+      136,
+      144,
+      149,
+      158,
+      179
+     ],
+     "their": [
+      37,
+      67
+     ],
+     "thereby": [
+      182
+     ],
+     "they": [
+      24
+     ],
+     "this": [
+      89,
+      169
+     ],
+     "to": [
+      56,
+      63,
+      107,
+      122,
+      124
+     ],
+     "unprecedented": [
+      34
+     ],
+     "various": [
+      109,
+      155
+     ],
+     "we": [
+      171
+     ],
+     "where": [
+      23
+     ],
+     "with": [
+      80
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Luping Wang",
+       "id": "https://openalex.org/A5100748058",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4552-3791",
+        "https://orcid.org/0009-0004-7107-846X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4552-3791",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Luping Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Sheng Chen",
+       "id": "https://openalex.org/A5021373795",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7428-7153"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7428-7153",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Sheng Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Linnan Jiang",
+       "id": "https://openalex.org/A5117424964",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Linnan Jiang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Shu Pan",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Shu Pan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Runze Cai",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Runze Cai",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Sen Yang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Sen Yang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210123185"
+        ],
+        "raw_affiliation_string": "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+       }
+      ],
+      "author": {
+       "display_name": "Fei Yang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Zhejiang Lab",
+        "id": "https://openalex.org/I4210123185",
+        "lineage": [
+         "https://openalex.org/I4210123185"
+        ],
+        "ror": "https://ror.org/02m2h7991",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Zhejiang Laboratory, Kechuang Avenue, Zhongtai Sub-district, Yuhang District, Hangzhou, 311121, Zhejiang Province, China"
+      ],
+      "raw_author_name": "Fei Yang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/s10462-025-11236-4",
+    "id": "https://openalex.org/W4410061981",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/s10462-025-11236-4",
+     "id": "doi:10.1007/s10462-025-11236-4",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/s10462-025-11236-4",
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "pdf_url": null,
+     "raw_source_name": "Artificial Intelligence Review",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Artificial Intelligence Review",
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Science+Business Media",
+      "id": "https://openalex.org/S122814990",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0269-2821",
+       "1573-7462"
+      ],
+      "issn_l": "0269-2821",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-c",
+       "erih-plus",
+       "jufo-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Parameter-efficient fine-tuning in large language models: a survey of methodologies"
+   },
+   {
+    "abstract_inverted_index": {
+     "(PEFT)": [
+      70
+     ],
+     "......": [
+      249
+     ],
+     "Efficient": [
+      68
+     ],
+     "Especially,": [
+      41
+     ],
+     "Fine-Tuning": [
+      69
+     ],
+     "However,": [
+      16
+     ],
+     "In": [
+      86,
+      159,
+      199
+     ],
+     "Large": [
+      0
+     ],
+     "Moreover,": [
+      176
+     ],
+     "PEFT": [
+      88,
+      168,
+      186,
+      225,
+      241
+     ],
+     "PEFT.": [
+      198
+     ],
+     "Parameter": [
+      67
+     ],
+     "These": [
+      25
+     ],
+     "This": [
+      123,
+      227
+     ],
+     "a": [
+      3,
+      72,
+      98,
+      106,
+      231
+     ],
+     "achievements": [
+      12
+     ],
+     "across": [
+      13
+     ],
+     "adapt": [
+      103
+     ],
+     "addition": [
+      200
+     ],
+     "additional": [
+      116
+     ],
+     "adjusting": [
+      77,
+      94
+     ],
+     "advancement": [
+      5
+     ],
+     "aiming": [
+      236
+     ],
+     "algorithm": [
+      242
+     ],
+     "algorithmic": [
+      208
+     ],
+     "algorithms": [
+      187
+     ],
+     "algorithms,": [
+      169
+     ],
+     "also": [
+      211
+     ],
+     "amounts": [
+      35
+     ],
+     "an": [
+      179,
+      203,
+      207
+     ],
+     "and": [
+      45,
+      148,
+      173,
+      188,
+      243
+     ],
+     "application": [
+      8
+     ],
+     "applications": [
+      182
+     ],
+     "approach": [
+      124
+     ],
+     "approaches.": [
+      226
+     ],
+     "as": [
+      138,
+      230
+     ],
+     "associated": [
+      222
+     ],
+     "be": [
+      145
+     ],
+     "billions": [
+      30
+     ],
+     "both": [
+      239
+     ],
+     "by": [
+      64,
+      75
+     ],
+     "can": [
+      144
+     ],
+     "capabilities.": [
+      66
+     ],
+     "challenges": [
+      50,
+      152
+     ],
+     "comes": [
+      20
+     ],
+     "common": [
+      190
+     ],
+     "comprehensive": [
+      164
+     ],
+     "computation": [
+      195
+     ],
+     "computational": [
+      23,
+      37,
+      46,
+      65,
+      120,
+      174
+     ],
+     "computationally": [
+      146
+     ],
+     "considerable": [
+      49,
+      151
+     ],
+     "consisting": [
+      28
+     ],
+     "constrained": [
+      63
+     ],
+     "costs": [
+      196,
+      221
+     ],
+     "costs.": [
+      24
+     ],
+     "counts,": [
+      137
+     ],
+     "customizing": [
+      52
+     ],
+     "dealing": [
+      129
+     ],
+     "demands": [
+      47
+     ],
+     "design.": [
+      158
+     ],
+     "designs": [
+      216
+     ],
+     "detailed": [
+      248
+     ],
+     "developed": [
+      183
+     ],
+     "different": [
+      185,
+      224
+     ],
+     "discuss": [
+      189
+     ],
+     "domain": [
+      110
+     ],
+     "downstream": [
+      56,
+      84
+     ],
+     "efficiently": [
+      76
+     ],
+     "employed": [
+      192
+     ],
+     "enabling": [
+      10
+     ],
+     "examine": [
+      212
+     ],
+     "examining": [
+      170
+     ],
+     "execution.": [
+      40
+     ],
+     "expansive": [
+      43
+     ],
+     "expensive": [
+      147
+     ],
+     "extensive": [
+      204
+     ],
+     "fields,": [
+      9
+     ],
+     "fine-tuning": [
+      139
+     ],
+     "for": [
+      39,
+      54,
+      197,
+      234
+     ],
+     "from": [
+      142,
+      206
+     ],
+     "groundbreaking": [
+      4
+     ],
+     "hardware": [
+      61
+     ],
+     "high": [
+      135
+     ],
+     "implementation": [
+      220
+     ],
+     "implementation,": [
+      246
+     ],
+     "important": [
+      127
+     ],
+     "in": [
+      6,
+      153
+     ],
+     "introduced": [
+      118
+     ],
+     "investigate": [
+      218
+     ],
+     "is": [
+      125
+     ],
+     "it": [
+      104
+     ],
+     "its": [
+      244
+     ],
+     "language": [
+      132
+     ],
+     "large": [
+      79,
+      100
+     ],
+     "large-scale": [
+      131
+     ],
+     "minimizing": [
+      112
+     ],
+     "mitigate": [
+      194
+     ],
+     "model": [
+      101
+     ],
+     "models": [
+      1,
+      80,
+      133,
+      141
+     ],
+     "models,": [
+      26
+     ],
+     "multiple": [
+      7
+     ],
+     "number": [
+      114
+     ],
+     "of": [
+      29,
+      31,
+      36,
+      93,
+      97,
+      115,
+      166,
+      181
+     ],
+     "offering": [
+      247
+     ],
+     "often": [
+      27
+     ],
+     "or": [
+      109,
+      119
+     ],
+     "over": [
+      59,
+      81
+     ],
+     "overhead.": [
+      175
+     ],
+     "overview": [
+      180
+     ],
+     "parameter": [
+      136
+     ],
+     "parameters": [
+      96,
+      117
+     ],
+     "parameters,": [
+      32
+     ],
+     "particular": [
+      55
+     ],
+     "particular,": [
+      87
+     ],
+     "particularly": [
+      58,
+      126
+     ],
+     "performance": [
+      172
+     ],
+     "platform": [
+      157
+     ],
+     "platforms": [
+      62
+     ],
+     "pose": [
+      48
+     ],
+     "posing": [
+      150
+     ],
+     "practical": [
+      73
+     ],
+     "pre-trained": [
+      99
+     ],
+     "present": [
+      163
+     ],
+     "process": [
+      92
+     ],
+     "provide": [
+      178
+     ],
+     "provides": [
+      71
+     ],
+     "providing": [
+      202
+     ],
+     "real-world": [
+      214
+     ],
+     "refers": [
+      89
+     ],
+     "remarkable": [
+      11
+     ],
+     "represent": [
+      2
+     ],
+     "require": [
+      33
+     ],
+     "required.": [
+      122
+     ],
+     "researchers": [
+      235
+     ],
+     "resource": [
+      233
+     ],
+     "resource-intensive,": [
+      149
+     ],
+     "resources": [
+      38,
+      121
+     ],
+     "scale": [
+      19,
+      44
+     ],
+     "scratch": [
+      143
+     ],
+     "serves": [
+      229
+     ],
+     "significant": [
+      22
+     ],
+     "solution": [
+      74
+     ],
+     "specific": [
+      107
+     ],
+     "standpoint,": [
+      209
+     ],
+     "studies": [
+      165
+     ],
+     "supporting": [
+      155
+     ],
+     "survey": [
+      205,
+      228
+     ],
+     "survey,": [
+      161
+     ],
+     "system": [
+      156,
+      215,
+      245
+     ],
+     "task": [
+      108
+     ],
+     "tasks,": [
+      57
+     ],
+     "tasks.": [
+      15,
+      85
+     ],
+     "techniques": [
+      191
+     ],
+     "the": [
+      42,
+      60,
+      78,
+      82,
+      91,
+      95,
+      113,
+      154,
+      219,
+      240
+     ],
+     "their": [
+      17,
+      171
+     ],
+     "them": [
+      53
+     ],
+     "these": [
+      140
+     ],
+     "this": [
+      160
+     ],
+     "to": [
+      90,
+      102,
+      105,
+      193,
+      201,
+      217,
+      237
+     ],
+     "understand": [
+      238
+     ],
+     "unprecedented": [
+      18
+     ],
+     "using": [
+      184
+     ],
+     "valuable": [
+      232
+     ],
+     "various": [
+      14,
+      83,
+      167,
+      213
+     ],
+     "vast": [
+      34
+     ],
+     "we": [
+      162,
+      177,
+      210
+     ],
+     "when": [
+      51,
+      128
+     ],
+     "while": [
+      111
+     ],
+     "with": [
+      21,
+      130,
+      134,
+      223
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Northeastern University"
+       }
+      ],
+      "author": {
+       "display_name": "Zeyu Han",
+       "id": "https://openalex.org/A5067348464",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5818-0214",
+        "https://orcid.org/0009-0006-7759-788X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5818-0214",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Northeastern University"
+      ],
+      "raw_author_name": "Han, Zeyu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I103635307"
+        ],
+        "raw_affiliation_string": "University of California , Riverside"
+       }
+      ],
+      "author": {
+       "display_name": "Chao Gao",
+       "id": "https://openalex.org/A5102227208",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-2244-5279"
+       ],
+       "orcid": "https://orcid.org/0009-0000-2244-5279",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Riverside",
+        "id": "https://openalex.org/I103635307",
+        "lineage": [
+         "https://openalex.org/I103635307"
+        ],
+        "ror": "https://ror.org/03nawhv43",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of California , Riverside"
+      ],
+      "raw_author_name": "Gao, Chao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I12912129"
+        ],
+        "raw_affiliation_string": "Northeastern University"
+       }
+      ],
+      "author": {
+       "display_name": "Jinyang Liu",
+       "id": "https://openalex.org/A5044753048",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0429-7422"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0429-7422",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northeastern University",
+        "id": "https://openalex.org/I12912129",
+        "lineage": [
+         "https://openalex.org/I12912129"
+        ],
+        "ror": "https://ror.org/04t5xt781",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Northeastern University"
+      ],
+      "raw_author_name": "Liu, Jinyang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I55732556"
+        ],
+        "raw_affiliation_string": "Arizona State University"
+       }
+      ],
+      "author": {
+       "display_name": "Jeff",
+       "id": "https://openalex.org/A5004163718",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Arizona State University",
+        "id": "https://openalex.org/I55732556",
+        "lineage": [
+         "https://openalex.org/I55732556"
+        ],
+        "ror": "https://ror.org/03efmqc40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Arizona State University"
+      ],
+      "raw_author_name": "Zhang, Jeff",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I57206974"
+        ],
+        "raw_affiliation_string": "New York University"
+       }
+      ],
+      "author": {
+       "display_name": "Zhang, Sai Qian",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "New York University",
+        "id": "https://openalex.org/I57206974",
+        "lineage": [
+         "https://openalex.org/I57206974"
+        ],
+        "ror": "https://ror.org/0190ak572",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "New York University"
+      ],
+      "raw_author_name": "Zhang, Sai Qian",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2403.14608",
+    "id": "https://openalex.org/W4393138529",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:jmlr.org:tmlr/lIsCS8b6zj",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://openreview.net/pdf?id=lIsCS8b6zj",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://openreview.net/pdf?id=lIsCS8b6zj",
+     "raw_source_name": "Transactions on Machine Learning Research",
+     "raw_type": "info:eu-repo/semantics/article",
+     "source": {
+      "display_name": "Transactions on machine learning research",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4393919742",
+      "is_core": false,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2835-8856"
+      ],
+      "issn_l": "2835-8856",
+      "listed_in": [
+       "doaj",
+       "jufo-1",
+       "norway-1",
+       "oarl",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      3
+     ],
+     "(PEFT)": [
+      17
+     ],
+     "(PQCs).": [
+      47
+     ],
+     "(QAA),": [
+      25
+     ],
+     "By": [
+      48
+     ],
+     "Empirical": [
+      71
+     ],
+     "LLM": [
+      96
+     ],
+     "Large": [
+      0
+     ],
+     "PEFT": [
+      28,
+      84
+     ],
+     "QAA": [
+      59,
+      75
+     ],
+     "This": [
+      19
+     ],
+     "a": [
+      26
+     ],
+     "achieves": [
+      60
+     ],
+     "activation": [
+      33
+     ],
+     "adaptation": [
+      24
+     ],
+     "adaptation,": [
+      9
+     ],
+     "adapters": [
+      51
+     ],
+     "and": [
+      38,
+      88
+     ],
+     "applies": [
+      39
+     ],
+     "attention": [
+      53
+     ],
+     "better": [
+      81
+     ],
+     "budgets,": [
+      90
+     ],
+     "circuits": [
+      46
+     ],
+     "compact": [
+      56
+     ],
+     "compresses": [
+      32
+     ],
+     "compute": [
+      89
+     ],
+     "constrained": [
+      86
+     ],
+     "demonstrate": [
+      73
+     ],
+     "development": [
+      13
+     ],
+     "drastically": [
+      64
+     ],
+     "efficient": [
+      95
+     ],
+     "embedded": [
+      23
+     ],
+     "embedding": [
+      37
+     ],
+     "existing": [
+      83
+     ],
+     "expressive": [
+      40
+     ],
+     "expressivity": [
+      62
+     ],
+     "fine-tuning": [
+      16
+     ],
+     "fine-tuning.": [
+      97
+     ],
+     "for": [
+      7,
+      94
+     ],
+     "framework": [
+      29
+     ],
+     "high": [
+      61
+     ],
+     "highlighting": [
+      91
+     ],
+     "in": [
+      52
+     ],
+     "its": [
+      92
+     ],
+     "language": [
+      1
+     ],
+     "linear": [
+      50
+     ],
+     "logarithmically": [
+      31
+     ],
+     "memory": [
+      87
+     ],
+     "methods.": [
+      18
+     ],
+     "models": [
+      2
+     ],
+     "modules": [
+      54
+     ],
+     "modules,": [
+      58
+     ],
+     "motivates": [
+      11
+     ],
+     "non-linear": [
+      41
+     ],
+     "novel": [
+      27
+     ],
+     "number": [
+      67
+     ],
+     "of": [
+      14,
+      68
+     ],
+     "on": [
+      77
+     ],
+     "or": [
+      80
+     ],
+     "paper": [
+      20
+     ],
+     "par": [
+      78
+     ],
+     "parameter-efficient": [
+      15
+     ],
+     "parameterized": [
+      44
+     ],
+     "parameters.": [
+      70
+     ],
+     "performs": [
+      76
+     ],
+     "potential": [
+      93
+     ],
+     "presents": [
+      21
+     ],
+     "quantum": [
+      45,
+      57
+     ],
+     "quantum-amplitude": [
+      22,
+      36
+     ],
+     "reducing": [
+      65
+     ],
+     "replacing": [
+      49
+     ],
+     "require": [
+      4
+     ],
+     "resources": [
+      6
+     ],
+     "results": [
+      72
+     ],
+     "substantial": [
+      5
+     ],
+     "task-specific": [
+      8
+     ],
+     "than": [
+      82
+     ],
+     "that": [
+      10,
+      30,
+      74
+     ],
+     "the": [
+      12,
+      66
+     ],
+     "trainable": [
+      69
+     ],
+     "transformations": [
+      42
+     ],
+     "under": [
+      85
+     ],
+     "using": [
+      35
+     ],
+     "vectors": [
+      34
+     ],
+     "via": [
+      43
+     ],
+     "while": [
+      63
+     ],
+     "with": [
+      55,
+      79
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Korea University, Seoul, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Emily Jimin Roh",
+       "id": "https://openalex.org/A5111208866",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-0013-6342"
+       ],
+       "orcid": "https://orcid.org/0009-0008-0013-6342",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Korea University, Seoul, Republic of Korea"
+      ],
+      "raw_author_name": "Emily Jimin Roh",
+      "raw_orcid": "https://orcid.org/0009-0008-0013-6342"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Korea University, Seoul, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Joongheon Kim",
+       "id": "https://openalex.org/A5103015771",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1794-6076"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1794-6076",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Korea University, Seoul, Republic of Korea"
+      ],
+      "raw_author_name": "Joongheon Kim",
+      "raw_orcid": "https://orcid.org/0000-0002-1794-6076"
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3746252.3760795",
+    "id": "https://openalex.org/W4416018107",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3746252.3760795",
+     "id": "doi:10.1145/3746252.3760795",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3746252.3760795",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746252.3760795",
+     "raw_source_name": "Proceedings of the 34th ACM International Conference on Information and Knowledge Management",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4393918199",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2155-0751"
+      ],
+      "issn_l": "2155-0751",
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Quantum-Amplitude Embedded Adaptation for Parameter-Efficient Fine-Tuning in Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      23
+     ],
+     "(NLP)": [
+      32
+     ],
+     "(PEFT)": [
+      67
+     ],
+     "(PLMs),": [
+      15
+     ],
+     "1.": [
+      111
+     ],
+     "By": [
+      160
+     ],
+     "Fig.": [
+      110
+     ],
+     "Fine-Tuning": [
+      66
+     ],
+     "Furthermore,": [
+      139
+     ],
+     "However,": [
+      38
+     ],
+     "In": [
+      112
+     ],
+     "LLMs,": [
+      95
+     ],
+     "PEFT": [
+      105,
+      123,
+      130,
+      147,
+      190
+     ],
+     "PLMs,": [
+      93
+     ],
+     "PLMs.": [
+      126,
+      195
+     ],
+     "Parameter-Efficient": [
+      65
+     ],
+     "The": [
+      89
+     ],
+     "Transformer-based": [
+      11
+     ],
+     "We": [
+      127
+     ],
+     "With": [
+      0
+     ],
+     "a": [
+      99,
+      117
+     ],
+     "achieving": [
+      83
+     ],
+     "adapting": [
+      52
+     ],
+     "advancements": [
+      166
+     ],
+     "an": [
+      69,
+      174
+     ],
+     "and": [
+      42,
+      79,
+      119,
+      135,
+      157,
+      167,
+      179,
+      186
+     ],
+     "applications,": [
+      134,
+      169
+     ],
+     "are": [
+      142
+     ],
+     "as": [
+      107,
+      173
+     ],
+     "better": [
+      150
+     ],
+     "billions": [
+      25
+     ],
+     "by": [
+      72,
+      189
+     ],
+     "challenges": [
+      50,
+      185
+     ],
+     "comparable": [
+      84
+     ],
+     "comprehensive": [
+      118
+     ],
+     "computational": [
+      43,
+      63
+     ],
+     "conducted": [
+      143
+     ],
+     "context": [
+      193
+     ],
+     "continuous": [
+      2
+     ],
+     "demands": [
+      44,
+      90
+     ],
+     "demonstrated": [
+      35
+     ],
+     "depicted": [
+      108
+     ],
+     "development": [
+      103
+     ],
+     "directions.": [
+      138
+     ],
+     "discuss": [
+      132
+     ],
+     "downstream": [
+      56
+     ],
+     "effective": [
+      70
+     ],
+     "effectiveness": [
+      153
+     ],
+     "efficiency": [
+      156
+     ],
+     "efficiency.": [
+      159
+     ],
+     "emergence": [
+      18
+     ],
+     "enormous": [
+      40
+     ],
+     "environments": [
+      60
+     ],
+     "especially": [
+      58,
+      94
+     ],
+     "experiments": [
+      141
+     ],
+     "extensive": [
+      140
+     ],
+     "fine-tuning": [
+      77,
+      92
+     ],
+     "fine-tuning.": [
+      88
+     ],
+     "for": [
+      51,
+      91,
+      125,
+      177
+     ],
+     "full": [
+      87
+     ],
+     "future": [
+      137
+     ],
+     "growth": [
+      3
+     ],
+     "have": [
+      34,
+      96
+     ],
+     "in": [
+      4,
+      59,
+      101,
+      109,
+      154,
+      191
+     ],
+     "insights": [
+      162
+     ],
+     "into": [
+      163
+     ],
+     "invaluable": [
+      175
+     ],
+     "language": [
+      13,
+      21,
+      30
+     ],
+     "large": [
+      20
+     ],
+     "latest": [
+      165
+     ],
+     "led": [
+      97
+     ],
+     "limited": [
+      62
+     ],
+     "many": [
+      28
+     ],
+     "memory": [
+      80,
+      158
+     ],
+     "methods": [
+      124,
+      148
+     ],
+     "methods,": [
+      106,
+      131
+     ],
+     "models": [
+      14,
+      22,
+      47
+     ],
+     "natural": [
+      29
+     ],
+     "navigate": [
+      183
+     ],
+     "number": [
+      6,
+      75
+     ],
+     "of": [
+      7,
+      9,
+      19,
+      26,
+      45,
+      76,
+      104,
+      122,
+      194
+     ],
+     "offering": [
+      161
+     ],
+     "offers": [
+      68
+     ],
+     "opportunities": [
+      187
+     ],
+     "outline": [
+      136
+     ],
+     "paper,": [
+      114
+     ],
+     "parameter": [
+      155
+     ],
+     "parameters": [
+      8,
+      78
+     ],
+     "parameters,": [
+      27
+     ],
+     "particularly": [
+      16
+     ],
+     "performance": [
+      85
+     ],
+     "pose": [
+      48
+     ],
+     "practical": [
+      168
+     ],
+     "practitioners": [
+      180
+     ],
+     "present": [
+      116
+     ],
+     "presented": [
+      188
+     ],
+     "pretrained": [
+      12
+     ],
+     "processing": [
+      31
+     ],
+     "reducing": [
+      73
+     ],
+     "remarkable": [
+      36
+     ],
+     "representative": [
+      146
+     ],
+     "researchers": [
+      178
+     ],
+     "resource": [
+      176
+     ],
+     "resources.": [
+      64
+     ],
+     "review": [
+      121
+     ],
+     "seeking": [
+      181
+     ],
+     "serves": [
+      172
+     ],
+     "several": [
+      145
+     ],
+     "significant": [
+      49
+     ],
+     "size": [
+      41
+     ],
+     "solution": [
+      71
+     ],
+     "specific": [
+      55
+     ],
+     "success.": [
+      37
+     ],
+     "summarize": [
+      128
+     ],
+     "surge": [
+      100
+     ],
+     "survey": [
+      171
+     ],
+     "systematic": [
+      120
+     ],
+     "tasks": [
+      33
+     ],
+     "tasks,": [
+      57
+     ],
+     "the": [
+      1,
+      5,
+      10,
+      17,
+      39,
+      74,
+      102,
+      164,
+      184,
+      192
+     ],
+     "their": [
+      133,
+      152
+     ],
+     "them": [
+      53
+     ],
+     "these": [
+      46,
+      129
+     ],
+     "this": [
+      113,
+      170
+     ],
+     "to": [
+      54,
+      86,
+      98,
+      149,
+      182
+     ],
+     "understand": [
+      151
+     ],
+     "usage": [
+      81
+     ],
+     "using": [
+      144
+     ],
+     "we": [
+      115
+     ],
+     "while": [
+      82
+     ],
+     "with": [
+      24,
+      61
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165488957"
+        ],
+        "raw_affiliation_string": "School of Data Science, Lingnan University, Hong Kong"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I8679417"
+        ],
+        "raw_affiliation_string": "School of Science and Technology, Hong Kong Metropolitan University, Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Lingling Xu",
+       "id": "https://openalex.org/A5100424044",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0530-3505"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0530-3505",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Lingnan University",
+        "id": "https://openalex.org/I165488957",
+        "lineage": [
+         "https://openalex.org/I165488957"
+        ],
+        "ror": "https://ror.org/0563pg902",
+        "type": "education"
+       },
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Metropolitan University",
+        "id": "https://openalex.org/I8679417",
+        "lineage": [
+         "https://openalex.org/I8679417"
+        ],
+        "ror": "https://ror.org/0349bsm71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Data Science, Lingnan University, Hong Kong",
+       "School of Science and Technology, Hong Kong Metropolitan University, Hong Kong"
+      ],
+      "raw_author_name": "Lingling Xu",
+      "raw_orcid": "https://orcid.org/0000-0003-0530-3505"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165488957"
+        ],
+        "raw_affiliation_string": "School of Data Science, Lingnan University, Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Haoran Xie",
+       "id": "https://openalex.org/A5123957073",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0965-3617"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0965-3617",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Lingnan University",
+        "id": "https://openalex.org/I165488957",
+        "lineage": [
+         "https://openalex.org/I165488957"
+        ],
+        "ror": "https://ror.org/0563pg902",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Data Science, Lingnan University, Hong Kong"
+      ],
+      "raw_author_name": "Haoran Xie",
+      "raw_orcid": "https://orcid.org/0000-0003-0965-3617"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I165488957"
+        ],
+        "raw_affiliation_string": "School of Data Science, Lingnan University, Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "S. Joe Qin",
+       "id": "https://openalex.org/A5124000546",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7631-2535"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7631-2535",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Lingnan University",
+        "id": "https://openalex.org/I165488957",
+        "lineage": [
+         "https://openalex.org/I165488957"
+        ],
+        "ror": "https://ror.org/0563pg902",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Data Science, Lingnan University, Hong Kong"
+      ],
+      "raw_author_name": "S. Joe Qin",
+      "raw_orcid": "https://orcid.org/0000-0001-7631-2535"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185523456"
+        ],
+        "raw_affiliation_string": "University of the School of Mathematics, Physics and Computing, Southern Queensland, Queensland, Australia"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaohui Tao",
+       "id": "https://openalex.org/A5065941595",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0020-077X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0020-077X",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "University of Southern Queensland",
+        "id": "https://openalex.org/I185523456",
+        "lineage": [
+         "https://openalex.org/I185523456"
+        ],
+        "ror": "https://ror.org/04sjbnx57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of the School of Mathematics, Physics and Computing, Southern Queensland, Queensland, Australia"
+      ],
+      "raw_author_name": "Xiaohui Tao",
+      "raw_orcid": "https://orcid.org/0000-0002-0020-077X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I8679417"
+        ],
+        "raw_affiliation_string": "School of Science and Technology, Hong Kong Metropolitan University, Hong Kong"
+       }
+      ],
+      "author": {
+       "display_name": "Fu Lee Wang",
+       "id": "https://openalex.org/A5072482402",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3976-0053"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3976-0053",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "HK"
+      ],
+      "institutions": [
+       {
+        "country_code": "HK",
+        "display_name": "Hong Kong Metropolitan University",
+        "id": "https://openalex.org/I8679417",
+        "lineage": [
+         "https://openalex.org/I8679417"
+        ],
+        "ror": "https://ror.org/0349bsm71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Science and Technology, Hong Kong Metropolitan University, Hong Kong"
+      ],
+      "raw_author_name": "Fu Lee Wang",
+      "raw_orcid": "https://orcid.org/0000-0002-3976-0053"
+     }
+    ],
+    "doi": "https://doi.org/10.1109/tpami.2026.3657354",
+    "id": "https://openalex.org/W7125799258",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/tpami.2026.3657354",
+     "id": "doi:10.1109/tpami.2026.3657354",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/tpami.2026.3657354",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "host_organization": "https://openalex.org/P4310320439",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320439",
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "IEEE Computer Society",
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "IEEE Computer Society",
+      "id": "https://openalex.org/S199944782",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0162-8828",
+       "1939-3539",
+       "2160-9292"
+      ],
+      "issn_l": "0162-8828",
+      "listed_in": [
+       "ccf-a",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment"
+   }
+  ]
+ }
+}

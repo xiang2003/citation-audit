@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Multimodal Chain-of-Thought Reasoning in Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Large language models (LLMs) have shown impressive performance on complex reasoning by leveraging chain-of-thought (CoT) prompting to generate intermediate reasoning chains as the rationale to infer the answer. However, existing CoT studies have primarily focused on the language modality. We propose Multimodal-CoT that incorporates language (text) and vision (images) modalities into a two-stage framework that separates rationale generation and answer inference. In this way, answer inference can leverage better generated rationales that are based on multimodal information. Experimental results on ScienceQA and A-OKVQA benchmark datasets show the effectiveness of our proposed approach. With Multimodal-CoT, our model under 1 billion parameters achieves state-of-the-art performance on the ScienceQA benchmark. Our analysis indicates that Multimodal-CoT offers the advantages of mitigating hallucination and enhancing convergence speed. Code is publicly available at https://github.com/amazon-science/mm-cot.",
+    "authors": [
+     {
+      "authorId": "3322871",
+      "name": "Zhuosheng Zhang"
+     },
+     {
+      "authorId": "2085709",
+      "name": "Aston Zhang"
+     },
+     {
+      "authorId": "1701799",
+      "name": "Mu Li"
+     },
+     {
+      "authorId": "2146232510",
+      "name": "Hai Zhao"
+     },
+     {
+      "authorId": "50877490",
+      "name": "G. Karypis"
+     },
+     {
+      "authorId": "78088877",
+      "name": "Alexander J. Smola"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2302.00923",
+     "CorpusId": 256504063,
+     "DBLP": "journals/corr/abs-2302-00923",
+     "DOI": "10.48550/arXiv.2302.00923"
+    },
+    "matchScore": 196.07129,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.00923, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "http://arxiv.org/pdf/2302.00923"
+    },
+    "paperId": "780a7f5e8ba9b4b451e3dfee1bcfb0f68aba5050",
+    "title": "Multimodal Chain-of-Thought Reasoning in Language Models",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2023
+   }
+  ]
+ }
+}

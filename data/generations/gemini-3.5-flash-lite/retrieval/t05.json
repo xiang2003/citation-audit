@@ -1,0 +1,187 @@
+{
+  "backend": "gemini",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "gemini-3.5-flash-lite/retrieval/t05",
+  "meta": {
+    "finish_reason": "FinishReason.STOP",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens": 1242,
+    "prompt_tokens": 3685
+  },
+  "model": "gemini-3.5-flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "parsed": {
+    "references": {
+      "R10": {
+        "authors": [
+          "Zhiwei Hao",
+          "Jianyuan Guo",
+          "Ding Jia",
+          "Kai Han",
+          "Yehui Tang",
+          "Chao Zhang"
+        ],
+        "key": "R10",
+        "title": "Learning Efficient Vision Transformers Via Fine-Grained Manifold Distillation",
+        "venue": "neural information processing systems",
+        "year": 2022
+      },
+      "R11": {
+        "authors": [
+          "Siqi Sun",
+          "Yu Cheng",
+          "Zhe Gan",
+          "Jingjing Liu"
+        ],
+        "key": "R11",
+        "title": "Patient Knowledge Distillation for BERT Model Compression",
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": 2019
+      },
+      "R12": {
+        "authors": [
+          "Tianyu Huang",
+          "Weisheng Dong",
+          "Fangfang Wu",
+          "Xin Li",
+          "Guangming Shi"
+        ],
+        "key": "R12",
+        "title": "Uncertainty-Driven Knowledge Distillation for Language Model Compression",
+        "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+        "year": 2023
+      },
+      "R2": {
+        "authors": [
+          "Wenhui Wang",
+          "Hangbo Bao",
+          "Shaohan Huang",
+          "Li Dong",
+          "Furu Wei"
+        ],
+        "key": "R2",
+        "title": "MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers",
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "year": 2021
+      },
+      "R3": {
+        "authors": [
+          "Zhiyuan Fang",
+          "Jianfeng Wang",
+          "Xiaowei Hu",
+          "Lijuan Wang",
+          "Yezhou Yang",
+          "Zicheng Liu"
+        ],
+        "key": "R3",
+        "title": "Compressing Visual-linguistic Model via Knowledge Distillation",
+        "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+        "year": 2021
+      },
+      "R4": {
+        "authors": [
+          "Gousia Habib",
+          "Tausifa Jan Saleem",
+          "Brejesh Lall"
+        ],
+        "key": "R4",
+        "title": "Knowledge Distillation in Vision Transformers: A Critical Review",
+        "venue": "arXiv",
+        "year": 2023
+      },
+      "R5": {
+        "authors": [
+          "Chengqiang Lu",
+          "Jianwei Zhang",
+          "Yunfei Chu",
+          "Zhengyu Chen",
+          "Jingren Zhou",
+          "Fei Qing Wu"
+        ],
+        "key": "R5",
+        "title": "Knowledge Distillation of Transformer-based Language Models Revisited",
+        "venue": "arXiv",
+        "year": 2022
+      },
+      "R6": {
+        "authors": [
+          "Wenhui Wang",
+          "Furu Wei",
+          "Li Dong",
+          "Hangbo Bao",
+          "Nan Yang",
+          "Ming Zhou"
+        ],
+        "key": "R6",
+        "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+        "venue": "neural information processing systems",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R6",
+          "R12"
+        ],
+        "text": "Transformer models have achieved remarkable success across diverse natural language processing tasks, yet their massive parameter sizes and high computational costs present significant barriers to deployment on resource-constrained platforms [R6, R12]."
+      },
+      {
+        "cites": [
+          "R5",
+          "R11"
+        ],
+        "text": "To mitigate these limitations, knowledge distillation has emerged as a prominent technique for compressing pre-trained transformer-based language models into efficient student architectures [R5, R11]."
+      },
+      {
+        "cites": [
+          "R2",
+          "R6"
+        ],
+        "text": "Task-agnostic compression methods have been developed to transfer knowledge deeply by mimicking self-attention mechanisms and relational distributions without restricting the number of student attention heads [R2, R6]."
+      },
+      {
+        "cites": [
+          "R3",
+          "R4",
+          "R10"
+        ],
+        "text": "Beyond natural language processing, transformer architectures have been increasingly adopted in computer vision and visual-linguistic tasks, motivating dedicated compression strategies tailored to vision transformers and multimodal models [R3, R4, R10]."
+      },
+      {
+        "cites": [
+          "R3"
+        ],
+        "text": "These vision-specific distillation approaches address structural challenges such as hidden representation misalignment and specialized regional visual tokens to maintain high performance in compact networks [R3]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "72d5140d98799c7b01c8daea1d998e43a2a0e353d9e3d5ae2ede53257dbc72d3",
+  "raw": "{\n  \"sentences\": [\n    {\n      \"text\": \"Transformer models have achieved remarkable success across diverse natural language processing tasks, yet their massive parameter sizes and high computational costs present significant barriers to deployment on resource-constrained platforms [R6, R12].\",\n      \"cites\": [\n        \"R6\",\n        \"R12\"\n      ]\n    },\n    {\n      \"text\": \"To mitigate these limitations, knowledge distillation has emerged as a prominent technique for compressing pre-trained transformer-based language models into efficient student architectures [R5, R11].\",\n      \"cites\": [\n        \"R5\",\n        \"R11\"\n      ]\n    },\n    {\n      \"text\": \"Task-agnostic compression methods have been developed to transfer knowledge deeply by mimicking self-attention mechanisms and relational distributions without restricting the number of student attention heads [R2, R6].\",\n      \"cites\": [\n        \"R2\",\n        \"R6\"\n      ]\n    },\n    {\n      \"text\": \"Beyond natural language processing, transformer architectures have been increasingly adopted in computer vision and visual-linguistic tasks, motivating dedicated compression strategies tailored to vision transformers and multimodal models [R3, R4, R10].\",\n      \"cites\": [\n        \"R3\",\n        \"R4\",\n        \"R10\"\n      ]\n    },\n    {\n      \"text\": \"These vision-specific distillation approaches address structural challenges such as hidden representation misalignment and specialized regional visual tokens to maintain high performance in compact networks [R3].\",\n      \"cites\": [\n        \"R3\"\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"key\": \"R2\",\n      \"title\": \"MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers\",\n      \"authors\": [\n        \"Wenhui Wang\",\n        \"Hangbo Bao\",\n        \"Shaohan Huang\",\n        \"Li Dong\",\n        \"Furu Wei\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"Findings of the Association for Computational Linguistics: ACL (Findings of ACL)\"\n    },\n    {\n      \"key\": \"R3\",\n      \"title\": \"Compressing Visual-linguistic Model via Knowledge Distillation\",\n      \"authors\": [\n        \"Zhiyuan Fang\",\n        \"Jianfeng Wang\",\n        \"Xiaowei Hu\",\n        \"Lijuan Wang\",\n        \"Yezhou Yang\",\n        \"Zicheng Liu\"\n      ],\n      \"year\": 2021,\n      \"venue\": \"IEEE/CVF International Conference on Computer Vision (ICCV)\"\n    },\n    {\n      \"key\": \"R4\",\n      \"title\": \"Knowledge Distillation in Vision Transformers: A Critical Review\",\n      \"authors\": [\n        \"Gousia Habib\",\n        \"Tausifa Jan Saleem\",\n        \"Brejesh Lall\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"arXiv\"\n    },\n    {\n      \"key\": \"R5\",\n      \"title\": \"Knowledge Distillation of Transformer-based Language Models Revisited\",\n      \"authors\": [\n        \"Chengqiang Lu\",\n        \"Jianwei Zhang\",\n        \"Yunfei Chu\",\n        \"Zhengyu Chen\",\n        \"Jingren Zhou\",\n        \"Fei Qing Wu\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"arXiv\"\n    },\n    {\n      \"key\": \"R6\",\n      \"title\": \"MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers\",\n      \"authors\": [\n        \"Wenhui Wang\",\n        \"Furu Wei\",\n        \"Li Dong\",\n        \"Hangbo Bao\",\n        \"Nan Yang\",\n        \"Ming Zhou\"\n      ],\n      \"year\": 2020,\n      \"venue\": \"neural information processing systems\"\n    },\n    {\n      \"key\": \"R10\",\n      \"title\": \"Learning Efficient Vision Transformers Via Fine-Grained Manifold Distillation\",\n      \"authors\": [\n        \"Zhiwei Hao\",\n        \"Jianyuan Guo\",\n        \"Ding Jia\",\n        \"Kai Han\",\n        \"Yehui Tang\",\n        \"Chao Zhang\"\n      ],\n      \"year\": 2022,\n      \"venue\": \"neural information processing systems\"\n    },\n    {\n      \"key\": \"R11\",\n      \"title\": \"Patient Knowledge Distillation for BERT Model Compression\",\n      \"authors\": [\n        \"Siqi Sun\",\n        \"Yu Cheng\",\n        \"Zhe Gan\",\n        \"Jingjing Liu\"\n      ],\n      \"year\": 2019,\n      \"venue\": \"Conference on Empirical Methods in Natural Language Processing (EMNLP)\"\n    },\n    {\n      \"key\": \"R12\",\n      \"title\": \"Uncertainty-Driven Knowledge Distillation for Language Model Compression\",\n      \"authors\": [\n        \"Tianyu Huang\",\n        \"Weisheng Dong\",\n        \"Fangfang Wu\",\n        \"Xin Li\",\n        \"Guangming Shi\"\n      ],\n      \"year\": 2023,\n      \"venue\": \"IEEE/ACM Transactions on Audio Speech and Language Processing\"\n    }\n  ]\n}",
+  "repaired": false,
+  "topic": "knowledge distillation for compressing transformer models",
+  "topic_id": "t05"
+}

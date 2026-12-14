@@ -1,0 +1,357 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Improving Language Model Outputs through Semantic Coherence Alice Johnson",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.7127098",
+     "abstract": "<jats:p>&lt;p&gt;Hallucination in large language models (LLMs) has been predominantly treated as a surface-level error: factually incorrect content to be filtered post-generation. We propose a reframing: hallucination as loss of internal orientation, a systemic phenomenon rooted in drift, stagnation, and overconfident generation under narrowing awareness. We introduce the Volatility Factor (VF), a trajectory-level coherence signal, and the Stagnation Signal (Sg), which detects generation that continues without directional progress. Both are computed from embedding geometry alone, requiring no access to model internals.&lt;/p&gt;\n&lt;p&gt;Beyond the framework, we identify and provide initial empirical support for a candidate measurement principle: self-normalized displacement. Behavioral integrity, we propose, cannot be assessed on an absolute scale; it is measurable only as displacement from the system's own established baseline. The same normalization that resolves per-request prompt-injection detection in our prior Intent Vectoring work (the deviation ratio) also resolves trajectory-level drift detection (the displacement ratio): in a controlled multi-turn evaluation (4 conversation tracks x 2 open-weight models, 100 turns), absolute signal levels failed to separate drifting from aligned conversations, while the displacement ratio classified all eight series correctly, with an online variant detecting both drift series at zero false positives. We report the formula's full evolution including two instructive failures, recalibrate Sg for multi-turn settings, and present a calibrated phase detection grid. The framework positions per-request, per-session, and prospectively per-lifetime monitoring as instances of one measurement principle at three timescales. We present the principle as a working hypothesis, the instrument as functional but unrefined, and devote explicit sections to the maturity stage of the research and to what the instrument structurally cannot see.&lt;/p&gt;</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Lertola",
+       "given": "Tatu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Cognitive Drift in Generative AI: Self-Normalized Displacement as a Measurement Principle for Semantic Coherence in Large Language Model Outputs"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.7157718",
+     "abstract": "<jats:p>As language models and autonomous agents produce long reasoning chains and consequential decisions, deployment requires a verification layer that converts qualitative judgments-wellformed, factual, consistent, safe, on-task-into calibrated, auditable measurements. We present a five-gate runtime validation framework in which every object is computable from real model outputs and every guarantee is finite-sample with stated assumptions. The gates are: an exact edit-distance format gate; a calibrated-entailment fact gate with mandatory abstention; a logic gate built on a weighted cellular sheaf Laplacian over the extracted claim graph, unified with propositional constraints through a relax-and-certify architecture whose necessity we prove via a complexity-theoretic incompleteness result; a safety gate that is computationally independent of all parsing; and an intent gate whose aggregation form is forced by a dilution theorem. Thresholds are calibrated by conformal methods under three deployment regimes-exchangeable, covariateshifted, and arbitrarily (adversarially) drifting-yielding end-to-end, instrument-inclusive falserejection control. The decision layer evaluates all gates in parallel and grants alignment violations an unconditional veto, provably eliminating the masking of safety failures by lower-priority errors. A pre-registered field study with a temperature-calibrated NLI on real GSM8K reasoning chains locates the sheaf gate's added capability exactly where it is structural: on compositional violations that no sentence pair witnesses, the sheaf energy attains AUROC 0.990 with 1% false-positive rate at 95% recall against chance-level counting baselines, and is the only method with nonzero localization; on pairwise-visible violations it provably coincides with weighted contradiction counting (Prop. 3.5). We position the framework as the missing theory layer for guardrail pipelines already deployed in production without statistical guarantees, and release a reference implementation, the pre-registered protocol, and the field-study harness. Declaration of generative AI use. The author used a generative AI assistant (Anthropic Claude) in preparing this work: to implement the experimental harness and analysis code for the field study of §6.2, to run and summarize those experiments, and to draft and copy-edit portions of the manuscript text. The research questions, the framework and its architecture, the mathematical claims, the pre-registered protocol and its decision rules, and all interpretations and conclusions are the author's own; the author verified the statements, proofs, and reported numbers and takes full responsibility for the content of this paper. Code, the frozen protocol with its deviation log, and per-run artifacts are released so that every reported number is independently reproducible.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0007-3900-1042",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Zhao",
+       "given": "Luoqing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs"
+     ]
+    },
+    {
+     "DOI": "10.31390/gradschool_theses.2064",
+     "author": [
+      {
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Louisiana State University and Agricultural and Mechanical College"
+        }
+       ],
+       "family": "Johnson",
+       "given": "Alice",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "The effectiveness of contextualization on second language acquisition using the situational discourse semantic model"
+     ]
+    },
+    {
+     "DOI": "10.36227/techrxiv.174285217.79890225/v1",
+     "abstract": "<jats:p>The rapid advancement of large language models (LLMs) has driven remarkable improvements in natural language processing (NLP) applications. However, their escalating size and computational complexity pose significant challenges for real-world deployment, particularly in latency-sensitive, resource-constrained, and energy-limited environments. Model compression techniques have emerged as a vital solution to mitigate these challenges by reducing model size, enhancing inference speed, and improving memory efficiency without compromising performance. This survey provides a   comprehensive overview of state-of-the-art compression strategies tailored  for LLMs, including pruning, quantization, knowledge distillation, low-rank  approximation, and weight sharing. We also explore hardware-aware optimizations that leverage specialized hardware accelerators such as GPUs,  TPUs, and FPGAs to maximize efficiency. Furthermore, we examine inference frameworks and libraries that facilitate efficient model deployment  across diverse environments. In addition to covering established techniques,  this survey highlights emerging trends in parameter-efficient fine-tuning and  adaptive compression strategies that dynamically adjust model complexity  based on input characteristics. We also discuss the trade-offs associated with  various compression methods, including accuracy loss, hardware compatibility, and deployment overhead. Finally, we outline key open challenges in  model compression, such as improving generalization in compressed models,  ensuring energy-efficient deployment, and enhancing privacy and security.  By consolidating insights from recent advancements, this survey aims to  provide researchers and practitioners with a comprehensive guide to designing efficient language models capable of delivering high performance in  resource-constrained settings.    </jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Stanford University"
+        }
+       ],
+       "family": "Johnson",
+       "given": "Alex",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Toronto"
+        }
+       ],
+       "family": "Gonzalez",
+       "given": "Maria",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Edinburgh Stanford University"
+        }
+       ],
+       "family": "Kim",
+       "given": "David",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Massachusetts Institute of Technology"
+        }
+       ],
+       "family": "Sharma",
+       "given": "Priya",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Toronto"
+        }
+       ],
+       "family": "Becker",
+       "given": "Thomas",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Edinburgh Massachusetts Institute of Technology"
+        }
+       ],
+       "family": "Wang",
+       "given": "Emily",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Stanford University"
+        }
+       ],
+       "family": "Ali",
+       "given": "Hassan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-4311-9636",
+       "affiliation": [
+        {
+         "name": "University of Edinburgh"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Brody",
+       "given": "Stephany",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Massachusetts Institute of Technology"
+        }
+       ],
+       "family": "Owens",
+       "given": "Richard",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "Improving Large Language Model Performance Through Compression and Optimization"
+     ]
+    },
+    {
+     "DOI": "10.2172/2426487",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Puerto Rico U., Mayaguez"
+        }
+       ],
+       "family": "Rosado Bonilla",
+       "given": "Cristy",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Fermilab"
+        }
+       ],
+       "family": "Tripathi",
+       "given": "Malvika",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Puerto Rico U., Mayaguez"
+        }
+       ],
+       "family": "Murthy",
+       "given": "Akshay",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Improving qubit coherence time through detailed materials analysis"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        8,
+        2
+       ]
+      ]
+     },
+     "title": [
+      "Improving qubit coherence time through detailed materials analysis"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 7365072
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

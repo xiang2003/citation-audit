@@ -1,0 +1,996 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.1016/j.asoc.2022.109916",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 11,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.1016/j.asoc.2022.109916",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.1016/j.asoc.2022.109916"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.1016%2Fj.asoc.2022.109916",
+    "x_new_oql": "get works where DOI is https://doi.org/10.1016/j.asoc.2022.109916"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(AI)": [
+      18
+     ],
+     "(e.g.,": [
+      64
+     ],
+     "67%": [
+      283
+     ],
+     "AI-enabled": [
+      77,
+      123,
+      163,
+      193,
+      312
+     ],
+     "Additionally,": [
+      254
+     ],
+     "Artificial": [
+      16
+     ],
+     "Fairness": [
+      0
+     ],
+     "However,": [
+      96
+     ],
+     "In": [
+      35
+     ],
+     "Intelligence": [
+      17
+     ],
+     "Mitigating": [
+      68
+     ],
+     "Our": [
+      222
+     ],
+     "Specifically,": [
+      126
+     ],
+     "Therefore,": [
+      111
+     ],
+     "These": [
+      287
+     ],
+     "To": [
+      165
+     ],
+     "We": [
+      195
+     ],
+     "Word2Vec.": [
+      221
+     ],
+     "a": [
+      2,
+      115,
+      175,
+      212,
+      277,
+      298
+     ],
+     "accurate": [
+      306
+     ],
+     "achieving": [
+      276
+     ],
+     "against": [
+      204
+     ],
+     "algorithmic": [
+      69
+     ],
+     "algorithms": [
+      38,
+      87
+     ],
+     "all": [
+      251,
+      272
+     ],
+     "also": [
+      275
+     ],
+     "an": [
+      141
+     ],
+     "and": [
+      33,
+      148,
+      192,
+      201,
+      207,
+      214,
+      231,
+      247,
+      292,
+      305
+     ],
+     "another": [
+      63
+     ],
+     "any": [
+      83
+     ],
+     "application": [
+      27
+     ],
+     "applied": [
+      210
+     ],
+     "approach": [
+      256
+     ],
+     "approaches": [
+      191,
+      209
+     ],
+     "approaches,": [
+      200
+     ],
+     "are": [
+      157,
+      236
+     ],
+     "as": [
+      30,
+      54,
+      131,
+      297
+     ],
+     "assess": [
+      166
+     ],
+     "at": [
+      158
+     ],
+     "balance": [
+      143
+     ],
+     "based": [
+      179
+     ],
+     "baseline": [
+      206
+     ],
+     "behaviours": [
+      43
+     ],
+     "benchmark": [
+      202
+     ],
+     "best": [
+      184
+     ],
+     "better": [
+      238
+     ],
+     "between": [
+      144
+     ],
+     "bias": [
+      70,
+      84,
+      103,
+      147,
+      246
+     ],
+     "both": [
+      205,
+      244
+     ],
+     "by": [
+      90,
+      267
+     ],
+     "can": [
+      39,
+      104
+     ],
+     "carry": [
+      173
+     ],
+     "cases,": [
+      273
+     ],
+     "cases.": [
+      253,
+      286
+     ],
+     "computing": [
+      120
+     ],
+     "core": [
+      160
+     ],
+     "correctness": [
+      151,
+      263
+     ],
+     "correctness,": [
+      249
+     ],
+     "create": [
+      45
+     ],
+     "crucial": [
+      3,
+      80
+     ],
+     "cycle": [
+      75
+     ],
+     "daily": [
+      24
+     ],
+     "decisions": [
+      21
+     ],
+     "degree": [
+      279
+     ],
+     "development": [
+      73
+     ],
+     "different": [
+      198
+     ],
+     "discriminatory": [
+      42
+     ],
+     "domains": [
+      28
+     ],
+     "during": [
+      71
+     ],
+     "education.": [
+      34
+     ],
+     "effectiveness": [
+      168,
+      293
+     ],
+     "embedding": [
+      154,
+      218,
+      308
+     ],
+     "embeddings": [
+      234,
+      259
+     ],
+     "empirical": [
+      177
+     ],
+     "engineers": [
+      301
+     ],
+     "evaluation": [
+      188
+     ],
+     "exhibit": [
+      40
+     ],
+     "exploit": [
+      128
+     ],
+     "explore": [
+      196
+     ],
+     "fact,": [
+      36
+     ],
+     "fair": [
+      304
+     ],
+     "fairness": [
+      137,
+      281
+     ],
+     "fairness.": [
+      125
+     ],
+     "feasibility": [
+      291
+     ],
+     "females).": [
+      67
+     ],
+     "findings": [
+      288
+     ],
+     "for": [
+      121,
+      186,
+      250,
+      300
+     ],
+     "gender": [
+      146
+     ],
+     "generated": [
+      266
+     ],
+     "generates": [
+      232,
+      257
+     ],
+     "given": [
+      81
+     ],
+     "giving": [
+      55
+     ],
+     "group": [
+      59
+     ],
+     "has": [
+      99
+     ],
+     "healthcare": [
+      32
+     ],
+     "herein": [
+      114
+     ],
+     "higher": [
+      261,
+      278
+     ],
+     "impact": [
+      105
+     ],
+     "improving": [
+      122,
+      149
+     ],
+     "in": [
+      26,
+      85,
+      243,
+      271,
+      282,
+      310
+     ],
+     "incorporate": [
+      303
+     ],
+     "inherited": [
+      89
+     ],
+     "investigated": [
+      252
+     ],
+     "is": [
+      1,
+      51,
+      79,
+      88
+     ],
+     "justice,": [
+      31
+     ],
+     "life": [
+      74
+     ],
+     "lives": [
+      25
+     ],
+     "make": [
+      20
+     ],
+     "males": [
+      65
+     ],
+     "many": [
+      162
+     ],
+     "mitigating": [
+      102
+     ],
+     "model,": [
+      219
+     ],
+     "models": [
+      309
+     ],
+     "models,": [
+      155
+     ],
+     "modern": [
+      7
+     ],
+     "most": [
+      182
+     ],
+     "multi-objective": [
+      129,
+      226,
+      295
+     ],
+     "namely": [
+      220
+     ],
+     "non-functional": [
+      4
+     ],
+     "novel": [
+      116
+     ],
+     "objectives,": [
+      245
+     ],
+     "of": [
+      6,
+      15,
+      60,
+      76,
+      108,
+      118,
+      152,
+      161,
+      169,
+      189,
+      260,
+      280,
+      284,
+      294
+     ],
+     "on": [
+      12,
+      180
+     ],
+     "one": [
+      58
+     ],
+     "ones": [
+      242
+     ],
+     "only,": [
+      138
+     ],
+     "opposed": [
+      132
+     ],
+     "optimal": [
+      142
+     ],
+     "optimising": [
+      136
+     ],
+     "original": [
+      241
+     ],
+     "our": [
+      23,
+      170,
+      255
+     ],
+     "out": [
+      174
+     ],
+     "outcomes": [
+      47
+     ],
+     "outperforms": [
+      228
+     ],
+     "over": [
+      62
+     ],
+     "performance": [
+      107
+     ],
+     "popular": [
+      213
+     ],
+     "practice": [
+      185
+     ],
+     "previous": [
+      97,
+      134
+     ],
+     "privilege": [
+      56
+     ],
+     "proposal,": [
+      171
+     ],
+     "propose": [
+      113
+     ],
+     "recent": [
+      183
+     ],
+     "reducing": [
+      145
+     ],
+     "regarding": [
+      22
+     ],
+     "rely": [
+      11
+     ],
+     "requirement": [
+      5
+     ],
+     "results": [
+      223
+     ],
+     "search": [
+      227,
+      296
+     ],
+     "search,": [
+      130,
+      230
+     ],
+     "search-based": [
+      190,
+      199
+     ],
+     "semantic": [
+      150,
+      248,
+      262
+     ],
+     "seven": [
+      197
+     ],
+     "show": [
+      224,
+      289
+     ],
+     "shown": [
+      100
+     ],
+     "single-objective": [
+      229
+     ],
+     "soft": [
+      119
+     ],
+     "software": [
+      8,
+      50,
+      78,
+      92,
+      124
+     ],
+     "software.": [
+      194
+     ],
+     "state-of-the-art": [
+      208,
+      269
+     ],
+     "strictly": [
+      237
+     ],
+     "strike": [
+      140
+     ],
+     "study": [
+      178
+     ],
+     "such": [
+      29,
+      53,
+      109
+     ],
+     "systems": [
+      9,
+      93
+     ],
+     "systems.": [
+      110,
+      164,
+      313
+     ],
+     "techniques": [
+      270
+     ],
+     "than": [
+      239,
+      264
+     ],
+     "that": [
+      10,
+      44,
+      82,
+      101,
+      225,
+      235
+     ],
+     "the": [
+      13,
+      49,
+      72,
+      91,
+      106,
+      159,
+      167,
+      181,
+      187,
+      240,
+      285,
+      290
+     ],
+     "their": [
+      311
+     ],
+     "them": [
+      203
+     ],
+     "them.": [
+      95
+     ],
+     "these": [
+      37,
+      86
+     ],
+     "thorough": [
+      176
+     ],
+     "those": [
+      265
+     ],
+     "to": [
+      19,
+      57,
+      133,
+      139,
+      211,
+      302
+     ],
+     "tool": [
+      299
+     ],
+     "unfair": [
+      46
+     ],
+     "unwanted": [
+      41
+     ],
+     "use": [
+      14,
+      117
+     ],
+     "used": [
+      216
+     ],
+     "used,": [
+      52
+     ],
+     "users": [
+      61
+     ],
+     "using": [
+      94,
+      268
+     ],
+     "vs.": [
+      66
+     ],
+     "we": [
+      112,
+      127,
+      172
+     ],
+     "when": [
+      48
+     ],
+     "which": [
+      156
+     ],
+     "while": [
+      274
+     ],
+     "widely": [
+      215
+     ],
+     "word": [
+      153,
+      217,
+      233,
+      258,
+      307
+     ],
+     "work": [
+      98,
+      135
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45129253"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University College London, London, WC1E 6BT, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Max Hort",
+       "id": "https://openalex.org/A5037784196",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8684-5909"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8684-5909",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University College London",
+        "id": "https://openalex.org/I45129253",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I45129253"
+        ],
+        "ror": "https://ror.org/02jx3x895",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University College London, London, WC1E 6BT, United Kingdom"
+      ],
+      "raw_author_name": "Max Hort",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45129253"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University College London, London, WC1E 6BT, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Rebecca Moussa",
+       "id": "https://openalex.org/A5044431914",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9123-6008"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9123-6008",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University College London",
+        "id": "https://openalex.org/I45129253",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I45129253"
+        ],
+        "ror": "https://ror.org/02jx3x895",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University College London, London, WC1E 6BT, United Kingdom"
+      ],
+      "raw_author_name": "Rebecca Moussa",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45129253"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, University College London, London, WC1E 6BT, United Kingdom"
+       }
+      ],
+      "author": {
+       "display_name": "Federica Sarro",
+       "id": "https://openalex.org/A5012165852",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9146-442X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-9146-442X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Funding acquisition",
+        "id": "https://openalex.org/contributor-roles/funding-acquisition"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University College London",
+        "id": "https://openalex.org/I45129253",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I45129253"
+        ],
+        "ror": "https://ror.org/02jx3x895",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University College London, London, WC1E 6BT, United Kingdom"
+      ],
+      "raw_author_name": "Federica Sarro",
+      "raw_orcid": "https://orcid.org/0000-0002-9146-442X"
+     }
+    ],
+    "doi": "https://doi.org/10.1016/j.asoc.2022.109916",
+    "id": "https://openalex.org/W4313431124",
+    "primary_location": {
+     "doi": "https://doi.org/10.1016/j.asoc.2022.109916",
+     "id": "doi:10.1016/j.asoc.2022.109916",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1016/j.asoc.2022.109916",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1568494622009656/pdf",
+     "raw_source_name": "Applied Soft Computing",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Applied Soft Computing",
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "host_organization_name": "Elsevier BV",
+      "id": "https://openalex.org/S140556538",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1568-4946",
+       "1872-9681"
+      ],
+      "issn_l": "1568-4946",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Multi-objective search for gender-fair and semantically correct word embeddings"
+   }
+  ]
+ }
+}

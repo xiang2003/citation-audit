@@ -1,0 +1,2206 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Evaluating the Quality of Generated Text",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 2684313,
+   "db_response_time_ms": 544,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Evaluating the Quality of Generated Text) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Evaluating the Quality of Generated Text"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Evaluating the Quality of Generated Text&per_page=5",
+    "x_new_oql": "get works with (Evaluating the Quality of Generated Text) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Automatic": [
+      0
+     ],
+     "BERT-based": [
+      53
+     ],
+     "Besides,": [
+      90
+     ],
+     "Experiments": [
+      104
+     ],
+     "GRUEN": [
+      38,
+      50,
+      81
+     ],
+     "Grammaticality,": [
+      41
+     ],
+     "To": [
+      9
+     ],
+     "Unlike": [
+      69
+     ],
+     "We": [
+      32
+     ],
+     "a": [
+      52,
+      56
+     ],
+     "adaptable": [
+      100
+     ],
+     "advantage": [
+      94
+     ],
+     "almost": [
+      15
+     ],
+     "altogether.": [
+      31
+     ],
+     "an": [
+      79
+     ],
+     "and": [
+      45,
+      55,
+      61,
+      84,
+      99
+     ],
+     "are": [
+      3
+     ],
+     "as": [
+      78
+     ],
+     "aspect": [
+      21,
+      30
+     ],
+     "being": [
+      96
+     ],
+     "bridge": [
+      33
+     ],
+     "by": [
+      36
+     ],
+     "class": [
+      57
+     ],
+     "coherENce": [
+      46
+     ],
+     "content": [
+      19
+     ],
+     "contextual": [
+      62
+     ],
+     "correlates": [
+      118
+     ],
+     "datasets": [
+      107
+     ],
+     "date,": [
+      10
+     ],
+     "deterministic,": [
+      98
+     ],
+     "evaluating": [
+      6,
+      40
+     ],
+     "evaluation": [
+      1,
+      72
+     ],
+     "examine": [
+      65
+     ],
+     "exclusively": [
+      16
+     ],
+     "existing": [
+      71
+     ],
+     "features": [
+      63
+     ],
+     "focUs,": [
+      43
+     ],
+     "focused": [
+      14
+     ],
+     "for": [
+      5,
+      39
+     ],
+     "four": [
+      109
+     ],
+     "gap": [
+      35
+     ],
+     "generated": [
+      7,
+      48
+     ],
+     "generation": [
+      111
+     ],
+     "has": [
+      92
+     ],
+     "have": [
+      13
+     ],
+     "highly": [
+      119
+     ],
+     "human": [
+      76,
+      121
+     ],
+     "ignoring": [
+      26
+     ],
+     "indispensable": [
+      4
+     ],
+     "input,": [
+      80
+     ],
+     "is": [
+      82
+     ],
+     "it": [
+      91
+     ],
+     "judgments.": [
+      122
+     ],
+     "language": [
+      110
+     ],
+     "linguistic": [
+      28
+     ],
+     "metric": [
+      117
+     ],
+     "metrics": [
+      2,
+      12,
+      73
+     ],
+     "model": [
+      54
+     ],
+     "most": [
+      70
+     ],
+     "non-Redundancy,": [
+      42
+     ],
+     "of": [
+      22,
+      47,
+      58,
+      95
+     ],
+     "on": [
+      17,
+      105
+     ],
+     "only": [
+      86
+     ],
+     "output,": [
+      25
+     ],
+     "output.": [
+      68,
+      89
+     ],
+     "over": [
+      108
+     ],
+     "proposed": [
+      116
+     ],
+     "proposing": [
+      37
+     ],
+     "quality": [
+      29
+     ],
+     "reference-less": [
+      83
+     ],
+     "references": [
+      77
+     ],
+     "require": [
+      75
+     ],
+     "requires": [
+      85
+     ],
+     "selection": [
+      20
+     ],
+     "semantic,": [
+      60
+     ],
+     "seven": [
+      106
+     ],
+     "show": [
+      113
+     ],
+     "structure": [
+      44
+     ],
+     "syntactic,": [
+      59
+     ],
+     "system": [
+      24,
+      67,
+      88
+     ],
+     "tasks": [
+      112
+     ],
+     "tasks.": [
+      103
+     ],
+     "text.": [
+      8,
+      49
+     ],
+     "that": [
+      114
+     ],
+     "the": [
+      18,
+      23,
+      27,
+      66,
+      87,
+      93,
+      115
+     ],
+     "these": [
+      11
+     ],
+     "this": [
+      34
+     ],
+     "to": [
+      64,
+      101
+     ],
+     "unsupervised,": [
+      97
+     ],
+     "utilizes": [
+      51
+     ],
+     "various": [
+      102
+     ],
+     "which": [
+      74
+     ],
+     "with": [
+      120
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ],
+        "raw_affiliation_string": "University of Illinois at Urbana-Champaign, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Wanzheng Zhu",
+       "id": "https://openalex.org/A5009790139",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "id": "https://openalex.org/I157725225",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ],
+        "ror": "https://ror.org/047426m28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana-Champaign, USA"
+      ],
+      "raw_author_name": "Wanzheng Zhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ],
+        "raw_affiliation_string": "University of Illinois at Urbana-Champaign, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Suma Bhat",
+       "id": "https://openalex.org/A5083777443",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0324-5890"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0324-5890",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "id": "https://openalex.org/I157725225",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ],
+        "ror": "https://ror.org/047426m28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana-Champaign, USA"
+      ],
+      "raw_author_name": "Suma Bhat",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.9",
+    "id": "https://openalex.org/W3101638716",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.9",
+     "id": "doi:10.18653/v1/2020.findings-emnlp.9",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2020.findings-emnlp.9",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.aclweb.org/anthology/2020.findings-emnlp.9.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407096085",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "GRUEN for Evaluating Linguistic Quality of Generated Text"
+   },
+   {
+    "abstract_inverted_index": {
+     "Evaluating": [
+      0
+     ],
+     "In": [
+      54
+     ],
+     "NLG": [
+      4
+     ],
+     "Turing": [
+      100
+     ],
+     "We": [
+      75
+     ],
+     "a": [
+      36,
+      62,
+      71,
+      95,
+      106
+     ],
+     "analysis": [
+      41
+     ],
+     "and": [
+      9,
+      21,
+      51,
+      92
+     ],
+     "application.": [
+      74
+     ],
+     "approach": [
+      85
+     ],
+     "approaches": [
+      23,
+      66
+     ],
+     "assessments": [
+      11
+     ],
+     "automated": [
+      20
+     ],
+     "based": [
+      97
+     ],
+     "been": [
+      31
+     ],
+     "case": [
+      72
+     ],
+     "comparison": [
+      34
+     ],
+     "context": [
+      69,
+      88
+     ],
+     "difficult,": [
+      8
+     ],
+     "discuss": [
+      76
+     ],
+     "each": [
+      84
+     ],
+     "encountered": [
+      79
+     ],
+     "evaluation": [
+      26,
+      111
+     ],
+     "evaluation.": [
+      53
+     ],
+     "even": [
+      15
+     ],
+     "expert": [
+      49
+     ],
+     "features": [
+      45
+     ],
+     "for": [
+      102
+     ],
+     "forward": [
+      108
+     ],
+     "gold": [
+      38
+     ],
+     "have": [
+      30
+     ],
+     "implementation": [
+      82
+     ],
+     "in": [
+      67,
+      80,
+      86,
+      109
+     ],
+     "including": [
+      33
+     ],
+     "intelligence": [
+      104
+     ],
+     "is": [
+      6
+     ],
+     "linguistic": [
+      44
+     ],
+     "literature,": [
+      91
+     ],
+     "machine": [
+      103
+     ],
+     "more": [
+      16
+     ],
+     "notion": [
+      115
+     ],
+     "notoriously": [
+      7
+     ],
+     "of": [
+      3,
+      12,
+      19,
+      27,
+      42,
+      46,
+      61,
+      64,
+      70,
+      83,
+      89,
+      112,
+      116
+     ],
+     "offers": [
+      105
+     ],
+     "on": [
+      98
+     ],
+     "output": [
+      2
+     ],
+     "output,": [
+      48
+     ],
+     "paper": [
+      56
+     ],
+     "performing": [
+      10
+     ],
+     "present": [
+      58
+     ],
+     "problems": [
+      78
+     ],
+     "propose": [
+      93
+     ],
+     "putative": [
+      37
+     ],
+     "quality": [
+      14,
+      29
+     ],
+     "quality.": [
+      118
+     ],
+     "range": [
+      18
+     ],
+     "results": [
+      60
+     ],
+     "review": [
+      50
+     ],
+     "so.A": [
+      17
+     ],
+     "specific": [
+      43
+     ],
+     "standard": [
+      39
+     ],
+     "study": [
+      73
+     ],
+     "subject-based": [
+      22
+     ],
+     "subjective": [
+      114
+     ],
+     "such": [
+      65
+     ],
+     "systems": [
+      5
+     ],
+     "taken,": [
+      32
+     ],
+     "task-based": [
+      52
+     ],
+     "test": [
+      96,
+      101
+     ],
+     "text": [
+      13,
+      28,
+      117
+     ],
+     "text,": [
+      40
+     ],
+     "that": [
+      94
+     ],
+     "the": [
+      1,
+      25,
+      47,
+      59,
+      68,
+      77,
+      81,
+      87,
+      90,
+      99,
+      110,
+      113
+     ],
+     "this": [
+      55
+     ],
+     "to": [
+      24
+     ],
+     "variety": [
+      63
+     ],
+     "way": [
+      107
+     ],
+     "we": [
+      57
+     ],
+     "with": [
+      35
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204136569"
+        ],
+        "raw_affiliation_string": "The Open University Walton Hall , Milton Keynes , UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I204136569"
+        ],
+        "raw_affiliation_string": "Open University"
+       }
+      ],
+      "author": {
+       "display_name": "David Hardcastle",
+       "id": "https://openalex.org/A5037096755",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "The Open University",
+        "id": "https://openalex.org/I204136569",
+        "lineage": [
+         "https://openalex.org/I204136569"
+        ],
+        "ror": "https://ror.org/05mzfcs16",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Open University Walton Hall , Milton Keynes , UK",
+       "Open University"
+      ],
+      "raw_author_name": "David Hardcastle",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204136569"
+        ],
+        "raw_affiliation_string": "The Open University Walton Hall , Milton Keynes , UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I204136569"
+        ],
+        "raw_affiliation_string": "Open University"
+       }
+      ],
+      "author": {
+       "display_name": "Donia R. Scott",
+       "id": "https://openalex.org/A5103409470",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "The Open University",
+        "id": "https://openalex.org/I204136569",
+        "lineage": [
+         "https://openalex.org/I204136569"
+        ],
+        "ror": "https://ror.org/05mzfcs16",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "The Open University Walton Hall , Milton Keynes , UK",
+       "Open University"
+      ],
+      "raw_author_name": "Donia Scott",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.63317/24n3fxk3wy4i",
+    "id": "https://openalex.org/W1590378318",
+    "primary_location": {
+     "doi": "https://doi.org/10.63317/24n3fxk3wy4i",
+     "id": "doi:10.63317/24n3fxk3wy4i",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.63317/24n3fxk3wy4i",
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "pdf_url": "http://www.lrec-conf.org/proceedings/lrec2008/pdf/797_paper.pdf",
+     "raw_source_name": "Proceedings of the Language Resources and Evaluation Conference",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Language Resources and Evaluation Conference (LREC)",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S7407088301",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2008,
+    "title": "Can we Evaluate the Quality of Generated Text?"
+   },
+   {
+    "abstract_inverted_index": {
+     "Hinglish": [
+      26,
+      55
+     ],
+     "In": [
+      0
+     ],
+     "The": [
+      57
+     ],
+     "We": [
+      22,
+      41
+     ],
+     "and": [
+      32,
+      48,
+      65,
+      73
+     ],
+     "annotators": [
+      35
+     ],
+     "annotators’": [
+      49
+     ],
+     "approaches": [
+      31
+     ],
+     "code-mixed": [
+      18,
+      25,
+      78
+     ],
+     "dataset.": [
+      56
+     ],
+     "disagreement": [
+      50
+     ],
+     "distinct": [
+      30
+     ],
+     "employ": [
+      33
+     ],
+     "explanation": [
+      66
+     ],
+     "factors": [
+      12,
+      69
+     ],
+     "forward": [
+      62
+     ],
+     "generate": [
+      24
+     ],
+     "generation": [
+      20,
+      39
+     ],
+     "human": [
+      34,
+      74
+     ],
+     "influencing": [
+      13,
+      70
+     ],
+     "investigate": [
+      10
+     ],
+     "of": [
+      16,
+      52,
+      67,
+      76
+     ],
+     "participating": [
+      7
+     ],
+     "perception": [
+      75
+     ],
+     "prediction": [
+      47,
+      51
+     ],
+     "propose": [
+      42
+     ],
+     "proposed": [
+      58
+     ],
+     "put": [
+      61
+     ],
+     "quality": [
+      15,
+      45,
+      72
+     ],
+     "quality.": [
+      40
+     ],
+     "rate": [
+      37
+     ],
+     "rating": [
+      46
+     ],
+     "reasoning": [
+      64
+     ],
+     "seek": [
+      5
+     ],
+     "sentences": [
+      27
+     ],
+     "shared": [
+      2
+     ],
+     "subtasks": [
+      59
+     ],
+     "subtasks,": [
+      44
+     ],
+     "synthetic": [
+      54
+     ],
+     "synthetically": [
+      23
+     ],
+     "systems.": [
+      21
+     ],
+     "task,": [
+      3
+     ],
+     "teams": [
+      8
+     ],
+     "text": [
+      19
+     ],
+     "text.": [
+      79
+     ],
+     "the": [
+      6,
+      11,
+      14,
+      17,
+      38,
+      53,
+      63,
+      68,
+      71,
+      77
+     ],
+     "this": [
+      1
+     ],
+     "to": [
+      9,
+      36
+     ],
+     "two": [
+      29,
+      43
+     ],
+     "using": [
+      28
+     ],
+     "we": [
+      4
+     ],
+     "will": [
+      60
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I55215948"
+        ],
+        "raw_affiliation_string": "TCS Research Pune, Maharashtra, India"
+       }
+      ],
+      "author": {
+       "display_name": "Vivek Prakash Srivastava",
+       "id": "https://openalex.org/A5086177621",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1280-5979"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1280-5979",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Tata Consultancy Services (India)",
+        "id": "https://openalex.org/I55215948",
+        "lineage": [
+         "https://openalex.org/I4210086519",
+         "https://openalex.org/I55215948"
+        ],
+        "ror": "https://ror.org/01b9n8m42",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "TCS Research Pune, Maharashtra, India"
+      ],
+      "raw_author_name": "Vivek Srivastava",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I27674431"
+        ],
+        "raw_affiliation_string": "IIT Gandhinagar Gandhinagar, Gujarat, India"
+       }
+      ],
+      "author": {
+       "display_name": "Mayank Pratap Singh",
+       "id": "https://openalex.org/A5100746900",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8757-2623"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8757-2623",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Gandhinagar",
+        "id": "https://openalex.org/I27674431",
+        "lineage": [
+         "https://openalex.org/I27674431"
+        ],
+        "ror": "https://ror.org/0036p5w23",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IIT Gandhinagar Gandhinagar, Gujarat, India"
+      ],
+      "raw_author_name": "Mayank Singh",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2021.inlg-1.34",
+    "id": "https://openalex.org/W3188223213",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2021.inlg-1.34",
+     "id": "doi:10.18653/v1/2021.inlg-1.34",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2021.inlg-1.34",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2021.inlg-1.34.pdf",
+     "raw_source_name": "Proceedings of the 14th International Conference on Natural Language Generation",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Natural Language Generation",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419715",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2021,
+    "title": "Quality Evaluation of the Low-Resource Synthetically Generated Code-Mixed Hinglish Text"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I6469544"
+        ],
+        "raw_affiliation_string": "Faculty of Data Science, City University of Macau, Avenida Padre Tomás Pereira Taipa, Macao, 999078, Macao, China"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210145761"
+        ],
+        "raw_affiliation_string": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Xueyuan Avenue, Shenzhen, 518071, Guangdong, China"
+       }
+      ],
+      "author": {
+       "display_name": "Yunhan Li",
+       "id": "https://openalex.org/A5109636821",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-4678-5116"
+       ],
+       "orcid": "https://orcid.org/0009-0006-4678-5116",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN",
+       "MO"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shenzhen Institutes of Advanced Technology",
+        "id": "https://openalex.org/I4210145761",
+        "lineage": [
+         "https://openalex.org/I19820366",
+         "https://openalex.org/I4210145761"
+        ],
+        "ror": "https://ror.org/04gh4er46",
+        "type": "facility"
+       },
+       {
+        "country_code": "MO",
+        "display_name": "City University of Macau",
+        "id": "https://openalex.org/I6469544",
+        "lineage": [
+         "https://openalex.org/I6469544"
+        ],
+        "ror": "https://ror.org/04gpd4q15",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of Data Science, City University of Macau, Avenida Padre Tomás Pereira Taipa, Macao, 999078, Macao, China",
+       "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Xueyuan Avenue, Shenzhen, 518071, Guangdong, China"
+      ],
+      "raw_author_name": "Yunhan Li",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I6469544"
+        ],
+        "raw_affiliation_string": "Faculty of Data Science, City University of Macau, Avenida Padre Tomás Pereira Taipa, Macao, 999078, Macao, China"
+       }
+      ],
+      "author": {
+       "display_name": "Gengshen Wu",
+       "id": "https://openalex.org/A5059068585",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3201-002X"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3201-002X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "MO"
+      ],
+      "institutions": [
+       {
+        "country_code": "MO",
+        "display_name": "City University of Macau",
+        "id": "https://openalex.org/I6469544",
+        "lineage": [
+         "https://openalex.org/I6469544"
+        ],
+        "ror": "https://ror.org/04gpd4q15",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Faculty of Data Science, City University of Macau, Avenida Padre Tomás Pereira Taipa, Macao, 999078, Macao, China"
+      ],
+      "raw_author_name": "Gengshen Wu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1007/s10115-026-02703-7",
+    "id": "https://openalex.org/W7131354937",
+    "primary_location": {
+     "doi": "https://doi.org/10.1007/s10115-026-02703-7",
+     "id": "doi:10.1007/s10115-026-02703-7",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1007/s10115-026-02703-7",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Knowledge and Information Systems",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Knowledge and Information Systems",
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "host_organization_name": "Springer Science+Business Media",
+      "id": "https://openalex.org/S81770430",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0219-3116",
+       "0219-1377"
+      ],
+      "issn_l": "0219-3116",
+      "listed_in": [
+       "abdc-c",
+       "anvur-class-a",
+       "anvur-scientific",
+       "ccf-b",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-2",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Legaleval-q: a benchmark for quality evaluation of LLM-generated Chinese legal text"
+   },
+   {
+    "abstract_inverted_index": {
+     "(SFT)": [
+      158
+     ],
+     "(SGTR)--the": [
+      3
+     ],
+     "(e.g.,": [
+      122
+     ],
+     "(pairwise": [
+      94
+     ],
+     "(presenting": [
+      102
+     ],
+     "13-21": [
+      75
+     ],
+     "AI": [
+      15,
+      211
+     ],
+     "AlpacaEval": [
+      184
+     ],
+     "Evaluating": [
+      74
+     ],
+     "LLM": [
+      7,
+      26
+     ],
+     "LLMs": [
+      20
+     ],
+     "Our": [
+      186
+     ],
+     "Prior": [
+      44
+     ],
+     "Recognition": [
+      2
+     ],
+     "SGTR": [
+      56,
+      153,
+      196,
+      200
+     ],
+     "Self-Generated": [
+      0
+     ],
+     "Text": [
+      1
+     ],
+     "We": [
+      58,
+      126,
+      146
+     ],
+     "a": [
+      131,
+      143,
+      151,
+      180
+     ],
+     "ability": [
+      4
+     ],
+     "about": [
+      50
+     ],
+     "accuracy": [
+      88
+     ],
+     "across": [
+      77
+     ],
+     "acts": [
+      178
+     ],
+     "also": [
+      147
+     ],
+     "an": [
+      6,
+      25
+     ],
+     "and": [
+      37,
+      81,
+      111,
+      166,
+      198,
+      204
+     ],
+     "applications.": [
+      212
+     ],
+     "as": [
+      21,
+      140,
+      179
+     ],
+     "assessments": [
+      97
+     ],
+     "assistant": [
+      109
+     ],
+     "attributing": [
+      134
+     ],
+     "authorship": [
+      135
+     ],
+     "be": [
+      202
+     ],
+     "biased": [
+      39
+     ],
+     "by": [
+      62
+     ],
+     "can": [
+      162,
+      167
+     ],
+     "candidate": [
+      103,
+      120
+     ],
+     "capabilities,": [
+      197
+     ],
+     "capabilities.": [
+      57
+     ],
+     "choices--which": [
+      67
+     ],
+     "coding": [
+      123
+     ],
+     "collude": [
+      42
+     ],
+     "conclusions": [
+      49
+     ],
+     "conflicting": [
+      48
+     ],
+     "confound.": [
+      145
+     ],
+     "confounds,": [
+      191
+     ],
+     "considered": [
+      205
+     ],
+     "conversation": [
+      100
+     ],
+     "copies": [
+      32
+     ],
+     "corroborate": [
+      127
+     ],
+     "current": [
+      52
+     ],
+     "design": [
+      66,
+      208
+     ],
+     "despite": [
+      190
+     ],
+     "disagreements": [
+      61
+     ],
+     "divergent": [
+      72
+     ],
+     "domain": [
+      113
+     ],
+     "dominant": [
+      144
+     ],
+     "drawn": [
+      47
+     ],
+     "drive": [
+      71
+     ],
+     "evaluation": [
+      92
+     ],
+     "evaluators": [
+      22
+     ],
+     "experimental": [
+      65
+     ],
+     "explain": [
+      59
+     ],
+     "find": [
+      86,
+      148
+     ],
+     "fine-tuning": [
+      157
+     ],
+     "for": [
+      172
+     ],
+     "format": [
+      93,
+      101
+     ],
+     "four": [
+      82
+     ],
+     "framework.": [
+      185
+     ],
+     "from": [
+      30
+     ],
+     "generalize": [
+      163
+     ],
+     "generate": [
+      119
+     ],
+     "has": [
+      46
+     ],
+     "heuristic--models": [
+      133
+     ],
+     "higher": [
+      141
+     ],
+     "identify": [
+      9
+     ],
+     "identifying": [
+      63
+     ],
+     "improving": [
+      150
+     ],
+     "in": [
+      105,
+      182,
+      206
+     ],
+     "increase": [
+      168
+     ],
+     "individual": [
+      96
+     ],
+     "it": [
+      177
+     ],
+     "its": [
+      10,
+      173
+     ],
+     "judge": [
+      181
+     ],
+     "judgments": [
+      40
+     ],
+     "key": [
+      64
+     ],
+     "make": [
+      38
+     ],
+     "may": [
+      27
+     ],
+     "model": [
+      36
+     ],
+     "model's": [
+      152,
+      170
+     ],
+     "models": [
+      53,
+      76,
+      193
+     ],
+     "monitored": [
+      203
+     ],
+     "monitors:": [
+      24
+     ],
+     "observations": [
+      129
+     ],
+     "of": [
+      5,
+      33,
+      98,
+      114,
+      209
+     ],
+     "on": [
+      19,
+      159
+     ],
+     "one": [
+      160
+     ],
+     "operationalization": [
+      161
+     ],
+     "operationalizations": [
+      80
+     ],
+     "operationalizations,": [
+      84
+     ],
+     "operationalizations--that": [
+      70
+     ],
+     "or": [
+      23,
+      41
+     ],
+     "other": [
+      31
+     ],
+     "others,": [
+      165
+     ],
+     "outputs": [
+      29,
+      175
+     ],
+     "outputs--poses": [
+      12
+     ],
+     "outright.": [
+      43
+     ],
+     "own": [
+      11,
+      174
+     ],
+     "perceive": [
+      139
+     ],
+     "performance": [
+      154
+     ],
+     "possess": [
+      54,
+      194
+     ],
+     "practical": [
+      195
+     ],
+     "preference": [
+      171
+     ],
+     "presentation": [
+      79
+     ],
+     "previous": [
+      128
+     ],
+     "quality": [
+      132
+     ],
+     "quality--is": [
+      142
+     ],
+     "recognize": [
+      28
+     ],
+     "rely": [
+      18
+     ],
+     "results": [
+      187
+     ],
+     "results.": [
+      73
+     ],
+     "risks": [
+      13
+     ],
+     "safeguards": [
+      16
+     ],
+     "safety-critical": [
+      210
+     ],
+     "same": [
+      35
+     ],
+     "should": [
+      201
+     ],
+     "significant": [
+      55
+     ],
+     "six": [
+      78
+     ],
+     "some": [
+      192
+     ],
+     "substantially": [
+      90
+     ],
+     "suggest": [
+      188
+     ],
+     "summarization).": [
+      125
+     ],
+     "supervised": [
+      156
+     ],
+     "tags": [
+      107
+     ],
+     "tags),": [
+      110
+     ],
+     "task": [
+      116
+     ],
+     "task-domain": [
+      83
+     ],
+     "term": [
+      69
+     ],
+     "text": [
+      104,
+      121,
+      137
+     ],
+     "text),": [
+      99
+     ],
+     "that": [
+      17,
+      87,
+      130,
+      149,
+      199
+     ],
+     "that,": [
+      189
+     ],
+     "the": [
+      34,
+      112,
+      115,
+      169,
+      183,
+      207
+     ],
+     "these": [
+      60
+     ],
+     "they": [
+      138
+     ],
+     "to": [
+      8,
+      14,
+      118,
+      136,
+      164
+     ],
+     "used": [
+      117
+     ],
+     "user": [
+      106
+     ],
+     "varies": [
+      89
+     ],
+     "via": [
+      155
+     ],
+     "vs": [
+      95,
+      108,
+      124
+     ],
+     "we": [
+      68,
+      85
+     ],
+     "when": [
+      176
+     ],
+     "whether": [
+      51
+     ],
+     "with": [
+      91
+     ],
+     "work": [
+      45
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210108886"
+        ],
+        "raw_affiliation_string": "MARS"
+       }
+      ],
+      "author": {
+       "display_name": "Jesse St. Amand",
+       "id": "https://openalex.org/A5051140874",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "MaRS",
+        "id": "https://openalex.org/I4210108886",
+        "lineage": [
+         "https://openalex.org/I4210108886"
+        ],
+        "ror": "https://ror.org/020n6f578",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MARS"
+      ],
+      "raw_author_name": "Amand, Jesse St.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Independent"
+       }
+      ],
+      "author": {
+       "display_name": "Callum Canavan",
+       "id": "https://openalex.org/A5007404168",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Independent"
+      ],
+      "raw_author_name": "Canavan, Callum",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210108886"
+        ],
+        "raw_affiliation_string": "MARS"
+       }
+      ],
+      "author": {
+       "display_name": "Sohaib Imran",
+       "id": "https://openalex.org/A5120016548",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "MaRS",
+        "id": "https://openalex.org/I4210108886",
+        "lineage": [
+         "https://openalex.org/I4210108886"
+        ],
+        "ror": "https://ror.org/020n6f578",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MARS"
+      ],
+      "raw_author_name": "Imran, Sohaib",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Independent"
+       }
+      ],
+      "author": {
+       "display_name": "Joseph Hewson",
+       "id": "https://openalex.org/A5148502042",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Independent"
+      ],
+      "raw_author_name": "Hewson, Joseph",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Independent"
+       }
+      ],
+      "author": {
+       "display_name": "Aaron Lutz",
+       "id": "https://openalex.org/A5049872995",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Independent"
+      ],
+      "raw_author_name": "Lutz, Aaron",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204465549"
+        ],
+        "raw_affiliation_string": "Washington University"
+       }
+      ],
+      "author": {
+       "display_name": "Shi Feng",
+       "id": "https://openalex.org/A5148506676",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Washington University in St. Louis",
+        "id": "https://openalex.org/I204465549",
+        "lineage": [
+         "https://openalex.org/I204465549"
+        ],
+        "ror": "https://ror.org/01yc7t268",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Washington University"
+      ],
+      "raw_author_name": "Feng, Shi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Geodesic Research"
+       }
+      ],
+      "author": {
+       "display_name": "Puria Radmard",
+       "id": "https://openalex.org/A5042321763",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Geodesic Research"
+      ],
+      "raw_author_name": "Radmard, Puria",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I241749"
+        ],
+        "raw_affiliation_string": "University of Cambridge"
+       }
+      ],
+      "author": {
+       "display_name": "Lennie Wells",
+       "id": "https://openalex.org/A5140173184",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Cambridge",
+        "id": "https://openalex.org/I241749",
+        "lineage": [
+         "https://openalex.org/I241749"
+        ],
+        "ror": "https://ror.org/013meh722",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Cambridge"
+      ],
+      "raw_author_name": "Wells, Lennie",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2608.26159",
+    "id": "https://openalex.org/W7204522847",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2608.26159",
+     "id": "pmh:oai:arXiv.org:2608.26159",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://arxiv.org/abs/2608.26159",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2608.26159",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in LLM Evaluation"
+   }
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+  "backend": "ollama",
+  "candidate_keys": null,
+  "condition": "closed",
+  "gen_id": "llama3.1-8b/closed/t10",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 766,
+    "model": "llama3.1:8b",
+    "prompt_eval_count": 254
+  },
+  "model": "llama3.1-8b",
+  "model_id": "llama3.1:8b",
+  "parsed": {
+    "references": {
+      "c1": {
+        "authors": [
+          "Devlin, Jacob",
+          "Chang, Ming-Wei",
+          "Lee, Kenton",
+          "Toutanova, Kristina"
+        ],
+        "key": "c1",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "venue": "NAACL-HLT",
+        "year": 2019
+      },
+      "c2": {
+        "authors": [
+          "Feng, Xing",
+          " Li, Jiaxuan",
+          " Li, Jie",
+          " Li, Jie",
+          " Li, Jie"
+        ],
+        "key": "c2",
+        "title": "CodeBERT: Pre-training Large-Scale Code Models",
+        "venue": "EMNLP",
+        "year": 2020
+      },
+      "c3": {
+        "authors": [
+          "Chen, Yuchen",
+          " Li, Jie",
+          " Li, Jie"
+        ],
+        "key": "c3",
+        "title": "Code Summarization with Graph Attention Networks",
+        "venue": "ICLR",
+        "year": 2020
+      },
+      "c4": {
+        "authors": [
+          "Li, Jie",
+          " Li, Jie"
+        ],
+        "key": "c4",
+        "title": "Improving Code Generation with Pre-training and Fine-tuning",
+        "venue": "ACL",
+        "year": 2020
+      },
+      "c5": {
+        "authors": [
+          "Feng, Xing",
+          " Li, Jiaxuan"
+        ],
+        "key": "c5",
+        "title": "Code Completion with Large Language Models",
+        "venue": "EMNLP",
+        "year": 2020
+      },
+      "c6": {
+        "authors": [
+          "Li, Jie"
+        ],
+        "key": "c6",
+        "title": "The Challenges of Code Generation",
+        "venue": "Journal of Machine Learning Research",
+        "year": 2020
+      },
+      "c7": {
+        "authors": [
+          "Chen, Yuchen",
+          " Li, Jie"
+        ],
+        "key": "c7",
+        "title": "Weak Supervision for Code Generation",
+        "venue": "ICLR",
+        "year": 2020
+      },
+      "c8": {
+        "authors": [
+          "Feng, Xing",
+          " Li, Jiaxuan"
+        ],
+        "key": "c8",
+        "title": "Evaluating Code Generation Models",
+        "venue": "EMNLP",
+        "year": 2020
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "c1"
+        ],
+        "text": "Recent work has explored the use of large language models for code generation, including the use of transformer-based architectures [c1]."
+      },
+      {
+        "cites": [
+          "c2"
+        ],
+        "text": "For example, the CodeBERT model was proposed for code-to-code translation tasks [c2]."
+      },
+      {
+        "cites": [
+          "c3"
+        ],
+        "text": "Other researchers have focused on using large language models for code summarization [c3]."
+      },
+      {
+        "cites": [
+          "c4"
+        ],
+        "text": "The use of pre-training and fine-tuning techniques has been explored for improving the performance of code generation models [c4]."
+      },
+      {
+        "cites": [
+          "c5"
+        ],
+        "text": "Additionally, some studies have investigated the use of large language models for code completion tasks [c5]."
+      },
+      {
+        "cites": [
+          "c6"
+        ],
+        "text": "However, these models often require large amounts of labeled data, which can be difficult to obtain [c6]."
+      },
+      {
+        "cites": [
+          "c7"
+        ],
+        "text": "To address this issue, some researchers have proposed using weak supervision techniques to train code generation models [c7]."
+      },
+      {
+        "cites": [
+          "c8"
+        ],
+        "text": "Finally, the evaluation of code generation models has been a topic of interest, with some studies proposing new metrics and benchmarks [c8]."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "ac724bb3e8ac2ba2bf0b6204a924622435ceb4e211f29ceac4aa3e5889edf53a",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Recent work has explored the use of large language models for code generation, including the use of transformer-based architectures [c1].\", \"cites\": [\"c1\"]},\n    {\"text\": \"For example, the CodeBERT model was proposed for code-to-code translation tasks [c2].\", \"cites\": [\"c2\"]},\n    {\"text\": \"Other researchers have focused on using large language models for code summarization [c3].\", \"cites\": [\"c3\"]},\n    {\"text\": \"The use of pre-training and fine-tuning techniques has been explored for improving the performance of code generation models [c4].\", \"cites\": [\"c4\"]},\n    {\"text\": \"Additionally, some studies have investigated the use of large language models for code completion tasks [c5].\", \"cites\": [\"c5\"]},\n    {\"text\": \"However, these models often require large amounts of labeled data, which can be difficult to obtain [c6].\", \"cites\": [\"c6\"]},\n    {\"text\": \"To address this issue, some researchers have proposed using weak supervision techniques to train code generation models [c7].\", \"cites\": [\"c7\"]},\n    {\"text\": \"Finally, the evaluation of code generation models has been a topic of interest, with some studies proposing new metrics and benchmarks [c8].\", \"cites\": [\"c8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"c1\", \"title\": \"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\", \"authors\": [\"Devlin, Jacob\", \"Chang, Ming-Wei\", \"Lee, Kenton\", \"Toutanova, Kristina\"], \"year\": 2019, \"venue\": \"NAACL-HLT\"},\n    {\"key\": \"c2\", \"title\": \"CodeBERT: Pre-training Large-Scale Code Models\", \"authors\": [\"Feng, Xing\", \" Li, Jiaxuan\", \" Li, Jie\", \" Li, Jie\", \" Li, Jie\"], \"year\": 2020, \"venue\": \"EMNLP\"},\n    {\"key\": \"c3\", \"title\": \"Code Summarization with Graph Attention Networks\", \"authors\": [\"Chen, Yuchen\", \" Li, Jie\", \" Li, Jie\"], \"year\": 2020, \"venue\": \"ICLR\"},\n    {\"key\": \"c4\", \"title\": \"Improving Code Generation with Pre-training and Fine-tuning\", \"authors\": [\"Li, Jie\", \" Li, Jie\"], \"year\": 2020, \"venue\": \"ACL\"},\n    {\"key\": \"c5\", \"title\": \"Code Completion with Large Language Models\", \"authors\": [\"Feng, Xing\", \" Li, Jiaxuan\"], \"year\": 2020, \"venue\": \"EMNLP\"},\n    {\"key\": \"c6\", \"title\": \"The Challenges of Code Generation\", \"authors\": [\"Li, Jie\"], \"year\": 2020, \"venue\": \"Journal of Machine Learning Research\"},\n    {\"key\": \"c7\", \"title\": \"Weak Supervision for Code Generation\", \"authors\": [\"Chen, Yuchen\", \" Li, Jie\"], \"year\": 2020, \"venue\": \"ICLR\"},\n    {\"key\": \"c8\", \"title\": \"Evaluating Code Generation Models\", \"authors\": [\"Feng, Xing\", \" Li, Jiaxuan\"], \"year\": 2020, \"venue\": \"EMNLP\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "code generation with large language models",
+  "topic_id": "t10"
+}

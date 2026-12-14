@@ -1,0 +1,2530 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "ROUGE: Recall-Oriented Understudy for Gisting Evaluation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 5679,
+   "db_response_time_ms": 80,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (ROUGE: Recall-Oriented Understudy for Gisting Evaluation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "ROUGE: Recall-Oriented Understudy for Gisting Evaluation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:ROUGE: Recall-Oriented Understudy for Gisting Evaluation&per_page=5",
+    "x_new_oql": "get works with (ROUGE: Recall-Oriented Understudy for Gisting Evaluation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(DUC)": [
+      92
+     ],
+     "(ideal)": [
+      24
+     ],
+     "1": [
+      101
+     ],
+     "2004,": [
+      93
+     ],
+     "Conference": [
+      91
+     ],
+     "Document": [
+      89
+     ],
+     "Evaluation.": [
+      7
+     ],
+     "Gisting": [
+      6
+     ],
+     "It": [
+      8
+     ],
+     "NIST.": [
+      100
+     ],
+     "ROUGE": [
+      0,
+      64,
+      74
+     ],
+     "ROUGE-L,": [
+      67
+     ],
+     "ROUGE-N,": [
+      66
+     ],
+     "ROUGE-S": [
+      70
+     ],
+     "ROUGE-W,": [
+      68
+     ],
+     "Recall-Oriented": [
+      3
+     ],
+     "The": [
+      29
+     ],
+     "This": [
+      59
+     ],
+     "Three": [
+      81
+     ],
+     "Understanding": [
+      90
+     ],
+     "Understudy": [
+      4
+     ],
+     "a": [
+      17,
+      94
+     ],
+     "and": [
+      42,
+      52,
+      69,
+      78
+     ],
+     "as": [
+      38
+     ],
+     "automatically": [
+      12
+     ],
+     "be": [
+      50
+     ],
+     "been": [
+      85
+     ],
+     "between": [
+      45
+     ],
+     "by": [
+      19,
+      27,
+      57,
+      99
+     ],
+     "comparing": [
+      20
+     ],
+     "computer-generated": [
+      47
+     ],
+     "count": [
+      31
+     ],
+     "created": [
+      26,
+      56
+     ],
+     "determine": [
+      13
+     ],
+     "different": [
+      63
+     ],
+     "evaluated": [
+      51
+     ],
+     "evaluation": [
+      76,
+      97
+     ],
+     "evaluations.": [
+      80
+     ],
+     "for": [
+      2,
+      5
+     ],
+     "four": [
+      62
+     ],
+     "have": [
+      84
+     ],
+     "humans.": [
+      28,
+      58
+     ],
+     "ideal": [
+      54
+     ],
+     "in": [
+      72,
+      87
+     ],
+     "included": [
+      71
+     ],
+     "includes": [
+      9
+     ],
+     "introduces": [
+      61
+     ],
+     "it": [
+      21
+     ],
+     "large-scale": [
+      95
+     ],
+     "measures": [
+      10,
+      30
+     ],
+     "measures:": [
+      65
+     ],
+     "n-gram,": [
+      39
+     ],
+     "number": [
+      33
+     ],
+     "of": [
+      16,
+      34,
+      82
+     ],
+     "other": [
+      23
+     ],
+     "overlapping": [
+      35
+     ],
+     "package": [
+      77
+     ],
+     "pairs": [
+      44
+     ],
+     "paper": [
+      60
+     ],
+     "quality": [
+      15
+     ],
+     "sequences,": [
+      41
+     ],
+     "sponsored": [
+      98
+     ],
+     "stands": [
+      1
+     ],
+     "such": [
+      37
+     ],
+     "summaries": [
+      25,
+      55
+     ],
+     "summarization": [
+      75,
+      96
+     ],
+     "summary": [
+      18,
+      48
+     ],
+     "the": [
+      14,
+      32,
+      46,
+      53,
+      73,
+      88
+     ],
+     "their": [
+      79
+     ],
+     "them": [
+      83
+     ],
+     "to": [
+      11,
+      22,
+      49
+     ],
+     "units": [
+      36
+     ],
+     "used": [
+      86
+     ],
+     "word": [
+      40,
+      43
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Information Sciences Institute"
+       }
+      ],
+      "author": {
+       "display_name": "Chin-Yew Lin",
+       "id": "https://openalex.org/A5090151187",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0798-6365"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0798-6365",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Information Sciences Institute"
+      ],
+      "raw_author_name": "Chin-Yew Lin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W2154652894",
+    "primary_location": {
+     "doi": null,
+     "id": "mag:2154652894",
+     "is_accepted": false,
+     "is_oa": false,
+     "is_published": false,
+     "landing_page_url": "http://anthology.aclweb.org/W/W04/W04-1013.pdf",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Meeting of the Association for Computational Linguistics",
+     "raw_type": null,
+     "source": null,
+     "version": null
+    },
+    "publication_year": 2004,
+    "title": "ROUGE: A Package for Automatic Evaluation of Summaries"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Bidirectional": [
+      48
+     ],
+     "(Recall-Oriented": [
+      124
+     ],
+     "As": [
+      0
+     ],
+     "BERT": [
+      47,
+      73
+     ],
+     "CNN/Daily": [
+      117
+     ],
+     "Encoder": [
+      49
+     ],
+     "Evaluation)": [
+      128
+     ],
+     "Extensive": [
+      134
+     ],
+     "Finally,": [
+      84
+     ],
+     "Firstly,": [
+      58
+     ],
+     "Gisting": [
+      127
+     ],
+     "Mail": [
+      118
+     ],
+     "On": [
+      34
+     ],
+     "ROUGE": [
+      123
+     ],
+     "Representations": [
+      50
+     ],
+     "Secondly,": [
+      70
+     ],
+     "There": [
+      20
+     ],
+     "To": [
+      97
+     ],
+     "Transformers)": [
+      52
+     ],
+     "Understudy": [
+      125
+     ],
+     "a": [
+      1,
+      39
+     ],
+     "abstraction": [
+      90
+     ],
+     "abstractive": [
+      31,
+      63
+     ],
+     "accuracy": [
+      140
+     ],
+     "and": [
+      8,
+      32,
+      79,
+      88,
+      120
+     ],
+     "applied": [
+      16
+     ],
+     "are": [
+      21,
+      92
+     ],
+     "as": [
+      76,
+      130
+     ],
+     "at": [
+      29
+     ],
+     "automatic": [
+      11,
+      111
+     ],
+     "basis": [
+      36
+     ],
+     "bridged": [
+      93
+     ],
+     "by": [
+      94
+     ],
+     "combine": [
+      46
+     ],
+     "compare": [
+      105
+     ],
+     "convert": [
+      60
+     ],
+     "core": [
+      2
+     ],
+     "current": [
+      109
+     ],
+     "dataset,": [
+      119
+     ],
+     "embedding": [
+      54,
+      75
+     ],
+     "evaluation": [
+      132
+     ],
+     "existing": [
+      23
+     ],
+     "experimental": [
+      135
+     ],
+     "extraction": [
+      86
+     ],
+     "extractive-abstractive": [
+      44
+     ],
+     "extractive.": [
+      33
+     ],
+     "fields.": [
+      19
+     ],
+     "for": [
+      25,
+      126
+     ],
+     "from": [
+      51
+     ],
+     "ground": [
+      67
+     ],
+     "human-written": [
+      62
+     ],
+     "hybrid": [
+      41
+     ],
+     "improved": [
+      145
+     ],
+     "in": [
+      17
+     ],
+     "information": [
+      9
+     ],
+     "is": [
+      14,
+      144
+     ],
+     "it": [
+      106
+     ],
+     "labels.": [
+      69
+     ],
+     "language": [
+      6
+     ],
+     "learning.": [
+      57,
+      96
+     ],
+     "many": [
+      18
+     ],
+     "method.": [
+      133
+     ],
+     "methods": [
+      24
+     ],
+     "metrics": [
+      129
+     ],
+     "model": [
+      42,
+      114,
+      143
+     ],
+     "model,": [
+      103
+     ],
+     "natural": [
+      5
+     ],
+     "network": [
+      87,
+      91
+     ],
+     "novel": [
+      40
+     ],
+     "obviously.": [
+      146
+     ],
+     "of": [
+      4,
+      43,
+      101,
+      141
+     ],
+     "on": [
+      115
+     ],
+     "performance": [
+      100
+     ],
+     "popular": [
+      110
+     ],
+     "pre-train": [
+      80
+     ],
+     "present:": [
+      30
+     ],
+     "processing": [
+      7
+     ],
+     "propose": [
+      38
+     ],
+     "reinforcement": [
+      56,
+      95
+     ],
+     "representation": [
+      78
+     ],
+     "respectively.": [
+      83
+     ],
+     "results": [
+      136
+     ],
+     "retrieval,": [
+      10
+     ],
+     "show": [
+      137
+     ],
+     "sub-models": [
+      82
+     ],
+     "summaries": [
+      64
+     ],
+     "summarization": [
+      13,
+      27
+     ],
+     "summary": [
+      113
+     ],
+     "task": [
+      3,
+      28
+     ],
+     "text": [
+      12,
+      26,
+      77,
+      112
+     ],
+     "that": [
+      138
+     ],
+     "the": [
+      61,
+      66,
+      85,
+      89,
+      99,
+      102,
+      108,
+      116,
+      122,
+      131,
+      139,
+      142
+     ],
+     "this": [
+      35
+     ],
+     "to": [
+      45,
+      65
+     ],
+     "truth": [
+      68
+     ],
+     "two": [
+      22,
+      81
+     ],
+     "use": [
+      72,
+      121
+     ],
+     "verify": [
+      98
+     ],
+     "we": [
+      37,
+      59,
+      71,
+      104
+     ],
+     "widely": [
+      15
+     ],
+     "with": [
+      55,
+      107
+     ],
+     "word": [
+      53,
+      74
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28006308"
+        ],
+        "raw_affiliation_string": "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+       }
+      ],
+      "author": {
+       "display_name": "Qicai Wang",
+       "id": "https://openalex.org/A5046900515",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3250-2235"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3250-2235",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shandong Normal University",
+        "id": "https://openalex.org/I28006308",
+        "lineage": [
+         "https://openalex.org/I28006308"
+        ],
+        "ror": "https://ror.org/01wy3h363",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+      ],
+      "raw_author_name": "Qicai Wang",
+      "raw_orcid": "https://orcid.org/0000-0003-3250-2235"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28006308"
+        ],
+        "raw_affiliation_string": "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+       }
+      ],
+      "author": {
+       "display_name": "Peiyu Liu",
+       "id": "https://openalex.org/A5100716216",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2905-5473"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2905-5473",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Funding acquisition",
+        "id": "https://openalex.org/contributor-roles/funding-acquisition"
+       },
+       {
+        "display_name": "Resources",
+        "id": "https://openalex.org/contributor-roles/resources"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shandong Normal University",
+        "id": "https://openalex.org/I28006308",
+        "lineage": [
+         "https://openalex.org/I28006308"
+        ],
+        "ror": "https://ror.org/01wy3h363",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+      ],
+      "raw_author_name": "Peiyu Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210099312"
+        ],
+        "raw_affiliation_string": "School of Information Science and Electrical Engineering, Shandong Jiaotong University, Jinan 250357, China"
+       }
+      ],
+      "author": {
+       "display_name": "Zhenfang Zhu",
+       "id": "https://openalex.org/A5003571051",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7217-3109"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7217-3109",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Resources",
+        "id": "https://openalex.org/contributor-roles/resources"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shandong Jiaotong University",
+        "id": "https://openalex.org/I4210099312",
+        "lineage": [
+         "https://openalex.org/I4210099312"
+        ],
+        "ror": "https://ror.org/01848hk04",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "School of Information Science and Electrical Engineering, Shandong Jiaotong University, Jinan 250357, China"
+      ],
+      "raw_author_name": "Zhenfang Zhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28006308"
+        ],
+        "raw_affiliation_string": "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+       }
+      ],
+      "author": {
+       "display_name": "Hongxia Yin",
+       "id": "https://openalex.org/A5100609958",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4560-6343"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4560-6343",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shandong Normal University",
+        "id": "https://openalex.org/I28006308",
+        "lineage": [
+         "https://openalex.org/I28006308"
+        ],
+        "ror": "https://ror.org/01wy3h363",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+      ],
+      "raw_author_name": "Hongxia Yin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28006308"
+        ],
+        "raw_affiliation_string": "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+       }
+      ],
+      "author": {
+       "display_name": "Qiuyue Zhang",
+       "id": "https://openalex.org/A5101727894",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7229-7200"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7229-7200",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shandong Normal University",
+        "id": "https://openalex.org/I28006308",
+        "lineage": [
+         "https://openalex.org/I28006308"
+        ],
+        "ror": "https://ror.org/01wy3h363",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+      ],
+      "raw_author_name": "Qiuyue Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I28006308"
+        ],
+        "raw_affiliation_string": "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+       }
+      ],
+      "author": {
+       "display_name": "Lindong Zhang",
+       "id": "https://openalex.org/A5057553752",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5024-595X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-5024-595X",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Shandong Normal University",
+        "id": "https://openalex.org/I28006308",
+        "lineage": [
+         "https://openalex.org/I28006308"
+        ],
+        "ror": "https://ror.org/01wy3h363",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Information Science and Engineering, Shandong Normal University, Jinan 250358, China"
+      ],
+      "raw_author_name": "Lindong Zhang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3390/app9214701",
+    "id": "https://openalex.org/W2986729576",
+    "primary_location": {
+     "doi": "https://doi.org/10.3390/app9214701",
+     "id": "doi:10.3390/app9214701",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "http://dx.doi.org/10.3390/app9214701",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.mdpi.com/2076-3417/9/21/4701/pdf?version=1572864861",
+     "raw_source_name": "Applied Sciences",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Applied Sciences",
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "id": "https://openalex.org/S4210205812",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2076-3417"
+      ],
+      "issn_l": "2076-3417",
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "A Text Abstraction Summary Model Based on BERT Word Embedding and Reinforcement Learning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Bilingual": [
+      29
+     ],
+     "(Recall-Oriented": [
+      22
+     ],
+     "BLEU": [
+      28
+     ],
+     "Evaluation": [
+      30
+     ],
+     "Evaluation)": [
+      26
+     ],
+     "Gisting": [
+      25
+     ],
+     "ROUGE": [
+      21,
+      96
+     ],
+     "The": [
+      54
+     ],
+     "Understudy": [
+      23
+     ],
+     "Understudy).": [
+      31
+     ],
+     "We": [
+      0,
+      32,
+      75
+     ],
+     "Wikidata": [
+      44
+     ],
+     "Wikipedia": [
+      42,
+      86
+     ],
+     "a": [
+      2,
+      36,
+      85,
+      103
+     ],
+     "able": [
+      61
+     ],
+     "accuracy": [
+      9,
+      83
+     ],
+     "analyse": [
+      77
+     ],
+     "and": [
+      27,
+      34,
+      43,
+      49,
+      90,
+      97
+     ],
+     "are": [
+      57
+     ],
+     "based": [
+      40
+     ],
+     "be": [
+      60
+     ],
+     "by": [
+      101
+     ],
+     "classifiers": [
+      48
+     ],
+     "compared": [
+      94
+     ],
+     "complementary": [
+      15
+     ],
+     "complete": [
+      64
+     ],
+     "conducting": [
+      102
+     ],
+     "dataset": [
+      39
+     ],
+     "datasets": [
+      69
+     ],
+     "efficacy": [
+      93
+     ],
+     "end-to-end": [
+      50,
+      55
+     ],
+     "estimate": [
+      6,
+      81
+     ],
+     "evaluation": [
+      105
+     ],
+     "extract": [
+      63
+     ],
+     "extraction": [
+      52
+     ],
+     "fact": [
+      51
+     ],
+     "facts": [
+      67
+     ],
+     "factual": [
+      8,
+      82
+     ],
+     "for": [
+      24
+     ],
+     "from": [
+      68
+     ],
+     "full": [
+      71
+     ],
+     "generated": [
+      11
+     ],
+     "human": [
+      104
+     ],
+     "introduce": [
+      33
+     ],
+     "is": [
+      14
+     ],
+     "large-scale": [
+      38
+     ],
+     "like": [
+      20
+     ],
+     "metric": [
+      4
+     ],
+     "model-based": [
+      3
+     ],
+     "model-free": [
+      99
+     ],
+     "models": [
+      56,
+      79
+     ],
+     "models.": [
+      53
+     ],
+     "multiple": [
+      78
+     ],
+     "new": [
+      37
+     ],
+     "of": [
+      10,
+      66,
+      73
+     ],
+     "on": [
+      41,
+      84
+     ],
+     "other": [
+      98
+     ],
+     "pages": [
+      72
+     ],
+     "propose": [
+      1
+     ],
+     "relation": [
+      47
+     ],
+     "release": [
+      35
+     ],
+     "schemes": [
+      19
+     ],
+     "scoring": [
+      18
+     ],
+     "sets": [
+      65
+     ],
+     "show": [
+      91
+     ],
+     "shown": [
+      58
+     ],
+     "study.": [
+      106
+     ],
+     "summarization": [
+      88
+     ],
+     "task,": [
+      89
+     ],
+     "text": [
+      12,
+      87
+     ],
+     "text.": [
+      74
+     ],
+     "that": [
+      13,
+      80
+     ],
+     "the": [
+      7
+     ],
+     "their": [
+      92
+     ],
+     "then": [
+      76
+     ],
+     "to": [
+      5,
+      16,
+      45,
+      59,
+      62,
+      95
+     ],
+     "train": [
+      46
+     ],
+     "typical": [
+      17
+     ],
+     "variants": [
+      100
+     ],
+     "with": [
+      70
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Ben Goodrich",
+       "id": "https://openalex.org/A5110755509",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Ben Goodrich",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Vinay Rao",
+       "id": "https://openalex.org/A5103954998",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Vinay Rao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Peter J. Liu",
+       "id": "https://openalex.org/A5076683869",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Peter J. Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Mohammad Saleh",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Mohammad Saleh",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3292500.3330955",
+    "id": "https://openalex.org/W2947681066",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3292500.3330955",
+     "id": "doi:10.1145/3292500.3330955",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3292500.3330955",
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3292500.3330955",
+     "raw_source_name": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608767",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Assessing The Factual Accuracy of Generated Text"
+   },
+   {
+    "abstract_inverted_index": {
+     "(DUC)": [
+      74
+     ],
+     "(ideal)": [
+      24
+     ],
+     "A": [
+      99
+     ],
+     "Conference": [
+      73
+     ],
+     "DUC.": [
+      98
+     ],
+     "Document": [
+      71
+     ],
+     "Evaluation.": [
+      7
+     ],
+     "Gisting": [
+      6
+     ],
+     "It": [
+      8
+     ],
+     "ROUGE": [
+      0,
+      79,
+      90
+     ],
+     "ROUGE-L,": [
+      82
+     ],
+     "ROUGE-N,": [
+      81
+     ],
+     "ROUGE-S,": [
+      84
+     ],
+     "ROUGE-SU": [
+      86
+     ],
+     "ROUGE-W,": [
+      83
+     ],
+     "Recall-Oriented": [
+      3
+     ],
+     "The": [
+      29
+     ],
+     "This": [
+      59
+     ],
+     "Understanding": [
+      72
+     ],
+     "Understudy": [
+      4
+     ],
+     "a": [
+      17
+     ],
+     "also": [
+      122
+     ],
+     "and": [
+      42,
+      52,
+      75,
+      85,
+      111
+     ],
+     "as": [
+      38
+     ],
+     "automatically": [
+      12
+     ],
+     "be": [
+      50
+     ],
+     "between": [
+      45
+     ],
+     "by": [
+      19,
+      27,
+      57,
+      97
+     ],
+     "comparing": [
+      20
+     ],
+     "comprehensive": [
+      100
+     ],
+     "computer-generated": [
+      47
+     ],
+     "count": [
+      31
+     ],
+     "created": [
+      26,
+      56
+     ],
+     "data": [
+      95
+     ],
+     "determine": [
+      13
+     ],
+     "different": [
+      78
+     ],
+     "discusses": [
+      61
+     ],
+     "effects": [
+      104
+     ],
+     "evaluated": [
+      51
+     ],
+     "evaluates": [
+      76
+     ],
+     "evaluation": [
+      66,
+      92
+     ],
+     "five": [
+      77
+     ],
+     "for": [
+      2,
+      5
+     ],
+     "humans.": [
+      28,
+      58
+     ],
+     "ideal": [
+      54
+     ],
+     "in": [
+      69,
+      88
+     ],
+     "included": [
+      87
+     ],
+     "includes": [
+      9
+     ],
+     "is": [
+      121
+     ],
+     "it": [
+      21
+     ],
+     "measures": [
+      10,
+      30
+     ],
+     "method": [
+      67
+     ],
+     "metrics:": [
+      80
+     ],
+     "multiple": [
+      109
+     ],
+     "n-gram,": [
+      39
+     ],
+     "number": [
+      33
+     ],
+     "of": [
+      16,
+      34,
+      64,
+      102,
+      105,
+      118
+     ],
+     "on": [
+      115
+     ],
+     "or": [
+      108
+     ],
+     "other": [
+      23
+     ],
+     "overlapping": [
+      35
+     ],
+     "package": [
+      93
+     ],
+     "pairs": [
+      44
+     ],
+     "paper": [
+      60
+     ],
+     "presented.": [
+      123
+     ],
+     "provided": [
+      96
+     ],
+     "quality": [
+      15
+     ],
+     "references": [
+      110
+     ],
+     "results": [
+      120
+     ],
+     "sample": [
+      113
+     ],
+     "sequences,": [
+      41
+     ],
+     "single": [
+      107
+     ],
+     "sizes": [
+      114
+     ],
+     "stability": [
+      117
+     ],
+     "stands": [
+      1
+     ],
+     "study": [
+      101
+     ],
+     "such": [
+      37
+     ],
+     "summaries": [
+      25,
+      55
+     ],
+     "summarization": [
+      91
+     ],
+     "summary": [
+      18,
+      48
+     ],
+     "the": [
+      14,
+      32,
+      46,
+      53,
+      62,
+      65,
+      70,
+      89,
+      103,
+      116,
+      119
+     ],
+     "to": [
+      11,
+      22,
+      49
+     ],
+     "units": [
+      36
+     ],
+     "used": [
+      68
+     ],
+     "using": [
+      94,
+      106
+     ],
+     "validity": [
+      63
+     ],
+     "various": [
+      112
+     ],
+     "word": [
+      40,
+      43
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Chin-Yew Lin",
+       "id": "https://openalex.org/A5090151187",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0798-6365"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0798-6365",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Chin-Yew Lin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W2117010802",
+    "primary_location": {
+     "doi": null,
+     "id": "mag:2117010802",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://research.nii.ac.jp/ntcir/ntcir-ws4/NTCIR4-WN/OPEN/OPENSUB_Chin-Yew_Lin.pdf",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://research.nii.ac.jp/ntcir/ntcir-ws4/NTCIR4-WN/OPEN/OPENSUB_Chin-Yew_Lin.pdf",
+     "raw_source_name": null,
+     "raw_type": null,
+     "source": null,
+     "version": null
+    },
+    "publication_year": 2004,
+    "title": "Looking for a Few Good Metrics: ROUGE and its Evaluation"
+   },
+   {
+    "abstract_inverted_index": {
+     "(ATS)": [
+      3
+     ],
+     "(Pre-Trained": [
+      53
+     ],
+     "(Recall-Oriented": [
+      85
+     ],
+     "(Text-to-Text": [
+      62
+     ],
+     "0.61,": [
+      129
+     ],
+     "0.65.": [
+      133
+     ],
+     "0.68,": [
+      126
+     ],
+     "220M": [
+      112
+     ],
+     "=": [
+      125,
+      128,
+      132
+     ],
+     "Automatic": [
+      0
+     ],
+     "Evaluation": [
+      74
+     ],
+     "Evaluation)": [
+      89
+     ],
+     "Gisting": [
+      88
+     ],
+     "Indonesian": [
+      34,
+      47,
+      115
+     ],
+     "Language": [
+      54
+     ],
+     "Models)": [
+      55
+     ],
+     "NLP": [
+      44
+     ],
+     "PLTMs": [
+      52
+     ],
+     "ROUGE": [
+      84,
+      121
+     ],
+     "ROUGE-1": [
+      124
+     ],
+     "ROUGE-2": [
+      127
+     ],
+     "ROUGE-L": [
+      131
+     ],
+     "Summarization": [
+      2
+     ],
+     "T5": [
+      61
+     ],
+     "Text": [
+      1
+     ],
+     "The": [
+      100,
+      134
+     ],
+     "This": [
+      49
+     ],
+     "Transfer": [
+      63
+     ],
+     "Transformer)": [
+      64
+     ],
+     "Understudy": [
+      86
+     ],
+     "We": [
+      32,
+      159
+     ],
+     "a": [
+      21,
+      27,
+      71
+     ],
+     "abstraction,": [
+      152
+     ],
+     "achieved": [
+      145
+     ],
+     "also": [
+      160
+     ],
+     "and": [
+      96,
+      130
+     ],
+     "architecture,": [
+      59
+     ],
+     "are": [
+      40
+     ],
+     "as": [
+      36
+     ],
+     "assisting": [
+      17
+     ],
+     "because": [
+      38,
+      148
+     ],
+     "been": [
+      67
+     ],
+     "between": [
+      92
+     ],
+     "but": [
+      139
+     ],
+     "calculation": [
+      90
+     ],
+     "comparison": [
+      81
+     ],
+     "completed": [
+      68
+     ],
+     "dataset": [
+      117,
+      170
+     ],
+     "dataset.": [
+      73
+     ],
+     "did": [
+      155
+     ],
+     "document": [
+      28
+     ],
+     "errors": [
+      163
+     ],
+     "evaluation": [
+      135
+     ],
+     "experiments": [
+      101
+     ],
+     "few": [
+      41
+     ],
+     "fine": [
+      108
+     ],
+     "for": [
+      87,
+      113
+     ],
+     "found": [
+      161
+     ],
+     "from": [
+      56
+     ],
+     "has": [
+      66,
+      143
+     ],
+     "high": [
+      120
+     ],
+     "humans": [
+      18
+     ],
+     "in": [
+      12,
+      19,
+      29,
+      43,
+      75,
+      149,
+      164,
+      168
+     ],
+     "is": [
+      4
+     ],
+     "key": [
+      24
+     ],
+     "language": [
+      35
+     ],
+     "language.": [
+      48
+     ],
+     "large": [
+      30
+     ],
+     "larger": [
+      72
+     ],
+     "measured": [
+      79
+     ],
+     "model": [
+      98,
+      106,
+      142,
+      154
+     ],
+     "namely": [
+      60,
+      123
+     ],
+     "news": [
+      116
+     ],
+     "not": [
+      144,
+      156
+     ],
+     "objects": [
+      37
+     ],
+     "of": [
+      6,
+      9,
+      14,
+      26,
+      82,
+      111,
+      151
+     ],
+     "one": [
+      5
+     ],
+     "optimally.": [
+      158
+     ],
+     "or": [
+      23
+     ],
+     "paper": [
+      50
+     ],
+     "parameters": [
+      110
+     ],
+     "points": [
+      25
+     ],
+     "pre-trained": [
+      104
+     ],
+     "previously": [
+      69
+     ],
+     "processing": [
+      16
+     ],
+     "producing": [
+      20
+     ],
+     "quantities.": [
+      31
+     ],
+     "reference": [
+      94,
+      166
+     ],
+     "relatively": [
+      119
+     ],
+     "research": [
+      45
+     ],
+     "resources": [
+      42
+     ],
+     "resulting": [
+      141
+     ],
+     "results": [
+      91,
+      147
+     ],
+     "satisfactory": [
+      146
+     ],
+     "several": [
+      162
+     ],
+     "sophistication": [
+      11
+     ],
+     "study": [
+      77
+     ],
+     "summary": [
+      22,
+      95,
+      167
+     ],
+     "summary.": [
+      99
+     ],
+     "t5-base": [
+      105
+     ],
+     "technological": [
+      10
+     ],
+     "terms": [
+      13,
+      150
+     ],
+     "text": [
+      15
+     ],
+     "the": [
+      7,
+      57,
+      83,
+      93,
+      97,
+      103,
+      114,
+      140,
+      153,
+      165,
+      169
+     ],
+     "there": [
+      39
+     ],
+     "this": [
+      76
+     ],
+     "through": [
+      80
+     ],
+     "transformer": [
+      58
+     ],
+     "tuning": [
+      109
+     ],
+     "use": [
+      33
+     ],
+     "used.": [
+      171
+     ],
+     "using": [
+      46
+     ],
+     "utilizations": [
+      8
+     ],
+     "utilized": [
+      51
+     ],
+     "value": [
+      136
+     ],
+     "values,": [
+      122
+     ],
+     "was": [
+      78
+     ],
+     "well,": [
+      138
+     ],
+     "which": [
+      65
+     ],
+     "with": [
+      70,
+      102,
+      107
+     ],
+     "work": [
+      157
+     ],
+     "worked": [
+      137
+     ],
+     "yielded": [
+      118
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400573182"
+        ],
+        "raw_affiliation_string": "Universitas Amikom Yogyakarta"
+       }
+      ],
+      "author": {
+       "display_name": "Qurrota A’yuna Itsnaini",
+       "id": "https://openalex.org/A5092571152",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "ID"
+      ],
+      "institutions": [
+       {
+        "country_code": "ID",
+        "display_name": "Universitas Amikom Yogyakarta",
+        "id": "https://openalex.org/I4400573182",
+        "lineage": [
+         "https://openalex.org/I4400573182"
+        ],
+        "ror": "https://ror.org/00j65mz88",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Universitas Amikom Yogyakarta"
+      ],
+      "raw_author_name": "Qurrota A’yuna Itsnaini",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400573182"
+        ],
+        "raw_affiliation_string": "Universitas Amikom Yogyakarta"
+       }
+      ],
+      "author": {
+       "display_name": "Mardhiya Hayaty",
+       "id": "https://openalex.org/A5027847260",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6251-9989"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6251-9989",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "ID"
+      ],
+      "institutions": [
+       {
+        "country_code": "ID",
+        "display_name": "Universitas Amikom Yogyakarta",
+        "id": "https://openalex.org/I4400573182",
+        "lineage": [
+         "https://openalex.org/I4400573182"
+        ],
+        "ror": "https://ror.org/00j65mz88",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Universitas Amikom Yogyakarta"
+      ],
+      "raw_author_name": "Mardhiya Hayaty",
+      "raw_orcid": "https://orcid.org/0000-0002-6251-9989"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4400573182"
+        ],
+        "raw_affiliation_string": "Universitas Amikom Yogyakarta"
+       }
+      ],
+      "author": {
+       "display_name": "Andriyan Dwi Putra",
+       "id": "https://openalex.org/A5019951953",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "ID"
+      ],
+      "institutions": [
+       {
+        "country_code": "ID",
+        "display_name": "Universitas Amikom Yogyakarta",
+        "id": "https://openalex.org/I4400573182",
+        "lineage": [
+         "https://openalex.org/I4400573182"
+        ],
+        "ror": "https://ror.org/00j65mz88",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Universitas Amikom Yogyakarta"
+      ],
+      "raw_author_name": "Andriyan Dwi Putra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I2799716270"
+        ],
+        "raw_affiliation_string": "Palestine technical university Kadoorie"
+       }
+      ],
+      "author": {
+       "display_name": "Nidal A.M Jabari",
+       "id": "https://openalex.org/A5110717633",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "PS"
+      ],
+      "institutions": [
+       {
+        "country_code": "PS",
+        "display_name": "Palestine Technical University - Kadoorie",
+        "id": "https://openalex.org/I2799716270",
+        "lineage": [
+         "https://openalex.org/I2799716270"
+        ],
+        "ror": "https://ror.org/00cfa1c07",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Palestine technical university Kadoorie"
+      ],
+      "raw_author_name": "Nidal A.M Jabari",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.33096/ilkom.v15i1.1532.124-131",
+    "id": "https://openalex.org/W4385398809",
+    "primary_location": {
+     "doi": "https://doi.org/10.33096/ilkom.v15i1.1532.124-131",
+     "id": "doi:10.33096/ilkom.v15i1.1532.124-131",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.33096/ilkom.v15i1.1532.124-131",
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "pdf_url": "https://jurnal.fikom.umi.ac.id/index.php/ILKOM/article/download/1532/pdf",
+     "raw_source_name": "ILKOM Jurnal Ilmiah",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "ILKOM Jurnal Ilmiah",
+      "host_organization": "https://openalex.org/P4404663238",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404663238"
+      ],
+      "host_organization_lineage_names": [
+       "Indonesian Muslim University of Makassar"
+      ],
+      "host_organization_name": "Indonesian Muslim University of Makassar",
+      "id": "https://openalex.org/S4210226160",
+      "is_core": false,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2087-1716",
+       "2548-7779"
+      ],
+      "issn_l": "2087-1716",
+      "listed_in": [
+       "doaj",
+       "sinta-s2"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2023,
+    "title": "Abstractive Text Summarization using Pre-Trained Language Model \"Text-to-Text Transfer Transformer (T5)\""
+   }
+  ]
+ }
+}

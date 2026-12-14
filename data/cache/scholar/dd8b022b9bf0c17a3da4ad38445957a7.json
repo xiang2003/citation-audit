@@ -1,0 +1,749 @@
+{
+ "request": {
+  "params": {
+   "filter": "doi:https://doi.org/10.1109/cvpr52688.2022.01064",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.0001,
+   "count": 1,
+   "db_response_time_ms": 35,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 25,
+   "x_query": {
+    "oql": "get works where DOI is https://doi.org/10.1109/cvpr52688.2022.01064",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "doi",
+       "value": "https://doi.org/10.1109/cvpr52688.2022.01064"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "url": "/works?filter=doi:https:%2F%2Fdoi.org%2F10.1109%2Fcvpr52688.2022.01064",
+    "x_new_oql": "get works where DOI is https://doi.org/10.1109/cvpr52688.2022.01064"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "COCOStuff10k.": [
+      136
+     ],
+     "Code": [
+      137
+     ],
+     "However,": [
+      38
+     ],
+     "ImageNet,": [
+      132
+     ],
+     "Knowledge": [
+      0
+     ],
+     "Most": [
+      15
+     ],
+     "Our": [
+      115
+     ],
+     "Pascal": [
+      133
+     ],
+     "Specifically,": [
+      85
+     ],
+     "This": [
+      61
+     ],
+     "To": [
+      72
+     ],
+     "VOC": [
+      134
+     ],
+     "a": [
+      3,
+      33,
+      77,
+      112,
+      122
+     ],
+     "all": [
+      98
+     ],
+     "allow": [
+      87
+     ],
+     "and": [
+      135
+     ],
+     "approach": [
+      116
+     ],
+     "approach.": [
+      71,
+      84
+     ],
+     "architecture": [
+      49
+     ],
+     "as": [
+      131
+     ],
+     "assumption": [
+      66
+     ],
+     "at": [
+      140
+     ],
+     "available": [
+      139
+     ],
+     "be": [
+      95
+     ],
+     "becomes": [
+      2
+     ],
+     "benchmarks,": [
+      129
+     ],
+     "by": [
+      121
+     ],
+     "computer": [
+      127
+     ],
+     "de": [
+      4
+     ],
+     "differences,": [
+      50
+     ],
+     "distillation": [
+      1,
+      70,
+      83
+     ],
+     "distilled": [
+      96
+     ],
+     "due": [
+      46
+     ],
+     "each": [
+      88
+     ],
+     "end,": [
+      74
+     ],
+     "fact": [
+      44
+     ],
+     "facto": [
+      5
+     ],
+     "fashion.": [
+      37
+     ],
+     "feature": [
+      93
+     ],
+     "features": [
+      25,
+      104
+     ],
+     "from": [
+      26,
+      111
+     ],
+     "generated": [
+      110
+     ],
+     "given": [
+      105
+     ],
+     "greatly": [
+      62
+     ],
+     "https://github.com/sihaoevery/TaT.": [
+      141
+     ],
+     "improve": [
+      8
+     ],
+     "in": [
+      32
+     ],
+     "information": [
+      53
+     ],
+     "is": [
+      109,
+      138
+     ],
+     "its": [
+      106
+     ],
+     "knowledge": [
+      82
+     ],
+     "location": [
+      58
+     ],
+     "locations": [
+      100
+     ],
+     "margin": [
+      124
+     ],
+     "matching": [
+      36,
+      81
+     ],
+     "methods": [
+      120
+     ],
+     "networks.": [
+      14
+     ],
+     "neural": [
+      13
+     ],
+     "novel": [
+      78
+     ],
+     "of": [
+      11,
+      16,
+      67,
+      90,
+      101
+     ],
+     "on": [
+      54,
+      125
+     ],
+     "one-to-all": [
+      79
+     ],
+     "one-to-one": [
+      34,
+      69
+     ],
+     "overlook": [
+      42
+     ],
+     "people": [
+      39
+     ],
+     "performance": [
+      10
+     ],
+     "pixel": [
+      89
+     ],
+     "previous": [
+      18
+     ],
+     "propose": [
+      20,
+      76
+     ],
+     "regress": [
+      22
+     ],
+     "representational": [
+      24
+     ],
+     "same": [
+      56
+     ],
+     "semantic": [
+      52
+     ],
+     "significant": [
+      123
+     ],
+     "similarity,": [
+      107
+     ],
+     "small": [
+      12
+     ],
+     "spatial": [
+      35,
+      57,
+      80,
+      99
+     ],
+     "standard": [
+      6
+     ],
+     "state-of-the-art": [
+      119
+     ],
+     "student": [
+      31,
+      103
+     ],
+     "such": [
+      130
+     ],
+     "surpasses": [
+      117
+     ],
+     "target-aware": [
+      113
+     ],
+     "teacher": [
+      28,
+      92
+     ],
+     "tend": [
+      40
+     ],
+     "that,": [
+      45
+     ],
+     "the": [
+      9,
+      17,
+      23,
+      27,
+      30,
+      43,
+      48,
+      51,
+      55,
+      64,
+      68,
+      91,
+      102,
+      118
+     ],
+     "this": [
+      73
+     ],
+     "to": [
+      7,
+      21,
+      29,
+      41,
+      47,
+      94,
+      97
+     ],
+     "transformer.": [
+      114
+     ],
+     "underlying": [
+      65
+     ],
+     "undermines": [
+      63
+     ],
+     "usually": [
+      59
+     ],
+     "various": [
+      126
+     ],
+     "vary.": [
+      60
+     ],
+     "vision": [
+      128
+     ],
+     "we": [
+      75,
+      86
+     ],
+     "which": [
+      108
+     ],
+     "works": [
+      19
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I82951845"
+        ],
+        "raw_affiliation_string": "RMIT University"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I114017466"
+        ],
+        "raw_affiliation_string": "ReLER, AAII, UTS"
+       }
+      ],
+      "author": {
+       "display_name": "Sihao Lin",
+       "id": "https://openalex.org/A5101750670",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-3235-373X"
+       ],
+       "orcid": "https://orcid.org/0009-0004-3235-373X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "University of Technology Sydney",
+        "id": "https://openalex.org/I114017466",
+        "lineage": [
+         "https://openalex.org/I114017466"
+        ],
+        "ror": "https://ror.org/03f0f6041",
+        "type": "education"
+       },
+       {
+        "country_code": "AU",
+        "display_name": "RMIT University",
+        "id": "https://openalex.org/I82951845",
+        "lineage": [
+         "https://openalex.org/I82951845"
+        ],
+        "ror": "https://ror.org/04ttjf776",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "RMIT University",
+       "ReLER, AAII, UTS"
+      ],
+      "raw_author_name": "Sihao Lin",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Hongwei Xie",
+       "id": "https://openalex.org/A5102244438",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Hongwei Xie",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Bing Wang",
+       "id": "https://openalex.org/A5100382568",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4945-7725",
+        "https://orcid.org/0009-0000-1018-6425",
+        "https://orcid.org/0009-0004-5152-6093"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4945-7725",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Bing Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Kaicheng Yu",
+       "id": "https://openalex.org/A5101195156",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-5695-1317"
+       ],
+       "orcid": "https://orcid.org/0009-0006-5695-1317",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Kaicheng Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I114017466"
+        ],
+        "raw_affiliation_string": "ReLER, AAII, UTS"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaojun Chang",
+       "id": "https://openalex.org/A5034967388",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7778-8807",
+        "https://orcid.org/0009-0004-5774-0699"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7778-8807",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "AU"
+      ],
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "University of Technology Sydney",
+        "id": "https://openalex.org/I114017466",
+        "lineage": [
+         "https://openalex.org/I114017466"
+        ],
+        "ror": "https://ror.org/03f0f6041",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "ReLER, AAII, UTS"
+      ],
+      "raw_author_name": "Xiaojun Chang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157773358"
+        ],
+        "raw_affiliation_string": "Sun Yat-sen University"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaodan Liang",
+       "id": "https://openalex.org/A5047878798",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3213-3062",
+        "https://orcid.org/0009-0002-1795-1948"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3213-3062",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Sun Yat-sen University",
+        "id": "https://openalex.org/I157773358",
+        "lineage": [
+         "https://openalex.org/I157773358"
+        ],
+        "ror": "https://ror.org/0064kty71",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Sun Yat-sen University"
+      ],
+      "raw_author_name": "Xiaodan Liang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I45928872"
+        ],
+        "raw_affiliation_string": "Alibaba Group"
+       }
+      ],
+      "author": {
+       "display_name": "Gang Wang",
+       "id": "https://openalex.org/A5100367368",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3359-3565"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3359-3565",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Alibaba Group (China)",
+        "id": "https://openalex.org/I45928872",
+        "lineage": [
+         "https://openalex.org/I45928872"
+        ],
+        "ror": "https://ror.org/00k642b80",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Alibaba Group"
+      ],
+      "raw_author_name": "Gang Wang",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.01064",
+    "id": "https://openalex.org/W4281489207",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/cvpr52688.2022.01064",
+     "id": "doi:10.1109/cvpr52688.2022.01064",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/cvpr52688.2022.01064",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4210176548",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1063-6919",
+       "2332-564X",
+       "2575-7075"
+      ],
+      "issn_l": "1063-6919",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Knowledge Distillation via the Target-aware Transformer"
+   }
+  ]
+ }
+}

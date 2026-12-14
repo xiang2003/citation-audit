@@ -1,0 +1,3750 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Hurtful words: quantifying biases in clinical contextual word embeddings",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 534,
+   "db_response_time_ms": 92,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Hurtful words: quantifying biases in clinical contextual word embeddings) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Hurtful words: quantifying biases in clinical contextual word embeddings"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Hurtful words: quantifying biases in clinical contextual word embeddings&per_page=5",
+    "x_new_oql": "get works with (Hurtful words: quantifying biases in clinical contextual word embeddings) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(BERT)": [
+      36
+     ],
+     "50": [
+      95
+     ],
+     "BERT": [
+      114
+     ],
+     "Finally,": [
+      136
+     ],
+     "First,": [
+      52
+     ],
+     "In": [
+      0
+     ],
+     "MIMIC-III": [
+      42
+     ],
+     "Second,": [
+      83
+     ],
+     "We": [
+      31,
+      108
+     ],
+     "a": [
+      21,
+      67,
+      77
+     ],
+     "across": [
+      88
+     ],
+     "acute": [
+      104
+     ],
+     "adversarial": [
+      142
+     ],
+     "and": [
+      15,
+      25,
+      45,
+      76,
+      105,
+      133,
+      152
+     ],
+     "approaches.": [
+      51
+     ],
+     "are": [
+      59
+     ],
+     "best": [
+      154
+     ],
+     "bias": [
+      80
+     ],
+     "biases": [
+      24
+     ],
+     "by": [
+      61
+     ],
+     "captured": [
+      60
+     ],
+     "chronic": [
+      106
+     ],
+     "classifiers": [
+      111
+     ],
+     "clinical": [
+      29,
+      74,
+      97,
+      162
+     ],
+     "conditions.": [
+      107
+     ],
+     "contextual": [
+      63,
+      149
+     ],
+     "dangerous": [
+      55
+     ],
+     "dataset,": [
+      44
+     ],
+     "debiasing": [
+      143
+     ],
+     "deep": [
+      33,
+      158
+     ],
+     "definitions": [
+      90
+     ],
+     "detection": [
+      102
+     ],
+     "differences": [
+      119
+     ],
+     "different": [
+      89
+     ],
+     "differently,": [
+      14
+     ],
+     "disparities": [
+      48
+     ],
+     "downstream": [
+      96
+     ],
+     "embedding": [
+      34,
+      159
+     ],
+     "embeddings": [
+      9,
+      65
+     ],
+     "embeddings,": [
+      151
+     ],
+     "encode": [
+      11
+     ],
+     "ethnicity,": [
+      132
+     ],
+     "evaluate": [
+      85
+     ],
+     "examine": [
+      4
+     ],
+     "exhibit": [
+      116
+     ],
+     "explore": [
+      138
+     ],
+     "extent": [
+      6
+     ],
+     "fairness": [
+      92
+     ],
+     "favoring": [
+      123
+     ],
+     "fill-in-the-blank": [
+      68
+     ],
+     "find": [
+      109
+     ],
+     "for": [
+      156
+     ],
+     "from": [
+      40,
+      72,
+      113
+     ],
+     "gaps": [
+      87
+     ],
+     "gender,": [
+      130
+     ],
+     "group": [
+      126
+     ],
+     "hospital": [
+      43
+     ],
+     "how": [
+      16
+     ],
+     "identify": [
+      54
+     ],
+     "in": [
+      120,
+      148,
+      161
+     ],
+     "include": [
+      101
+     ],
+     "information": [
+      147
+     ],
+     "insurance": [
+      134
+     ],
+     "language,": [
+      131
+     ],
+     "latent": [
+      56
+     ],
+     "lead": [
+      19
+     ],
+     "log": [
+      78
+     ],
+     "majority": [
+      125
+     ],
+     "marginalized": [
+      12
+     ],
+     "may": [
+      10,
+      18
+     ],
+     "medical": [
+      38
+     ],
+     "method": [
+      69
+     ],
+     "models": [
+      35,
+      160
+     ],
+     "notes": [
+      39,
+      75
+     ],
+     "obfuscate": [
+      145
+     ],
+     "of": [
+      23,
+      91,
+      103,
+      140
+     ],
+     "often": [
+      122
+     ],
+     "on": [
+      28,
+      37,
+      93
+     ],
+     "over": [
+      94
+     ],
+     "performance": [
+      27,
+      86
+     ],
+     "performance,": [
+      121
+     ],
+     "perpetuation": [
+      22
+     ],
+     "populations": [
+      13
+     ],
+     "potential": [
+      47
+     ],
+     "practices": [
+      155
+     ],
+     "prediction": [
+      98
+     ],
+     "pretrain": [
+      32
+     ],
+     "probability": [
+      79
+     ],
+     "quantification.": [
+      82
+     ],
+     "quantify": [
+      46
+     ],
+     "real": [
+      73
+     ],
+     "recommend": [
+      153
+     ],
+     "regards": [
+      128
+     ],
+     "relationships": [
+      57
+     ],
+     "representations": [
+      115
+     ],
+     "score": [
+      81
+     ],
+     "settings.": [
+      163
+     ],
+     "shortcomings": [
+      139
+     ],
+     "significant": [
+      118
+     ],
+     "statistically": [
+      117
+     ],
+     "status.": [
+      135
+     ],
+     "subgroup": [
+      146
+     ],
+     "such": [
+      157
+     ],
+     "tasks": [
+      99
+     ],
+     "tasks.": [
+      30
+     ],
+     "text": [
+      71
+     ],
+     "that": [
+      58,
+      100,
+      110
+     ],
+     "the": [
+      5,
+      41,
+      62,
+      124
+     ],
+     "this": [
+      1,
+      17
+     ],
+     "to": [
+      7,
+      20,
+      129,
+      144
+     ],
+     "trained": [
+      112
+     ],
+     "two": [
+      50
+     ],
+     "using": [
+      49,
+      66,
+      141
+     ],
+     "we": [
+      3,
+      53,
+      84,
+      137
+     ],
+     "which": [
+      8
+     ],
+     "with": [
+      70,
+      127
+     ],
+     "word": [
+      64,
+      150
+     ],
+     "work,": [
+      2
+     ],
+     "worsened": [
+      26
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ],
+        "raw_affiliation_string": "University of Toronto"
+       }
+      ],
+      "author": {
+       "display_name": "Haoran Zhang",
+       "id": "https://openalex.org/A5100340498",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1027-9976"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1027-9976",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto; Vector Institute for Artificial Intelligence",
+       "University of Toronto"
+      ],
+      "raw_author_name": "Haoran Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ],
+        "raw_affiliation_string": "University of Toronto"
+       }
+      ],
+      "author": {
+       "display_name": "Amy X. Lu",
+       "id": "https://openalex.org/A5023348845",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6575-7165"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6575-7165",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto; Vector Institute for Artificial Intelligence",
+       "University of Toronto"
+      ],
+      "raw_author_name": "Amy X. Lu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ],
+        "raw_affiliation_string": "University of Toronto"
+       }
+      ],
+      "author": {
+       "display_name": "Mohamed Abdalla",
+       "id": "https://openalex.org/A5058570740",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2776-6036"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2776-6036",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto; Vector Institute for Artificial Intelligence",
+       "University of Toronto"
+      ],
+      "raw_author_name": "Mohamed Abdalla",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "MIT"
+       }
+      ],
+      "author": {
+       "display_name": "Matthew B. A. McDermott",
+       "id": "https://openalex.org/A5083993242",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6048-9707"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6048-9707",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "MIT"
+      ],
+      "raw_author_name": "Matthew McDermott",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ],
+        "raw_affiliation_string": "University of Toronto"
+       }
+      ],
+      "author": {
+       "display_name": "Marzyeh Ghassemi",
+       "id": "https://openalex.org/A5070063054",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6349-7251"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6349-7251",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto; Vector Institute for Artificial Intelligence",
+       "University of Toronto"
+      ],
+      "raw_author_name": "Marzyeh Ghassemi",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3368555.3384448",
+    "id": "https://openalex.org/W3011762034",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3368555.3384448",
+     "id": "doi:10.1145/3368555.3384448",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3368555.3384448",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the ACM Conference on Health, Inference, and Learning",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM Conference on Health, Inference, and Learning (CHIL)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S7407119898",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Hurtful words: quantifying biases in clinical contextual word embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(BERT)": [
+      36
+     ],
+     "50": [
+      95
+     ],
+     "BERT": [
+      114
+     ],
+     "Finally,": [
+      136
+     ],
+     "First,": [
+      52
+     ],
+     "In": [
+      0
+     ],
+     "MIMIC-III": [
+      42
+     ],
+     "Second,": [
+      83
+     ],
+     "We": [
+      31,
+      108
+     ],
+     "a": [
+      21,
+      67,
+      77
+     ],
+     "across": [
+      88
+     ],
+     "acute": [
+      104
+     ],
+     "adversarial": [
+      142
+     ],
+     "and": [
+      15,
+      25,
+      45,
+      76,
+      105,
+      133,
+      152
+     ],
+     "approaches.": [
+      51
+     ],
+     "are": [
+      59
+     ],
+     "best": [
+      154
+     ],
+     "bias": [
+      80
+     ],
+     "biases": [
+      24
+     ],
+     "by": [
+      61
+     ],
+     "captured": [
+      60
+     ],
+     "chronic": [
+      106
+     ],
+     "classifiers": [
+      111
+     ],
+     "clinical": [
+      29,
+      74,
+      97,
+      162
+     ],
+     "conditions.": [
+      107
+     ],
+     "contextual": [
+      63,
+      149
+     ],
+     "dangerous": [
+      55
+     ],
+     "dataset,": [
+      44
+     ],
+     "debiasing": [
+      143
+     ],
+     "deep": [
+      33,
+      158
+     ],
+     "definitions": [
+      90
+     ],
+     "detection": [
+      102
+     ],
+     "differences": [
+      119
+     ],
+     "different": [
+      89
+     ],
+     "differently,": [
+      14
+     ],
+     "disparities": [
+      48
+     ],
+     "downstream": [
+      96
+     ],
+     "embedding": [
+      34,
+      159
+     ],
+     "embeddings": [
+      9,
+      65
+     ],
+     "embeddings,": [
+      151
+     ],
+     "encode": [
+      11
+     ],
+     "ethnicity,": [
+      132
+     ],
+     "evaluate": [
+      85
+     ],
+     "examine": [
+      4
+     ],
+     "exhibit": [
+      116
+     ],
+     "explore": [
+      138
+     ],
+     "extent": [
+      6
+     ],
+     "fairness": [
+      92
+     ],
+     "favoring": [
+      123
+     ],
+     "fill-in-the-blank": [
+      68
+     ],
+     "find": [
+      109
+     ],
+     "for": [
+      156
+     ],
+     "from": [
+      40,
+      72,
+      113
+     ],
+     "gaps": [
+      87
+     ],
+     "gender,": [
+      130
+     ],
+     "group": [
+      126
+     ],
+     "hospital": [
+      43
+     ],
+     "how": [
+      16
+     ],
+     "identify": [
+      54
+     ],
+     "in": [
+      120,
+      148,
+      161
+     ],
+     "include": [
+      101
+     ],
+     "information": [
+      147
+     ],
+     "insurance": [
+      134
+     ],
+     "language,": [
+      131
+     ],
+     "latent": [
+      56
+     ],
+     "lead": [
+      19
+     ],
+     "log": [
+      78
+     ],
+     "majority": [
+      125
+     ],
+     "marginalized": [
+      12
+     ],
+     "may": [
+      10,
+      18
+     ],
+     "medical": [
+      38
+     ],
+     "method": [
+      69
+     ],
+     "models": [
+      35,
+      160
+     ],
+     "notes": [
+      39,
+      75
+     ],
+     "obfuscate": [
+      145
+     ],
+     "of": [
+      23,
+      91,
+      103,
+      140
+     ],
+     "often": [
+      122
+     ],
+     "on": [
+      28,
+      37,
+      93
+     ],
+     "over": [
+      94
+     ],
+     "performance": [
+      27,
+      86
+     ],
+     "performance,": [
+      121
+     ],
+     "perpetuation": [
+      22
+     ],
+     "populations": [
+      13
+     ],
+     "potential": [
+      47
+     ],
+     "practices": [
+      155
+     ],
+     "prediction": [
+      98
+     ],
+     "pretrain": [
+      32
+     ],
+     "probability": [
+      79
+     ],
+     "quantification.": [
+      82
+     ],
+     "quantify": [
+      46
+     ],
+     "real": [
+      73
+     ],
+     "recommend": [
+      153
+     ],
+     "regards": [
+      128
+     ],
+     "relationships": [
+      57
+     ],
+     "representations": [
+      115
+     ],
+     "score": [
+      81
+     ],
+     "settings.": [
+      163
+     ],
+     "shortcomings": [
+      139
+     ],
+     "significant": [
+      118
+     ],
+     "statistically": [
+      117
+     ],
+     "status.": [
+      135
+     ],
+     "subgroup": [
+      146
+     ],
+     "such": [
+      157
+     ],
+     "tasks": [
+      99
+     ],
+     "tasks.": [
+      30
+     ],
+     "text": [
+      71
+     ],
+     "that": [
+      58,
+      100,
+      110
+     ],
+     "the": [
+      5,
+      41,
+      62,
+      124
+     ],
+     "this": [
+      1,
+      17
+     ],
+     "to": [
+      7,
+      20,
+      129,
+      144
+     ],
+     "trained": [
+      112
+     ],
+     "two": [
+      50
+     ],
+     "using": [
+      49,
+      66,
+      141
+     ],
+     "we": [
+      3,
+      53,
+      84,
+      137
+     ],
+     "which": [
+      8
+     ],
+     "with": [
+      70,
+      127
+     ],
+     "word": [
+      64,
+      150
+     ],
+     "work,": [
+      2
+     ],
+     "worsened": [
+      26
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto Vector Institute"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       }
+      ],
+      "author": {
+       "display_name": "Haoran Zhang",
+       "id": "https://openalex.org/A5100340498",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1027-9976"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1027-9976",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto Vector Institute",
+       "University of Toronto; Vector Institute for Artificial Intelligence"
+      ],
+      "raw_author_name": "Zhang, Haoran",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto Vector Institute"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       }
+      ],
+      "author": {
+       "display_name": "Amy X. Lu",
+       "id": "https://openalex.org/A5023348845",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6575-7165"
+       ],
+       "orcid": "https://orcid.org/0000-0002-6575-7165",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto Vector Institute",
+       "University of Toronto; Vector Institute for Artificial Intelligence"
+      ],
+      "raw_author_name": "Lu, Amy X.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto Vector Institute"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       }
+      ],
+      "author": {
+       "display_name": "Mohamed Abdalla",
+       "id": "https://openalex.org/A5058570740",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2776-6036"
+       ],
+       "orcid": "https://orcid.org/0000-0002-2776-6036",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto Vector Institute",
+       "University of Toronto; Vector Institute for Artificial Intelligence"
+      ],
+      "raw_author_name": "Abdalla, Mohamed",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "Massachusetts Institute of Technology"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ],
+        "raw_affiliation_string": "-MIT"
+       }
+      ],
+      "author": {
+       "display_name": "Matthew B. A. McDermott",
+       "id": "https://openalex.org/A5083993242",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6048-9707"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6048-9707",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Massachusetts Institute of Technology",
+        "id": "https://openalex.org/I63966007",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ],
+        "ror": "https://ror.org/042nb2s44",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Massachusetts Institute of Technology",
+       "-MIT"
+      ],
+      "raw_author_name": "McDermott, Matthew",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto Vector Institute"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4210127509"
+        ],
+        "raw_affiliation_string": "University of Toronto; Vector Institute for Artificial Intelligence"
+       }
+      ],
+      "author": {
+       "display_name": "Marzyeh Ghassemi",
+       "id": "https://openalex.org/A5070063054",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6349-7251"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6349-7251",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CA"
+      ],
+      "institutions": [
+       {
+        "country_code": "CA",
+        "display_name": "University of Toronto",
+        "id": "https://openalex.org/I185261750",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ],
+        "ror": "https://ror.org/03dbr7087",
+        "type": "education"
+       },
+       {
+        "country_code": "CA",
+        "display_name": "Vector Institute",
+        "id": "https://openalex.org/I4210127509",
+        "lineage": [
+         "https://openalex.org/I4210127509"
+        ],
+        "ror": "https://ror.org/03kqdja62",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Toronto Vector Institute",
+       "University of Toronto; Vector Institute for Artificial Intelligence"
+      ],
+      "raw_author_name": "Ghassemi, Marzyeh",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2003.11515",
+    "id": "https://openalex.org/W3013770059",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2003.11515",
+     "id": "pmh:oai:arXiv.org:2003.11515",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2003.11515",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://arxiv.org/pdf/2003.11515",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2020,
+    "title": "Hurtful Words: Quantifying Biases in Clinical Contextual Word Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(contextualized)": [
+      80
+     ],
+     "(non-contextualized)": [
+      83
+     ],
+     "-": [
+      31,
+      39
+     ],
+     "Although": [
+      16
+     ],
+     "Bio-NLP": [
+      8
+     ],
+     "BioWordVec": [
+      97
+     ],
+     "BioWordVec.": [
+      84
+     ],
+     "Clinical": [
+      0
+     ],
+     "Having": [
+      133
+     ],
+     "Moreover,": [
+      108
+     ],
+     "This": [
+      50
+     ],
+     "To": [
+      70
+     ],
+     "We": [
+      85
+     ],
+     "a": [
+      11,
+      99,
+      116
+     ],
+     "all": [
+      105
+     ],
+     "an": [
+      135
+     ],
+     "analyses": [
+      52,
+      110
+     ],
+     "analyze": [
+      74
+     ],
+     "and": [
+      36,
+      67,
+      82,
+      125
+     ],
+     "applications": [
+      143
+     ],
+     "are": [
+      3,
+      18,
+      43,
+      90
+     ],
+     "as": [
+      10
+     ],
+     "at": [
+      21
+     ],
+     "bias": [
+      38,
+      54,
+      101,
+      120
+     ],
+     "biased": [
+      91
+     ],
+     "both": [
+      88
+     ],
+     "but": [
+      96
+     ],
+     "carries": [
+      34
+     ],
+     "carry": [
+      115
+     ],
+     "categories.": [
+      107
+     ],
+     "categories:": [
+      61
+     ],
+     "cause": [
+      139
+     ],
+     "clinical": [
+      56,
+      113,
+      146
+     ],
+     "clinical-BERT": [
+      81,
+      103
+     ],
+     "conflicting": [
+      129
+     ],
+     "dataset": [
+      30
+     ],
+     "degree": [
+      118
+     ],
+     "different": [
+      76
+     ],
+     "diseases": [
+      126
+     ],
+     "diseases,": [
+      66
+     ],
+     "disorders,": [
+      63
+     ],
+     "downstream": [
+      142
+     ],
+     "due": [
+      27
+     ],
+     "embeddings": [
+      2,
+      57,
+      78,
+      89,
+      114
+     ],
+     "embeddings.": [
+      147
+     ],
+     "exhibit": [
+      47
+     ],
+     "exhibits": [
+      98
+     ],
+     "extensively": [
+      4
+     ],
+     "extent,": [
+      72
+     ],
+     "feature": [
+      13
+     ],
+     "for": [
+      104,
+      121
+     ],
+     "gender": [
+      48,
+      53,
+      94
+     ],
+     "groups": [
+      95
+     ],
+     "harm": [
+      140
+     ],
+     "high": [
+      117
+     ],
+     "higher": [
+      100
+     ],
+     "ill-founded": [
+      136
+     ],
+     "in": [
+      6,
+      141
+     ],
+     "is": [
+      128
+     ],
+     "literature.": [
+      132
+     ],
+     "medical": [
+      60,
+      123,
+      131
+     ],
+     "mental": [
+      62
+     ],
+     "might": [
+      46,
+      138
+     ],
+     "namely": [
+      79
+     ],
+     "of": [
+      25,
+      55,
+      119
+     ],
+     "on": [
+      40,
+      58
+     ],
+     "our": [
+      109
+     ],
+     "personality": [
+      68
+     ],
+     "potentially": [
+      33
+     ],
+     "pre-trained": [
+      77
+     ],
+     "problems": [
+      9
+     ],
+     "quite": [
+      19
+     ],
+     "relationship": [
+      137
+     ],
+     "representation": [
+      24
+     ],
+     "representation.": [
+      15
+     ],
+     "semantic": [
+      23
+     ],
+     "sensitive": [
+      93
+     ],
+     "sexually": [
+      64
+     ],
+     "show": [
+      86,
+      111
+     ],
+     "societal": [
+      37
+     ],
+     "some": [
+      122
+     ],
+     "state-of-the-art": [
+      12
+     ],
+     "statistical": [
+      35
+     ],
+     "stereotypes.": [
+      49
+     ],
+     "study": [
+      51
+     ],
+     "successful": [
+      20
+     ],
+     "such": [
+      134
+     ],
+     "terms": [
+      124
+     ],
+     "than": [
+      102
+     ],
+     "that": [
+      87,
+      112,
+      144
+     ],
+     "the": [
+      22,
+      29
+     ],
+     "they": [
+      17,
+      42,
+      45
+     ],
+     "this": [
+      71
+     ],
+     "three": [
+      59,
+      106
+     ],
+     "to": [
+      28
+     ],
+     "towards": [
+      92
+     ],
+     "trained,": [
+      44
+     ],
+     "traits.": [
+      69
+     ],
+     "transmitted": [
+      65
+     ],
+     "two": [
+      75
+     ],
+     "use": [
+      145
+     ],
+     "used": [
+      5
+     ],
+     "various": [
+      7
+     ],
+     "vector": [
+      14
+     ],
+     "we": [
+      73
+     ],
+     "which": [
+      32,
+      41,
+      127
+     ],
+     "with": [
+      130
+     ],
+     "word": [
+      1
+     ],
+     "words,": [
+      26
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I193662353"
+        ],
+        "raw_affiliation_string": "Utrecht University Utrecht , the Netherlands"
+       }
+      ],
+      "author": {
+       "display_name": "Gizem Soğancıoğlu",
+       "id": "https://openalex.org/A5086171803",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5547-5466"
+       ],
+       "orcid": "https://orcid.org/0000-0001-5547-5466",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Utrecht University",
+        "id": "https://openalex.org/I193662353",
+        "lineage": [
+         "https://openalex.org/I193662353"
+        ],
+        "ror": "https://ror.org/04pp8hn57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Utrecht University Utrecht , the Netherlands"
+      ],
+      "raw_author_name": "Sogancioglu, Gizem",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I193662353"
+        ],
+        "raw_affiliation_string": "Utrecht University Utrecht , the Netherlands"
+       }
+      ],
+      "author": {
+       "display_name": "Fabian Mijsters",
+       "id": "https://openalex.org/A5015313533",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Utrecht University",
+        "id": "https://openalex.org/I193662353",
+        "lineage": [
+         "https://openalex.org/I193662353"
+        ],
+        "ror": "https://ror.org/04pp8hn57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Utrecht University Utrecht , the Netherlands"
+      ],
+      "raw_author_name": "Mijsters, Fabian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I193662353"
+        ],
+        "raw_affiliation_string": "Utrecht University Utrecht , the Netherlands"
+       }
+      ],
+      "author": {
+       "display_name": "Amar van Uden",
+       "id": "https://openalex.org/A5046503650",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Utrecht University",
+        "id": "https://openalex.org/I193662353",
+        "lineage": [
+         "https://openalex.org/I193662353"
+        ],
+        "ror": "https://ror.org/04pp8hn57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Utrecht University Utrecht , the Netherlands"
+      ],
+      "raw_author_name": "van Uden, Amar",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I193662353"
+        ],
+        "raw_affiliation_string": "Utrecht University Utrecht , the Netherlands"
+       }
+      ],
+      "author": {
+       "display_name": "Jelle Peperzak",
+       "id": "https://openalex.org/A5087711823",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "NL"
+      ],
+      "institutions": [
+       {
+        "country_code": "NL",
+        "display_name": "Utrecht University",
+        "id": "https://openalex.org/I193662353",
+        "lineage": [
+         "https://openalex.org/I193662353"
+        ],
+        "ror": "https://ror.org/04pp8hn57",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Utrecht University Utrecht , the Netherlands"
+      ],
+      "raw_author_name": "Peperzak, Jelle",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2208.01341",
+    "id": "https://openalex.org/W4289785649",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2208.01341",
+     "id": "pmh:oai:arXiv.org:2208.01341",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2208.01341",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2208.01341",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Gender bias in (non)-contextual clinical word embeddings for stereotypical medical categories"
+   },
+   {
+    "abstract_inverted_index": {
+     "English,": [
+      142,
+      218
+     ],
+     "In": [
+      202
+     ],
+     "Indiscriminately": [
+      10
+     ],
+     "Nevertheless,": [
+      58
+     ],
+     "Our": [
+      72
+     ],
+     "Robust": [
+      47
+     ],
+     "Swedish": [
+      140,
+      209
+     ],
+     "T5": [
+      90,
+      150
+     ],
+     "T5’s": [
+      102
+     ],
+     "The": [
+      156
+     ],
+     "To": [
+      26,
+      108
+     ],
+     "Transformer": [
+      0
+     ],
+     "Transformer’s": [
+      173
+     ],
+     "We": [
+      93,
+      126,
+      185
+     ],
+     "a": [
+      114,
+      134,
+      166,
+      172,
+      179
+     ],
+     "actions": [
+      29
+     ],
+     "addition,": [
+      203
+     ],
+     "also": [
+      127
+     ],
+     "and": [
+      43,
+      78,
+      91,
+      138,
+      152,
+      219
+     ],
+     "applications.": [
+      9
+     ],
+     "apply": [
+      63
+     ],
+     "are": [
+      2,
+      191
+     ],
+     "as": [
+      14,
+      143,
+      145
+     ],
+     "associated": [
+      83,
+      192,
+      214,
+      227
+     ],
+     "automated": [
+      15
+     ],
+     "be": [
+      178
+     ],
+     "been": [
+      50
+     ],
+     "being": [
+      5
+     ],
+     "bias": [
+      54,
+      95,
+      130,
+      213,
+      225
+     ],
+     "bias.": [
+      184
+     ],
+     "biases": [
+      19,
+      82
+     ],
+     "biases.": [
+      46
+     ],
+     "by": [
+      96
+     ],
+     "can": [
+      177
+     ],
+     "carries": [
+      211
+     ],
+     "combat": [
+      32
+     ],
+     "compare": [
+      139
+     ],
+     "contextualized": [
+      65
+     ],
+     "crucial": [
+      38
+     ],
+     "detect": [
+      42,
+      120
+     ],
+     "detection": [
+      77
+     ],
+     "developed": [
+      51
+     ],
+     "direct": [
+      28
+     ],
+     "direction": [
+      117
+     ],
+     "direction,": [
+      169
+     ],
+     "do": [
+      23
+     ],
+     "downstream": [
+      136
+     ],
+     "due": [
+      67
+     ],
+     "embedding": [
+      124,
+      175
+     ],
+     "embeddings": [
+      66,
+      88,
+      104
+     ],
+     "embeddings.": [
+      57
+     ],
+     "even": [
+      170
+     ],
+     "exploration": [
+      160
+     ],
+     "fail": [
+      61
+     ],
+     "female": [
+      200
+     ],
+     "focuses": [
+      74
+     ],
+     "for": [
+      105
+     ],
+     "from": [
+      158
+     ],
+     "gender": [
+      85,
+      99,
+      110,
+      116,
+      129,
+      168,
+      197,
+      216,
+      224
+     ],
+     "gender.": [
+      201
+     ],
+     "have": [
+      49
+     ],
+     "higher": [
+      188,
+      221
+     ],
+     "importance": [
+      39
+     ],
+     "in": [
+      7,
+      20,
+      55,
+      86,
+      121,
+      171
+     ],
+     "increasingly": [
+      4
+     ],
+     "indicate": [
+      161
+     ],
+     "insights": [
+      157
+     ],
+     "is": [
+      36,
+      226
+     ],
+     "it": [
+      35
+     ],
+     "its": [
+      153
+     ],
+     "language": [
+      210,
+      233
+     ],
+     "larger": [
+      232
+     ],
+     "less": [
+      212
+     ],
+     "mT5.": [
+      92
+     ],
+     "male": [
+      196
+     ],
+     "manifestation": [
+      222
+     ],
+     "may": [
+      17
+     ],
+     "measure": [
+      53,
+      109,
+      128,
+      183
+     ],
+     "measurement": [
+      79
+     ],
+     "measuring": [
+      97
+     ],
+     "method": [
+      181,
+      205
+     ],
+     "methods": [
+      48,
+      60
+     ],
+     "model": [
+      151
+     ],
+     "models": [
+      1,
+      13
+     ],
+     "models.": [
+      234
+     ],
+     "model’s": [
+      123
+     ],
+     "more": [
+      193
+     ],
+     "multilingual": [
+      154
+     ],
+     "mutable": [
+      70,
+      174
+     ],
+     "nature.": [
+      71
+     ],
+     "non-contextualized": [
+      56
+     ],
+     "not": [
+      24
+     ],
+     "now": [
+      3
+     ],
+     "of": [
+      37,
+      80,
+      89,
+      101,
+      148,
+      165,
+      223,
+      231
+     ],
+     "on": [
+      75
+     ],
+     "our": [
+      159,
+      204
+     ],
+     "polarity": [
+      100
+     ],
+     "polarity,": [
+      111
+     ],
+     "problem,": [
+      34
+     ],
+     "professions": [
+      190
+     ],
+     "professions.": [
+      107
+     ],
+     "propagate": [
+      18
+     ],
+     "quantify": [
+      44,
+      94
+     ],
+     "real-world": [
+      8
+     ],
+     "realize.": [
+      25
+     ],
+     "respect": [
+      132
+     ],
+     "responsibly": [
+      27
+     ],
+     "robust": [
+      180
+     ],
+     "show": [
+      186
+     ],
+     "sizes": [
+      147
+     ],
+     "space,": [
+      176
+     ],
+     "space.": [
+      125
+     ],
+     "specific": [
+      135
+     ],
+     "stable": [
+      115,
+      167
+     ],
+     "status": [
+      189
+     ],
+     "stereotypical": [
+      81
+     ],
+     "study": [
+      73
+     ],
+     "suggests": [
+      206
+     ],
+     "task": [
+      137
+     ],
+     "than": [
+      198,
+      217
+     ],
+     "that": [
+      30,
+      40,
+      118,
+      162,
+      187,
+      207
+     ],
+     "the": [
+      76,
+      87,
+      98,
+      122,
+      149,
+      163,
+      195,
+      199,
+      208,
+      220,
+      229
+     ],
+     "their": [
+      69
+     ],
+     "these": [
+      12,
+      45,
+      59
+     ],
+     "this": [
+      33
+     ],
+     "to": [
+      52,
+      62,
+      64,
+      68,
+      133,
+      182
+     ],
+     "tools": [
+      16
+     ],
+     "use": [
+      113,
+      164,
+      230
+     ],
+     "used": [
+      6
+     ],
+     "using": [
+      11
+     ],
+     "variant.": [
+      155
+     ],
+     "various": [
+      106,
+      146
+     ],
+     "ways": [
+      21
+     ],
+     "we": [
+      22,
+      41,
+      112,
+      119
+     ],
+     "well": [
+      144
+     ],
+     "will": [
+      31
+     ],
+     "with": [
+      84,
+      131,
+      141,
+      194,
+      215,
+      228
+     ],
+     "word": [
+      103
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I86987016"
+        ],
+        "raw_affiliation_string": "KTH Royal Institute of Technology, Brinellvägen 8, 114 28 Stockholm, Sweden"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Peltarion AB, Holländargatan 17, 111 60 Stockholm, Sweden"
+       }
+      ],
+      "author": {
+       "display_name": "Styliani Katsarou",
+       "id": "https://openalex.org/A5068585316",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1747-3707"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1747-3707",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Data curation",
+        "id": "https://openalex.org/contributor-roles/data-curation"
+       },
+       {
+        "display_name": "Formal analysis",
+        "id": "https://openalex.org/contributor-roles/formal-analysis"
+       },
+       {
+        "display_name": "Investigation",
+        "id": "https://openalex.org/contributor-roles/investigation"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Software",
+        "id": "https://openalex.org/contributor-roles/software"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – original draft",
+        "id": "https://openalex.org/contributor-roles/writing-original-draft"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "institutions": [
+       {
+        "country_code": "SE",
+        "display_name": "KTH Royal Institute of Technology",
+        "id": "https://openalex.org/I86987016",
+        "lineage": [
+         "https://openalex.org/I86987016"
+        ],
+        "ror": "https://ror.org/026vcq606",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "KTH Royal Institute of Technology, Brinellvägen 8, 114 28 Stockholm, Sweden",
+       "Peltarion AB, Holländargatan 17, 111 60 Stockholm, Sweden"
+      ],
+      "raw_author_name": "Styliani Katsarou",
+      "raw_orcid": "https://orcid.org/0000-0002-1747-3707"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I86987016"
+        ],
+        "raw_affiliation_string": "KTH Royal Institute of Technology, Brinellvägen 8, 114 28 Stockholm, Sweden"
+       }
+      ],
+      "author": {
+       "display_name": "Borja Rodríguez-Gálvez",
+       "id": "https://openalex.org/A5041149980",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0862-1333"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0862-1333",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [
+       {
+        "display_name": "Conceptualization",
+        "id": "https://openalex.org/contributor-roles/conceptualization"
+       },
+       {
+        "display_name": "Methodology",
+        "id": "https://openalex.org/contributor-roles/methodology"
+       },
+       {
+        "display_name": "Project administration",
+        "id": "https://openalex.org/contributor-roles/project-administration"
+       },
+       {
+        "display_name": "Supervision",
+        "id": "https://openalex.org/contributor-roles/supervision"
+       },
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "institutions": [
+       {
+        "country_code": "SE",
+        "display_name": "KTH Royal Institute of Technology",
+        "id": "https://openalex.org/I86987016",
+        "lineage": [
+         "https://openalex.org/I86987016"
+        ],
+        "ror": "https://ror.org/026vcq606",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "KTH Royal Institute of Technology, Brinellvägen 8, 114 28 Stockholm, Sweden"
+      ],
+      "raw_author_name": "Borja Rodríguez-Gálvez",
+      "raw_orcid": "https://orcid.org/0000-0002-0862-1333"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Peltarion AB, Holländargatan 17, 111 60 Stockholm, Sweden"
+       }
+      ],
+      "author": {
+       "display_name": "Jesse Shanahan",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [
+       {
+        "display_name": "Validation",
+        "id": "https://openalex.org/contributor-roles/validation"
+       },
+       {
+        "display_name": "Visualization",
+        "id": "https://openalex.org/contributor-roles/visualization"
+       },
+       {
+        "display_name": "Writing – review & editing",
+        "id": "https://openalex.org/contributor-roles/writing-review-editing"
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Peltarion AB, Holländargatan 17, 111 60 Stockholm, Sweden"
+      ],
+      "raw_author_name": "Jesse Shanahan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3390/cmsf2022003003",
+    "id": "https://openalex.org/W4224028502",
+    "primary_location": {
+     "doi": "https://doi.org/10.3390/cmsf2022003003",
+     "id": "doi:10.3390/cmsf2022003003",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3390/cmsf2022003003",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://www.mdpi.com/2813-0324/3/1/3/pdf?version=1649929813",
+     "raw_source_name": "AAAI Workshop on Artificial Intelligence with Biased or Scarce Data (AIBSD)",
+     "raw_type": "proceedings-article",
+     "source": null,
+     "version": "publishedVersion"
+    },
+    "publication_year": 2022,
+    "title": "Measuring Gender Bias in Contextualized Embeddings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(95%": [
+      244,
+      252,
+      258,
+      266
+     ],
+     "(P<.001),": [
+      218
+     ],
+     "(P<.001).": [
+      229
+     ],
+     "(specifically,": [
+      86
+     ],
+     "0.62": [
+      217
+     ],
+     "0.64": [
+      209,
+      228
+     ],
+     "0.66": [
+      220
+     ],
+     "2": [
+      167
+     ],
+     "4.44-4.65)": [
+      260
+     ],
+     "4.44-4.68)": [
+      246
+     ],
+     "4.50-4.71,": [
+      268
+     ],
+     "4.50-4.74,": [
+      254
+     ],
+     "4.54": [
+      257
+     ],
+     "4.56": [
+      243
+     ],
+     "4.6": [
+      265
+     ],
+     "4.62": [
+      251
+     ],
+     "BACKGROUND:": [
+      0
+     ],
+     "BERT)": [
+      87
+     ],
+     "CI": [
+      245,
+      253,
+      259,
+      267
+     ],
+     "CONCLUSIONS:": [
+      270
+     ],
+     "Contextual": [
+      318
+     ],
+     "If": [
+      48
+     ],
+     "In": [
+      196,
+      230,
+      271
+     ],
+     "METHODS:": [
+      99
+     ],
+     "Machine-learning": [
+      11
+     ],
+     "OBJECTIVE:": [
+      68
+     ],
+     "Our": [
+      291
+     ],
+     "P<.001)": [
+      255
+     ],
+     "P<.001).": [
+      269
+     ],
+     "RESULTS:": [
+      195
+     ],
+     "Specifically,": [
+      26
+     ],
+     "TeDi-BERT": [
+      199,
+      236,
+      275
+     ],
+     "TeDi-BERT,": [
+      102
+     ],
+     "The": [
+      144
+     ],
+     "We": [
+      69,
+      100,
+      122,
+      162,
+      185
+     ],
+     "Women": [
+      1
+     ],
+     "a": [
+      103,
+      150,
+      238
+     ],
+     "absolute": [
+      240
+     ],
+     "abstracts": [
+      17,
+      139
+     ],
+     "abstracts,": [
+      56
+     ],
+     "accuracy": [
+      295
+     ],
+     "achieved": [
+      200,
+      237
+     ],
+     "acts": [
+      148
+     ],
+     "adaptation": [
+      154
+     ],
+     "adversarial": [
+      129
+     ],
+     "aim": [
+      70
+     ],
+     "algorithmic": [
+      189
+     ],
+     "all.": [
+      317
+     ],
+     "also": [
+      186,
+      285
+     ],
+     "amplify": [
+      21
+     ],
+     "an": [
+      128,
+      188
+     ],
+     "analysis": [
+      190
+     ],
+     "and": [
+      20,
+      37,
+      88,
+      179,
+      219,
+      256
+     ],
+     "are": [
+      29,
+      38,
+      51
+     ],
+     "area": [
+      201
+     ],
+     "as": [
+      35,
+      149,
+      281
+     ],
+     "based": [
+      140
+     ],
+     "baseline": [
+      215,
+      226
+     ],
+     "be": [
+      303
+     ],
+     "been": [
+      3
+     ],
+     "bias": [
+      94,
+      306,
+      333
+     ],
+     "biases": [
+      22
+     ],
+     "block": [
+      41
+     ],
+     "both": [
+      272
+     ],
+     "building": [
+      40
+     ],
+     "but": [
+      283,
+      308
+     ],
+     "can": [
+      327
+     ],
+     "capture": [
+      19,
+      72,
+      324
+     ],
+     "care": [
+      177
+     ],
+     "changes": [
+      335
+     ],
+     "characteristic": [
+      206
+     ],
+     "classifier,": [
+      130
+     ],
+     "clinical": [
+      6,
+      15,
+      54,
+      76,
+      115,
+      137,
+      160,
+      168,
+      273,
+      314
+     ],
+     "conduct": [
+      187
+     ],
+     "contextual": [
+      83,
+      119
+     ],
+     "curve": [
+      207
+     ],
+     "data.": [
+      25,
+      341
+     ],
+     "distinguish": [
+      133
+     ],
+     "distribution": [
+      80,
+      125,
+      146
+     ],
+     "does": [
+      299
+     ],
+     "domain": [
+      153
+     ],
+     "downstream": [
+      97
+     ],
+     "effect": [
+      91
+     ],
+     "effects": [
+      331
+     ],
+     "embedding": [
+      320
+     ],
+     "embeddings": [
+      28,
+      50,
+      62,
+      85
+     ],
+     "embeddings.": [
+      121,
+      143
+     ],
+     "enable": [
+      32
+     ],
+     "error": [
+      241
+     ],
+     "evaluate": [
+      163
+     ],
+     "exchanged": [
+      304
+     ],
+     "exhibit": [
+      64
+     ],
+     "expected;": [
+      282
+     ],
+     "explore": [
+      89
+     ],
+     "female": [
+      211,
+      248,
+      279
+     ],
+     "for": [
+      8,
+      210,
+      221,
+      247,
+      261,
+      278,
+      288,
+      296,
+      305,
+      316
+     ],
+     "form": [
+      151
+     ],
+     "from": [
+      135,
+      155
+     ],
+     "gaps.": [
+      67
+     ],
+     "gender": [
+      65,
+      298
+     ],
+     "good": [
+      311
+     ],
+     "harness": [
+      106
+     ],
+     "have": [
+      2
+     ],
+     "help": [
+      328
+     ],
+     "hospital": [
+      180
+     ],
+     "implement": [
+      123
+     ],
+     "improved": [
+      276,
+      286
+     ],
+     "improves": [
+      313
+     ],
+     "in": [
+      5,
+      23,
+      75,
+      96,
+      114,
+      338
+     ],
+     "inclusion": [
+      113
+     ],
+     "increasing": [
+      111
+     ],
+     "intensive": [
+      176
+     ],
+     "it": [
+      284
+     ],
+     "its": [
+      90
+     ],
+     "language": [
+      45
+     ],
+     "length": [
+      181,
+      232
+     ],
+     "male": [
+      222,
+      262,
+      289
+     ],
+     "manifested": [
+      95
+     ],
+     "many": [
+      9
+     ],
+     "matching": [
+      81,
+      126,
+      147
+     ],
+     "may": [
+      18
+     ],
+     "mean": [
+      239
+     ],
+     "method": [
+      104
+     ],
+     "method.": [
+      194
+     ],
+     "mitigate": [
+      329
+     ],
+     "model": [
+      165
+     ],
+     "models": [
+      12,
+      30,
+      58,
+      321
+     ],
+     "more": [
+      158
+     ],
+     "most": [
+      43
+     ],
+     "natural": [
+      44
+     ],
+     "need": [
+      301
+     ],
+     "new": [
+      136
+     ],
+     "not": [
+      300
+     ],
+     "of": [
+      42,
+      110,
+      152,
+      171,
+      182,
+      191,
+      208,
+      216,
+      227,
+      233,
+      242,
+      332
+     ],
+     "old": [
+      134
+     ],
+     "older": [
+      156
+     ],
+     "on": [
+      14,
+      53,
+      82,
+      92,
+      141,
+      166
+     ],
+     "one": [
+      297
+     ],
+     "operating": [
+      205
+     ],
+     "our": [
+      164
+     ],
+     "over": [
+      336
+     ],
+     "patients": [
+      212,
+      223,
+      249,
+      263
+     ],
+     "patients,": [
+      280
+     ],
+     "patients.": [
+      290
+     ],
+     "performance": [
+      66,
+      277,
+      287
+     ],
+     "prediction": [
+      170
+     ],
+     "prediction,": [
+      198
+     ],
+     "prediction.": [
+      184
+     ],
+     "predictive": [
+      57
+     ],
+     "present": [
+      101
+     ],
+     "processing": [
+      46
+     ],
+     "proposed": [
+      193
+     ],
+     "rather": [
+      309
+     ],
+     "readmission": [
+      173,
+      197
+     ],
+     "receiver": [
+      204
+     ],
+     "recent": [
+      159
+     ],
+     "reduction,": [
+      307
+     ],
+     "regression,": [
+      235
+     ],
+     "representing": [
+      33
+     ],
+     "results": [
+      292,
+      315
+     ],
+     "science": [
+      312
+     ],
+     "show": [
+      293
+     ],
+     "stay": [
+      183,
+      234
+     ],
+     "systems.": [
+      47
+     ],
+     "tasks,": [
+      274
+     ],
+     "tasks.": [
+      98
+     ],
+     "tasks:": [
+      169
+     ],
+     "temporal": [
+      73,
+      79,
+      108,
+      124,
+      145,
+      325
+     ],
+     "that": [
+      31,
+      59,
+      294,
+      310,
+      334
+     ],
+     "the": [
+      24,
+      39,
+      61,
+      93,
+      107,
+      175,
+      192,
+      203,
+      214,
+      225,
+      231,
+      330,
+      339
+     ],
+     "their": [
+      142
+     ],
+     "through": [
+      78,
+      127
+     ],
+     "time": [
+      337
+     ],
+     "to": [
+      71,
+      105,
+      117,
+      132,
+      157,
+      174,
+      302,
+      323
+     ],
+     "train": [
+      118
+     ],
+     "trained": [
+      13,
+      52,
+      322
+     ],
+     "training": [
+      340
+     ],
+     "trend": [
+      109
+     ],
+     "trends": [
+      74,
+      326
+     ],
+     "trial": [
+      16,
+      55,
+      138
+     ],
+     "trials": [
+      7,
+      77,
+      116
+     ],
+     "trials.": [
+      161
+     ],
+     "trying": [
+      131
+     ],
+     "under": [
+      202
+     ],
+     "underrepresented": [
+      4
+     ],
+     "unit": [
+      178
+     ],
+     "unplanned": [
+      172
+     ],
+     "use": [
+      60
+     ],
+     "vectors": [
+      36
+     ],
+     "versus": [
+      213,
+      224,
+      250,
+      264
+     ],
+     "will": [
+      63
+     ],
+     "women's": [
+      112
+     ],
+     "word": [
+      27,
+      49,
+      84,
+      120,
+      319
+     ],
+     "words": [
+      34
+     ],
+     "years.": [
+      10
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Technion-Israel Institute of Technology, Haifa, Israel"
+       }
+      ],
+      "author": {
+       "display_name": "Shunit Agmon",
+       "id": "https://openalex.org/A5018879650",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9605-4131"
+       ],
+       "orcid": "https://orcid.org/0000-0001-9605-4131",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Technion – Israel Institute of Technology",
+        "id": "https://openalex.org/I174306211",
+        "lineage": [
+         "https://openalex.org/I174306211"
+        ],
+        "ror": "https://ror.org/03qryx823",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Technion-Israel Institute of Technology, Haifa, Israel"
+      ],
+      "raw_author_name": "Shunit Agmon",
+      "raw_orcid": "https://orcid.org/0000-0001-9605-4131"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Technion-Israel Institute of Technology, Haifa, Israel"
+       }
+      ],
+      "author": {
+       "display_name": "Uriel Singer",
+       "id": "https://openalex.org/A5079470269",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8451-8533"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8451-8533",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Technion – Israel Institute of Technology",
+        "id": "https://openalex.org/I174306211",
+        "lineage": [
+         "https://openalex.org/I174306211"
+        ],
+        "ror": "https://ror.org/03qryx823",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Technion-Israel Institute of Technology, Haifa, Israel"
+      ],
+      "raw_author_name": "Uriel Singer",
+      "raw_orcid": "https://orcid.org/0000-0001-8451-8533"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I174306211"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Technion-Israel Institute of Technology, Haifa, Israel"
+       }
+      ],
+      "author": {
+       "display_name": "Kira Radinsky",
+       "id": "https://openalex.org/A5029708595",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-7918-2204"
+       ],
+       "orcid": "https://orcid.org/0009-0007-7918-2204",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IL"
+      ],
+      "institutions": [
+       {
+        "country_code": "IL",
+        "display_name": "Technion – Israel Institute of Technology",
+        "id": "https://openalex.org/I174306211",
+        "lineage": [
+         "https://openalex.org/I174306211"
+        ],
+        "ror": "https://ror.org/03qryx823",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Technion-Israel Institute of Technology, Haifa, Israel"
+      ],
+      "raw_author_name": "Kira Radinsky",
+      "raw_orcid": "https://orcid.org/0009-0007-7918-2204"
+     }
+    ],
+    "doi": "https://doi.org/10.2196/49546",
+    "id": "https://openalex.org/W4403053072",
+    "primary_location": {
+     "doi": "https://doi.org/10.2196/49546",
+     "id": "doi:10.2196/49546",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.2196/49546",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://ai.jmir.org/2024/1/e49546/PDF",
+     "raw_source_name": "JMIR AI",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "JMIR AI",
+      "host_organization": "https://openalex.org/P4310320608",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320608"
+      ],
+      "host_organization_lineage_names": [
+       "JMIR Publications"
+      ],
+      "host_organization_name": "JMIR Publications",
+      "id": "https://openalex.org/S4387286577",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2817-1705"
+      ],
+      "issn_l": "2817-1705",
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "oarl"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Leveraging Temporal Trends for Training Contextual Word Embeddings to Address Bias in Biomedical Applications: Development Study"
+   }
+  ]
+ }
+}

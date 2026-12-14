@@ -1,0 +1,2647 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "BLEU: a Method for Evaluation of Machine Translation",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 51266,
+   "db_response_time_ms": 314,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (BLEU: a Method for Evaluation of Machine Translation) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "BLEU: a Method for Evaluation of Machine Translation"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:BLEU: a Method for Evaluation of Machine Translation&per_page=5",
+    "x_new_oql": "get works with (BLEU: a Method for Evaluation of Machine Translation) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Human": [
+      0,
+      9
+     ],
+     "We": [
+      25,
+      54
+     ],
+     "a": [
+      27
+     ],
+     "an": [
+      59
+     ],
+     "and": [
+      16,
+      38,
+      46
+     ],
+     "are": [
+      5
+     ],
+     "as": [
+      58
+     ],
+     "automated": [
+      60
+     ],
+     "automatic": [
+      30
+     ],
+     "be": [
+      23
+     ],
+     "but": [
+      7
+     ],
+     "can": [
+      11,
+      21
+     ],
+     "correlates": [
+      41
+     ],
+     "cost": [
+      51
+     ],
+     "evaluation": [
+      33
+     ],
+     "evaluation,": [
+      45
+     ],
+     "evaluations": [
+      1,
+      10
+     ],
+     "evaluations.": [
+      78
+     ],
+     "expensive.": [
+      8
+     ],
+     "extensive": [
+      6
+     ],
+     "finish": [
+      15
+     ],
+     "for": [
+      68,
+      74
+     ],
+     "frequent": [
+      77
+     ],
+     "has": [
+      48
+     ],
+     "highly": [
+      42
+     ],
+     "human": [
+      18,
+      44,
+      64
+     ],
+     "inexpensive,": [
+      37
+     ],
+     "involve": [
+      17
+     ],
+     "is": [
+      35,
+      72
+     ],
+     "judges": [
+      65
+     ],
+     "labor": [
+      19
+     ],
+     "language-independent,": [
+      39
+     ],
+     "little": [
+      49
+     ],
+     "machine": [
+      3,
+      31
+     ],
+     "marginal": [
+      50
+     ],
+     "method": [
+      28,
+      57
+     ],
+     "months": [
+      13
+     ],
+     "need": [
+      73
+     ],
+     "not": [
+      22
+     ],
+     "of": [
+      2,
+      29
+     ],
+     "or": [
+      76
+     ],
+     "per": [
+      52
+     ],
+     "present": [
+      55
+     ],
+     "propose": [
+      26
+     ],
+     "quick": [
+      75
+     ],
+     "quick,": [
+      36
+     ],
+     "reused.": [
+      24
+     ],
+     "run.": [
+      53
+     ],
+     "skilled": [
+      63
+     ],
+     "substitutes": [
+      67
+     ],
+     "take": [
+      12
+     ],
+     "that": [
+      20,
+      34,
+      40,
+      47
+     ],
+     "them": [
+      69
+     ],
+     "there": [
+      71
+     ],
+     "this": [
+      56
+     ],
+     "to": [
+      14,
+      62
+     ],
+     "translation": [
+      4,
+      32
+     ],
+     "understudy": [
+      61
+     ],
+     "when": [
+      70
+     ],
+     "which": [
+      66
+     ],
+     "with": [
+      43
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "raw_affiliation_string": "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+       }
+      ],
+      "author": {
+       "display_name": "Kishore Papineni",
+       "id": "https://openalex.org/A5078910140",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "IBM Research - Thomas J. Watson Research Center",
+        "id": "https://openalex.org/I4210114115",
+        "lineage": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "ror": "https://ror.org/0265w5591",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+      ],
+      "raw_author_name": "Kishore Papineni",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "raw_affiliation_string": "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+       }
+      ],
+      "author": {
+       "display_name": "Salim Roukos",
+       "id": "https://openalex.org/A5043396055",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2140-4349"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2140-4349",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "IBM Research - Thomas J. Watson Research Center",
+        "id": "https://openalex.org/I4210114115",
+        "lineage": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "ror": "https://ror.org/0265w5591",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+      ],
+      "raw_author_name": "Salim Roukos",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "raw_affiliation_string": "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+       }
+      ],
+      "author": {
+       "display_name": "Todd Ward",
+       "id": "https://openalex.org/A5111895145",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "IBM Research - Thomas J. Watson Research Center",
+        "id": "https://openalex.org/I4210114115",
+        "lineage": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "ror": "https://ror.org/0265w5591",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+      ],
+      "raw_author_name": "Todd Ward",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "raw_affiliation_string": "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+       }
+      ],
+      "author": {
+       "display_name": "Wei-Jing Zhu",
+       "id": "https://openalex.org/A5111884032",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       },
+       {
+        "country_code": "US",
+        "display_name": "IBM Research - Thomas J. Watson Research Center",
+        "id": "https://openalex.org/I4210114115",
+        "lineage": [
+         "https://openalex.org/I1341412227",
+         "https://openalex.org/I4210114115"
+        ],
+        "ror": "https://ror.org/0265w5591",
+        "type": "facility"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM T. J. Watson Research Center, Yorktown Heights, NY"
+      ],
+      "raw_author_name": "Wei-Jing Zhu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3115/1073083.1073135",
+    "id": "https://openalex.org/W2101105183",
+    "primary_location": {
+     "doi": "https://doi.org/10.3115/1073083.1073135",
+     "id": "doi:10.3115/1073083.1073135",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3115/1073083.1073135",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the 40th Annual Meeting on Association for Computational Linguistics - ACL '02",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2001,
+    "title": "BLEU: a method for automatic evaluation of machine translation"
+   },
+   {
+    "abstract_inverted_index": {
+     "Bleu": [
+      12,
+      22,
+      67
+     ],
+     "Bleu's": [
+      43
+     ],
+     "This": [
+      50
+     ],
+     "We": [
+      0,
+      17
+     ],
+     "achieving": [
+      30
+     ],
+     "actual": [
+      32
+     ],
+     "an": [
+      20,
+      31,
+      62
+     ],
+     "and": [
+      37
+     ],
+     "argue": [
+      1
+     ],
+     "by": [
+      61
+     ],
+     "community": [
+      6
+     ],
+     "correlation": [
+      44
+     ],
+     "counterexamples": [
+      41
+     ],
+     "deemed": [
+      59
+     ],
+     "evaluation": [
+      15
+     ],
+     "for": [
+      29,
+      54
+     ],
+     "give": [
+      38
+     ],
+     "human": [
+      46
+     ],
+     "improve": [
+      65
+     ],
+     "improved": [
+      21
+     ],
+     "improvement": [
+      33
+     ],
+     "in": [
+      34
+     ],
+     "inability": [
+      63
+     ],
+     "is": [
+      7,
+      24
+     ],
+     "judgments": [
+      47
+     ],
+     "machine": [
+      4,
+      13
+     ],
+     "metric.": [
+      16
+     ],
+     "necessary": [
+      26
+     ],
+     "neither": [
+      25
+     ],
+     "new": [
+      52
+     ],
+     "nor": [
+      27
+     ],
+     "of": [
+      48
+     ],
+     "offers": [
+      51
+     ],
+     "on": [
+      10
+     ],
+     "overly": [
+      8
+     ],
+     "potential": [
+      53
+     ],
+     "previously": [
+      58
+     ],
+     "quality,": [
+      36
+     ],
+     "quality.": [
+      49
+     ],
+     "reliant": [
+      9
+     ],
+     "research": [
+      55
+     ],
+     "score": [
+      23
+     ],
+     "scores.": [
+      68
+     ],
+     "show": [
+      18
+     ],
+     "significant": [
+      40
+     ],
+     "sufficient": [
+      28
+     ],
+     "that": [
+      2,
+      19
+     ],
+     "the": [
+      3,
+      11
+     ],
+     "to": [
+      42,
+      64
+     ],
+     "translation": [
+      5,
+      14,
+      35
+     ],
+     "two": [
+      39
+     ],
+     "unpromising": [
+      60
+     ],
+     "upon": [
+      66
+     ],
+     "was": [
+      57
+     ],
+     "which": [
+      56
+     ],
+     "with": [
+      45
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I98677209"
+        ],
+        "raw_affiliation_string": "University of Edinburgh"
+       }
+      ],
+      "author": {
+       "display_name": "Chris Callison-Burch",
+       "id": "https://openalex.org/A5068508539",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8196-1943"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8196-1943",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Edinburgh",
+        "id": "https://openalex.org/I98677209",
+        "lineage": [
+         "https://openalex.org/I98677209"
+        ],
+        "ror": "https://ror.org/01nrxwf90",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Edinburgh"
+      ],
+      "raw_author_name": "Chris Callison-Burch",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Miles Osborne",
+       "id": "https://openalex.org/A5058230090",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Miles Osborne",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "School of Informatics"
+       }
+      ],
+      "author": {
+       "display_name": "Philipp Koehn",
+       "id": "https://openalex.org/A5112315093",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "School of Informatics"
+      ],
+      "raw_author_name": "Philipp Koehn",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W1489525520",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:pure.ed.ac.uk:openaire/1cbff2b7-de80-4ab9-b9a1-56e109ab3483",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "https://hdl.handle.net/20.500.11820/1cbff2b7-de80-4ab9-b9a1-56e109ab3483",
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "pdf_url": "https://www.research.ed.ac.uk/files/25694927/10.1.1.60.8116.pdf",
+     "raw_source_name": "Callison-Burch, C, Osborne, M & Koehn, P 2006, Re-evaluating the Role of Bleu in Machine Translation Research. in EACL 2006, 11st Conference of the European Chapter of the Association for Computational Linguistics, Proceedings of the Conference, April 3-7, 2006, Trento, Italy. pp. 249-256, 11th Conference of the European Chapter of the Association for Compuational Linguistics, Trento, Italy, 3/04/06. < https://www.aclweb.org/anthology/E/E06/E06-1032.pdf >",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "Edinburgh Research Explorer (University of Edinburgh)",
+      "host_organization": "https://openalex.org/I98677209",
+      "host_organization_lineage": [
+       "https://openalex.org/I98677209"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "University of Edinburgh",
+      "id": "https://openalex.org/S4306400321",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2006,
+    "title": "Re-evaluating the Role of Bleu in Machine Translation Research"
+   },
+   {
+    "abstract_inverted_index": {
+     "(BLEU)": [
+      55
+     ],
+     "(Google": [
+      13
+     ],
+     "Arabic": [
+      26,
+      34
+     ],
+     "Arabic.": [
+      153
+     ],
+     "BLEU": [
+      70
+     ],
+     "Babylon": [
+      16,
+      140
+     ],
+     "Bilingual": [
+      52
+     ],
+     "English": [
+      23,
+      32,
+      107,
+      151
+     ],
+     "Evaluation": [
+      53
+     ],
+     "Google": [
+      133
+     ],
+     "Internet": [
+      117
+     ],
+     "The": [
+      125
+     ],
+     "There": [
+      37
+     ],
+     "This": [
+      0
+     ],
+     "Translate": [
+      14
+     ],
+     "Understudy": [
+      54
+     ],
+     "Well": [
+      105
+     ],
+     "achieve": [
+      63
+     ],
+     "addition": [
+      110
+     ],
+     "adopted": [
+      59
+     ],
+     "aims": [
+      2
+     ],
+     "and": [
+      15,
+      60
+     ],
+     "are": [
+      38
+     ],
+     "assumptions": [
+      76
+     ],
+     "automated": [
+      78
+     ],
+     "automatic": [
+      40
+     ],
+     "based": [
+      73
+     ],
+     "be.": [
+      104
+     ],
+     "better": [
+      138
+     ],
+     "closer": [
+      96
+     ],
+     "collected": [
+      113
+     ],
+     "compare": [
+      4
+     ],
+     "depend": [
+      81
+     ],
+     "different": [
+      45,
+      116
+     ],
+     "effectiveness": [
+      6,
+      30
+     ],
+     "evaluate": [
+      44
+     ],
+     "evaluation": [
+      123
+     ],
+     "for": [
+      122
+     ],
+     "from": [
+      115,
+      150
+     ],
+     "goal": [
+      66
+     ],
+     "have": [
+      130
+     ],
+     "higher": [
+      92
+     ],
+     "human": [
+      35,
+      88,
+      101
+     ],
+     "implemented": [
+      61
+     ],
+     "in": [
+      109,
+      144
+     ],
+     "into": [
+      25
+     ],
+     "is": [
+      72,
+      137
+     ],
+     "known": [
+      106
+     ],
+     "machine": [
+      10,
+      17,
+      46,
+      84,
+      134,
+      141
+     ],
+     "main": [
+      65
+     ],
+     "manually": [
+      112
+     ],
+     "many": [
+      39
+     ],
+     "matching": [
+      83
+     ],
+     "measures": [
+      79
+     ],
+     "method": [
+      71
+     ],
+     "method,": [
+      56
+     ],
+     "methods": [
+      41
+     ],
+     "methods;": [
+      51
+     ],
+     "of": [
+      7,
+      31,
+      49,
+      67,
+      77,
+      127,
+      146,
+      148
+     ],
+     "on": [
+      74,
+      82
+     ],
+     "one": [
+      48
+     ],
+     "output": [
+      86
+     ],
+     "popular": [
+      9
+     ],
+     "precision": [
+      147
+     ],
+     "purposes.": [
+      124
+     ],
+     "reference": [
+      89
+     ],
+     "relative": [
+      27
+     ],
+     "results": [
+      126
+     ],
+     "sayings": [
+      108
+     ],
+     "score,": [
+      94
+     ],
+     "sentences": [
+      24,
+      114
+     ],
+     "showed": [
+      131
+     ],
+     "sites": [
+      119
+     ],
+     "study": [
+      1,
+      129
+     ],
+     "study.": [
+      69
+     ],
+     "system": [
+      136,
+      143
+     ],
+     "system)": [
+      19
+     ],
+     "systems": [
+      12
+     ],
+     "terms": [
+      145
+     ],
+     "than": [
+      139
+     ],
+     "that": [
+      80,
+      132
+     ],
+     "the": [
+      5,
+      29,
+      64,
+      75,
+      91,
+      93,
+      95,
+      97,
+      100
+     ],
+     "these": [
+      50
+     ],
+     "this": [
+      68,
+      128
+     ],
+     "to": [
+      3,
+      21,
+      28,
+      33,
+      43,
+      62,
+      87,
+      99,
+      111,
+      152
+     ],
+     "translate": [
+      22
+     ],
+     "translation": [
+      11,
+      18,
+      98,
+      102,
+      135,
+      142,
+      149
+     ],
+     "translation.": [
+      36
+     ],
+     "translations;": [
+      90
+     ],
+     "translators'": [
+      85
+     ],
+     "translators,": [
+      47
+     ],
+     "two": [
+      8
+     ],
+     "used": [
+      20,
+      42,
+      121
+     ],
+     "was": [
+      58
+     ],
+     "web": [
+      118
+     ],
+     "were": [
+      120
+     ],
+     "which": [
+      57
+     ],
+     "will": [
+      103
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I153687341"
+        ],
+        "raw_affiliation_string": "Faculty of Sciences & IT Zarqa University Zarqa -Jordan"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Faculty of IT and CS"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Yarmouk University, Irbid 211-63, Jordan"
+       }
+      ],
+      "author": {
+       "display_name": "Naseer Ahamed Mohammed",
+       "id": "https://openalex.org/A5067227279",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "JO"
+      ],
+      "institutions": [
+       {
+        "country_code": "JO",
+        "display_name": "Zarqa University",
+        "id": "https://openalex.org/I153687341",
+        "lineage": [
+         "https://openalex.org/I153687341"
+        ],
+        "ror": "https://ror.org/01wf1es90",
+        "type": "education"
+       },
+       {
+        "country_code": "JO",
+        "display_name": "Yarmouk University",
+        "id": "https://openalex.org/I85507684",
+        "lineage": [
+         "https://openalex.org/I85507684"
+        ],
+        "ror": "https://ror.org/004mbaj56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of Sciences & IT Zarqa University Zarqa -Jordan",
+       "Faculty of IT and CS",
+       "Yarmouk University, Irbid 211-63, Jordan"
+      ],
+      "raw_author_name": "Mohammed N.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Faculty of IT and CS Yarmouk University , Irbid 211-63 , Jordan"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Faculty of IT and CS"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Yarmouk University, Irbid 211-63, Jordan"
+       }
+      ],
+      "author": {
+       "display_name": "M. Taghreed",
+       "id": "https://openalex.org/A5096755374",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JO"
+      ],
+      "institutions": [
+       {
+        "country_code": "JO",
+        "display_name": "Yarmouk University",
+        "id": "https://openalex.org/I85507684",
+        "lineage": [
+         "https://openalex.org/I85507684"
+        ],
+        "ror": "https://ror.org/004mbaj56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of IT and CS Yarmouk University , Irbid 211-63 , Jordan",
+       "Faculty of IT and CS",
+       "Yarmouk University, Irbid 211-63, Jordan"
+      ],
+      "raw_author_name": "Taghreed M.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Faculty of IT and CS Yarmouk University , Irbid 211-63 , Jordan"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Faculty of IT and CS"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Yarmouk University, Irbid 211-63, Jordan"
+       }
+      ],
+      "author": {
+       "display_name": "Emad M.",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "JO"
+      ],
+      "institutions": [
+       {
+        "country_code": "JO",
+        "display_name": "Yarmouk University",
+        "id": "https://openalex.org/I85507684",
+        "lineage": [
+         "https://openalex.org/I85507684"
+        ],
+        "ror": "https://ror.org/004mbaj56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of IT and CS Yarmouk University , Irbid 211-63 , Jordan",
+       "Faculty of IT and CS",
+       "Yarmouk University, Irbid 211-63, Jordan"
+      ],
+      "raw_author_name": "Emad M.",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Faculty of IT and CS Yarmouk University , Irbid 211-63 , Jordan"
+       },
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Faculty of IT and CS"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I85507684"
+        ],
+        "raw_affiliation_string": "Yarmouk University, Irbid 211-63, Jordan"
+       }
+      ],
+      "author": {
+       "display_name": "M. Izzat",
+       "id": "https://openalex.org/A5096784099",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "JO"
+      ],
+      "institutions": [
+       {
+        "country_code": "JO",
+        "display_name": "Yarmouk University",
+        "id": "https://openalex.org/I85507684",
+        "lineage": [
+         "https://openalex.org/I85507684"
+        ],
+        "ror": "https://ror.org/004mbaj56",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Faculty of IT and CS Yarmouk University , Irbid 211-63 , Jordan",
+       "Faculty of IT and CS",
+       "Yarmouk University, Irbid 211-63, Jordan"
+      ],
+      "raw_author_name": "Izzat M.",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.14569/ijacsa.2013.040109",
+    "id": "https://openalex.org/W2127707422",
+    "primary_location": {
+     "doi": "https://doi.org/10.14569/ijacsa.2013.040109",
+     "id": "doi:10.14569/ijacsa.2013.040109",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.14569/ijacsa.2013.040109",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://thesai.org/Downloads/Volume4No1/Paper_9-Evaluating_English_to_Arabic_Machine_Translation_Using_BLEU.pdf",
+     "raw_source_name": "International Journal of Advanced Computer Science and Applications",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "International Journal of Advanced Computer Science and Applications",
+      "host_organization": "https://openalex.org/P4310311819",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311819"
+      ],
+      "host_organization_lineage_names": [
+       "Science and Information Organization"
+      ],
+      "host_organization_name": "Science and Information Organization",
+      "id": "https://openalex.org/S23629721",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2156-5570",
+       "2158-107X"
+      ],
+      "issn_l": "2156-5570",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-3",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2013,
+    "title": "Evaluating English to Arabic Machine Translation Using BLEU"
+   },
+   {
+    "abstract_inverted_index": {
+     "Adequacy": [
+      95
+     ],
+     "Adequacy,": [
+      46
+     ],
+     "BLEU": [
+      58
+     ],
+     "BLUE": [
+      16
+     ],
+     "Fluency.": [
+      97
+     ],
+     "MT": [
+      50
+     ],
+     "Machine": [
+      13
+     ],
+     "The": [
+      60,
+      80
+     ],
+     "Translation": [
+      14
+     ],
+     "We": [
+      0,
+      27
+     ],
+     "a": [
+      64,
+      83
+     ],
+     "about": [
+      35,
+      93
+     ],
+     "additional": [
+      33
+     ],
+     "allows": [
+      41
+     ],
+     "an": [
+      5
+     ],
+     "and": [
+      90,
+      96
+     ],
+     "as": [
+      24
+     ],
+     "automatic": [
+      10
+     ],
+     "baseline": [
+      57
+     ],
+     "by": [
+      55
+     ],
+     "evaluated": [
+      36
+     ],
+     "evaluation": [
+      15
+     ],
+     "experiment": [
+      6
+     ],
+     "extending": [
+      8
+     ],
+     "extension": [
+      31
+     ],
+     "for": [
+      20,
+      48,
+      77
+     ],
+     "frequency": [
+      88
+     ],
+     "gives": [
+      32
+     ],
+     "human": [
+      66,
+      91
+     ],
+     "in": [
+      38
+     ],
+     "increases": [
+      70
+     ],
+     "information": [
+      34
+     ],
+     "interpretation": [
+      85
+     ],
+     "intuition": [
+      92
+     ],
+     "is": [
+      52
+     ],
+     "it": [
+      40
+     ],
+     "items,": [
+      22
+     ],
+     "lexical": [
+      21
+     ],
+     "linguistic": [
+      84
+     ],
+     "measure": [
+      44
+     ],
+     "method": [
+      11,
+      76
+     ],
+     "method.": [
+      59
+     ],
+     "model": [
+      62,
+      81
+     ],
+     "of": [
+      4,
+      12,
+      73
+     ],
+     "often": [
+      53
+     ],
+     "on": [
+      7
+     ],
+     "overestimated": [
+      54
+     ],
+     "particular": [
+      39
+     ],
+     "practical": [
+      78
+     ],
+     "present": [
+      1
+     ],
+     "proposed": [
+      61,
+      75
+     ],
+     "purposes.": [
+      79
+     ],
+     "reference": [
+      67
+     ],
+     "relates": [
+      87
+     ],
+     "results": [
+      3
+     ],
+     "scores.": [
+      26
+     ],
+     "show": [
+      28
+     ],
+     "single": [
+      65
+     ],
+     "statistical": [
+      18,
+      49
+     ],
+     "such": [
+      23
+     ],
+     "suggests": [
+      82
+     ],
+     "systems,": [
+      51
+     ],
+     "texts;": [
+      37
+     ],
+     "tf.idf": [
+      25
+     ],
+     "that": [
+      29
+     ],
+     "the": [
+      2,
+      9,
+      56,
+      71,
+      74
+     ],
+     "this": [
+      30
+     ],
+     "to": [
+      43
+     ],
+     "translation": [
+      45,
+      94
+     ],
+     "translation,": [
+      68
+     ],
+     "us": [
+      42
+     ],
+     "usability": [
+      72
+     ],
+     "uses": [
+      63
+     ],
+     "weights": [
+      19,
+      89
+     ],
+     "which": [
+      69,
+      86
+     ],
+     "which,": [
+      47
+     ],
+     "with": [
+      17
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I130828816"
+        ],
+        "raw_affiliation_string": "University of Leeds, Leeds, UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I130828816"
+        ],
+        "raw_affiliation_string": "(University of Leeds"
+       }
+      ],
+      "author": {
+       "display_name": "Bogdan Babych",
+       "id": "https://openalex.org/A5002362963",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1872-1677"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1872-1677",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Leeds",
+        "id": "https://openalex.org/I130828816",
+        "lineage": [
+         "https://openalex.org/I130828816"
+        ],
+        "ror": "https://ror.org/024mrxd33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Leeds, Leeds, UK",
+       "(University of Leeds"
+      ],
+      "raw_author_name": "Bogdan Babych",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I130828816"
+        ],
+        "raw_affiliation_string": "University of Leeds, Leeds, UK"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I130828816"
+        ],
+        "raw_affiliation_string": "(University of Leeds"
+       }
+      ],
+      "author": {
+       "display_name": "Anthony F. Hartley",
+       "id": "https://openalex.org/A5109224013",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "GB"
+      ],
+      "institutions": [
+       {
+        "country_code": "GB",
+        "display_name": "University of Leeds",
+        "id": "https://openalex.org/I130828816",
+        "lineage": [
+         "https://openalex.org/I130828816"
+        ],
+        "ror": "https://ror.org/024mrxd33",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Leeds, Leeds, UK",
+       "(University of Leeds"
+      ],
+      "raw_author_name": "Anthony Hartley",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3115/1218955.1219034",
+    "id": "https://openalex.org/W2124763802",
+    "primary_location": {
+     "doi": "https://doi.org/10.3115/1218955.1219034",
+     "id": "doi:10.3115/1218955.1219034",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3115/1218955.1219034",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.3115/1218955.1219034",
+     "raw_source_name": "Proceedings of the 42nd Annual Meeting on Association for Computational Linguistics - ACL '04",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S4393915740",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0736-587X"
+      ],
+      "issn_l": "0736-587X",
+      "listed_in": [
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2004,
+    "title": "Extending the BLEU MT evaluation method with frequency weightings"
+   },
+   {
+    "abstract_inverted_index": {
+     "(MT)": [
+      8
+     ],
+     "Agriculture": [
+      196,
+      236
+     ],
+     "Also": [
+      116
+     ],
+     "Automatic": [
+      146
+     ],
+     "BLEU": [
+      181,
+      223,
+      239
+     ],
+     "BLEU,": [
+      275
+     ],
+     "Consequently,": [
+      44
+     ],
+     "Different": [
+      143
+     ],
+     "Domain.": [
+      197,
+      237
+     ],
+     "English": [
+      189
+     ],
+     "Evaluation": [
+      4,
+      147
+     ],
+     "For": [
+      286
+     ],
+     "Further,": [
+      198
+     ],
+     "Hindi": [
+      191
+     ],
+     "If": [
+      59
+     ],
+     "In": [
+      171
+     ],
+     "Initially,": [
+      97
+     ],
+     "M-BLEU": [
+      225
+     ],
+     "MT": [
+      98,
+      169
+     ],
+     "Machine": [
+      6,
+      77,
+      149,
+      192
+     ],
+     "The": [
+      0,
+      15,
+      227,
+      238
+     ],
+     "Therefore": [
+      132
+     ],
+     "To": [
+      270
+     ],
+     "Translation": [
+      7,
+      150
+     ],
+     "Translation(s)": [
+      193
+     ],
+     "Translation,": [
+      78
+     ],
+     "a": [
+      25,
+      53,
+      75,
+      89,
+      109,
+      279
+     ],
+     "able": [
+      72
+     ],
+     "acceptable": [
+      42
+     ],
+     "accepted": [
+      165
+     ],
+     "additional": [
+      203
+     ],
+     "after": [
+      213
+     ],
+     "against": [
+      51
+     ],
+     "algorithm": [
+      68,
+      86,
+      91,
+      95
+     ],
+     "algorithm.": [
+      285
+     ],
+     "all": [
+      290
+     ],
+     "an": [
+      31,
+      66
+     ],
+     "and": [
+      12,
+      112,
+      141,
+      183,
+      208,
+      212,
+      224,
+      247,
+      306
+     ],
+     "another": [
+      126
+     ],
+     "any": [
+      300
+     ],
+     "applicability": [
+      179
+     ],
+     "are": [
+      139,
+      233
+     ],
+     "art;": [
+      32
+     ],
+     "as": [
+      251
+     ],
+     "automatic": [
+      135
+     ],
+     "be": [
+      38,
+      57,
+      71,
+      88,
+      102
+     ],
+     "been": [
+      62,
+      152,
+      164,
+      231
+     ],
+     "beings": [
+      106
+     ],
+     "belief": [
+      81
+     ],
+     "better": [
+      90
+     ],
+     "but": [
+      27
+     ],
+     "by": [
+      104,
+      167,
+      221,
+      295
+     ],
+     "calculated": [
+      217,
+      259
+     ],
+     "can": [
+      37,
+      56
+     ],
+     "challenging": [
+      13
+     ],
+     "checked": [
+      177
+     ],
+     "comes": [
+      17
+     ],
+     "community.": [
+      170
+     ],
+     "compared": [
+      310
+     ],
+     "comparing": [
+      262
+     ],
+     "consider": [
+      243
+     ],
+     "considers": [
+      249
+     ],
+     "different": [
+      252
+     ],
+     "difficult": [
+      11
+     ],
+     "difficulty": [
+      16
+     ],
+     "does": [
+      241
+     ],
+     "done": [
+      103
+     ],
+     "down": [
+      256
+     ],
+     "drawback": [
+      273
+     ],
+     "evaluate": [
+      74
+     ],
+     "evaluated.": [
+      58
+     ],
+     "evaluation": [
+      85,
+      99,
+      117,
+      136
+     ],
+     "evaluator": [
+      124
+     ],
+     "fact": [
+      20
+     ],
+     "features": [
+      204
+     ],
+     "final": [
+      219,
+      258
+     ],
+     "first": [
+      288
+     ],
+     "fix": [
+      49
+     ],
+     "for": [
+      127,
+      145,
+      188,
+      195
+     ],
+     "forms.": [
+      43
+     ],
+     "from": [
+      18,
+      121,
+      235
+     ],
+     "has": [
+      61
+     ],
+     "have": [
+      151,
+      163,
+      176,
+      200,
+      216,
+      230,
+      277
+     ],
+     "highly": [
+      113
+     ],
+     "human": [
+      105,
+      123,
+      264,
+      304,
+      314
+     ],
+     "in": [
+      40,
+      154,
+      283,
+      299
+     ],
+     "incorporated": [
+      201,
+      278
+     ],
+     "independent": [
+      67
+     ],
+     "is": [
+      9,
+      23,
+      29,
+      46,
+      82,
+      293,
+      309
+     ],
+     "it": [
+      28,
+      60,
+      248,
+      308
+     ],
+     "its": [
+      185,
+      296
+     ],
+     "itself.": [
+      96
+     ],
+     "like": [
+      205
+     ],
+     "lowering": [
+      255
+     ],
+     "machine": [
+      268
+     ],
+     "make": [
+      65
+     ],
+     "many": [
+      41,
+      160
+     ],
+     "may": [
+      119
+     ],
+     "methods": [
+      144
+     ],
+     "metric": [
+      182,
+      240
+     ],
+     "metrics.": [
+      226
+     ],
+     "modified": [
+      186
+     ],
+     "module": [
+      282
+     ],
+     "modules": [
+      211
+     ],
+     "more": [
+      30
+     ],
+     "most": [
+      33
+     ],
+     "need": [
+      134
+     ],
+     "no": [
+      47
+     ],
+     "not": [
+      24,
+      242
+     ],
+     "objective.": [
+      142
+     ],
+     "of": [
+      2,
+      5,
+      34,
+      148,
+      158,
+      161,
+      180,
+      184,
+      274,
+      289,
+      301
+     ],
+     "one": [
+      122
+     ],
+     "our": [
+      284
+     ],
+     "out": [
+      157
+     ],
+     "overcome": [
+      271
+     ],
+     "pair.": [
+      131
+     ],
+     "parsing": [
+      210
+     ],
+     "particular": [
+      54
+     ],
+     "particularly": [
+      194
+     ],
+     "possible": [
+      63
+     ],
+     "present": [
+      298
+     ],
+     "problem": [
+      246
+     ],
+     "projected": [
+      153
+     ],
+     "proposed": [
+      173
+     ],
+     "quick": [
+      140
+     ],
+     "recent": [
+      155
+     ],
+     "reference": [
+      303,
+      313
+     ],
+     "replaced": [
+      294
+     ],
+     "replacement": [
+      207,
+      281
+     ],
+     "results": [
+      118
+     ],
+     "same": [
+      129
+     ],
+     "science": [
+      26
+     ],
+     "score": [
+      220,
+      260
+     ],
+     "sentence": [
+      130
+     ],
+     "sentences": [
+      36,
+      228
+     ],
+     "shallow": [
+      209
+     ],
+     "some": [
+      202
+     ],
+     "specific": [
+      76
+     ],
+     "standard": [
+      50
+     ],
+     "subjective": [
+      114
+     ],
+     "such": [
+      48
+     ],
+     "synonym": [
+      206,
+      245,
+      250,
+      280,
+      297
+     ],
+     "systems,": [
+      137
+     ],
+     "taken": [
+      234
+     ],
+     "task": [
+      1,
+      111
+     ],
+     "tested": [
+      232
+     ],
+     "than": [
+      92
+     ],
+     "that": [
+      21,
+      69,
+      83,
+      214
+     ],
+     "the": [
+      3,
+      19,
+      35,
+      80,
+      93,
+      128,
+      168,
+      172,
+      178,
+      218,
+      244,
+      257,
+      263,
+      267,
+      291,
+      302,
+      312
+     ],
+     "them": [
+      162
+     ],
+     "then": [
+      79,
+      307
+     ],
+     "there": [
+      45
+     ],
+     "thereby": [
+      254
+     ],
+     "this": [
+      84,
+      272
+     ],
+     "this,": [
+      287
+     ],
+     "time-consuming": [
+      110
+     ],
+     "to": [
+      64,
+      73,
+      101,
+      125,
+      190
+     ],
+     "too.": [
+      14,
+      115
+     ],
+     "translated": [
+      39
+     ],
+     "translating": [
+      94
+     ],
+     "translation": [
+      22,
+      55
+     ],
+     "translation.": [
+      315
+     ],
+     "translations": [
+      265,
+      305
+     ],
+     "translations.": [
+      269
+     ],
+     "used": [
+      100
+     ],
+     "using": [
+      222
+     ],
+     "vary": [
+      120
+     ],
+     "versions": [
+      187
+     ],
+     "very": [
+      10
+     ],
+     "was": [
+      108
+     ],
+     "we": [
+      133,
+      175,
+      199,
+      215,
+      276
+     ],
+     "which": [
+      52,
+      107,
+      138,
+      159,
+      229
+     ],
+     "while": [
+      261
+     ],
+     "will": [
+      87
+     ],
+     "willingly": [
+      166
+     ],
+     "with": [
+      266,
+      311
+     ],
+     "word": [
+      292
+     ],
+     "words": [
+      253
+     ],
+     "work,": [
+      174
+     ],
+     "would": [
+      70
+     ],
+     "years,": [
+      156
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I72769676"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Gautam Buddha University, Greater Noida, India"
+       }
+      ],
+      "author": {
+       "display_name": "Pooja Malik",
+       "id": "https://openalex.org/A5088997603",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4104-6665"
+       ],
+       "orcid": "https://orcid.org/0000-0003-4104-6665",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Gautam Buddha University",
+        "id": "https://openalex.org/I72769676",
+        "lineage": [
+         "https://openalex.org/I72769676"
+        ],
+        "ror": "https://ror.org/026cfwd52",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Gautam Buddha University, Greater Noida, India"
+      ],
+      "raw_author_name": "Pooja Malik",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I72769676"
+        ],
+        "raw_affiliation_string": "Computer Science Department, Gautam Buddha University, Greater Noida, India"
+       }
+      ],
+      "author": {
+       "display_name": "Anurag Singh Baghel",
+       "id": "https://openalex.org/A5010499324",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8053-8916"
+       ],
+       "orcid": "https://orcid.org/0000-0001-8053-8916",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Gautam Buddha University",
+        "id": "https://openalex.org/I72769676",
+        "lineage": [
+         "https://openalex.org/I72769676"
+        ],
+        "ror": "https://ror.org/026cfwd52",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Computer Science Department, Gautam Buddha University, Greater Noida, India"
+      ],
+      "raw_author_name": "Anurag Singh Baghel",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/ccaa.2016.7813740",
+    "id": "https://openalex.org/W2578135827",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/ccaa.2016.7813740",
+     "id": "doi:10.1109/ccaa.2016.7813740",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/ccaa.2016.7813740",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2016 International Conference on Computing, Communication and Automation (ICCCA)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference on Computing, Communication and Automation",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4306423450",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2016,
+    "title": "An improvement in BLEU metric for English-Hindi machine translation evaluation"
+   }
+  ]
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models Zihang Dai",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.54254/2753-8818/2026.36279",
+     "abstract": "<jats:p>Modern natural language systems rely on large language models, whose sheer size makes full fine-tuning costly in computation, graphics processing unit (GPU) memory, and storage. Low-rank adaptation (LoRA) sidesteps most of that cost. It keeps the pre-trained weights frozen and captures each task-specific change as the product of two smaller matrices, so adapting a model reduces to a low-rank decomposition. This review covers LoRA and its main variants and pays particular attention to the linear algebra behind them. It first explains why the low intrinsic dimension of fine-tuning makes low-rank updates effective, then compares the major variants: quantized LoRA (QLoRA), quantization-aware LoRA (QA-LoRA), adaptive low-rank adaptation (AdaLoRA), sparse low-rank adaptation (SoRA), and weight-decomposed low-rank adaptation (DoRA). Across published studies, these methods come close to full fine-tuning accuracy while updating well under one percent of a model's parameters in some settings. For reference, LoRA cuts the trainable parameter count of Generative Pre-trained Transformer 3 (GPT-3) by four orders of magnitude, and QLoRA brings a 65-billion-parameter model within the memory of one 48 GB card. Open problems remain in choosing the rank, comparing results across studies, limiting quantization loss, and combining multiple adapters without interference. Ultimately, an established piece of linear algebra, approximating high-dimensional objects in low-dimensional subspaces, is what keeps the adaptation of very large models affordable.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "South Forsyth High School"
+        }
+       ],
+       "family": "Wei",
+       "given": "Shicheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "Theoretical and Natural Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.1109/ijcnn69854.2026.11729517",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Normal University",
+         "place": [
+          "Chongqing, China"
+         ]
+        }
+       ],
+       "family": "Zhang",
+       "given": "Qingjun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Normal University",
+         "place": [
+          "Chongqing, China"
+         ]
+        }
+       ],
+       "family": "Ji",
+       "given": "Feng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Normal University",
+         "place": [
+          "Chongqing, China"
+         ]
+        }
+       ],
+       "family": "Ran",
+       "given": "Ruisheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2026 International Joint Conference on Neural Networks (IJCNN)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "title": [
+      "SLoRA: Shared Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-11056529/v1",
+     "abstract": "<title>Abstract</title>\n                <p>Low-Rank Adaptation (LoRA) is a widely used parameter-efficient fine-tuning method for large language models (LLMs) and vision--language models (VLMs), but standard LoRA requires a fixed rank to be chosen before training and retains every rank component at deployment. We introduce \\emph{Rank-Gated LoRA} (RG-LoRA), a structured extension that places learnable gates on the latent rank components of a LoRA adapter. Starting from a maximum rank budget, RG-LoRA assigns an importance weight to each rank-one component and permits components to be physically removed by jointly pruning the corresponding row of the down-projection and column of the up-projection. We analyze parameter and LoRA-branch computational complexity, describe compatibility with row- and column-parallel linear layers, and contrast rank gating with deterministic feature sparsification and input-channel gating. We then evaluate an $r=8$ prototype on Qwen3-VL-8B-Instruct using ChartQA, TextVQA, and DocVQA. Dense RG-LoRA reaches 81.56\\% relaxed VQA accuracy on 3,000 examples versus 81.95\\% for rank-8 QLoRA, while reducing run-peak allocated inference memory from 12.45 to 11.41\\,GB in the measured runs. Post-training top-$k$ pruning remains quality-stable on a 1,000-example validation subset: retaining five of eight ranks obtains 81.26\\%, compared with 79.90\\% for the unpruned gated adapter and 80.21\\% for rank-8 QLoRA. However, the learned gates remain near their initialization ($\\sigma(2)\\approx0.88$), so the current experiment does not demonstrate learned sparsity, and pruning at $r=8$ produces no meaningful latency or VRAM reduction. These results validate the train--prune--evaluate mechanism and motivate the decisive next experiments: explicit sparsity regularization, held-out evaluation, matched fixed-rank controls, and larger initial ranks where adapter-side compute is non-negligible.</p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "The University of Texas at Austin"
+        }
+       ],
+       "family": "Xu",
+       "given": "Qinwu",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        17
+       ]
+      ]
+     },
+     "title": [
+      "Rank-Gated and Sparse Low-Rank Adaptation for Efficient Fine-Tuning of Vision--Language Models"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5173161",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Mei",
+       "given": "Xiuying",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Shun",
+       "given": "Jianhong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Chao",
+       "given": "Kun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "title": [
+      "Efficient Fine-Tuning with Low-Rank Adaptation for Large-Scale AI Models"
+     ]
+    },
+    {
+     "DOI": "10.1016/j.neunet.2025.108095",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0008-8046-4548",
+       "affiliation": [],
+       "authenticated-orcid": false,
+       "family": "Gu",
+       "given": "Jiancheng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Yuan",
+       "given": "Jiabin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Cai",
+       "given": "Jiyuan",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhou",
+       "given": "Xianfa",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Fan",
+       "given": "Lili",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Neural Networks"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        2
+       ]
+      ]
+     },
+     "title": [
+      "La-LoRA: Parameter-efficient fine-tuning with layer-wise adaptive low-rank adaptation"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 72830
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Self-Planning Code Generation with Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Although large language models (LLMs) have demonstrated impressive ability in code generation, they are still struggling to address the complicated intent provided by humans. It is widely acknowledged that humans typically employ planning to decompose complex problems and schedule solution steps prior to implementation. To this end, we introduce planning into code generation to help the model understand complex intent and reduce the difficulty of problem-solving. This paper proposes a self-planning code generation approach with large language models, which consists of two phases, namely planning phase and implementation phase. Specifically, in the planning phase, LLM plans out concise solution steps from the intent combined with few-shot prompting. Subsequently, in the implementation phase, the model generates code step by step, guided by the preceding solution steps. We conduct extensive experiments on various code-generation benchmarks across multiple programming languages. Experimental results show that self-planning code generation achieves a relative improvement of up to 25.4% in Pass@1 compared to direct code generation, and up to 11.9% compared to Chain-of-Thought of code generation. Moreover, our self-planning approach also enhances the quality of the generated code with respect to correctness, readability, and robustness, as assessed by humans.",
+    "authors": [
+     {
+      "authorId": "2199808863",
+      "name": "Xue Jiang"
+     },
+     {
+      "authorId": "26845858",
+      "name": "Yihong Dong"
+     },
+     {
+      "authorId": "2267226182",
+      "name": "Lecheng Wang"
+     },
+     {
+      "authorId": "2291148136",
+      "name": "Zheng Fang"
+     },
+     {
+      "authorId": "2211423990",
+      "name": "Qiwei Shang"
+     },
+     {
+      "authorId": "2154591375",
+      "name": "Ge Li"
+     },
+     {
+      "authorId": "2152843753",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "2292518842",
+      "name": "Wen-Pin Jiao"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2303.06689",
+     "CorpusId": 257495755,
+     "DBLP": "journals/corr/abs-2303-06689",
+     "DOI": "10.1145/3672456"
+    },
+    "matchScore": 198.71143,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.06689, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GREEN",
+     "url": "https://arxiv.org/pdf/2303.06689"
+    },
+    "paperId": "47c3b8dd2c8a9326249ac98900b2c3fc71f46ab1",
+    "title": "Self-Planning Code Generation with Large Language Models",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023
+   }
+  ]
+ }
+}

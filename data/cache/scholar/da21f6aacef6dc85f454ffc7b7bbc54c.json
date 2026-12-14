@@ -1,0 +1,370 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Chain-of-Thought Prompting for Question Answering Jason Wei",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1109/iscait69154.2026.11477466",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "School of Software Technology, Dalian University of Technology,Dalian,China"
+        }
+       ],
+       "family": "Xu",
+       "given": "Zezhou",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "container-title": [
+      "2026 5th International Symposium on Computer Applications and Information Technology (ISCAIT)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        23
+       ]
+      ]
+     },
+     "title": [
+      "Evidence-Driven Chain-of-Thought Prompting with Multi-Dimensional Evidence Evaluation for Medical Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.32469/10355/106120",
+     "abstract": "<jats:p xml:lang=\"en\">[EMBARGOED UNTIL 08/01/2025] Large Language Models (LLMs) have shown to exhibit robust performance in multi-hop open-domain question-answering (ODQA), which is often attributed to the large number of parameters and extensive training. While smaller-scale language models (LMs) offer a more cost-effective approach for real-world applications, these LMs are often challenged with maintaining factual responses in multi-hop ODQA settings. In this thesis, we introduce a novel prompting approach viz., Chain-of-Query (CoQ), that is designed to enhance smaller-scale LMs by decomposing complex queries into context-based subqueries for robust ODQA in multi-hop settings. Our CoQ prompting approach creates an efficient pipeline that integrates with Retrieval-Augmented Generation (RAG) LMs for optimizing the retrieval process through multiple query generation, thereby adding external knowledge to the LM with small amount of context. We show how our CoQ approach can substantially boost the performance of small-scale LMs against state-of-the-art LLMs using metrics like Exact Match (EM) and F1 score, making it a valuable advancement for complex QA tasks. Lastly, we discuss some future research directions and extensions of our work to generative models and conclude by discussing some applications of our pipeline to improve open-source availability of powerful small-scale Language Models.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Akula",
+       "given": "Rithika",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Chain-of-query prompting pipeline for improving small-scale language models in multi-hop open-domain question answering"
+     ]
+    },
+    {
+     "DOI": "10.1109/cbase67452.2025.11335438",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+        }
+       ],
+       "family": "Huang",
+       "given": "Xingyi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+        }
+       ],
+       "family": "Li",
+       "given": "Ren",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+        }
+       ],
+       "family": "Yang",
+       "given": "Jianxi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Chongqing Jiaotong University,School of Information Science and Engineering,Chongqing,China"
+        }
+       ],
+       "family": "Xiao",
+       "given": "Qiao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2025 4th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        24
+       ]
+      ]
+     },
+     "title": [
+      "Positive-Negative Chain-of-Thought Prompting for Table and Text Financial Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.3390/math13142322",
+     "abstract": "<jats:p>Medical Visual Question Answering (MedVQA) lies at the intersection of computer vision, natural language processing, and clinical decision-making, aiming to generate accurate responses from medical images paired with complex inquiries. Despite recent advances in vision–language models (VLMs), their use in healthcare remains limited by a lack of interpretability and a tendency to produce direct, unexplainable outputs. This opacity undermines their reliability in medical settings, where transparency and justification are critically important. To address this limitation, we propose a zero-shot chain-of-thought prompting framework that guides VLMs to perform multi-step reasoning before arriving at an answer. By encouraging the model to break down the problem, analyze both visual and contextual cues, and construct a stepwise explanation, the approach makes the reasoning process explicit and clinically meaningful. We evaluate the framework on the PMC-VQA benchmark, which includes authentic radiological images and expert-level prompts. In a comparative analysis of three leading VLMs, Gemini 2.5 Pro achieved the highest accuracy (72.48%), followed by Claude 3.5 Sonnet (69.00%) and GPT-4o Mini (67.33%). The results demonstrate that chain-of-thought prompting significantly improves both reasoning transparency and performance in MedVQA tasks.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-1684-8211",
+       "affiliation": [
+        {
+         "name": "Department of Computer Science and Engineering, Ahsanullah University of Science and Technology, Dhaka 1208, Bangladesh"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Faria",
+       "given": "Fatema Tuj Johora",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0029-0859",
+       "affiliation": [
+        {
+         "name": "School of Computing, Gachon University, Seongnam 13120, Republic of Korea"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Baniata",
+       "given": "Laith H.",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7676-9869",
+       "affiliation": [
+        {
+         "name": "School of Computing, Gachon University, Seongnam 13120, Republic of Korea"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Choi",
+       "given": "Ahyoung",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0281-1726",
+       "affiliation": [
+        {
+         "name": "School of Computing, Gachon University, Seongnam 13120, Republic of Korea"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Kang",
+       "given": "Sangwoo",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Mathematics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        21
+       ]
+      ]
+     },
+     "title": [
+      "Analyzing Diagnostic Reasoning of Vision–Language Models via Zero-Shot Chain-of-Thought Prompting in Medical Visual Question Answering"
+     ]
+    },
+    {
+     "DOI": "10.24963/ijcai.2024/734",
+     "abstract": "<jats:p>Large language models (LLMs) encounter challenges such as hallucination and factual errors in knowledge-intensive tasks. One the one hand, LLMs sometimes struggle to generate reliable answers based on the black-box parametric knowledge, due to the lack of responsible knowledge. Moreover, fragmented knowledge facts extracted by knowledge retrievers fail to provide explicit and coherent reasoning paths for improving LLM reasoning. To address these challenges, we propose KG-CoT, a novel knowledge-augmented paradigm that leverages a small-scale step-by-step graph reasoning model to reason over knowledge graphs (KGs) and utilizes a reasoning path generation method to generate chains of reasoning with high confidence for large-scale LLMs. Extensive experiments demonstrate that our KG-CoT significantly improves the performance of LLMs on knowledge-intensive question answering tasks, such as  multi-hop, single-hop, and open-domain question answering benchmarks, without fine-tuning LLMs. KG-CoT outperforms the CoT prompting as well as prior retrieval-augmented and knowledge base question answering baselines. Moreover, KG-CoT can reduce the number of API calls and cost and generalize to various LLM backbones in a lightweight plug-and-play manner.</jats:p>",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "Natural Language Processing and Knowledge Graph Lab, School of Computer Science and Technology, Huazhong University of Science and Technology, Wuhan, China"
+        }
+       ],
+       "family": "Zhao",
+       "given": "Ruilin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Natural Language Processing and Knowledge Graph Lab, School of Computer Science and Technology, Huazhong University of Science and Technology, Wuhan, China"
+        }
+       ],
+       "family": "Zhao",
+       "given": "Feng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Natural Language Processing and Knowledge Graph Lab, School of Computer Science and Technology, Huazhong University of Science and Technology, Wuhan, China"
+        }
+       ],
+       "family": "Wang",
+       "given": "Long",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Data Science and Machine Intelligence Lab, University of Technology Sydney, Sydney, Australia"
+        }
+       ],
+       "family": "Wang",
+       "given": "Xianzhi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "Data Science and Machine Intelligence Lab, University of Technology Sydney, Sydney, Australia"
+        },
+        {
+         "name": "The Education University of Hong Kong, Hong Kong, China"
+        }
+       ],
+       "family": "Xu",
+       "given": "Guandong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the Thirty-ThirdInternational Joint Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        8
+       ]
+      ]
+     },
+     "title": [
+      "KG-CoT: Chain-of-Thought Prompting of Large Language Models over Knowledge Graphs for Knowledge-Aware Question Answering"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 1453095
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

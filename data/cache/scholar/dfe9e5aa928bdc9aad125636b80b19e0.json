@@ -1,0 +1,54 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "Uncertainty-Driven Knowledge Distillation for Language Model Compression"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Despite the remarkable performance on various Natural Language Processing (NLP) tasks, the parametric complexity of pretrained language models has remained a major obstacle due to limited computational resources in many practical applications. Techniques such as knowledge distillation, network pruning, and quantization have been developed for language model compression. However, it has remained challenging to achieve an optimal tradeoff between model size and inference accuracy. To address this issue, we propose a novel and efficient uncertainty-driven knowledge distillation compression method for transformer-based pretrained language models. Specifically, we design a method of parameter retention and feedforward network parameter distillation to compress N-stacked transformer modules into one module in the fine-tuning stage. A key innovation of our approach is to add the uncertainty estimation module (UEM) into the student network such that it can guide the student network's feature reconstruction in the latent space (similar to the teacher's). Across multiple datasets in the natural language inference tasks of GLUE, we have achieved more than 95% accuracy of the original BERT, while only using about 50% of the parameters.",
+    "authors": [
+     {
+      "authorId": "1896366",
+      "name": "Tian-Yu Huang"
+     },
+     {
+      "authorId": "2872774",
+      "name": "W. Dong"
+     },
+     {
+      "authorId": "152345872",
+      "name": "Fang-Fang Wu"
+     },
+     {
+      "authorId": "2153897993",
+      "name": "Xin Li"
+     },
+     {
+      "authorId": "143713952",
+      "name": "Guang-Ming Shi"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 259266731,
+     "DBLP": "journals/taslp/HuangDWLS23",
+     "DOI": "10.1109/TASLP.2023.3289303"
+    },
+    "matchScore": 220.9061,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TASLP.2023.3289303?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TASLP.2023.3289303, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "84f05c0749c9ac6670267fe879268b4b1a58e1ed",
+    "title": "Uncertainty-Driven Knowledge Distillation for Language Model Compression",
+    "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+    "year": 2023
+   }
+  ]
+ }
+}

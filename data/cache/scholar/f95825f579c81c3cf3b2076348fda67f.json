@@ -1,0 +1,59 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "CodeTree: Agent-guided Tree Search for Code Generation with Large Language Models"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Pre-trained on massive amounts of code and text data, large language models (LLMs) have demonstrated remarkable achievements in performing code generation tasks. With additional execution-based feedback, these models can act as agents with capabilities to self-refine and improve generated code autonomously. However, on challenging coding tasks with extremely large search space, current agentic approaches still struggle with multi-stage planning, generating, and debugging. To address this problem, we propose CodeTree, a framework for LLM agents to efficiently explore the search space in different stages of the code generation process. Specifically, we adopted a unified tree structure to explicitly explore different coding strategies, generate corresponding coding solutions, and subsequently refine the solutions. In each stage, critical decision-making (ranking, termination, expanding) of the exploration process is guided by both the environmental execution-based feedback and LLM-agent-generated feedback. We comprehensively evaluated CodeTree on 7 code generation benchmarks and demonstrated the significant performance gains of CodeTree against strong baselines. Using GPT-4o as the base model, we consistently achieved top results of 95.1 on HumanEval, 98.7 on MBPP, and 43.0 on CodeContests. On the challenging SWEBench benchmark, our approach led to significant performance gains.",
+    "authors": [
+     {
+      "authorId": "2296717189",
+      "name": "Jie-Rui Li"
+     },
+     {
+      "authorId": "2258548905",
+      "name": "Hung Le"
+     },
+     {
+      "authorId": "2118860628",
+      "name": "Ying-Bo Zhou"
+     },
+     {
+      "authorId": "2256976968",
+      "name": "Cai-Ming Xiong"
+     },
+     {
+      "authorId": "1702137",
+      "name": "S. Savarese"
+     },
+     {
+      "authorId": "36187119",
+      "name": "Doyen Sahoo"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2411.04329",
+     "CorpusId": 273877667,
+     "DBLP": "journals/corr/abs-2411-04329",
+     "DOI": "10.48550/arXiv.2411.04329"
+    },
+    "matchScore": 247.73854,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.04329, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "c668db954a6c9cdcc36f3eb612694ac169a68b15",
+    "title": "CodeTree: Agent-guided Tree Search for Code Generation with Large Language Models",
+    "venue": "North American Chapter of the Association for Computational Linguistics",
+    "year": 2024
+   }
+  ]
+ }
+}

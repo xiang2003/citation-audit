@@ -1,0 +1,82 @@
+{
+  "backend": "ollama",
+  "candidate_keys": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "condition": "retrieval",
+  "gen_id": "qwen2.5-7b/retrieval/t06",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 307,
+    "model": "qwen2.5:7b",
+    "prompt_eval_count": 3736
+  },
+  "model": "qwen2.5-7b",
+  "model_id": "qwen2.5:7b",
+  "parsed": {
+    "references": {
+      "R3": {
+        "authors": [
+          "Tom Kocmi",
+          "Christian Federmann",
+          "Roman Grundkiewicz",
+          "Marcin Junczys-Dowmunt",
+          "Hitokazu Matsushita",
+          "Arul Menezes"
+        ],
+        "key": "R3",
+        "title": "To Ship or Not to Ship: An Extensive Evaluation of Automatic Metrics for Machine Translation",
+        "venue": "arXiv",
+        "year": 2021
+      },
+      "R8": {
+        "authors": [
+          "Christoph Leiter",
+          "Piyawat Lertvittayakumjorn",
+          "Marina Fomicheva",
+          "Zhao, Wei",
+          "Yang Gao",
+          "Steffen Eger"
+        ],
+        "key": "R8",
+        "title": "Towards Explainable Evaluation Metrics for Machine Translation",
+        "venue": "arXiv",
+        "year": 2023
+      }
+    },
+    "sentences": [
+      {
+        "cites": [
+          "R3",
+          "R8"
+        ],
+        "text": "Several studies have evaluated the reliability of automatic metrics for machine translation [R3, R8]. For instance, [R3] conducted an extensive evaluation of automatic metrics against human judgments, finding that while metrics like BLEU are widely used, they may not always correlate well with human assessments. [R8] argues that the lack of transparency in modern learned metrics, such as COMET, poses a challenge for their acceptance and use in practice."
+      }
+    ]
+  },
+  "problems": [],
+  "prompt_sha256": "cf5f4c9935b1d66636b25f3e14c993db40ad0db530cc1b7e2c014ff128d8f5cd",
+  "raw": "{\n  \"sentences\": [\n    {\"text\": \"Several studies have evaluated the reliability of automatic metrics for machine translation [R3, R8]. For instance, [R3] conducted an extensive evaluation of automatic metrics against human judgments, finding that while metrics like BLEU are widely used, they may not always correlate well with human assessments. [R8] argues that the lack of transparency in modern learned metrics, such as COMET, poses a challenge for their acceptance and use in practice.\", \"cites\": [\"R3\", \"R8\"]}\n  ],\n  \"references\": [\n    {\"key\": \"R3\", \"title\": \"To Ship or Not to Ship: An Extensive Evaluation of Automatic Metrics for Machine Translation\", \"authors\": [\"Tom Kocmi\", \"Christian Federmann\", \"Roman Grundkiewicz\", \"Marcin Junczys-Dowmunt\", \"Hitokazu Matsushita\", \"Arul Menezes\"], \"year\": 2021, \"venue\": \"arXiv\"},\n    {\"key\": \"R8\", \"title\": \"Towards Explainable Evaluation Metrics for Machine Translation\", \"authors\": [\"Christoph Leiter\", \"Piyawat Lertvittayakumjorn\", \"Marina Fomicheva\", \"Zhao, Wei\", \"Yang Gao\", \"Steffen Eger\"], \"year\": 2023, \"venue\": \"arXiv\"}\n  ]\n}",
+  "repaired": false,
+  "topic": "evaluation of machine translation with learned metrics",
+  "topic_id": "t06"
+}

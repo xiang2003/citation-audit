@@ -1,0 +1,3004 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 32490,
+   "db_response_time_ms": 288,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models&per_page=5",
+    "x_new_oql": "get works with (Low-Rank Adaptation with Layer-wise Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(ALoRA)": [
+      75
+     ],
+     "(LoRA)": [
+      20
+     ],
+     "(PEFT)": [
+      2
+     ],
+     "AB-LoRA,": [
+      94,
+      109
+     ],
+     "ALoRA": [
+      146
+     ],
+     "First,": [
+      88
+     ],
+     "However,": [
+      31
+     ],
+     "LoRA": [
+      65,
+      104,
+      117,
+      123
+     ],
+     "Low-rank": [
+      18
+     ],
+     "Parameter-efficient": [
+      0
+     ],
+     "Recognizing": [
+      51
+     ],
+     "Second,": [
+      106
+     ],
+     "Transformer": [
+      127
+     ],
+     "We": [
+      132
+     ],
+     "a": [
+      26,
+      36,
+      91
+     ],
+     "abundant": [
+      113
+     ],
+     "adaptation": [
+      19,
+      74,
+      86
+     ],
+     "adaptation,": [
+      59
+     ],
+     "adjustments": [
+      79
+     ],
+     "allocate": [
+      120
+     ],
+     "allocating": [
+      72
+     ],
+     "an": [
+      67
+     ],
+     "and": [
+      9,
+      28,
+      114,
+      119,
+      139
+     ],
+     "approach": [
+      69
+     ],
+     "as": [
+      25
+     ],
+     "baselines": [
+      152
+     ],
+     "be": [
+      43
+     ],
+     "budgets": [
+      124
+     ],
+     "by": [
+      108
+     ],
+     "call": [
+      71
+     ],
+     "can": [
+      96,
+      148
+     ],
+     "commendable": [
+      23
+     ],
+     "comparable": [
+      154
+     ],
+     "conducted": [
+      134
+     ],
+     "demonstrate": [
+      143
+     ],
+     "demonstrated": [
+      22
+     ],
+     "downstream": [
+      49,
+      57
+     ],
+     "during": [
+      84
+     ],
+     "dynamic": [
+      78
+     ],
+     "each": [
+      103
+     ],
+     "effectively": [
+      97
+     ],
+     "effectiveness": [
+      8
+     ],
+     "efficiency": [
+      10
+     ],
+     "enables": [
+      77
+     ],
+     "era": [
+      13
+     ],
+     "estimate": [
+      98
+     ],
+     "experimental": [
+      141
+     ],
+     "experiments": [
+      135
+     ],
+     "extend": [
+      61
+     ],
+     "fine-tuning": [
+      1
+     ],
+     "fixed": [
+      37
+     ],
+     "flexible": [
+      56
+     ],
+     "for": [
+      6,
+      47,
+      54
+     ],
+     "gradually": [
+      111
+     ],
+     "guided": [
+      107
+     ],
+     "has": [
+      21
+     ],
+     "have": [
+      133
+     ],
+     "higher": [
+      130
+     ],
+     "ideal": [
+      45
+     ],
+     "impacting": [
+      116
+     ],
+     "implemented": [
+      34
+     ],
+     "importance": [
+      100
+     ],
+     "important": [
+      126
+     ],
+     "in": [
+      11
+     ],
+     "innovative": [
+      68
+     ],
+     "intrinsic": [
+      38,
+      82
+     ],
+     "is": [
+      3,
+      33
+     ],
+     "it": [
+      32
+     ],
+     "its": [
+      7
+     ],
+     "language": [
+      16
+     ],
+     "large": [
+      15
+     ],
+     "low-rank": [
+      73
+     ],
+     "method": [
+      147
+     ],
+     "method,": [
+      93
+     ],
+     "method.": [
+      30
+     ],
+     "methodology": [
+      63
+     ],
+     "might": [
+      41
+     ],
+     "models.": [
+      17
+     ],
+     "modules": [
+      128
+     ],
+     "more": [
+      55
+     ],
+     "need": [
+      53
+     ],
+     "needing": [
+      129
+     ],
+     "negatively": [
+      115
+     ],
+     "not": [
+      42
+     ],
+     "novel": [
+      92
+     ],
+     "of": [
+      14,
+      64,
+      102
+     ],
+     "on": [
+      136
+     ],
+     "our": [
+      145
+     ],
+     "outperform": [
+      149
+     ],
+     "parameters.": [
+      156
+     ],
+     "performance": [
+      24
+     ],
+     "popular": [
+      27
+     ],
+     "process.": [
+      87
+     ],
+     "propose": [
+      90
+     ],
+     "prune": [
+      112
+     ],
+     "pruned": [
+      122
+     ],
+     "rank": [
+      39,
+      83
+     ],
+     "rank.": [
+      105
+     ],
+     "ranks": [
+      118
+     ],
+     "ranks.": [
+      131
+     ],
+     "recent": [
+      151
+     ],
+     "representative": [
+      29
+     ],
+     "results": [
+      142
+     ],
+     "score": [
+      101
+     ],
+     "setting": [
+      46
+     ],
+     "studied": [
+      5
+     ],
+     "task": [
+      58
+     ],
+     "tasks,": [
+      138
+     ],
+     "tasks.": [
+      50
+     ],
+     "that": [
+      40,
+      76,
+      95,
+      144
+     ],
+     "the": [
+      12,
+      44,
+      48,
+      52,
+      62,
+      81,
+      85,
+      99,
+      121,
+      140,
+      150
+     ],
+     "to": [
+      66,
+      80,
+      125
+     ],
+     "tunable": [
+      155
+     ],
+     "various": [
+      137
+     ],
+     "we": [
+      60,
+      70,
+      89,
+      110
+     ],
+     "widely": [
+      4
+     ],
+     "with": [
+      35,
+      153
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I887968799"
+        ],
+        "raw_affiliation_string": "RWTH Aachen University , Aachen , Germany"
+       }
+      ],
+      "author": {
+       "display_name": "Zhaojia Liu",
+       "id": "https://openalex.org/A5113153288",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-9531-118X"
+       ],
+       "orcid": "https://orcid.org/0009-0005-9531-118X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "DE"
+      ],
+      "institutions": [
+       {
+        "country_code": "DE",
+        "display_name": "RWTH Aachen University",
+        "id": "https://openalex.org/I887968799",
+        "lineage": [
+         "https://openalex.org/I887968799"
+        ],
+        "ror": "https://ror.org/04xfq0f34",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "RWTH Aachen University , Aachen , Germany"
+      ],
+      "raw_author_name": "Zequan Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I205274468"
+        ],
+        "raw_affiliation_string": "Trinity College Dublin , Dublin , Ireland"
+       }
+      ],
+      "author": {
+       "display_name": "Jiawen Lyn",
+       "id": "https://openalex.org/A5005620853",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2119-4468"
+       ],
+       "orcid": "https://orcid.org/0000-0003-2119-4468",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "IE"
+      ],
+      "institutions": [
+       {
+        "country_code": "IE",
+        "display_name": "Trinity College Dublin",
+        "id": "https://openalex.org/I205274468",
+        "lineage": [
+         "https://openalex.org/I205274468"
+        ],
+        "ror": "https://ror.org/02tyrky19",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Trinity College Dublin , Dublin , Ireland"
+      ],
+      "raw_author_name": "Jiawen Lyn",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I66867065"
+        ],
+        "raw_affiliation_string": "East China Normal University , Shanghai , China"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Zhu",
+       "id": "https://openalex.org/A5100506810",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-1028-5110"
+       ],
+       "orcid": "https://orcid.org/0009-0002-1028-5110",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "East China Normal University",
+        "id": "https://openalex.org/I66867065",
+        "lineage": [
+         "https://openalex.org/I66867065"
+        ],
+        "ror": "https://ror.org/02n96ep67",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "East China Normal University , Shanghai , China"
+      ],
+      "raw_author_name": "Wei Zhu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Niuxin Network Technology Co. , Ltd"
+       }
+      ],
+      "author": {
+       "display_name": "Xing Tian",
+       "id": "https://openalex.org/A5112624834",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Niuxin Network Technology Co. , Ltd"
+      ],
+      "raw_author_name": "Xing Tian",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.naacl-long.35",
+    "id": "https://openalex.org/W4401042811",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.naacl-long.35",
+     "id": "doi:10.18653/v1/2024.naacl-long.35",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2024.naacl-long.35",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.naacl-long.35.pdf",
+     "raw_source_name": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4363608774",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "ALoRA: Allocating Low-Rank Adaptation for Fine-tuning Large Language Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LoRA)": [
+      2
+     ],
+     "(MOE)": [
+      6
+     ],
+     "(MiLoRA),": [
+      50
+     ],
+     "(PEFT)": [
+      13
+     ],
+     "Adaptation": [
+      49
+     ],
+     "Additionally,": [
+      130
+     ],
+     "Extensive": [
+      100
+     ],
+     "However,": [
+      15
+     ],
+     "LLM": [
+      114
+     ],
+     "LoRA": [
+      26,
+      55,
+      62,
+      67
+     ],
+     "LoRA-based": [
+      141
+     ],
+     "Low-Rank": [
+      48
+     ],
+     "Low-rank": [
+      0
+     ],
+     "MOE": [
+      29
+     ],
+     "MOE-style": [
+      61
+     ],
+     "MiLoRA": [
+      57,
+      119,
+      131
+     ],
+     "Mixture": [
+      46
+     ],
+     "PEFT": [
+      123
+     ],
+     "This": [
+      78
+     ],
+     "To": [
+      40
+     ],
+     "Transformer": [
+      38
+     ],
+     "a": [
+      51,
+      74
+     ],
+     "adaptation": [
+      1
+     ],
+     "added": [
+      31
+     ],
+     "address": [
+      41
+     ],
+     "an": [
+      70
+     ],
+     "analysis": [
+      103
+     ],
+     "and": [
+      3,
+      28,
+      53,
+      72,
+      91,
+      102,
+      111
+     ],
+     "are": [
+      8
+     ],
+     "as": [
+      69
+     ],
+     "baselines": [
+      124
+     ],
+     "before": [
+      85
+     ],
+     "benchmarks": [
+      116
+     ],
+     "budgets.": [
+      129
+     ],
+     "by": [
+      64
+     ],
+     "calculates": [
+      80
+     ],
+     "commonsense": [
+      105
+     ],
+     "comparable": [
+      126
+     ],
+     "compared": [
+      138
+     ],
+     "considering": [
+      65
+     ],
+     "consistently": [
+      120
+     ],
+     "demonstrate": [
+      117
+     ],
+     "differs": [
+      58
+     ],
+     "due": [
+      23
+     ],
+     "each": [
+      66
+     ],
+     "effective": [
+      10
+     ],
+     "efficient": [
+      54
+     ],
+     "employing": [
+      73
+     ],
+     "evaluation": [
+      115
+     ],
+     "experiments": [
+      101
+     ],
+     "expert": [
+      71,
+      81
+     ],
+     "fine-tuning": [
+      12
+     ],
+     "first": [
+      88
+     ],
+     "for": [
+      95
+     ],
+     "from": [
+      59
+     ],
+     "generating": [
+      86
+     ],
+     "highly": [
+      9
+     ],
+     "in": [
+      20,
+      36,
+      135
+     ],
+     "introduce": [
+      17
+     ],
+     "issue,": [
+      43
+     ],
+     "its": [
+      4
+     ],
+     "latency": [
+      19,
+      134
+     ],
+     "latency.": [
+      99
+     ],
+     "layer.": [
+      39
+     ],
+     "linear": [
+      34
+     ],
+     "math": [
+      108
+     ],
+     "mechanism": [
+      79
+     ],
+     "mechanism.": [
+      77
+     ],
+     "methods": [
+      63
+     ],
+     "methods.": [
+      14,
+      142
+     ],
+     "mixture-of-experts": [
+      5
+     ],
+     "module": [
+      68
+     ],
+     "modules": [
+      27,
+      35
+     ],
+     "multi-tenant": [
+      21,
+      136
+     ],
+     "multiple": [
+      33
+     ],
+     "new": [
+      89
+     ],
+     "novel": [
+      52
+     ],
+     "of": [
+      47
+     ],
+     "on": [
+      104
+     ],
+     "once": [
+      84
+     ],
+     "outperforms": [
+      121
+     ],
+     "parameter": [
+      128
+     ],
+     "parameter-efficient": [
+      11
+     ],
+     "previous": [
+      60,
+      140
+     ],
+     "prompt-aware": [
+      75
+     ],
+     "propose": [
+      45
+     ],
+     "reasoning": [
+      106,
+      109
+     ],
+     "reduces": [
+      133
+     ],
+     "reducing": [
+      98
+     ],
+     "results": [
+      83,
+      94
+     ],
+     "reuses": [
+      92
+     ],
+     "routers": [
+      30
+     ],
+     "routing": [
+      76,
+      82
+     ],
+     "settings": [
+      22,
+      137
+     ],
+     "significant": [
+      18
+     ],
+     "significantly": [
+      132
+     ],
+     "strong": [
+      122
+     ],
+     "subsequent": [
+      96
+     ],
+     "tasks,": [
+      107,
+      110
+     ],
+     "that": [
+      118
+     ],
+     "the": [
+      25,
+      37,
+      87
+     ],
+     "these": [
+      93
+     ],
+     "they": [
+      16
+     ],
+     "this": [
+      42
+     ],
+     "to": [
+      24,
+      32,
+      139
+     ],
+     "token": [
+      90
+     ],
+     "tokens,": [
+      97
+     ],
+     "tunable": [
+      127
+     ],
+     "used": [
+      113
+     ],
+     "variant.": [
+      56
+     ],
+     "variants": [
+      7
+     ],
+     "we": [
+      44
+     ],
+     "widely": [
+      112
+     ],
+     "with": [
+      125
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4401726934"
+        ],
+        "raw_affiliation_string": "iFLYTEK Co. , Ltd , China"
+       }
+      ],
+      "author": {
+       "display_name": "J. Zhang",
+       "id": "https://openalex.org/A5045079244",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "IFlyTek (China)",
+        "id": "https://openalex.org/I4401726934",
+        "lineage": [
+         "https://openalex.org/I4401726934"
+        ],
+        "ror": "https://ror.org/009pwww24",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "iFLYTEK Co. , Ltd , China"
+      ],
+      "raw_author_name": "Jingfan Zhang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I79576946"
+        ],
+        "raw_affiliation_string": "University of Pennsylvania , USA ,"
+       }
+      ],
+      "author": {
+       "display_name": "Yiyi Zhao",
+       "id": "https://openalex.org/A5100785185",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8766-1383"
+       ],
+       "orcid": "https://orcid.org/0000-0002-8766-1383",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Pennsylvania",
+        "id": "https://openalex.org/I79576946",
+        "lineage": [
+         "https://openalex.org/I79576946"
+        ],
+        "ror": "https://ror.org/00b30xv10",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Pennsylvania , USA ,"
+      ],
+      "raw_author_name": "Yi Zhao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156165"
+        ],
+        "raw_affiliation_string": "Lenovo Connect Co. , Ltd , China"
+       }
+      ],
+      "author": {
+       "display_name": "Dan Chen",
+       "id": "https://openalex.org/A5115597425",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "Lenovo (China)",
+        "id": "https://openalex.org/I4210156165",
+        "lineage": [
+         "https://openalex.org/I4210156165"
+        ],
+        "ror": "https://ror.org/04srd9d93",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Lenovo Connect Co. , Ltd , China"
+      ],
+      "raw_author_name": "Dan Chen",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "Niuxin Network Technology Co. , Ltd , China"
+       }
+      ],
+      "author": {
+       "display_name": "Xing Tian",
+       "id": "https://openalex.org/A5112624834",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Niuxin Network Technology Co. , Ltd , China"
+      ],
+      "raw_author_name": "Xing Tian",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I66867065"
+        ],
+        "raw_affiliation_string": "East China Normal University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Huanran Zheng",
+       "id": "https://openalex.org/A5100587112",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "East China Normal University",
+        "id": "https://openalex.org/I66867065",
+        "lineage": [
+         "https://openalex.org/I66867065"
+        ],
+        "ror": "https://ror.org/02n96ep67",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "East China Normal University , China"
+      ],
+      "raw_author_name": "Huanran Zheng",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I66867065"
+        ],
+        "raw_affiliation_string": "East China Normal University , China"
+       }
+      ],
+      "author": {
+       "display_name": "Wei Zhu",
+       "id": "https://openalex.org/A5100506810",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-1028-5110"
+       ],
+       "orcid": "https://orcid.org/0009-0002-1028-5110",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "CN"
+      ],
+      "institutions": [
+       {
+        "country_code": "CN",
+        "display_name": "East China Normal University",
+        "id": "https://openalex.org/I66867065",
+        "lineage": [
+         "https://openalex.org/I66867065"
+        ],
+        "ror": "https://ror.org/02n96ep67",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "East China Normal University , China"
+      ],
+      "raw_author_name": "Wei Zhu",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.994",
+    "id": "https://openalex.org/W4404781224",
+    "primary_location": {
+     "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.994",
+     "id": "doi:10.18653/v1/2024.findings-emnlp.994",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2024.findings-emnlp.994",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://aclanthology.org/2024.findings-emnlp.994.pdf",
+     "raw_source_name": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "host_organization_name": "Association for Computational Linguistics",
+      "id": "https://openalex.org/S7407096085",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "MiLoRA: Efficient Mixture of Low-Rank Adaptation for Large Language Models Fine-tuning"
+   },
+   {
+    "abstract_inverted_index": {
+     "(LLMs)": [
+      76
+     ],
+     "(LoRA)": [
+      96
+     ],
+     "(NLP).": [
+      86
+     ],
+     "(PEFT)": [
+      102
+     ],
+     "AI": [
+      163,
+      188
+     ],
+     "Adaptation": [
+      95
+     ],
+     "Artificial": [
+      48
+     ],
+     "By": [
+      107
+     ],
+     "Convolutional": [
+      28
+     ],
+     "Efficient": [
+      99
+     ],
+     "Fine": [
+      100
+     ],
+     "LLM's": [
+      179
+     ],
+     "Language": [
+      74,
+      84
+     ],
+     "Large": [
+      73
+     ],
+     "LoRA": [
+      117,
+      129,
+      146
+     ],
+     "LoRA's": [
+      175
+     ],
+     "Low-Rank": [
+      94
+     ],
+     "Models": [
+      75
+     ],
+     "Natural": [
+      83
+     ],
+     "Networks": [
+      26
+     ],
+     "Networks,": [
+      30
+     ],
+     "Neural": [
+      25,
+      29
+     ],
+     "Our": [
+      142,
+      172
+     ],
+     "Parameter": [
+      98
+     ],
+     "Processing": [
+      85
+     ],
+     "Recurrent": [
+      24
+     ],
+     "This": [
+      87
+     ],
+     "Transformer": [
+      0
+     ],
+     "Tuning": [
+      101
+     ],
+     "Unlike": [
+      20
+     ],
+     "We": [
+      127
+     ],
+     "a": [
+      131
+     ],
+     "accessible": [
+      166
+     ],
+     "accuracy": [
+      151
+     ],
+     "advanced": [
+      162
+     ],
+     "advancements.": [
+      189
+     ],
+     "also": [
+      156
+     ],
+     "an": [
+      37,
+      52
+     ],
+     "analysis": [
+      92
+     ],
+     "and": [
+      27,
+      44,
+      70,
+      123,
+      186
+     ],
+     "as": [
+      79
+     ],
+     "becoming": [
+      51
+     ],
+     "but": [
+      155
+     ],
+     "computational": [
+      125,
+      159
+     ],
+     "computers,": [
+      69
+     ],
+     "data": [
+      134
+     ],
+     "decomposition": [
+      110
+     ],
+     "dependencies": [
+      17
+     ],
+     "effectively": [
+      35
+     ],
+     "efficiency": [
+      122
+     ],
+     "efficiency,": [
+      160
+     ],
+     "efficient": [
+      13,
+      185
+     ],
+     "efficiently": [
+      59
+     ],
+     "emerged": [
+      78
+     ],
+     "enabling": [
+      12
+     ],
+     "encoder-decoder": [
+      38
+     ],
+     "enhance": [
+      120
+     ],
+     "essential": [
+      53
+     ],
+     "evaluated": [
+      128
+     ],
+     "excelling": [
+      65
+     ],
+     "explores": [
+      89
+     ],
+     "feedforward": [
+      46
+     ],
+     "findings": [
+      143
+     ],
+     "fine-tuning": [
+      121
+     ],
+     "for": [
+      104,
+      183
+     ],
+     "fundamentally": [
+      3
+     ],
+     "handling": [
+      14
+     ],
+     "has": [
+      2
+     ],
+     "have": [
+      77
+     ],
+     "high": [
+      150
+     ],
+     "highlights": [
+      174
+     ],
+     "humans": [
+      61
+     ],
+     "humans,": [
+      68
+     ],
+     "improves": [
+      158
+     ],
+     "in": [
+      18,
+      66,
+      82,
+      152
+     ],
+     "inclusive": [
+      187
+     ],
+     "incorporates": [
+      41
+     ],
+     "incorporating": [
+      108
+     ],
+     "intelligence": [
+      49
+     ],
+     "into": [
+      111
+     ],
+     "is": [
+      50,
+      118
+     ],
+     "its": [
+      9
+     ],
+     "key": [
+      80
+     ],
+     "language": [
+      6
+     ],
+     "languages.": [
+      72
+     ],
+     "layers,": [
+      113
+     ],
+     "like": [
+      23
+     ],
+     "limited": [
+      170
+     ],
+     "long-range": [
+      16
+     ],
+     "low-rank": [
+      109
+     ],
+     "machines,": [
+      64
+     ],
+     "maintains": [
+      149
+     ],
+     "making": [
+      161
+     ],
+     "measure": [
+      140
+     ],
+     "mechanism,": [
+      11
+     ],
+     "metrics": [
+      138
+     ],
+     "model": [
+      1,
+      112
+     ],
+     "models": [
+      22
+     ],
+     "models.": [
+      106
+     ],
+     "more": [
+      34,
+      58,
+      165,
+      184
+     ],
+     "multi-head": [
+      42
+     ],
+     "natural": [
+      5
+     ],
+     "networks.": [
+      47
+     ],
+     "not": [
+      147
+     ],
+     "objective": [
+      115
+     ],
+     "of": [
+      15,
+      93,
+      116
+     ],
+     "on": [
+      130
+     ],
+     "only": [
+      148
+     ],
+     "optimize": [
+      178
+     ],
+     "or": [
+      62
+     ],
+     "paper": [
+      88
+     ],
+     "part": [
+      54
+     ],
+     "paving": [
+      180
+     ],
+     "perform": [
+      56
+     ],
+     "performance.": [
+      141
+     ],
+     "position-wise": [
+      45
+     ],
+     "potential": [
+      176
+     ],
+     "process": [
+      32
+     ],
+     "processing": [
+      7
+     ],
+     "programming": [
+      71
+     ],
+     "rank": [
+      91
+     ],
+     "reduce": [
+      124
+     ],
+     "requirements.": [
+      126
+     ],
+     "research": [
+      164
+     ],
+     "resources.": [
+      171
+     ],
+     "reveal": [
+      144
+     ],
+     "self-attention": [
+      10,
+      43
+     ],
+     "sequences": [
+      33
+     ],
+     "set": [
+      135
+     ],
+     "significantly": [
+      157
+     ],
+     "structure": [
+      39
+     ],
+     "study": [
+      173
+     ],
+     "summarization": [
+      133,
+      153
+     ],
+     "tasks": [
+      57,
+      154
+     ],
+     "techniques": [
+      103
+     ],
+     "text": [
+      132
+     ],
+     "text.": [
+      19
+     ],
+     "than": [
+      60
+     ],
+     "that": [
+      40,
+      145
+     ],
+     "the": [
+      90,
+      114,
+      181
+     ],
+     "those": [
+      168
+     ],
+     "through": [
+      36
+     ],
+     "to": [
+      55,
+      119,
+      139,
+      167,
+      177
+     ],
+     "tools": [
+      81
+     ],
+     "traditional": [
+      21,
+      63
+     ],
+     "transformed": [
+      4
+     ],
+     "transformer": [
+      105
+     ],
+     "transformers": [
+      31
+     ],
+     "understanding": [
+      67
+     ],
+     "using": [
+      97,
+      136
+     ],
+     "various": [
+      137
+     ],
+     "way": [
+      182
+     ],
+     "with": [
+      8,
+      169
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I82571370"
+        ],
+        "raw_affiliation_string": "GLA University,Department of Electronics and Communication Engineering,Mathura,UP"
+       }
+      ],
+      "author": {
+       "display_name": "Manish Kalra",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "GLA University",
+        "id": "https://openalex.org/I82571370",
+        "lineage": [
+         "https://openalex.org/I82571370"
+        ],
+        "ror": "https://ror.org/05fnxgv12",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "GLA University,Department of Electronics and Communication Engineering,Mathura,UP"
+      ],
+      "raw_author_name": "Manish Kalra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I70971781"
+        ],
+        "raw_affiliation_string": "Dr. B R Ambedkar National Institute of Technology,Jalandhar,India"
+       }
+      ],
+      "author": {
+       "display_name": "Vasuda Sharma",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Dr. B. R. Ambedkar National Institute of Technology Jalandhar",
+        "id": "https://openalex.org/I70971781",
+        "lineage": [
+         "https://openalex.org/I70971781"
+        ],
+        "ror": "https://ror.org/03xt0bg88",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Dr. B R Ambedkar National Institute of Technology,Jalandhar,India"
+      ],
+      "raw_author_name": "Vasuda Sharma",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1109/incet64471.2025.11139894",
+    "id": "https://openalex.org/W4413980143",
+    "primary_location": {
+     "doi": "https://doi.org/10.1109/incet64471.2025.11139894",
+     "id": "doi:10.1109/incet64471.2025.11139894",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1109/incet64471.2025.11139894",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "2025 6th International Conference for Emerging Technology (INCET)",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "International Conference for Emerging Technology (INCET)",
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "id": "https://openalex.org/S4306498759",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Impact of Low Rank Adaptation with Parameter Efficient Fine-Tuning Techniques on Transformer Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "$\\%$": [
+      118
+     ],
+     "$\\sim$": [
+      125
+     ],
+     "(1-2": [
+      117
+     ],
+     "(2021)": [
+      17
+     ],
+     "(LoRA)": [
+      9
+     ],
+     "(embedding": [
+      27
+     ],
+     "(up": [
+      123
+     ],
+     "2X": [
+      126
+     ],
+     "A": [
+      38,
+      66,
+      97
+     ],
+     "Adaptation": [
+      8
+     ],
+     "B": [
+      40,
+      68,
+      99
+     ],
+     "Hu": [
+      14
+     ],
+     "In": [
+      0,
+      110
+     ],
+     "LoRA": [
+      42,
+      82,
+      94
+     ],
+     "LoRA$+$": [
+      114
+     ],
+     "LoRA$+$.": [
+      109
+     ],
+     "LoRA.": [
+      134
+     ],
+     "Low": [
+      6
+     ],
+     "Rank": [
+      7
+     ],
+     "SpeedUp),": [
+      127
+     ],
+     "This": [
+      29
+     ],
+     "Using": [
+      50
+     ],
+     "We": [
+      75,
+      104
+     ],
+     "a": [
+      101
+     ],
+     "adapter": [
+      36,
+      95
+     ],
+     "al.": [
+      16
+     ],
+     "algorithm": [
+      108
+     ],
+     "allow": [
+      71
+     ],
+     "and": [
+      39,
+      67,
+      98,
+      120
+     ],
+     "are": [
+      43
+     ],
+     "arguments": [
+      52
+     ],
+     "as": [
+      10,
+      133
+     ],
+     "at": [
+      128
+     ],
+     "be": [
+      84
+     ],
+     "by": [
+      87
+     ],
+     "call": [
+      105
+     ],
+     "can": [
+      83
+     ],
+     "computational": [
+      131
+     ],
+     "corrected": [
+      85
+     ],
+     "cost": [
+      132
+     ],
+     "demonstrate": [
+      58
+     ],
+     "different": [
+      89
+     ],
+     "dimension).": [
+      28
+     ],
+     "does": [
+      69
+     ],
+     "due": [
+      31
+     ],
+     "efficient": [
+      72
+     ],
+     "et": [
+      15
+     ],
+     "experiments,": [
+      113
+     ],
+     "extensive": [
+      112
+     ],
+     "fact": [
+      34
+     ],
+     "feature": [
+      73
+     ],
+     "finetuning": [
+      21,
+      121
+     ],
+     "for": [
+      53,
+      65,
+      92
+     ],
+     "improvements)": [
+      119
+     ],
+     "improves": [
+      115
+     ],
+     "in": [
+      13,
+      41
+     ],
+     "introduced": [
+      12
+     ],
+     "is": [
+      30
+     ],
+     "large": [
+      25,
+      54
+     ],
+     "leads": [
+      18
+     ],
+     "learning": [
+      48,
+      63,
+      90
+     ],
+     "learning.": [
+      74
+     ],
+     "matrices": [
+      37,
+      96
+     ],
+     "models": [
+      23
+     ],
+     "networks,": [
+      56
+     ],
+     "not": [
+      70
+     ],
+     "of": [
+      22,
+      81
+     ],
+     "originally": [
+      11
+     ],
+     "our": [
+      111
+     ],
+     "paper,": [
+      2
+     ],
+     "performance": [
+      116
+     ],
+     "proposed": [
+      107
+     ],
+     "rate": [
+      64
+     ],
+     "rate.": [
+      49
+     ],
+     "rates": [
+      91
+     ],
+     "ratio.": [
+      103
+     ],
+     "same": [
+      47,
+      62,
+      130
+     ],
+     "scaling": [
+      51
+     ],
+     "setting": [
+      88
+     ],
+     "show": [
+      4,
+      77
+     ],
+     "simply": [
+      86
+     ],
+     "speed": [
+      122
+     ],
+     "suboptimal": [
+      20
+     ],
+     "suboptimality": [
+      80
+     ],
+     "that": [
+      5,
+      35,
+      59,
+      78
+     ],
+     "the": [
+      33,
+      46,
+      61,
+      93,
+      129
+     ],
+     "then": [
+      76
+     ],
+     "this": [
+      1,
+      79,
+      106
+     ],
+     "to": [
+      19,
+      32,
+      124
+     ],
+     "updated": [
+      44
+     ],
+     "using": [
+      60
+     ],
+     "we": [
+      3,
+      57
+     ],
+     "well-chosen": [
+      102
+     ],
+     "width": [
+      26,
+      55
+     ],
+     "with": [
+      24,
+      45,
+      100
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "Simons Institute , UC Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Soufiane Hayou",
+       "id": "https://openalex.org/A5089509060",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Simons Institute , UC Berkeley"
+      ],
+      "raw_author_name": "Hayou, Soufiane",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "Department of Statistics , UC Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Nikhil Ghosh",
+       "id": "https://openalex.org/A5049858994",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Statistics , UC Berkeley"
+      ],
+      "raw_author_name": "Ghosh, Nikhil",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I95457486"
+        ],
+        "raw_affiliation_string": "Department of Statistics , UC Berkeley"
+       }
+      ],
+      "author": {
+       "display_name": "Yu, Bin",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of California, Berkeley",
+        "id": "https://openalex.org/I95457486",
+        "lineage": [
+         "https://openalex.org/I95457486"
+        ],
+        "ror": "https://ror.org/01an7q238",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Statistics , UC Berkeley"
+      ],
+      "raw_author_name": "Yu, Bin",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2402.12354",
+    "id": "https://openalex.org/W4391988255",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.mlr.press:v235/hayou24a",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.mlr.press/v235/hayou24a.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hayou24a/hayou24a.pdf",
+     "raw_source_name": "Proceedings of the 41st International Conference on Machine Learning",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Machine Learning",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419644",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "LoRA+: Efficient Low Rank Adaptation of Large Models"
+   },
+   {
+    "abstract_inverted_index": {
+     "(AdaLoRA),": [
+      106
+     ],
+     "(DoRA).": [
+      115
+     ],
+     "(GPT-3)": [
+      153
+     ],
+     "(GPU)": [
+      21
+     ],
+     "(LoRA)": [
+      27
+     ],
+     "(QA-LoRA),": [
+      102
+     ],
+     "(QLoRA),": [
+      99
+     ],
+     "(SoRA),": [
+      110
+     ],
+     "3": [
+      152
+     ],
+     "48": [
+      170
+     ],
+     "65-billion-parameter": [
+      163
+     ],
+     "Across": [
+      116
+     ],
+     "For": [
+      140
+     ],
+     "GB": [
+      171
+     ],
+     "Generative": [
+      149
+     ],
+     "It": [
+      33,
+      78
+     ],
+     "LoRA": [
+      63,
+      98,
+      101,
+      142
+     ],
+     "Low-rank": [
+      25
+     ],
+     "Modern": [
+      0
+     ],
+     "Open": [
+      173
+     ],
+     "Pre-trained": [
+      150
+     ],
+     "QLoRA": [
+      160
+     ],
+     "This": [
+      60
+     ],
+     "Transformer": [
+      151
+     ],
+     "Ultimately,": [
+      193
+     ],
+     "a": [
+      53,
+      57,
+      134,
+      162
+     ],
+     "accuracy": [
+      126
+     ],
+     "across": [
+      182
+     ],
+     "adaptation": [
+      26,
+      105,
+      109,
+      114,
+      210
+     ],
+     "adapters": [
+      190
+     ],
+     "adapting": [
+      52
+     ],
+     "adaptive": [
+      103
+     ],
+     "affordable.": [
+      215
+     ],
+     "algebra": [
+      75
+     ],
+     "algebra,": [
+      199
+     ],
+     "an": [
+      194
+     ],
+     "and": [
+      23,
+      39,
+      64,
+      68,
+      111,
+      159,
+      187
+     ],
+     "approximating": [
+      200
+     ],
+     "as": [
+      44
+     ],
+     "attention": [
+      71
+     ],
+     "behind": [
+      76
+     ],
+     "brings": [
+      161
+     ],
+     "by": [
+      154
+     ],
+     "captures": [
+      40
+     ],
+     "card.": [
+      172
+     ],
+     "change": [
+      43
+     ],
+     "choosing": [
+      177
+     ],
+     "close": [
+      122
+     ],
+     "combining": [
+      188
+     ],
+     "come": [
+      121
+     ],
+     "compares": [
+      93
+     ],
+     "comparing": [
+      180
+     ],
+     "computation,": [
+      17
+     ],
+     "cost.": [
+      32
+     ],
+     "costly": [
+      15
+     ],
+     "count": [
+      147
+     ],
+     "covers": [
+      62
+     ],
+     "cuts": [
+      143
+     ],
+     "decomposition.": [
+      59
+     ],
+     "dimension": [
+      85
+     ],
+     "each": [
+      41
+     ],
+     "effective,": [
+      91
+     ],
+     "established": [
+      195
+     ],
+     "explains": [
+      80
+     ],
+     "fine-tuning": [
+      14,
+      87,
+      125
+     ],
+     "first": [
+      79
+     ],
+     "four": [
+      155
+     ],
+     "frozen": [
+      38
+     ],
+     "full": [
+      13,
+      124
+     ],
+     "graphics": [
+      18
+     ],
+     "high-dimensional": [
+      201
+     ],
+     "in": [
+      16,
+      137,
+      176,
+      203
+     ],
+     "interference.": [
+      192
+     ],
+     "intrinsic": [
+      84
+     ],
+     "is": [
+      206
+     ],
+     "its": [
+      65
+     ],
+     "keeps": [
+      34,
+      208
+     ],
+     "language": [
+      2,
+      7
+     ],
+     "large": [
+      6,
+      213
+     ],
+     "limiting": [
+      184
+     ],
+     "linear": [
+      74,
+      198
+     ],
+     "loss,": [
+      186
+     ],
+     "low": [
+      83
+     ],
+     "low-dimensional": [
+      204
+     ],
+     "low-rank": [
+      58,
+      89,
+      104,
+      108,
+      113
+     ],
+     "magnitude,": [
+      158
+     ],
+     "main": [
+      66
+     ],
+     "major": [
+      95
+     ],
+     "makes": [
+      12,
+      88
+     ],
+     "matrices,": [
+      50
+     ],
+     "memory": [
+      167
+     ],
+     "memory,": [
+      22
+     ],
+     "methods": [
+      120
+     ],
+     "model": [
+      54,
+      164
+     ],
+     "model's": [
+      135
+     ],
+     "models": [
+      214
+     ],
+     "models,": [
+      8
+     ],
+     "most": [
+      29
+     ],
+     "multiple": [
+      189
+     ],
+     "natural": [
+      1
+     ],
+     "objects": [
+      202
+     ],
+     "of": [
+      30,
+      47,
+      86,
+      133,
+      148,
+      157,
+      168,
+      197,
+      211
+     ],
+     "on": [
+      5
+     ],
+     "one": [
+      131,
+      169
+     ],
+     "orders": [
+      156
+     ],
+     "parameter": [
+      146
+     ],
+     "parameters": [
+      136
+     ],
+     "particular": [
+      70
+     ],
+     "pays": [
+      69
+     ],
+     "percent": [
+      132
+     ],
+     "piece": [
+      196
+     ],
+     "pre-trained": [
+      36
+     ],
+     "problems": [
+      174
+     ],
+     "processing": [
+      19
+     ],
+     "product": [
+      46
+     ],
+     "published": [
+      117
+     ],
+     "quantization": [
+      185
+     ],
+     "quantization-aware": [
+      100
+     ],
+     "quantized": [
+      97
+     ],
+     "rank,": [
+      179
+     ],
+     "reduces": [
+      55
+     ],
+     "reference,": [
+      141
+     ],
+     "rely": [
+      4
+     ],
+     "remain": [
+      175
+     ],
+     "results": [
+      181
+     ],
+     "review": [
+      61
+     ],
+     "settings.": [
+      139
+     ],
+     "sheer": [
+      10
+     ],
+     "sidesteps": [
+      28
+     ],
+     "size": [
+      11
+     ],
+     "smaller": [
+      49
+     ],
+     "so": [
+      51
+     ],
+     "some": [
+      138
+     ],
+     "sparse": [
+      107
+     ],
+     "storage.": [
+      24
+     ],
+     "studies,": [
+      118,
+      183
+     ],
+     "subspaces,": [
+      205
+     ],
+     "systems": [
+      3
+     ],
+     "task-specific": [
+      42
+     ],
+     "that": [
+      31
+     ],
+     "the": [
+      35,
+      45,
+      73,
+      82,
+      94,
+      144,
+      166,
+      178,
+      209
+     ],
+     "them.": [
+      77
+     ],
+     "then": [
+      92
+     ],
+     "these": [
+      119
+     ],
+     "to": [
+      56,
+      72,
+      123
+     ],
+     "trainable": [
+      145
+     ],
+     "two": [
+      48
+     ],
+     "under": [
+      130
+     ],
+     "unit": [
+      20
+     ],
+     "updates": [
+      90
+     ],
+     "updating": [
+      128
+     ],
+     "variants": [
+      67
+     ],
+     "variants:": [
+      96
+     ],
+     "very": [
+      212
+     ],
+     "weight-decomposed": [
+      112
+     ],
+     "weights": [
+      37
+     ],
+     "well": [
+      129
+     ],
+     "what": [
+      207
+     ],
+     "while": [
+      127
+     ],
+     "whose": [
+      9
+     ],
+     "why": [
+      81
+     ],
+     "within": [
+      165
+     ],
+     "without": [
+      191
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "South Forsyth High School"
+       }
+      ],
+      "author": {
+       "display_name": "Shicheng Wei",
+       "id": "https://openalex.org/A5077194089",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7594-4343"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7594-4343",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "South Forsyth High School"
+      ],
+      "raw_author_name": "Shicheng Wei",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.54254/2753-8818/2026.36279",
+    "id": "https://openalex.org/W7204496765",
+    "primary_location": {
+     "doi": "https://doi.org/10.54254/2753-8818/2026.36279",
+     "id": "doi:10.54254/2753-8818/2026.36279",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.54254/2753-8818/2026.36279",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://tns.ewapub.com/article/view/36279.pdf",
+     "raw_source_name": "Theoretical and Natural Science",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Theoretical and Natural Science",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4387283303",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2753-8818",
+       "2753-8826"
+      ],
+      "issn_l": "2753-8818",
+      "listed_in": [
+       "cwts-core"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models"
+   }
+  ]
+ }
+}

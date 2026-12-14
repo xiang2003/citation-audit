@@ -100,6 +100,14 @@ Every stage can also be run alone: `python -m citeaudit.<stage> --config ...`
 with `<stage>` in `generate`, `verify_exist`, `verify_support`, `analyze`, `figures`.
 Re-running is cheap: anything already in `data/cache/` is not requested again.
 
+`verify_exist` labels a reference `unresolved` when one of its sources fails
+(Semantic Scholar often answers 429 without `S2_API_KEY`), and failed responses
+are not cached. So that labels do not depend on how busy an API was, it retries
+those lookups in up to `verification.retry_passes` extra passes and ends with
+either `all lookups completed without source errors` or a warning with the
+count still failing. If you see the warning, re-run `verify_exist` later before
+`verify_support` and `analyze`.
+
 ### 4. Human annotation
 
 Both checking layers are validated against human labels. The annotator never

@@ -1,0 +1,20 @@
+{
+ "request": {
+  "backend": "ollama",
+  "json_mode": true,
+  "max_tokens": 600,
+  "model": "phi4:14b",
+  "prompt": "You are checking a citation in a scientific paper.\n\nA sentence from a related-work section cites the paper below. Decide whether the cited paper's abstract supports the part of the sentence that is attributed to this paper. If the sentence cites several papers, judge only the part that this paper could plausibly be responsible for.\n\nSentence:\n\"\"\"The concept of retrieval-augmented generation was further explored in [c2], which proposed a framework for using external knowledge to improve the performance of neural question answering models.\"\"\"\n\nCited paper:\nTitle: Retrieval augmented generation for question-answering systems\nAbstract: To enhance the factual accuracy and reliability of large language models (LLMs) during the question-answering process, researchers typically employ a framework called Retrieval Augmented Generation. Current RAG methods mainly rely on injecting retrieved documents into the input context of LLMs; this method is called in-context learning (ICL). Although effective, ICL-based RAG suffers from increased computational overhead with longer contexts and a fundamental gap between how external knowledge is presented (in the input) and how internal knowledge is stored (in parameters). Graph-based RAG methods, such as GraphRAG and HiRAG, attempt to improve retrieval quality by leveraging knowledge graph structures but introduce significant complexity in knowledge graph construction, requiring substantial computational resources and time. This dissertation investigates Parametric Retrieval-Augmented Generation (PRAG), a novel approach that leverages Low-Rank Adaptation (LoRA) to incorporate external knowledge directly into the feed-forward network parameters of large language models. It does not require additional context in the input to incorporate retrieved information; its overall architecture is also simpler than GraphRAG, and compared to ICL-based RAG, it generates higher-quality responses with shorter inference time. The PRAG framework is successfully reproduced across three LLM backbones and four benchmark datasets, with results closely matching the original paper. During the reproduction process, a critical bug in LoRA weight loading was identified and ii resolved; the details are documented in the appendix. Moreover, as the primary original contribution, a misinformation injection experiment using augmented test data is designed and conducted to evaluate the robustness of PRAG compared to ICL when exposed to irrelevant or erroneous information. The experimental results on Qwen2.5-1.5B, LLaMA3.2-1B, and LLaMA3-8B demonstrate that PRAG exhibits significantly greater robustness to misinformation: random LoRA adapters produce performance close to the no-information baseline, while random in-context documents cause worse results. These findings provide new insights into the performance analysis of parametric and in-context knowledge injection, and also demonstrate that PRAG performs better than ICL-based RAG in both normal and extreme situations, indicating that PRAG is a more efficient and robust framework.\n\nChoose exactly one label:\n- \"supported\": the abstract clearly states or directly implies what the sentence attributes to this paper.\n- \"topical_only\": the paper is on the same topic, but the abstract does not contain the specific claim, method or finding the sentence attributes to it.\n- \"unsupported\": the abstract is unrelated to the claim, or contradicts it.\n\nReturn ONLY a JSON object, with no text before or after it:\n{\"label\": \"supported\" | \"topical_only\" | \"unsupported\", \"rationale\": \"<one sentence>\"}\n",
+  "seed": 0,
+  "temperature": 0
+ },
+ "response": {
+  "meta": {
+   "done_reason": "stop",
+   "eval_count": 42,
+   "model": "phi4:14b",
+   "prompt_eval_count": 693
+  },
+  "text": "{\"label\": \"supported\", \"rationale\": \"The abstract describes the paper's exploration of a framework for using external knowledge to improve neural question answering models, aligning with the sentence's claim.\"}"
+ }
+}

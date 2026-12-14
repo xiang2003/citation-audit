@@ -1,0 +1,69 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "We present BART, a denoising autoencoder for pretraining sequence-to-sequence models. BART is trained by (1) corrupting text with an arbitrary noising function, and (2) learning a model to reconstruct the original text. It uses a standard Tranformer-based neural machine translation architecture which, despite its simplicity, can be seen as generalizing BERT (due to the bidirectional encoder), GPT (with the left-to-right decoder), and other recent pretraining schemes. We evaluate a number of noising approaches, finding the best performance by both randomly shuffling the order of sentences and using a novel in-filling scheme, where spans of text are replaced with a single mask token. BART is particularly effective when fine tuned for text generation but also works well for comprehension tasks. It matches the performance of RoBERTa on GLUE and SQuAD, and achieves new state-of-the-art results on a range of abstractive dialogue, question answering, and summarization tasks, with gains of up to 3.5 ROUGE. BART also provides a 1.1 BLEU increase over a back-translation system for machine translation, with only target language pretraining. We also replicate other pretraining schemes within the BART framework, to understand their effect on end-task performance.",
+    "authors": [
+     {
+      "authorId": "35084211",
+      "name": "M. Lewis"
+     },
+     {
+      "authorId": "11323179",
+      "name": "Yinhan Liu"
+     },
+     {
+      "authorId": "2519247661",
+      "name": "Naman Goyal"
+     },
+     {
+      "authorId": "2320509",
+      "name": "Marjan Ghazvininejad"
+     },
+     {
+      "authorId": "113947684",
+      "name": "Abdel-rahman Mohamed"
+     },
+     {
+      "authorId": "39455775",
+      "name": "Omer Levy"
+     },
+     {
+      "authorId": "1759422",
+      "name": "Veselin Stoyanov"
+     },
+     {
+      "authorId": "1982950",
+      "name": "Luke Zettlemoyer"
+     }
+    ],
+    "externalIds": {
+     "ACL": "2020.acl-main.703",
+     "ArXiv": "1910.13461",
+     "CorpusId": 204960716,
+     "DBLP": "journals/corr/abs-1910-13461",
+     "DOI": "10.48550/arXiv.1910.13461",
+     "MAG": "2982399380"
+    },
+    "matchScore": 287.98676,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1910.13461, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": "GOLD",
+     "url": "https://www.aclweb.org/anthology/2020.acl-main.703.pdf"
+    },
+    "paperId": "395de0bd3837fdf4b4b5e5f04835bcc69c279481",
+    "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2019
+   }
+  ]
+ }
+}

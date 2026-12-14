@@ -1,0 +1,3066 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Using External Knowledge Sources to Improve the Accuracy of Generated Text",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 547210,
+   "db_response_time_ms": 489,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Using External Knowledge Sources to Improve the Accuracy of Generated Text) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Using External Knowledge Sources to Improve the Accuracy of Generated Text"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Using External Knowledge Sources to Improve the Accuracy of Generated Text&per_page=5",
+    "x_new_oql": "get works with (Using External Knowledge Sources to Improve the Accuracy of Generated Text) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "Categorization,": [
+      93
+     ],
+     "Categorizing": [
+      119
+     ],
+     "Digital": [
+      0
+     ],
+     "Directory": [
+      196
+     ],
+     "Each": [
+      314
+     ],
+     "Finally": [
+      289
+     ],
+     "ID.": [
+      321
+     ],
+     "IDs,": [
+      325
+     ],
+     "In": [
+      53,
+      219,
+      236
+     ],
+     "Open": [
+      195
+     ],
+     "Project(DMOZ),": [
+      197
+     ],
+     "Such": [
+      172
+     ],
+     "Text": [
+      92
+     ],
+     "The": [
+      20,
+      199,
+      275
+     ],
+     "Then": [
+      249
+     ],
+     "This": [
+      82
+     ],
+     "To": [
+      56,
+      146
+     ],
+     "Using": [
+      322
+     ],
+     "Wikipedia,": [
+      192
+     ],
+     "XML": [
+      247
+     ],
+     "Yahoo": [
+      193
+     ],
+     "a": [
+      12,
+      17,
+      75,
+      319
+     ],
+     "able": [
+      136
+     ],
+     "absence": [
+      127
+     ],
+     "accuracy": [
+      286
+     ],
+     "additional": [
+      157
+     ],
+     "algorithms": [
+      215
+     ],
+     "and": [
+      5,
+      42,
+      62,
+      133,
+      153,
+      266,
+      284,
+      304
+     ],
+     "are": [
+      2,
+      254
+     ],
+     "are,": [
+      109
+     ],
+     "as": [
+      31,
+      48,
+      50,
+      91,
+      183,
+      185
+     ],
+     "assigned": [
+      317
+     ],
+     "assigning": [
+      97
+     ],
+     "augmented": [
+      255,
+      272
+     ],
+     "background": [
+      207
+     ],
+     "based": [
+      122
+     ],
+     "be": [
+      170,
+      177
+     ],
+     "becomes": [
+      28
+     ],
+     "behind": [
+      142
+     ],
+     "capture": [
+      138,
+      147
+     ],
+     "categorization": [
+      229,
+      267,
+      285
+     ],
+     "categorization.": [
+      218
+     ],
+     "challenging": [
+      18
+     ],
+     "class": [
+      106
+     ],
+     "cluster": [
+      315,
+      320,
+      324
+     ],
+     "clusters": [
+      307
+     ],
+     "collection": [
+      41
+     ],
+     "common": [
+      151
+     ],
+     "complexity.": [
+      52
+     ],
+     "computational": [
+      47
+     ],
+     "concept": [
+      264
+     ],
+     "concepts": [
+      244,
+      297
+     ],
+     "concepts.": [
+      313
+     ],
+     "content.": [
+      81,
+      118
+     ],
+     "context": [
+      163
+     ],
+     "contexts": [
+      174
+     ],
+     "could": [
+      175
+     ],
+     "deep": [
+      200
+     ],
+     "depending": [
+      77
+     ],
+     "directories,": [
+      194
+     ],
+     "document": [
+      9,
+      27,
+      37,
+      204
+     ],
+     "documents": [
+      1,
+      100,
+      121,
+      253,
+      328
+     ],
+     "documents,": [
+      72
+     ],
+     "documents.": [
+      274
+     ],
+     "domain": [
+      154,
+      186
+     ],
+     "dumps.": [
+      248
+     ],
+     "efficient": [
+      61
+     ],
+     "enhancing": [
+      227
+     ],
+     "entire": [
+      40
+     ],
+     "essential": [
+      68
+     ],
+     "etc.": [
+      198
+     ],
+     "ever": [
+      3
+     ],
+     "every": [
+      36
+     ],
+     "existing": [
+      213
+     ],
+     "expensive": [
+      30
+     ],
+     "experiment": [
+      276
+     ],
+     "external": [
+      188,
+      231
+     ],
+     "extracted": [
+      242
+     ],
+     "fast,": [
+      60
+     ],
+     "features": [
+      158,
+      259
+     ],
+     "first": [
+      238
+     ],
+     "focused,": [
+      64
+     ],
+     "for": [
+      24,
+      216,
+      226
+     ],
+     "formed": [
+      305
+     ],
+     "fragment": [
+      168
+     ],
+     "fragments.": [
+      145
+     ],
+     "from": [
+      245,
+      298,
+      311
+     ],
+     "generated": [
+      178,
+      258
+     ],
+     "generated.": [
+      171
+     ],
+     "given": [
+      166,
+      251
+     ],
+     "has": [
+      33
+     ],
+     "have": [
+      223,
+      241,
+      291
+     ],
+     "hence": [
+      43
+     ],
+     "hierarchy,": [
+      76
+     ],
+     "huge": [
+      46
+     ],
+     "hyperlink": [
+      281
+     ],
+     "identifying": [
+      6
+     ],
+     "improve": [
+      211
+     ],
+     "in": [
+      38,
+      45,
+      74,
+      261
+     ],
+     "increasing": [
+      4
+     ],
+     "induction": [
+      214
+     ],
+     "is": [
+      15,
+      66,
+      268,
+      277,
+      287,
+      316
+     ],
+     "it": [
+      32,
+      65
+     ],
+     "its": [
+      79,
+      117
+     ],
+     "knowledge": [
+      141,
+      189,
+      208,
+      232,
+      296,
+      302,
+      312
+     ],
+     "knowledge,": [
+      156
+     ],
+     "known": [
+      90
+     ],
+     "labels": [
+      107
+     ],
+     "leads": [
+      83
+     ],
+     "like": [
+      191,
+      234
+     ],
+     "local": [
+      162,
+      173
+     ],
+     "make": [
+      57
+     ],
+     "many": [
+      131
+     ],
+     "may": [
+      134
+     ],
+     "methods": [
+      225
+     ],
+     "more": [
+      104
+     ],
+     "must": [
+      169
+     ],
+     "narrow": [
+      63
+     ],
+     "newly": [
+      257
+     ],
+     "not": [
+      135
+     ],
+     "observed.": [
+      288
+     ],
+     "of": [
+      22,
+      96,
+      128,
+      150,
+      164,
+      202,
+      308
+     ],
+     "on": [
+      78,
+      123
+     ],
+     "one": [
+      102
+     ],
+     "open": [
+      181
+     ],
+     "or": [
+      103,
+      113,
+      126
+     ],
+     "organize": [
+      70
+     ],
+     "performed": [
+      269
+     ],
+     "popular": [
+      180
+     ],
+     "popularly": [
+      89
+     ],
+     "posses": [
+      130
+     ],
+     "possibly": [
+      73,
+      176
+     ],
+     "predefined": [
+      105
+     ],
+     "presence": [
+      125
+     ],
+     "present": [
+      260
+     ],
+     "problem,": [
+      88
+     ],
+     "process": [
+      21,
+      95
+     ],
+     "processed": [
+      300
+     ],
+     "proposed": [
+      224
+     ],
+     "quiet": [
+      67
+     ],
+     "really": [
+      16
+     ],
+     "refinement": [
+      209
+     ],
+     "related": [
+      10,
+      159
+     ],
+     "relevant": [
+      8,
+      26,
+      115
+     ],
+     "repeated": [
+      278
+     ],
+     "repositories": [
+      190
+     ],
+     "repository": [
+      233,
+      303
+     ],
+     "restrictions": [
+      132
+     ],
+     "results": [
+      44
+     ],
+     "saying,": [
+      111
+     ],
+     "search": [
+      35,
+      59
+     ],
+     "searching": [
+      23
+     ],
+     "sense": [
+      152
+     ],
+     "simply": [
+      110
+     ],
+     "situations,": [
+      55
+     ],
+     "source": [
+      182
+     ],
+     "specific": [
+      13,
+      155,
+      187
+     ],
+     "spotting": [
+      87
+     ],
+     "such": [
+      54,
+      148
+     ],
+     "tags": [
+      98
+     ],
+     "taken": [
+      292,
+      310
+     ],
+     "task.": [
+      19
+     ],
+     "technique,": [
+      239
+     ],
+     "text": [
+      144,
+      167,
+      205,
+      217,
+      228,
+      252,
+      273,
+      282,
+      327
+     ],
+     "textual": [
+      80
+     ],
+     "the": [
+      7,
+      25,
+      39,
+      58,
+      71,
+      85,
+      94,
+      120,
+      124,
+      139,
+      143,
+      161,
+      165,
+      203,
+      212,
+      237,
+      250,
+      262,
+      294,
+      299,
+      306,
+      326
+     ],
+     "themes": [
+      112
+     ],
+     "these": [
+      271,
+      323
+     ],
+     "thesis,": [
+      221
+     ],
+     "this": [
+      220
+     ],
+     "time": [
+      51
+     ],
+     "to": [
+      11,
+      34,
+      69,
+      84,
+      99,
+      116,
+      137,
+      160
+     ],
+     "too": [
+      29
+     ],
+     "topic": [
+      14,
+      86
+     ],
+     "topics": [
+      114
+     ],
+     "type": [
+      149
+     ],
+     "understanding": [
+      201
+     ],
+     "up": [
+      293
+     ],
+     "using": [
+      179,
+      230
+     ],
+     "vectors": [
+      265,
+      283
+     ],
+     "we": [
+      222,
+      240,
+      290
+     ],
+     "well": [
+      49,
+      184
+     ],
+     "were": [
+      329
+     ],
+     "which": [
+      108
+     ],
+     "wiki": [
+      263,
+      280,
+      295
+     ],
+     "wikimedia": [
+      246
+     ],
+     "wikipedia": [
+      243,
+      301
+     ],
+     "wikipedia.": [
+      235
+     ],
+     "will": [
+      210
+     ],
+     "with": [
+      101,
+      206,
+      256,
+      270,
+      279,
+      318
+     ],
+     "words": [
+      129,
+      309
+     ],
+     "world": [
+      140
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "Rajendra Prasath",
+       "id": "https://openalex.org/A5066674084",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0826-847X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0826-847X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "Rajendra Prasath",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W2289766592",
+    "primary_location": {
+     "doi": null,
+     "id": "mag:2289766592",
+     "is_accepted": false,
+     "is_oa": false,
+     "is_published": false,
+     "landing_page_url": "http://www.facweb.iitkgp.ernet.in/~pabitra/facad/06CS6033t.pdf",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": null,
+     "raw_type": null,
+     "source": null,
+     "version": null
+    },
+    "publication_year": 2008,
+    "title": "Enhancing Text Categorization Using External Knowledge Repositories"
+   },
+   {
+    "abstract_inverted_index": {
+     "(Bilingual": [
+      29
+     ],
+     "(Recall-Oriented": [
+      22
+     ],
+     "BLEU": [
+      28
+     ],
+     "Evaluation": [
+      30
+     ],
+     "Evaluation)": [
+      26
+     ],
+     "Gisting": [
+      25
+     ],
+     "ROUGE": [
+      21,
+      96
+     ],
+     "The": [
+      54
+     ],
+     "Understudy": [
+      23
+     ],
+     "Understudy).": [
+      31
+     ],
+     "We": [
+      0,
+      32,
+      75
+     ],
+     "Wikidata": [
+      44
+     ],
+     "Wikipedia": [
+      42,
+      86
+     ],
+     "a": [
+      2,
+      36,
+      85,
+      103
+     ],
+     "able": [
+      61
+     ],
+     "accuracy": [
+      9,
+      83
+     ],
+     "analyse": [
+      77
+     ],
+     "and": [
+      27,
+      34,
+      43,
+      49,
+      90,
+      97
+     ],
+     "are": [
+      57
+     ],
+     "based": [
+      40
+     ],
+     "be": [
+      60
+     ],
+     "by": [
+      101
+     ],
+     "classifiers": [
+      48
+     ],
+     "compared": [
+      94
+     ],
+     "complementary": [
+      15
+     ],
+     "complete": [
+      64
+     ],
+     "conducting": [
+      102
+     ],
+     "dataset": [
+      39
+     ],
+     "datasets": [
+      69
+     ],
+     "efficacy": [
+      93
+     ],
+     "end-to-end": [
+      50,
+      55
+     ],
+     "estimate": [
+      6,
+      81
+     ],
+     "evaluation": [
+      105
+     ],
+     "extract": [
+      63
+     ],
+     "extraction": [
+      52
+     ],
+     "fact": [
+      51
+     ],
+     "facts": [
+      67
+     ],
+     "factual": [
+      8,
+      82
+     ],
+     "for": [
+      24
+     ],
+     "from": [
+      68
+     ],
+     "full": [
+      71
+     ],
+     "generated": [
+      11
+     ],
+     "human": [
+      104
+     ],
+     "introduce": [
+      33
+     ],
+     "is": [
+      14
+     ],
+     "large-scale": [
+      38
+     ],
+     "like": [
+      20
+     ],
+     "metric": [
+      4
+     ],
+     "model-based": [
+      3
+     ],
+     "model-free": [
+      99
+     ],
+     "models": [
+      56,
+      79
+     ],
+     "models.": [
+      53
+     ],
+     "multiple": [
+      78
+     ],
+     "new": [
+      37
+     ],
+     "of": [
+      10,
+      66,
+      73
+     ],
+     "on": [
+      41,
+      84
+     ],
+     "other": [
+      98
+     ],
+     "pages": [
+      72
+     ],
+     "propose": [
+      1
+     ],
+     "relation": [
+      47
+     ],
+     "release": [
+      35
+     ],
+     "schemes": [
+      19
+     ],
+     "scoring": [
+      18
+     ],
+     "sets": [
+      65
+     ],
+     "show": [
+      91
+     ],
+     "shown": [
+      58
+     ],
+     "study.": [
+      106
+     ],
+     "summarization": [
+      88
+     ],
+     "task,": [
+      89
+     ],
+     "text": [
+      12,
+      87
+     ],
+     "text.": [
+      74
+     ],
+     "that": [
+      13,
+      80
+     ],
+     "the": [
+      7
+     ],
+     "their": [
+      92
+     ],
+     "then": [
+      76
+     ],
+     "to": [
+      5,
+      16,
+      45,
+      59,
+      62,
+      95
+     ],
+     "train": [
+      46
+     ],
+     "typical": [
+      17
+     ],
+     "variants": [
+      100
+     ],
+     "with": [
+      70
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Ben Goodrich",
+       "id": "https://openalex.org/A5110755509",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Ben Goodrich",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Vinay Rao",
+       "id": "https://openalex.org/A5103954998",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Vinay Rao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Peter J. Liu",
+       "id": "https://openalex.org/A5076683869",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Peter J. Liu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1291425158"
+        ],
+        "raw_affiliation_string": "Google Brain, Mountain View, CA, USA"
+       }
+      ],
+      "author": {
+       "display_name": "Mohammad Saleh",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Google (United States)",
+        "id": "https://openalex.org/I1291425158",
+        "lineage": [
+         "https://openalex.org/I1291425158",
+         "https://openalex.org/I4210128969"
+        ],
+        "ror": "https://ror.org/00njsd438",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Google Brain, Mountain View, CA, USA"
+      ],
+      "raw_author_name": "Mohammad Saleh",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1145/3292500.3330955",
+    "id": "https://openalex.org/W2947681066",
+    "primary_location": {
+     "doi": "https://doi.org/10.1145/3292500.3330955",
+     "id": "doi:10.1145/3292500.3330955",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1145/3292500.3330955",
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3292500.3330955",
+     "raw_source_name": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+     "raw_type": "proceedings-article",
+     "source": {
+      "display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "host_organization_name": "Association for Computing Machinery",
+      "id": "https://openalex.org/S4363608767",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Assessing The Factual Accuracy of Generated Text"
+   },
+   {
+    "abstract_inverted_index": {
+     "However,": [
+      15
+     ],
+     "In": [
+      41
+     ],
+     "The": [
+      0,
+      77
+     ],
+     "a": [
+      46,
+      60
+     ],
+     "accuracy": [
+      92
+     ],
+     "and": [
+      63,
+      85
+     ],
+     "applications.": [
+      14
+     ],
+     "applied": [
+      8
+     ],
+     "base": [
+      62
+     ],
+     "based": [
+      50
+     ],
+     "been": [
+      6
+     ],
+     "by": [
+      58
+     ],
+     "classification": [
+      31,
+      75
+     ],
+     "classifier.": [
+      95
+     ],
+     "classifiers": [
+      23
+     ],
+     "documents": [
+      11
+     ],
+     "especially": [
+      33
+     ],
+     "experimental": [
+      78
+     ],
+     "feature": [
+      54,
+      71
+     ],
+     "generating": [
+      52
+     ],
+     "have": [
+      5
+     ],
+     "improves": [
+      89
+     ],
+     "in": [
+      12,
+      29,
+      74
+     ],
+     "is": [
+      39,
+      49
+     ],
+     "knowledge": [
+      61
+     ],
+     "many": [
+      13
+     ],
+     "may": [
+      18
+     ],
+     "method": [
+      47,
+      73
+     ],
+     "methods": [
+      4,
+      17
+     ],
+     "new": [
+      53
+     ],
+     "normal-length": [
+      10
+     ],
+     "of": [
+      22,
+      56,
+      93
+     ],
+     "on": [
+      51
+     ],
+     "overall": [
+      91
+     ],
+     "paper,": [
+      43
+     ],
+     "performance": [
+      21
+     ],
+     "problem.": [
+      76
+     ],
+     "propose": [
+      45
+     ],
+     "proposed": [
+      84
+     ],
+     "represent": [
+      27
+     ],
+     "representation": [
+      3,
+      72
+     ],
+     "representations": [
+      55,
+      66,
+      87
+     ],
+     "results": [
+      79
+     ],
+     "set": [
+      37
+     ],
+     "short-text": [
+      30,
+      57
+     ],
+     "short-texts": [
+      28
+     ],
+     "show": [
+      80
+     ],
+     "size": [
+      38
+     ],
+     "small.": [
+      40
+     ],
+     "successfully": [
+      7
+     ],
+     "tasks": [
+      32
+     ],
+     "text": [
+      2
+     ],
+     "that": [
+      81
+     ],
+     "the": [
+      20,
+      35,
+      69,
+      83,
+      90,
+      94
+     ],
+     "these": [
+      16,
+      65
+     ],
+     "this": [
+      42
+     ],
+     "to": [
+      9,
+      26
+     ],
+     "together": [
+      67,
+      88
+     ],
+     "traditional": [
+      1,
+      70,
+      86
+     ],
+     "training": [
+      36
+     ],
+     "used": [
+      25
+     ],
+     "using": [
+      64,
+      82
+     ],
+     "utilizing": [
+      59
+     ],
+     "we": [
+      44
+     ],
+     "when": [
+      24,
+      34
+     ],
+     "which": [
+      48
+     ],
+     "with": [
+      68
+     ],
+     "worsen": [
+      19
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I128277893"
+        ],
+        "raw_affiliation_string": "Bahçeşehir Üniversitesi, Mühendislik ve Doğa Bilimleri Fakültesi, Bilgisayar Mühendisliği Bölümü, 34353, İstanbul"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193615760"
+        ],
+        "raw_affiliation_string": "Dokuz Eylul University-Faculty of Engineering Journal of Science and Engineering"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193615760"
+        ],
+        "raw_affiliation_string": "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193615760"
+        ],
+        "raw_affiliation_string": "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi Fen ve Mühendislik Dergisi Cilt 19, Sayı 57, Eylül 2017"
+       }
+      ],
+      "author": {
+       "display_name": "Mert Calisan",
+       "id": "https://openalex.org/A5068523444",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "TR"
+      ],
+      "institutions": [
+       {
+        "country_code": "TR",
+        "display_name": "Bahçeşehir University",
+        "id": "https://openalex.org/I128277893",
+        "lineage": [
+         "https://openalex.org/I128277893"
+        ],
+        "ror": "https://ror.org/00yze4d93",
+        "type": "education"
+       },
+       {
+        "country_code": "TR",
+        "display_name": "Dokuz Eylül University",
+        "id": "https://openalex.org/I193615760",
+        "lineage": [
+         "https://openalex.org/I193615760"
+        ],
+        "ror": "https://ror.org/00dbd8b73",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Bahçeşehir Üniversitesi, Mühendislik ve Doğa Bilimleri Fakültesi, Bilgisayar Mühendisliği Bölümü, 34353, İstanbul",
+       "Dokuz Eylul University-Faculty of Engineering Journal of Science and Engineering",
+       "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi",
+       "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi Fen ve Mühendislik Dergisi Cilt 19, Sayı 57, Eylül 2017"
+      ],
+      "raw_author_name": "Mert Calısan",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I128277893"
+        ],
+        "raw_affiliation_string": "Bahçeşehir Üniversitesi, Mühendislik ve Doğa Bilimleri Fakültesi, Bilgisayar Mühendisliği Bölümü, 34353, İstanbul"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193615760"
+        ],
+        "raw_affiliation_string": "Dokuz Eylul University-Faculty of Engineering Journal of Science and Engineering"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193615760"
+        ],
+        "raw_affiliation_string": "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I193615760"
+        ],
+        "raw_affiliation_string": "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi Fen ve Mühendislik Dergisi Cilt 19, Sayı 57, Eylül 2017"
+       }
+      ],
+      "author": {
+       "display_name": "C. Okan Sakar",
+       "id": "https://openalex.org/A5005067115",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0639-4867"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0639-4867",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "TR"
+      ],
+      "institutions": [
+       {
+        "country_code": "TR",
+        "display_name": "Bahçeşehir University",
+        "id": "https://openalex.org/I128277893",
+        "lineage": [
+         "https://openalex.org/I128277893"
+        ],
+        "ror": "https://ror.org/00yze4d93",
+        "type": "education"
+       },
+       {
+        "country_code": "TR",
+        "display_name": "Dokuz Eylül University",
+        "id": "https://openalex.org/I193615760",
+        "lineage": [
+         "https://openalex.org/I193615760"
+        ],
+        "ror": "https://ror.org/00dbd8b73",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Bahçeşehir Üniversitesi, Mühendislik ve Doğa Bilimleri Fakültesi, Bilgisayar Mühendisliği Bölümü, 34353, İstanbul",
+       "Dokuz Eylul University-Faculty of Engineering Journal of Science and Engineering",
+       "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi",
+       "Dokuz Eylül Üniversitesi-Mühendislik Fakültesi Fen ve Mühendislik Dergisi Cilt 19, Sayı 57, Eylül 2017"
+      ],
+      "raw_author_name": "C. Okan Sakar",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.21205/deufmd.2017195762",
+    "id": "https://openalex.org/W2757111500",
+    "primary_location": {
+     "doi": "https://doi.org/10.21205/deufmd.2017195762",
+     "id": "doi:10.21205/deufmd.2017195762",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "http://doi.org/10.21205/deufmd.2017195762",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://doi.org/10.21205/deufmd.2017195762",
+     "raw_source_name": "Deu Muhendislik Fakultesi Fen ve Muhendislik",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Deu Muhendislik Fakultesi Fen ve Muhendislik",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4210226905",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1302-9304",
+       "2547-958X"
+      ],
+      "issn_l": "1302-9304",
+      "listed_in": [
+       "tr-dizin"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2017,
+    "title": "Classification of Short-Texts by Utilizing an External Knowledge Source"
+   },
+   {
+    "abstract_inverted_index": {
+     "(NLI)": [
+      3
+     ],
+     "(NLP)": [
+      11
+     ],
+     "Inference": [
+      2
+     ],
+     "Language": [
+      1,
+      9
+     ],
+     "NLI": [
+      20,
+      93,
+      112,
+      136,
+      169,
+      179
+     ],
+     "Natural": [
+      0,
+      8
+     ],
+     "Our": [
+      171
+     ],
+     "Present": [
+      35
+     ],
+     "Processing": [
+      10
+     ],
+     "SciTail": [
+      182
+     ],
+     "Surprisingly,": [
+      69
+     ],
+     "The": [
+      19
+     ],
+     "To": [
+      118
+     ],
+     "We": [
+      143
+     ],
+     "While": [
+      95
+     ],
+     "a": [
+      55,
+      66,
+      79,
+      123
+     ],
+     "achieves": [
+      173
+     ],
+     "address": [
+      119
+     ],
+     "and": [
+      16,
+      154,
+      158
+     ],
+     "answering.": [
+      18
+     ],
+     "applications": [
+      12
+     ],
+     "applying": [
+      148
+     ],
+     "approaches": [
+      36
+     ],
+     "are": [
+      97
+     ],
+     "artificial": [
+      83
+     ],
+     "attention": [
+      25,
+      90
+     ],
+     "based": [
+      74,
+      156
+     ],
+     "bases": [
+      101
+     ],
+     "been": [
+      115
+     ],
+     "central": [
+      80
+     ],
+     "challenging": [
+      33
+     ],
+     "classify": [
+      53
+     ],
+     "close": [
+      174
+     ],
+     "combination": [
+      124
+     ],
+     "contain": [
+      103
+     ],
+     "contradicts,": [
+      59
+     ],
+     "dataset.": [
+      185
+     ],
+     "datasets.": [
+      34
+     ],
+     "discuss": [
+      159
+     ],
+     "domain.": [
+      142
+     ],
+     "due": [
+      26
+     ],
+     "entails,": [
+      58
+     ],
+     "explored.": [
+      117
+     ],
+     "external": [
+      129,
+      164
+     ],
+     "focus": [
+      41
+     ],
+     "for": [
+      111,
+      178
+     ],
+     "fundamental": [
+      5
+     ],
+     "gained": [
+      23
+     ],
+     "given": [
+      56,
+      67
+     ],
+     "graph,": [
+      153
+     ],
+     "harness": [
+      128
+     ],
+     "has": [
+      22,
+      86,
+      113
+     ],
+     "hypothesis.": [
+      68
+     ],
+     "implications": [
+      161
+     ],
+     "improve": [
+      132
+     ],
+     "in": [
+      50,
+      82,
+      138
+     ],
+     "including": [
+      13
+     ],
+     "information": [
+      49
+     ],
+     "information,": [
+      108
+     ],
+     "intelligence": [
+      84
+     ],
+     "is": [
+      4,
+      61
+     ],
+     "knowledge": [
+      77,
+      100,
+      130,
+      165
+     ],
+     "large": [
+      31
+     ],
+     "largely": [
+      40
+     ],
+     "learning-based": [
+      43
+     ],
+     "many": [
+      7,
+      98
+     ],
+     "methods": [
+      44,
+      73
+     ],
+     "model": [
+      172
+     ],
+     "models;": [
+      157
+     ],
+     "much": [
+      89
+     ],
+     "neutral": [
+      62
+     ],
+     "not": [
+      87,
+      114
+     ],
+     "of": [
+      30,
+      72,
+      106,
+      125,
+      147,
+      162
+     ],
+     "on": [
+      42,
+      75,
+      134,
+      151,
+      180
+     ],
+     "only": [
+      47
+     ],
+     "open": [
+      99
+     ],
+     "or": [
+      60
+     ],
+     "order": [
+      51
+     ],
+     "our": [
+      149
+     ],
+     "performance": [
+      133,
+      177
+     ],
+     "premise": [
+      57
+     ],
+     "present": [
+      122,
+      144
+     ],
+     "problem": [
+      21,
+      39,
+      137
+     ],
+     "problem.": [
+      94,
+      170
+     ],
+     "question": [
+      17
+     ],
+     "questions": [
+      141,
+      184
+     ],
+     "reasoning": [
+      107
+     ],
+     "received": [
+      88
+     ],
+     "release": [
+      29
+     ],
+     "respect": [
+      64
+     ],
+     "results": [
+      146
+     ],
+     "scale,": [
+      32
+     ],
+     "science": [
+      140,
+      183
+     ],
+     "search": [
+      15
+     ],
+     "semantic": [
+      14
+     ],
+     "significant": [
+      24
+     ],
+     "solve": [
+      167
+     ],
+     "state-of-the-art": [
+      176
+     ],
+     "structured": [
+      76
+     ],
+     "techniques": [
+      126,
+      150
+     ],
+     "text,": [
+      152
+     ],
+     "text-and-graph": [
+      155
+     ],
+     "textual": [
+      48
+     ],
+     "that": [
+      45,
+      102,
+      127
+     ],
+     "the": [
+      28,
+      38,
+      70,
+      92,
+      135,
+      139,
+      145,
+      160,
+      168,
+      181
+     ],
+     "their": [
+      109
+     ],
+     "there": [
+      96
+     ],
+     "this,": [
+      120
+     ],
+     "to": [
+      6,
+      27,
+      37,
+      52,
+      65,
+      131,
+      166,
+      175
+     ],
+     "topic": [
+      81
+     ],
+     "types": [
+      105
+     ],
+     "use": [
+      46,
+      71,
+      110
+     ],
+     "using": [
+      163
+     ],
+     "various": [
+      104
+     ],
+     "vis-a-vis": [
+      91
+     ],
+     "we": [
+      121
+     ],
+     "well": [
+      116
+     ],
+     "whether": [
+      54
+     ],
+     "with": [
+      63
+     ],
+     "–": [
+      78,
+      85
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ],
+        "raw_affiliation_string": "University of Illinois at Urbana-Champaign"
+       }
+      ],
+      "author": {
+       "display_name": "Xiaoyan Wang",
+       "id": "https://openalex.org/A5100381772",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7997-8025"
+       ],
+       "orcid": "https://orcid.org/0000-0001-7997-8025",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "id": "https://openalex.org/I157725225",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ],
+        "ror": "https://ror.org/047426m28",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana-Champaign"
+      ],
+      "raw_author_name": "Xiaoyan Wang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Pavan Kapanipathi",
+       "id": "https://openalex.org/A5003720552",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0494-3279"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0494-3279",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Pavan Kapanipathi",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ryan Musa",
+       "id": "https://openalex.org/A5086070288",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Ryan Musa",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Mo Yu",
+       "id": "https://openalex.org/A5101583277",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0949-6113"
+       ],
+       "orcid": "https://orcid.org/0000-0003-0949-6113",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Mo Yu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Kartik Talamadupula",
+       "id": "https://openalex.org/A5060691179",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4628-3785"
+       ],
+       "orcid": "https://orcid.org/0000-0002-4628-3785",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Kartik Talamadupula",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Ibrahim Abdelaziz",
+       "id": "https://openalex.org/A5031546123",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1449-5115"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1449-5115",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Ibrahim Abdelaziz",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Maria Chang",
+       "id": null,
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Maria Chang",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Achille Fokoue",
+       "id": "https://openalex.org/A5062643837",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1137-1344"
+       ],
+       "orcid": "https://orcid.org/0000-0003-1137-1344",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Achille Fokoue",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Bassem Makni",
+       "id": "https://openalex.org/A5035662829",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Bassem Makni",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Nicholas Mattei",
+       "id": "https://openalex.org/A5025297787",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3569-4335"
+       ],
+       "orcid": "https://orcid.org/0000-0002-3569-4335",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Nicholas Mattei",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research"
+       }
+      ],
+      "author": {
+       "display_name": "Michael Witbrock",
+       "id": "https://openalex.org/A5057995059",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7554-0971"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7554-0971",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research"
+      ],
+      "raw_author_name": "Michael Witbrock",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.1609/aaai.v33i01.33017208",
+    "id": "https://openalex.org/W2963895422",
+    "primary_location": {
+     "doi": "https://doi.org/10.1609/aaai.v33i01.33017208",
+     "id": "doi:10.1609/aaai.v33i01.33017208",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1609/aaai.v33i01.33017208",
+     "license": null,
+     "license_id": null,
+     "pdf_url": null,
+     "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "host_organization": "https://openalex.org/P4310320058",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320058"
+      ],
+      "host_organization_lineage_names": [
+       "Association for the Advancement of Artificial Intelligence"
+      ],
+      "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+      "id": "https://openalex.org/S4210191458",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2159-5399",
+       "2374-3468"
+      ],
+      "issn_l": "2159-5399",
+      "listed_in": [
+       "jufo-2",
+       "norway-1"
+      ],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2019,
+    "title": "Improving Natural Language Inference Using External Knowledge in the Science Questions Domain"
+   },
+   {
+    "abstract_inverted_index": {
+     "(BOW)": [
+      21
+     ],
+     "/": [
+      26,
+      46
+     ],
+     "Conventional": [
+      17
+     ],
+     "The": [
+      91
+     ],
+     "Then,": [
+      59
+     ],
+     "To": [
+      34
+     ],
+     "We": [
+      0
+     ],
+     "Wikipedia.": [
+      58
+     ],
+     "a": [
+      81
+     ],
+     "absence": [
+      27
+     ],
+     "accuracy.": [
+      111
+     ],
+     "actual": [
+      37
+     ],
+     "algorithm": [
+      6
+     ],
+     "an": [
+      2,
+      108
+     ],
+     "and": [
+      54,
+      86,
+      106
+     ],
+     "approach": [
+      98
+     ],
+     "are": [
+      65,
+      78
+     ],
+     "associated": [
+      100
+     ],
+     "bag": [
+      18
+     ],
+     "behind": [
+      39
+     ],
+     "categorization.": [
+      16
+     ],
+     "classification": [
+      88,
+      110
+     ],
+     "classify": [
+      31
+     ],
+     "cluster": [
+      70
+     ],
+     "clustered": [
+      66
+     ],
+     "collection": [
+      105
+     ],
+     "concepts": [
+      45,
+      64
+     ],
+     "content": [
+      53
+     ],
+     "context": [
+      38
+     ],
+     "depends": [
+      22
+     ],
+     "dimensional": [
+      83
+     ],
+     "documents": [
+      77
+     ],
+     "documents.": [
+      33
+     ],
+     "effective": [
+      14
+     ],
+     "external": [
+      49
+     ],
+     "feature": [
+      4,
+      84
+     ],
+     "features": [
+      61,
+      101
+     ],
+     "for": [
+      13
+     ],
+     "from": [
+      48
+     ],
+     "generate": [
+      68
+     ],
+     "generation": [
+      5
+     ],
+     "high": [
+      82
+     ],
+     "human": [
+      11
+     ],
+     "hyperlinks": [
+      47
+     ],
+     "identifies": [
+      99
+     ],
+     "improved": [
+      109
+     ],
+     "in": [
+      102
+     ],
+     "input": [
+      75
+     ],
+     "into": [
+      80
+     ],
+     "is": [
+      89
+     ],
+     "keywords": [
+      29
+     ],
+     "keywords,": [
+      41
+     ],
+     "knowledge": [
+      12,
+      44,
+      50,
+      63,
+      69
+     ],
+     "mapped": [
+      79
+     ],
+     "mining": [
+      56
+     ],
+     "of": [
+      10,
+      19,
+      28,
+      62
+     ],
+     "on": [
+      23,
+      57
+     ],
+     "performed.": [
+      90
+     ],
+     "presence": [
+      25
+     ],
+     "propose": [
+      1
+     ],
+     "proposed": [
+      97
+     ],
+     "repositories": [
+      9
+     ],
+     "results": [
+      93
+     ],
+     "show": [
+      94
+     ],
+     "simulation": [
+      92
+     ],
+     "sources": [
+      51
+     ],
+     "space": [
+      85
+     ],
+     "structure": [
+      55
+     ],
+     "text": [
+      15,
+      76,
+      104
+     ],
+     "that": [
+      95
+     ],
+     "the": [
+      8,
+      24,
+      32,
+      36,
+      60,
+      74,
+      87,
+      96,
+      103
+     ],
+     "these": [
+      40
+     ],
+     "through": [
+      52
+     ],
+     "to": [
+      30,
+      67
+     ],
+     "understand": [
+      35
+     ],
+     "unsupervised": [
+      3
+     ],
+     "use": [
+      43
+     ],
+     "using": [
+      7
+     ],
+     "vectors": [
+      71
+     ],
+     "we": [
+      42
+     ],
+     "which": [
+      73
+     ],
+     "with": [
+      72
+     ],
+     "words": [
+      20
+     ],
+     "yields": [
+      107
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I204778367"
+        ],
+        "raw_affiliation_string": "Norwegian University of Science and Technology, No --7491, Trondheim, Norway, email: rajendra@idi.ntnu.no; rajendra@cse.iitkgp.ernet.in"
+       }
+      ],
+      "author": {
+       "display_name": "Rajendra Prasath",
+       "id": "https://openalex.org/A5066674084",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0826-847X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-0826-847X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "NO"
+      ],
+      "institutions": [
+       {
+        "country_code": "NO",
+        "display_name": "Norwegian University of Science and Technology",
+        "id": "https://openalex.org/I204778367",
+        "lineage": [
+         "https://openalex.org/I204778367"
+        ],
+        "ror": "https://ror.org/05xg72x27",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Norwegian University of Science and Technology, No --7491, Trondheim, Norway, email: rajendra@idi.ntnu.no; rajendra@cse.iitkgp.ernet.in"
+      ],
+      "raw_author_name": "Prasath Rajendra",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145894827"
+        ],
+        "raw_affiliation_string": "Indian Institute of Technology, Kharagpur --721 302, India, email: sudeshna@cse.iitkgp.ernet.in"
+       }
+      ],
+      "author": {
+       "display_name": "Sudeshna Sarkar",
+       "id": "https://openalex.org/A5024219981",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3439-4282",
+        "https://orcid.org/0009-0000-5219-0801"
+       ],
+       "orcid": "https://orcid.org/0000-0003-3439-4282",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "IN"
+      ],
+      "institutions": [
+       {
+        "country_code": "IN",
+        "display_name": "Indian Institute of Technology Kharagpur",
+        "id": "https://openalex.org/I145894827",
+        "lineage": [
+         "https://openalex.org/I145894827"
+        ],
+        "ror": "https://ror.org/03w5sq511",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Indian Institute of Technology, Kharagpur --721 302, India, email: sudeshna@cse.iitkgp.ernet.in"
+      ],
+      "raw_author_name": "Sarkar Sudeshna",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.3233/978-1-60750-606-5-1101",
+    "id": "https://openalex.org/W1559334198",
+    "primary_location": {
+     "doi": "https://doi.org/10.3233/978-1-60750-606-5-1101",
+     "id": "doi:10.3233/978-1-60750-606-5-1101",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.3233/978-1-60750-606-5-1101",
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "pdf_url": null,
+     "raw_source_name": "Frontiers in Artificial Intelligence and Applications",
+     "raw_type": "book-chapter",
+     "source": {
+      "display_name": "Frontiers in artificial intelligence and applications",
+      "host_organization": "https://openalex.org/P4310318577",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310318577",
+       "https://openalex.org/P4310320017"
+      ],
+      "host_organization_lineage_names": [
+       "IOS Press",
+       "SAGE Publishing"
+      ],
+      "host_organization_name": "IOS Press",
+      "id": "https://openalex.org/S4210201731",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "0922-6389",
+       "1879-8314"
+      ],
+      "issn_l": "0922-6389",
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "type": "book series"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2010,
+    "title": "Unsupervised Feature Generation using Knowledge Repositories for Effective Text Categorization"
+   }
+  ]
+ }
+}

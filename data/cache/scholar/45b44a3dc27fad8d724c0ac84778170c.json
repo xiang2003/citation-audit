@@ -1,0 +1,275 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Faithful Reasoning in Large Language Models Antonis Antoniades",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.20944/preprints202507.1531.v1",
+     "abstract": "<jats:p>Large Language Models (LLMs) have demonstrated remarkable performance across a wide range of tasks, from natural language understanding to arithmetic reasoning and code generation. However, enabling these models to reason efficiently—achieving high performance with minimal computational overhead and maximal interpretability—remains an open challenge. This survey presents a comprehensive overview of methodologies for building efficient reasoning models with LLMs. We categorize the landscape into prompt-based methods (e.g., chain-of-thought, self-consistency), architectural and tool-augmented enhancements (e.g., retrieval-augmented generation, program-aided reasoning, memory systems), and training-time techniques (e.g., distillation, curriculum learning). We also review evaluation protocols and benchmark datasets that capture diverse reasoning requirements, from symbolic logic and mathematical problem solving to multi-hop question answering. In addition to characterizing the trade-offs between accuracy and inference cost, we highlight emerging trends in neuro-symbolic integration, adaptive computation, lifelong learning, and interpretable reasoning. We conclude by identifying open challenges and future directions toward general-purpose reasoning agents. This survey aims to serve both as a structured map of recent developments and a call to advance reasoning efficiency as a first-class objective in the next generation of LLM research.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Schneider",
+       "given": "Lukas",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Muller",
+       "given": "Anna",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Gerhardt",
+       "given": "Mareike",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        18
+       ]
+      ]
+     },
+     "title": [
+      "Toward Efficient and Faithful Reasoning in Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.18653/2026.emnlp-main.1418",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Dong",
+       "given": "Xiyao",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Chen",
+       "given": "Yilong",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Zhang",
+       "given": "Xiaojin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "He",
+       "given": "Kun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "title": [
+      "Object Presence Is Not Relation Evidence: Relation-Grounded Faithful Reasoning for Multimodal Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.18653/v1/2023.findings-emnlp.248",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Pan",
+       "given": "Liangming",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Albalak",
+       "given": "Alon",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wang",
+       "given": "Xinyi",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wang",
+       "given": "William",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2023"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "title": [
+      "Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning"
+     ]
+    },
+    {
+     "DOI": "10.36227/techrxiv.175756693.33854887/v1",
+     "abstract": "<jats:p>Recent progress in reasoning with large language models (LLMs) has been driven by prompting strategies such as Chain-of-Thought (CoT), Tree-of-Thought (ToT), Graph-of-Thought (GoT), and Hypergraph-of-Thought (HoT). Each introduces a powerful but fixed paradigm, forcing practitioners to manually select how a model should reason. In contrast, humans adapt their reasoning style-choosing between linear deduction, branching exploration, or relational inference depending on the task. We introduce Meta-of-Thought (MoT), a unifying controller that enables LLMs to reason about reasoning. MoT dynamically selects the most appropriate paradigm-CoT for arithmetic, ToT for planning, GoT for relational queries, and HoT for multimodal or scientific reasoning-closing the gap between fixed strategies and adaptive human cognition. A minimal rule-based prototype using flan-t5-small shows that MoT improves flexibility and robustness compared to static prompting. We position MoT as a step toward metacognitive LLMs that not only generate thoughts, but also decide how to think, opening a path for the next generation of reasoning research.</jats:p>",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-5571-7231",
+       "affiliation": [
+        {
+         "name": "Department of Computer Science, New Mexico Tech Socorro"
+        }
+       ],
+       "authenticated-orcid": false,
+       "family": "Haque",
+       "given": "Ahshanul",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        11
+       ]
+      ]
+     },
+     "title": [
+      "Meta-of-Thought: Reasoning About Reasoning in Large Language Models"
+     ]
+    },
+    {
+     "DOI": "10.14711/thesis-hdl174630",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Xin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "title": [
+      "Towards Better Reasoning in Large Language Models"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 3348997
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

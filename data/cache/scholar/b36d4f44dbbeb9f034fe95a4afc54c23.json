@@ -1,0 +1,3109 @@
+{
+ "request": {
+  "params": {
+   "per-page": 5,
+   "search": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+   "select": "id,doi,title,publication_year,authorships,primary_location,abstract_inverted_index"
+  },
+  "url": "https://api.openalex.org/works"
+ },
+ "response": {
+  "group_by": [],
+  "meta": {
+   "cost_usd": 0.001,
+   "count": 6374,
+   "db_response_time_ms": 282,
+   "groups_count": null,
+   "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+   "page": 1,
+   "per_page": 5,
+   "x_query": {
+    "oql": "get works with (Self-RAG: Learning to Retrieve Generate \"and\" Critique through Self-Reflection) in the title, abstract, or full text",
+    "oqo": {
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "operator": "has",
+       "value": "Self-RAG: Learning to Retrieve Generate and Critique through Self-Reflection"
+      }
+     ],
+     "get_rows": "works"
+    },
+    "order": "best matches first",
+    "order_default": true,
+    "url": "/works?filter=fulltext.search:Self-RAG: Learning to Retrieve Generate and Critique through Self-Reflection&per_page=5",
+    "x_new_oql": "get works with (Self-RAG: Learning to Retrieve Generate \"and\" Critique through Self-Reflection) in the title, abstract, or full text"
+   }
+  },
+  "results": [
+   {
+    "abstract_inverted_index": {
+     "(7B": [
+      149
+     ],
+     "(LLMs)": [
+      7
+     ],
+     "(RAG),": [
+      27
+     ],
+     "(Self-RAG)": [
+      83
+     ],
+     "13B": [
+      151
+     ],
+     "ChatGPT": [
+      169
+     ],
+     "Despite": [
+      0
+     ],
+     "Experiments": [
+      145
+     ],
+     "Generating": [
+      124
+     ],
+     "Generation": [
+      26,
+      82
+     ],
+     "However,": [
+      43
+     ],
+     "LLMs": [
+      156
+     ],
+     "LM": [
+      65,
+      101,
+      129
+     ],
+     "LM's": [
+      87
+     ],
+     "LMs": [
+      34
+     ],
+     "Llama2-chat": [
+      172
+     ],
+     "Open-domain": [
+      174
+     ],
+     "Our": [
+      95
+     ],
+     "QA,": [
+      175
+     ],
+     "Retrieval-Augmented": [
+      25,
+      81
+     ],
+     "Self-RAG": [
+      148,
+      167
+     ],
+     "Self-Reflective": [
+      80
+     ],
+     "Specifically,": [
+      166
+     ],
+     "We": [
+      74
+     ],
+     "a": [
+      48,
+      76,
+      98,
+      161
+     ],
+     "accuracy": [
+      191
+     ],
+     "ad": [
+      29
+     ],
+     "adaptively": [
+      103
+     ],
+     "an": [
+      28,
+      86
+     ],
+     "and": [
+      46,
+      89,
+      93,
+      107,
+      109,
+      114,
+      150,
+      157,
+      170,
+      177,
+      181,
+      189
+     ],
+     "approach": [
+      31
+     ],
+     "arbitrary": [
+      100
+     ],
+     "are": [
+      62
+     ],
+     "augments": [
+      33
+     ],
+     "behavior": [
+      140
+     ],
+     "called": [
+      79,
+      121
+     ],
+     "can": [
+      68
+     ],
+     "capabilities,": [
+      3
+     ],
+     "citation": [
+      190
+     ],
+     "containing": [
+      11
+     ],
+     "controllable": [
+      130
+     ],
+     "decreases": [
+      40
+     ],
+     "diminishes": [
+      64
+     ],
+     "diverse": [
+      142,
+      162
+     ],
+     "due": [
+      14
+     ],
+     "during": [
+      131
+     ],
+     "enabling": [
+      135
+     ],
+     "encapsulate.": [
+      24
+     ],
+     "enhances": [
+      85
+     ],
+     "fact": [
+      178
+     ],
+     "factual": [
+      12
+     ],
+     "factuality": [
+      90,
+      188
+     ],
+     "fixed": [
+      49
+     ],
+     "for": [
+      192
+     ],
+     "framework": [
+      78,
+      96
+     ],
+     "gains": [
+      185
+     ],
+     "generates": [
+      108
+     ],
+     "generation.": [
+      73
+     ],
+     "generations": [
+      117,
+      194
+     ],
+     "hoc": [
+      30
+     ],
+     "improving": [
+      187
+     ],
+     "in": [
+      186
+     ],
+     "inaccuracies": [
+      13
+     ],
+     "incorporating": [
+      47
+     ],
+     "indiscriminately": [
+      44
+     ],
+     "inference": [
+      133
+     ],
+     "introduce": [
+      75
+     ],
+     "is": [
+      58
+     ],
+     "issues.": [
+      42
+     ],
+     "it": [
+      136,
+      182
+     ],
+     "its": [
+      115,
+      139
+     ],
+     "knowledge": [
+      22
+     ],
+     "knowledge,": [
+      39
+     ],
+     "language": [
+      5
+     ],
+     "large": [
+      4
+     ],
+     "lead": [
+      69
+     ],
+     "long-form": [
+      193
+     ],
+     "makes": [
+      127
+     ],
+     "models": [
+      6,
+      159
+     ],
+     "models.": [
+      198
+     ],
+     "necessary,": [
+      59
+     ],
+     "new": [
+      77
+     ],
+     "number": [
+      50
+     ],
+     "of": [
+      37,
+      51,
+      55,
+      164
+     ],
+     "often": [
+      8
+     ],
+     "on": [
+      19,
+      111,
+      160,
+      173
+     ],
+     "on-demand,": [
+      106
+     ],
+     "or": [
+      60,
+      67
+     ],
+     "outperforms": [
+      154,
+      168
+     ],
+     "own": [
+      116
+     ],
+     "parameters)": [
+      152
+     ],
+     "parametric": [
+      21
+     ],
+     "passages": [
+      61,
+      105,
+      113
+     ],
+     "passages,": [
+      53
+     ],
+     "phase,": [
+      134
+     ],
+     "produce": [
+      9
+     ],
+     "quality": [
+      88
+     ],
+     "reasoning": [
+      176
+     ],
+     "reflection": [
+      122,
+      125
+     ],
+     "reflects": [
+      110
+     ],
+     "regardless": [
+      54
+     ],
+     "relative": [
+      195
+     ],
+     "relevant": [
+      38
+     ],
+     "relevant,": [
+      63
+     ],
+     "reliance": [
+      18
+     ],
+     "remarkable": [
+      2
+     ],
+     "requirements.": [
+      144
+     ],
+     "response": [
+      72
+     ],
+     "responses": [
+      10
+     ],
+     "retrieval": [
+      36,
+      57,
+      92
+     ],
+     "retrieval-augmented": [
+      158,
+      171
+     ],
+     "retrieved": [
+      52,
+      112
+     ],
+     "retrieves": [
+      104
+     ],
+     "retrieving": [
+      45
+     ],
+     "self-reflection.": [
+      94
+     ],
+     "set": [
+      163
+     ],
+     "show": [
+      146
+     ],
+     "shows": [
+      183
+     ],
+     "significant": [
+      184
+     ],
+     "significantly": [
+      153
+     ],
+     "single": [
+      99
+     ],
+     "sole": [
+      17
+     ],
+     "special": [
+      119
+     ],
+     "state-of-the-art": [
+      155
+     ],
+     "such": [
+      41
+     ],
+     "tailor": [
+      138
+     ],
+     "task": [
+      143
+     ],
+     "tasks,": [
+      180
+     ],
+     "tasks.": [
+      165
+     ],
+     "that": [
+      32,
+      84,
+      102,
+      147
+     ],
+     "the": [
+      20,
+      128,
+      132
+     ],
+     "their": [
+      1,
+      16
+     ],
+     "these": [
+      197
+     ],
+     "they": [
+      23
+     ],
+     "through": [
+      91
+     ],
+     "to": [
+      15,
+      70,
+      137,
+      141,
+      196
+     ],
+     "tokens": [
+      126
+     ],
+     "tokens,": [
+      120
+     ],
+     "tokens.": [
+      123
+     ],
+     "trains": [
+      97
+     ],
+     "unhelpful": [
+      71
+     ],
+     "using": [
+      118
+     ],
+     "verification": [
+      179
+     ],
+     "versatility": [
+      66
+     ],
+     "whether": [
+      56
+     ],
+     "with": [
+      35
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington"
+       }
+      ],
+      "author": {
+       "display_name": "Akari Asai",
+       "id": "https://openalex.org/A5159855140",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington"
+      ],
+      "raw_author_name": "Asai, Akari",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington"
+       }
+      ],
+      "author": {
+       "display_name": "Zeqiu Wu",
+       "id": "https://openalex.org/A5083545545",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington"
+      ],
+      "raw_author_name": "Wu, Zeqiu",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       }
+      ],
+      "author": {
+       "display_name": "Yizhong Wang",
+       "id": "https://openalex.org/A5138290385",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington",
+       "Allen Institute for AI"
+      ],
+      "raw_author_name": "Wang, Yizhong",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I1341412227"
+        ],
+        "raw_affiliation_string": "IBM Research AI"
+       }
+      ],
+      "author": {
+       "display_name": "Avirup Sil",
+       "id": "https://openalex.org/A5159835285",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "IBM (United States)",
+        "id": "https://openalex.org/I1341412227",
+        "lineage": [
+         "https://openalex.org/I1341412227"
+        ],
+        "ror": "https://ror.org/05hh8d621",
+        "type": "company"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "IBM Research AI"
+      ],
+      "raw_author_name": "Sil, Avirup",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I201448701"
+        ],
+        "raw_affiliation_string": "University of Washington"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I4210156221"
+        ],
+        "raw_affiliation_string": "Allen Institute for AI"
+       }
+      ],
+      "author": {
+       "display_name": "Hannaneh Hajishirzi",
+       "id": "https://openalex.org/A5082305994",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1055-6657"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1055-6657",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "University of Washington",
+        "id": "https://openalex.org/I201448701",
+        "lineage": [
+         "https://openalex.org/I201448701"
+        ],
+        "ror": "https://ror.org/00cvxb145",
+        "type": "education"
+       },
+       {
+        "country_code": "US",
+        "display_name": "Allen Institute for Artificial Intelligence",
+        "id": "https://openalex.org/I4210156221",
+        "lineage": [
+         "https://openalex.org/I4210156221"
+        ],
+        "ror": "https://ror.org/05w520734",
+        "type": "nonprofit"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "University of Washington",
+       "Allen Institute for AI"
+      ],
+      "raw_author_name": "Hajishirzi, Hannaneh",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2310.11511",
+    "id": "https://openalex.org/W4387800173",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:proceedings.iclr.cc:2024/25f7be9694d7b32d5cc670927b8091e1",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf",
+     "raw_source_name": "International Conference on Learning Representations 2024",
+     "raw_type": "info:eu-repo/semantics/conferenceObject",
+     "source": {
+      "display_name": "International Conference on Learning Representations",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S4306419637",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": null,
+      "issn_l": null,
+      "listed_in": [],
+      "type": "conference"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+   },
+   {
+    "abstract_inverted_index": {
+     "(7B": [
+      264
+     ],
+     "(LLMs),": [
+      6
+     ],
+     "(RAG)": [
+      46
+     ],
+     "13B)": [
+      266
+     ],
+     "7.2%": [
+      178
+     ],
+     "7B": [
+      193
+     ],
+     "8%": [
+      201
+     ],
+     "84k": [
+      119
+     ],
+     "AND": [
+      276
+     ],
+     "AVAILABILITY": [
+      275
+     ],
+     "GPT-4,": [
+      9
+     ],
+     "However,": [
+      71
+     ],
+     "IMPLEMENTATION:": [
+      277
+     ],
+     "In": [
+      93
+     ],
+     "LLMs": [
+      68
+     ],
+     "LLMs,": [
+      42
+     ],
+     "Our": [
+      137
+     ],
+     "Overall,": [
+      216
+     ],
+     "RAG": [
+      199
+     ],
+     "Recent": [
+      1
+     ],
+     "Rouge-1": [
+      202
+     ],
+     "SUMMARY:": [
+      0
+     ],
+     "Self-BioRAG": [
+      126,
+      170,
+      197,
+      220,
+      278
+     ],
+     "Self-BioRAG,": [
+      98
+     ],
+     "Similarly,": [
+      196
+     ],
+     "To": [
+      29
+     ],
+     "Using": [
+      160
+     ],
+     "We": [
+      117,
+      250
+     ],
+     "a": [
+      12,
+      99,
+      145,
+      177,
+      189,
+      246
+     ],
+     "absolute": [
+      179
+     ],
+     "achieved": [
+      11
+     ],
+     "achieving": [
+      176
+     ],
+     "address": [
+      30
+     ],
+     "adhering": [
+      156
+     ],
+     "analyze": [
+      218
+     ],
+     "and": [
+      58,
+      113,
+      150,
+      232,
+      242,
+      254,
+      261,
+      265,
+      272
+     ],
+     "answer": [
+      236
+     ],
+     "answers": [
+      208
+     ],
+     "apparent,": [
+      83
+     ],
+     "appending": [
+      59
+     ],
+     "applying": [
+      73
+     ],
+     "are": [
+      153
+     ],
+     "as": [
+      8,
+      144,
+      245
+     ],
+     "assess": [
+      129
+     ],
+     "at": [
+      281
+     ],
+     "available": [
+      280
+     ],
+     "average": [
+      182
+     ],
+     "average.": [
+      215
+     ],
+     "be": [
+      35
+     ],
+     "becomes": [
+      82
+     ],
+     "been": [
+      49
+     ],
+     "benchmark": [
+      165
+     ],
+     "benchmarks": [
+      213
+     ],
+     "biomedical": [
+      20,
+      103,
+      121,
+      271
+     ],
+     "by": [
+      51,
+      175,
+      200
+     ],
+     "can": [
+      128
+     ],
+     "cannot": [
+      34
+     ],
+     "capabilities": [
+      269
+     ],
+     "challenges": [
+      17,
+      31
+     ],
+     "clinical": [
+      273
+     ],
+     "clues": [
+      223
+     ],
+     "code": [
+      255
+     ],
+     "components": [
+      260
+     ],
+     "components,": [
+      142
+     ],
+     "corpus": [
+      57
+     ],
+     "corpus,": [
+      149
+     ],
+     "customized": [
+      134
+     ],
+     "data": [
+      253
+     ],
+     "datasets,": [
+      166
+     ],
+     "demonstrate": [
+      171
+     ],
+     "developed": [
+      50
+     ],
+     "different": [
+      77
+     ],
+     "diverse": [
+      16
+     ],
+     "document": [
+      148
+     ],
+     "documents": [
+      53,
+      88,
+      229,
+      241
+     ],
+     "documents,": [
+      112
+     ],
+     "does.": [
+      249
+     ],
+     "domain,": [
+      21
+     ],
+     "domain-related": [
+      147,
+      158
+     ],
+     "domain-specific": [
+      78,
+      111,
+      141
+     ],
+     "domains.": [
+      274
+     ],
+     "encoded": [
+      39,
+      243
+     ],
+     "enhance": [
+      268
+     ],
+     "existing": [
+      74
+     ],
+     "experimental": [
+      167
+     ],
+     "expert": [
+      248
+     ],
+     "explanations": [
+      132
+     ],
+     "explanations,": [
+      109
+     ],
+     "fetching": [
+      86
+     ],
+     "filtered": [
+      120
+     ],
+     "finds": [
+      221
+     ],
+     "for": [
+      69,
+      102,
+      155,
+      256
+     ],
+     "framework": [
+      100,
+      259
+     ],
+     "from": [
+      23,
+      54,
+      239
+     ],
+     "gains": [
+      174
+     ],
+     "generalization": [
+      81
+     ],
+     "generated": [
+      115,
+      131
+     ],
+     "generating": [
+      108,
+      205
+     ],
+     "generation": [
+      45
+     ],
+     "generation.": [
+      70
+     ],
+     "generations.": [
+      28
+     ],
+     "handled": [
+      36
+     ],
+     "have": [
+      10,
+      48
+     ],
+     "how": [
+      234
+     ],
+     "https://github.com/dmis-lab/self-biorag.": [
+      282
+     ],
+     "if": [
+      230
+     ],
+     "improvement": [
+      180
+     ],
+     "in": [
+      14,
+      18,
+      107,
+      204,
+      224,
+      270
+     ],
+     "inaccurate": [
+      91
+     ],
+     "incorrect": [
+      87
+     ],
+     "information": [
+      238
+     ],
+     "input": [
+      66
+     ],
+     "instruction": [
+      122,
+      151
+     ],
+     "instructions.": [
+      159
+     ],
+     "introduce": [
+      97
+     ],
+     "is": [
+      279
+     ],
+     "its": [
+      130
+     ],
+     "judgments.": [
+      92
+     ],
+     "knowledge": [
+      40,
+      56,
+      244
+     ],
+     "language": [
+      4
+     ],
+     "large": [
+      3
+     ],
+     "leading": [
+      84
+     ],
+     "less.": [
+      195
+     ],
+     "long-form": [
+      27,
+      211
+     ],
+     "major": [
+      162
+     ],
+     "making": [
+      90
+     ],
+     "medical": [
+      163,
+      247
+     ],
+     "methods": [
+      47,
+      75
+     ],
+     "milestone": [
+      13
+     ],
+     "model": [
+      187,
+      262
+     ],
+     "models": [
+      5
+     ],
+     "more": [
+      206
+     ],
+     "multiple-choice": [
+      24
+     ],
+     "necessary": [
+      154
+     ],
+     "needed,": [
+      231
+     ],
+     "of": [
+      41,
+      67,
+      169,
+      192
+     ],
+     "on": [
+      181,
+      209,
+      214
+     ],
+     "open-foundation": [
+      186
+     ],
+     "or": [
+      62,
+      89,
+      194
+     ],
+     "our": [
+      252,
+      258
+     ],
+     "outperforms": [
+      198
+     ],
+     "over": [
+      183
+     ],
+     "paper,": [
+      95
+     ],
+     "parameter": [
+      190
+     ],
+     "performance": [
+      173
+     ],
+     "poor": [
+      80
+     ],
+     "problems,": [
+      79
+     ],
+     "proficient": [
+      207
+     ],
+     "proprietary": [
+      2
+     ],
+     "proves": [
+      139
+     ],
+     "question,": [
+      226
+     ],
+     "question-answering": [
+      164,
+      212
+     ],
+     "questions": [
+      25
+     ],
+     "ranging": [
+      22
+     ],
+     "reflective": [
+      135
+     ],
+     "release": [
+      251
+     ],
+     "relevant": [
+      228
+     ],
+     "reliable": [
+      101
+     ],
+     "responses.": [
+      116
+     ],
+     "results": [
+      168
+     ],
+     "retrieval-augmented": [
+      44
+     ],
+     "retrieved": [
+      240
+     ],
+     "retriever,": [
+      146
+     ],
+     "retrieves": [
+      227
+     ],
+     "retrieving": [
+      110
+     ],
+     "score": [
+      203
+     ],
+     "searching": [
+      52
+     ],
+     "selectively": [
+      63
+     ],
+     "self-reflecting": [
+      114
+     ],
+     "sets": [
+      123,
+      152
+     ],
+     "significant": [
+      172
+     ],
+     "size": [
+      191
+     ],
+     "specializes": [
+      106
+     ],
+     "state-of-the-art": [
+      185
+     ],
+     "still": [
+      33
+     ],
+     "such": [
+      7,
+      143
+     ],
+     "tackling": [
+      15
+     ],
+     "text": [
+      104
+     ],
+     "that": [
+      32,
+      105,
+      127,
+      140,
+      219
+     ],
+     "the": [
+      19,
+      38,
+      55,
+      65,
+      184,
+      222,
+      225
+     ],
+     "them": [
+      60
+     ],
+     "this": [
+      94
+     ],
+     "three": [
+      161
+     ],
+     "to": [
+      26,
+      64,
+      76,
+      85,
+      124,
+      157,
+      235,
+      267
+     ],
+     "tokens.": [
+      136
+     ],
+     "train": [
+      125
+     ],
+     "training": [
+      257
+     ],
+     "two": [
+      210
+     ],
+     "unconditionally": [
+      61
+     ],
+     "understands": [
+      233
+     ],
+     "utilize": [
+      118
+     ],
+     "various": [
+      43
+     ],
+     "we": [
+      96,
+      217
+     ],
+     "weights": [
+      263
+     ],
+     "when": [
+      72
+     ],
+     "with": [
+      37,
+      133,
+      188,
+      237
+     ],
+     "work": [
+      138
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Korea University , Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Minbyul Jeong",
+       "id": "https://openalex.org/A5007444423",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1346-730X"
+       ],
+       "orcid": "https://orcid.org/0000-0002-1346-730X",
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Korea University , Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Minbyul Jeong",
+      "raw_orcid": "https://orcid.org/0000-0002-1346-730X"
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Korea University , Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Jiwoong Sohn",
+       "id": "https://openalex.org/A5111160365",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-7962-5833"
+       ],
+       "orcid": "https://orcid.org/0009-0001-7962-5833",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Korea University , Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Jiwoong Sohn",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I35928602"
+        ],
+        "raw_affiliation_string": "Department of Software Convergence, School of Computing, Kyung Hee University , Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Mujeen Sung",
+       "id": "https://openalex.org/A5020746366",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7978-8114",
+        "https://orcid.org/0009-0004-0364-5071"
+       ],
+       "orcid": "https://orcid.org/0000-0002-7978-8114",
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Kyung Hee University",
+        "id": "https://openalex.org/I35928602",
+        "lineage": [
+         "https://openalex.org/I35928602"
+        ],
+        "ror": "https://ror.org/01zqcg218",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "Department of Software Convergence, School of Computing, Kyung Hee University , Republic of Korea"
+      ],
+      "raw_author_name": "Mujeen Sung",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [],
+        "raw_affiliation_string": "AIGEN Sciences , Seoul 04778, Republic of Korea"
+       },
+       {
+        "institution_ids": [
+         "https://openalex.org/I197347611"
+        ],
+        "raw_affiliation_string": "Department of Computer Science, Korea University , Seoul 02841, Republic of Korea"
+       }
+      ],
+      "author": {
+       "display_name": "Jaewoo Kang",
+       "id": "https://openalex.org/A5076917278",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6798-9106"
+       ],
+       "orcid": "https://orcid.org/0000-0001-6798-9106",
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "KR"
+      ],
+      "institutions": [
+       {
+        "country_code": "KR",
+        "display_name": "Korea University",
+        "id": "https://openalex.org/I197347611",
+        "lineage": [
+         "https://openalex.org/I197347611"
+        ],
+        "ror": "https://ror.org/047dqcg40",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [
+       "AIGEN Sciences , Seoul 04778, Republic of Korea",
+       "Department of Computer Science, Korea University , Seoul 02841, Republic of Korea"
+      ],
+      "raw_author_name": "Jaewoo Kang",
+      "raw_orcid": "https://orcid.org/0000-0001-6798-9106"
+     }
+    ],
+    "doi": "https://doi.org/10.1093/bioinformatics/btae238",
+    "id": "https://openalex.org/W4400128031",
+    "primary_location": {
+     "doi": "https://doi.org/10.1093/bioinformatics/btae238",
+     "id": "doi:10.1093/bioinformatics/btae238",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.1093/bioinformatics/btae238",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": null,
+     "raw_source_name": "Bioinformatics",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Bioinformatics",
+      "host_organization": "https://openalex.org/P4310311648",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311648",
+       "https://openalex.org/P4310311647"
+      ],
+      "host_organization_lineage_names": [
+       "Oxford University Press",
+       "University of Oxford"
+      ],
+      "host_organization_name": "Oxford University Press",
+      "id": "https://openalex.org/S52395412",
+      "is_core": true,
+      "is_in_doaj": true,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1367-4803",
+       "1367-4811"
+      ],
+      "issn_l": "1367-4803",
+      "listed_in": [
+       "abdc-a",
+       "anvur-class-a",
+       "anvur-scientific",
+       "ccf-a",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-3",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Improving medical reasoning through retrieval and self-reflection with retrieval-augmented large language models"
+   },
+   {
+    "abstract_inverted_index": {
+     "0.019.": [
+      225
+     ],
+     "0.309": [
+      134
+     ],
+     "0.335.": [
+      145
+     ],
+     "0.381": [
+      152
+     ],
+     "0.405": [
+      155
+     ],
+     "1,000": [
+      27
+     ],
+     "1.2": [
+      215
+     ],
+     "10%": [
+      113
+     ],
+     "17.8%": [
+      187
+     ],
+     "20": [
+      167
+     ],
+     "26": [
+      163
+     ],
+     "33.1%": [
+      192
+     ],
+     "4.6": [
+      206
+     ],
+     "49": [
+      160
+     ],
+     "500": [
+      38
+     ],
+     "500-case": [
+      48
+     ],
+     "55.4%": [
+      131
+     ],
+     "58.8%": [
+      141
+     ],
+     "60%": [
+      119
+     ],
+     "60.0%": [
+      150
+     ],
+     "79": [
+      89
+     ],
+     "8.2": [
+      217
+     ],
+     "95%": [
+      211
+     ],
+     "Biomedical": [
+      0
+     ],
+     "It": [
+      158
+     ],
+     "McNemar": [
+      222
+     ],
+     "On": [
+      123
+     ],
+     "PQA-L": [
+      30
+     ],
+     "Paired": [
+      195
+     ],
+     "PubMedQA": [
+      29
+     ],
+     "QA": [
+      129,
+      204,
+      236
+     ],
+     "Retrieve-Critique-Revise": [
+      62
+     ],
+     "Section-aware": [
+      136
+     ],
+     "TF-IDF": [
+      77
+     ],
+     "The": [
+      32,
+      64,
+      99,
+      146,
+      177,
+      226
+     ],
+     "This": [
+      18
+     ],
+     "Three": [
+      51
+     ],
+     "a": [
+      5,
+      21,
+      46,
+      61,
+      80,
+      210
+     ],
+     "abstract": [
+      68
+     ],
+     "accuracy": [
+      132,
+      139
+     ],
+     "accuracy,": [
+      151
+     ],
+     "accuracy.": [
+      157
+     ],
+     "additional": [
+      174
+     ],
+     "affirmative": [
+      9
+     ],
+     "after": [
+      193
+     ],
+     "alone": [
+      190
+     ],
+     "an": [
+      220
+     ],
+     "and": [
+      14,
+      45,
+      60,
+      75,
+      85,
+      96,
+      116,
+      133,
+      142,
+      154,
+      170,
+      219
+     ],
+     "answer": [
+      71
+     ],
+     "answer,": [
+      91
+     ],
+     "answering": [
+      3
+     ],
+     "answers,": [
+      161,
+      169
+     ],
+     "architecture": [
+      24
+     ],
+     "at": [
+      117
+     ],
+     "balanced": [
+      156
+     ],
+     "biomedical": [
+      235
+     ],
+     "bootstrap": [
+      212
+     ],
+     "by": [
+      205
+     ],
+     "can": [
+      233
+     ],
+     "canonical": [
+      33
+     ],
+     "cases,": [
+      40
+     ],
+     "central": [
+      248
+     ],
+     "changed": [
+      159
+     ],
+     "changes,": [
+      240
+     ],
+     "character": [
+      76
+     ],
+     "class": [
+      245
+     ],
+     "classification,": [
+      56,
+      59
+     ],
+     "classifier,": [
+      84
+     ],
+     "combined": [
+      88
+     ],
+     "compared:": [
+      54
+     ],
+     "confidence,": [
+      95
+     ],
+     "constraints:": [
+      109
+     ],
+     "correct": [
+      168,
+      175
+     ],
+     "corrected": [
+      162
+     ],
+     "correction": [
+      100,
+      114,
+      121
+     ],
+     "coverage": [
+      115
+     ],
+     "critic": [
+      87
+     ],
+     "criticism": [
+      232
+     ],
+     "critique.": [
+      194
+     ],
+     "cross-fitted": [
+      90
+     ],
+     "data": [
+      106
+     ],
+     "decisions.": [
+      176
+     ],
+     "decisive": [
+      120
+     ],
+     "development": [
+      39,
+      43,
+      105
+     ],
+     "disagreement": [
+      97
+     ],
+     "distinguish": [
+      8
+     ],
+     "effect": [
+      179
+     ],
+     "errors,": [
+      165
+     ],
+     "evaluates": [
+      20
+     ],
+     "evidence": [
+      231
+     ],
+     "evidential": [
+      16
+     ],
+     "exact": [
+      221
+     ],
+     "exceeded": [
+      202
+     ],
+     "expert-labeled": [
+      28
+     ],
+     "features": [
+      78
+     ],
+     "findings": [
+      10
+     ],
+     "fixed": [
+      103
+     ],
+     "folds,": [
+      44
+     ],
+     "from": [
+      11,
+      186
+     ],
+     "full": [
+      147,
+      200
+     ],
+     "gate": [
+      101
+     ],
+     "genuine": [
+      15
+     ],
+     "harmed": [
+      166
+     ],
+     "head": [
+      72
+     ],
+     "held-out": [
+      125
+     ],
+     "improve": [
+      234
+     ],
+     "improved": [
+      181
+     ],
+     "increased": [
+      138
+     ],
+     "indiscriminate": [
+      238
+     ],
+     "initial": [
+      164
+     ],
+     "instances.": [
+      31
+     ],
+     "interval": [
+      213
+     ],
+     "least": [
+      118
+     ],
+     "lexical,": [
+      93
+     ],
+     "limitation.": [
+      249
+     ],
+     "linear": [
+      81
+     ],
+     "loop": [
+      148,
+      201
+     ],
+     "loop.": [
+      63
+     ],
+     "macro-F1": [
+      143
+     ],
+     "macro-F1,": [
+      153
+     ],
+     "macro-F1.": [
+      135
+     ],
+     "maybe": [
+      244
+     ],
+     "model": [
+      6
+     ],
+     "more": [
+      111
+     ],
+     "negative": [
+      12
+     ],
+     "net": [
+      173
+     ],
+     "no": [
+      110
+     ],
+     "no-class": [
+      182
+     ],
+     "of": [
+      214,
+      224
+     ],
+     "on": [
+      25,
+      104
+     ],
+     "p-value": [
+      223
+     ],
+     "percentage": [
+      207
+     ],
+     "points": [
+      208,
+      218
+     ],
+     "precision.": [
+      122
+     ],
+     "produced": [
+      171
+     ],
+     "protocol": [
+      34
+     ],
+     "question": [
+      2
+     ],
+     "question-only": [
+      55,
+      128,
+      203
+     ],
+     "reached": [
+      130,
+      149
+     ],
+     "recall,": [
+      183
+     ],
+     "reconstructed": [
+      36
+     ],
+     "remains": [
+      246
+     ],
+     "requires": [
+      4
+     ],
+     "result-bearing": [
+      67
+     ],
+     "results": [
+      13,
+      227
+     ],
+     "retrieval": [
+      137,
+      189
+     ],
+     "retrieval,": [
+      92
+     ],
+     "retrieval-augmented": [
+      23,
+      58
+     ],
+     "retriever": [
+      65
+     ],
+     "rose": [
+      185
+     ],
+     "second-pass": [
+      239
+     ],
+     "section-aware": [
+      57
+     ],
+     "sections,": [
+      69
+     ],
+     "selected": [
+      66
+     ],
+     "selective": [
+      230
+     ],
+     "self-reflective": [
+      22
+     ],
+     "separate": [
+      47
+     ],
+     "set,": [
+      127
+     ],
+     "set.": [
+      50
+     ],
+     "show": [
+      228
+     ],
+     "showed": [
+      197
+     ],
+     "signals.": [
+      98
+     ],
+     "six": [
+      172
+     ],
+     "stratified": [
+      42
+     ],
+     "strongest": [
+      178
+     ],
+     "structural,": [
+      94
+     ],
+     "study": [
+      19
+     ],
+     "support": [
+      82
+     ],
+     "systems": [
+      52
+     ],
+     "ten": [
+      41
+     ],
+     "test": [
+      49,
+      126
+     ],
+     "testing": [
+      196
+     ],
+     "than": [
+      112
+     ],
+     "that": [
+      198,
+      229
+     ],
+     "the": [
+      26,
+      70,
+      86,
+      124,
+      199,
+      242,
+      247
+     ],
+     "to": [
+      7,
+      140,
+      144,
+      191,
+      216
+     ],
+     "two": [
+      108
+     ],
+     "uncertainty.": [
+      17
+     ],
+     "under": [
+      107,
+      188
+     ],
+     "unresolved": [
+      243
+     ],
+     "used": [
+      73
+     ],
+     "vector": [
+      83
+     ],
+     "was": [
+      35,
+      102,
+      180
+     ],
+     "were": [
+      53
+     ],
+     "which": [
+      184
+     ],
+     "while": [
+      241
+     ],
+     "with": [
+      37,
+      79,
+      209
+     ],
+     "without": [
+      237
+     ],
+     "word": [
+      74
+     ],
+     "yes/no/maybe": [
+      1
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ],
+        "raw_affiliation_string": "Harvard University"
+       }
+      ],
+      "author": {
+       "display_name": "Tao Huang",
+       "id": "https://openalex.org/A5157036975",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Harvard University",
+        "id": "https://openalex.org/I136199984",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ],
+        "ror": "https://ror.org/03vek6s52",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Harvard University"
+      ],
+      "raw_author_name": "Huang, Tao",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I170897317"
+        ],
+        "raw_affiliation_string": "Duke University"
+       }
+      ],
+      "author": {
+       "display_name": "Ashley Lewis",
+       "id": "https://openalex.org/A5156956619",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Duke University",
+        "id": "https://openalex.org/I170897317",
+        "lineage": [
+         "https://openalex.org/I170897317"
+        ],
+        "ror": "https://ror.org/00py81415",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Duke University"
+      ],
+      "raw_author_name": "Lewis, Ashley",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I74775410"
+        ],
+        "raw_affiliation_string": "Rice University"
+       }
+      ],
+      "author": {
+       "display_name": "Hui Zhang",
+       "id": "https://openalex.org/A5156919307",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Rice University",
+        "id": "https://openalex.org/I74775410",
+        "lineage": [
+         "https://openalex.org/I74775410"
+        ],
+        "ror": "https://ror.org/008zs3103",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Rice University"
+      ],
+      "raw_author_name": "Zhang, Hui",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I111979921"
+        ],
+        "raw_affiliation_string": "Northwestern University"
+       }
+      ],
+      "author": {
+       "display_name": "Steven Walker",
+       "id": "https://openalex.org/A5157063755",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "middle",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Northwestern University",
+        "id": "https://openalex.org/I111979921",
+        "lineage": [
+         "https://openalex.org/I111979921"
+        ],
+        "ror": "https://ror.org/000e0be47",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Northwestern University"
+      ],
+      "raw_author_name": "Walker, Steven",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I27804330"
+        ],
+        "raw_affiliation_string": "Brown University"
+       }
+      ],
+      "author": {
+       "display_name": "Ling Gao",
+       "id": "https://openalex.org/A5157207213",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Brown University",
+        "id": "https://openalex.org/I27804330",
+        "lineage": [
+         "https://openalex.org/I27804330"
+        ],
+        "ror": "https://ror.org/05gq02987",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Brown University"
+      ],
+      "raw_author_name": "Gao, Ling",
+      "raw_orcid": null
+     }
+    ],
+    "doi": null,
+    "id": "https://openalex.org/W7220187201",
+    "primary_location": {
+     "doi": null,
+     "id": "pmh:oai:journal.jci.co.id:article/820",
+     "is_accepted": true,
+     "is_oa": true,
+     "is_published": true,
+     "landing_page_url": "https://journal.jci.co.id/jitie/article/view/820",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://journal.jci.co.id/jitie/article/download/820/483",
+     "raw_source_name": "3123-7827",
+     "raw_type": "info:eu-repo/semantics/article",
+     "source": {
+      "display_name": "Journal of Information Technology and Informatics Engineering",
+      "host_organization": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "host_organization_name": null,
+      "id": "https://openalex.org/S7407080405",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "3123-7827"
+      ],
+      "issn_l": "3123-7827",
+      "listed_in": [],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2025,
+    "title": "Self-Reflective RAG for Biomedical Question Answering with Retrieve-Critique-Revise Loops"
+   },
+   {
+    "abstract_inverted_index": null,
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "F. Hosseini",
+       "id": "https://openalex.org/A5167808436",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "F. Hosseini",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [],
+      "author": {
+       "display_name": "M. Eftekhari",
+       "id": "https://openalex.org/A5167719550",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [],
+      "institutions": [],
+      "is_corresponding": true,
+      "raw_affiliation_strings": [],
+      "raw_author_name": "M. Eftekhari",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.22111/ijfs.2026.9936",
+    "id": "https://openalex.org/W7249706568",
+    "primary_location": {
+     "doi": "https://doi.org/10.22111/ijfs.2026.9936",
+     "id": "doi:10.22111/ijfs.2026.9936",
+     "is_accepted": true,
+     "is_oa": false,
+     "is_published": true,
+     "landing_page_url": "https://doi.org/10.22111/ijfs.2026.9936",
+     "license": null,
+     "license_id": null,
+     "pdf_url": "https://ijfs.usb.ac.ir/article_9936_482b31eee22486b99cdbe0ab36e959fd.pdf",
+     "raw_source_name": "Iranian Journal of Fuzzy Systems",
+     "raw_type": "journal-article",
+     "source": {
+      "display_name": "Iranian journal of fuzzy systems",
+      "host_organization": "https://openalex.org/P4310319143",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319143"
+      ],
+      "host_organization_lineage_names": [
+       "University of Sistan and Baluchestan"
+      ],
+      "host_organization_name": "University of Sistan and Baluchestan",
+      "id": "https://openalex.org/S30613177",
+      "is_core": true,
+      "is_in_doaj": false,
+      "is_oa": false,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "1735-0654"
+      ],
+      "issn_l": "1735-0654",
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-1",
+       "poland-40",
+       "russia-white-list-1"
+      ],
+      "type": "journal"
+     },
+     "version": "publishedVersion"
+    },
+    "publication_year": 2026,
+    "title": "Allo-Self-RAG: Fuzzy aggregation of internal and external critique signals for improved Self-RAG evaluation"
+   },
+   {
+    "abstract_inverted_index": {
+     "($p": [
+      89
+     ],
+     "(LLMs)": [
+      13
+     ],
+     "0.001$).": [
+      91
+     ],
+     "<": [
+      90
+     ],
+     "All": [
+      108
+     ],
+     "For": [
+      34
+     ],
+     "GitHub": [
+      115
+     ],
+     "In": [
+      0,
+      92
+     ],
+     "LLM": [
+      45,
+      77
+     ],
+     "LLMs": [
+      21
+     ],
+     "Our": [
+      73
+     ],
+     "Then,": [
+      60
+     ],
+     "We": [
+      17
+     ],
+     "a": [
+      24,
+      31
+     ],
+     "able": [
+      80
+     ],
+     "addition,": [
+      93
+     ],
+     "agent": [
+      66
+     ],
+     "agents": [
+      46,
+      78
+     ],
+     "and": [
+      52,
+      110
+     ],
+     "answer": [
+      23
+     ],
+     "answered": [
+      37
+     ],
+     "are": [
+      79,
+      112
+     ],
+     "at": [
+      116
+     ],
+     "attempted": [
+      67
+     ],
+     "available": [
+      113
+     ],
+     "baseline.": [
+      33
+     ],
+     "code": [
+      109
+     ],
+     "compared": [
+      95
+     ],
+     "contribution": [
+      105
+     ],
+     "data": [
+      111
+     ],
+     "determine": [
+      102
+     ],
+     "each": [
+      35,
+      64
+     ],
+     "effects": [
+      6
+     ],
+     "eight": [
+      41
+     ],
+     "guidance": [
+      56
+     ],
+     "guidance,": [
+      63
+     ],
+     "https://github.com/matthewrenze/self-reflection": [
+      117
+     ],
+     "improve": [
+      58,
+      83
+     ],
+     "in": [
+      9
+     ],
+     "incorrectly": [
+      36
+     ],
+     "indicate": [
+      75
+     ],
+     "individual": [
+      104
+     ],
+     "instructed": [
+      18,
+      40
+     ],
+     "investigated": [
+      4
+     ],
+     "language": [
+      11
+     ],
+     "large": [
+      10
+     ],
+     "mistakes": [
+      51
+     ],
+     "models": [
+      12
+     ],
+     "multiple-choice": [
+      27
+     ],
+     "nine": [
+      19
+     ],
+     "of": [
+      7,
+      26,
+      43,
+      99
+     ],
+     "on": [
+      14,
+      49,
+      114
+     ],
+     "performance": [
+      32,
+      86
+     ],
+     "performance.": [
+      16,
+      107
+     ],
+     "popular": [
+      20
+     ],
+     "problem-solving": [
+      15,
+      85
+     ],
+     "problem-solving.": [
+      59
+     ],
+     "provide": [
+      30,
+      53
+     ],
+     "question,": [
+      38
+     ],
+     "questions": [
+      28
+     ],
+     "questions.": [
+      72
+     ],
+     "re-answer": [
+      69
+     ],
+     "reflect": [
+      48
+     ],
+     "results": [
+      74
+     ],
+     "same": [
+      71
+     ],
+     "self-reflecting": [
+      44,
+      65
+     ],
+     "self-reflection": [
+      8,
+      88,
+      100
+     ],
+     "series": [
+      25
+     ],
+     "significantly": [
+      82
+     ],
+     "study,": [
+      2
+     ],
+     "that": [
+      76
+     ],
+     "the": [
+      5,
+      70,
+      96
+     ],
+     "their": [
+      50,
+      84,
+      103
+     ],
+     "themselves": [
+      54
+     ],
+     "this": [
+      1,
+      62
+     ],
+     "through": [
+      87
+     ],
+     "to": [
+      22,
+      29,
+      47,
+      57,
+      68,
+      81,
+      101,
+      106
+     ],
+     "types": [
+      42,
+      98
+     ],
+     "using": [
+      61
+     ],
+     "various": [
+      97
+     ],
+     "we": [
+      3,
+      39,
+      94
+     ],
+     "with": [
+      55
+     ]
+    },
+    "authorships": [
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Matthew Renze",
+       "id": "https://openalex.org/A5093713884",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "first",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Renze, Matthew",
+      "raw_orcid": null
+     },
+     {
+      "acted_on_behalf_of": [],
+      "affiliations": [
+       {
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ],
+        "raw_affiliation_string": "Johns Hopkins University"
+       }
+      ],
+      "author": {
+       "display_name": "Erhan Guven",
+       "id": "https://openalex.org/A5103648432",
+       "observed_orcids": [],
+       "orcid": null,
+       "type": null
+      },
+      "author_position": "last",
+      "contributor_roles": [],
+      "countries": [
+       "US"
+      ],
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Johns Hopkins University",
+        "id": "https://openalex.org/I145311948",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ],
+        "ror": "https://ror.org/00za53h95",
+        "type": "education"
+       }
+      ],
+      "is_corresponding": false,
+      "raw_affiliation_strings": [
+       "Johns Hopkins University"
+      ],
+      "raw_author_name": "Guven, Erhan",
+      "raw_orcid": null
+     }
+    ],
+    "doi": "https://doi.org/10.48550/arxiv.2405.06682",
+    "id": "https://openalex.org/W4396912858",
+    "primary_location": {
+     "doi": "https://doi.org/10.48550/arxiv.2405.06682",
+     "id": "pmh:oai:arXiv.org:2405.06682",
+     "is_accepted": false,
+     "is_oa": true,
+     "is_published": false,
+     "landing_page_url": "http://arxiv.org/abs/2405.06682",
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "pdf_url": "https://arxiv.org/pdf/2405.06682",
+     "raw_source_name": null,
+     "raw_type": "text",
+     "source": {
+      "display_name": "arXiv",
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "host_organization_name": "arXiv",
+      "id": "https://openalex.org/S4306400194",
+      "is_core": false,
+      "is_in_doaj": false,
+      "is_oa": true,
+      "is_suspected_hijacked": false,
+      "issn": [
+       "2331-8422"
+      ],
+      "issn_l": "2331-8422",
+      "listed_in": [],
+      "type": "repository"
+     },
+     "version": "submittedVersion"
+    },
+    "publication_year": 2024,
+    "title": "Self-Reflection in LLM Agents: Effects on Problem-Solving Performance"
+   }
+  ]
+ }
+}

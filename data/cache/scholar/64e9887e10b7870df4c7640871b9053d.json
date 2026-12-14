@@ -1,0 +1,371 @@
+{
+ "request": {
+  "params": {
+   "query.bibliographic": "Distillation with Attention Masking Jian Li",
+   "rows": 5,
+   "select": "DOI,title,author,issued,container-title,abstract"
+  },
+  "url": "https://api.crossref.org/works"
+ },
+ "response": {
+  "message": {
+   "facets": {},
+   "items": [
+    {
+     "DOI": "10.1109/iccv51701.2025.00377",
+     "author": [
+      {
+       "affiliation": [
+        {
+         "name": "University of Alabama,Department of Computer Science,Birmingham,USA"
+        }
+       ],
+       "family": "Lan",
+       "given": "Qizhen",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [
+        {
+         "name": "University of Alabama,Department of Computer Science,Birmingham,USA"
+        }
+       ],
+       "family": "Tian",
+       "given": "Qing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "2025 IEEE/CVF International Conference on Computer Vision (ICCV)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        19
+       ]
+      ]
+     },
+     "title": [
+      "ACAM-KD: Adaptive and Cooperative Attention Masking for Knowledge Distillation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.5002082",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Zhang",
+       "given": "Zhourui",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Jun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Wu",
+       "given": "Zhijian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Shen",
+       "given": "Jifeng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Jianhua",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Dfmsd: Dual Feature Masking Stage-Wise Knowledge Distillation for Object Detection"
+     ]
+    },
+    {
+     "DOI": "10.21437/interspeech.2023-1329",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Jang",
+       "given": "Kangwook",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Kim",
+       "given": "Sungnyun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Yun",
+       "given": "Se-Young",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Kim",
+       "given": "Hoirin",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "INTERSPEECH 2023"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        8,
+        20
+       ]
+      ]
+     },
+     "title": [
+      "Recycle-and-Distill: Universal Compression Strategy for Transformer-based Speech SSL Models with Attention Map Reusing and Masking Distillation"
+     ]
+    },
+    {
+     "DOI": "10.2139/ssrn.4925466",
+     "abstract": "<jats:p>In recent years, current mainstream feature masking distillation methods mainly function by reconstructing selectively masked regions of a student network from the feature maps of a teacher network. In these methods, attention mechanisms can help to identify spatially important regions and crucial object-aware channel clues, such that the reconstructed features are encoded with sufficient discriminative and representational power similar to teacher features. However, previous feature-masking distillation methods mainly address homogeneous knowledge distillation without fully taking into account the heterogeneous knowledge distillation scenario. In particular, the huge discrepancy between the teacher and the student frameworks within the heterogeneous distillation paradigm is detrimental to feature masking, leading to deteriorating reconstructed student features. In this study, a novel dual feature-masking heterogeneous distillation framework termed DFMSD is proposed for object detection. More specifically, a stage-wise adaptation learning module is incorporated into the dual feature-masking framework, and thus the student model can be progressively adapted to the teacher models for bridging the gap between heterogeneous networks. Furthermore, a masking enhancement strategy is combined with stage-wise learning such that object-aware masking regions are adaptively strengthened to improve feature-masking reconstruction. In addition, semantic alignment is performed at each Feature Pyramid Network (FPN) layer between the teacher and the student networks for generating consistent feature distributions. Our experiments for the object detection task demonstrate the promise of our approach, suggesting that DFMSD outperforms both the state-of-the-art heterogeneous and homogeneous distillation methods.</jats:p>",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Zhang",
+       "given": "Zhourui",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9781-8954",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Li",
+       "given": "Jun",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3040-3287",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Wu",
+       "given": "Zhijian",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4356-1831",
+       "affiliation": [],
+       "authenticated-orcid": true,
+       "family": "Shen",
+       "given": "Jifeng",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Jianhua",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "title": [
+      "Dfmsd: Dual Feature Masking Stage-Wise Knowledge Distillation for Object Detection"
+     ]
+    },
+    {
+     "DOI": "10.21437/interspeech.2023-542",
+     "author": [
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Jing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "first"
+      },
+      {
+       "affiliation": [],
+       "family": "Long",
+       "given": "Yanhua",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Li",
+       "given": "Yijie",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      },
+      {
+       "affiliation": [],
+       "family": "Xu",
+       "given": "Dongxing",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ],
+       "sequence": "additional"
+      }
+     ],
+     "container-title": [
+      "INTERSPEECH 2023"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        8,
+        20
+       ]
+      ]
+     },
+     "title": [
+      "Advanced RawNet2 with Attention-based Channel Masking for Synthetic Speech Detection"
+     ]
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "search-terms": null,
+    "start-index": 0
+   },
+   "total-results": 5359646
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+ }
+}

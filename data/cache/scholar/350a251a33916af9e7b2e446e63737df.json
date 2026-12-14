@@ -1,0 +1,56 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "DynaBERT: Dynamic BERT with Adaptive Width and Depth"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "The pre-trained language models like BERT and RoBERTa, though powerful in many natural language processing tasks, are both computational and memory expensive. To alleviate this problem, one approach is to compress them for specific tasks before deployment. However, recent works on BERT compression usually reduce the large BERT model to a fixed smaller size, and can not fully satisfy the requirements of different edge devices with various hardware performances. In this paper, we propose a novel dynamic BERT model (abbreviated as DynaBERT), which can run at adaptive width and depth. The training process of DynaBERT includes first training a width-adaptive BERT and then allows both adaptive width and depth, by distilling knowledge from the full-sized model to small sub-networks. Network rewiring is also used to keep the more important attention heads and neurons shared by more sub-networks. Comprehensive experiments under various efficiency constraints demonstrate that our proposed dynamic BERT (or RoBERTa) at its largest size has comparable performance as BERT (or RoBERTa), while at smaller widths and depths consistently outperforms existing BERT compression methods.",
+    "authors": [
+     {
+      "authorId": "48557122",
+      "name": "Lu Hou"
+     },
+     {
+      "authorId": "1490968632",
+      "name": "Zhiqi Huang"
+     },
+     {
+      "authorId": "50812138",
+      "name": "Li-Feng Shang"
+     },
+     {
+      "authorId": "145820291",
+      "name": "Xin Jiang"
+     },
+     {
+      "authorId": "1688015",
+      "name": "Qun Liu"
+     }
+    ],
+    "externalIds": {
+     "ArXiv": "2004.04037",
+     "CorpusId": 215415863,
+     "DBLP": "conf/nips/HouHSJCL20",
+     "DOI": "10.48550/arXiv.2004.04037",
+     "MAG": "3101731278"
+    },
+    "matchScore": 242.3401,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.04037, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": null,
+     "status": null,
+     "url": ""
+    },
+    "paperId": "1c332cfa211400fc6f56983fb01a6692046116dd",
+    "title": "DynaBERT: Dynamic BERT with Adaptive Width and Depth",
+    "venue": "Neural Information Processing Systems",
+    "year": 2020
+   }
+  ]
+ }
+}
