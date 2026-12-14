@@ -1,0 +1,46 @@
+{
+ "request": {
+  "params": {
+   "fields": "title,authors,year,venue,abstract,externalIds",
+   "query": "SciCiteVal: A Multi-Domain Dataset for Scientific Citation Verification"
+  },
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/match"
+ },
+ "response": {
+  "data": [
+   {
+    "abstract": "Citations are an integral and important part of scientific papers. However, there exist erroneous citations ranging from careless mistakes to deliberate misconduct, and there are currently few studies or benchmark datasets dedicated to automated citation verification. To bridge this gap, we introduce SciCiteVal , a novel, manually annotated dataset for citation verification. Each instance in SciCiteVal pairs a citation context from a citing paper with the corresponding evidence passage extracted from the full text of the cited source. The dataset features a comprehensive taxonomy, where each citation is annotated as “Correct”, “Incorrect”, or “Unrelated”, with the “Incorrect” category further divided into five fine-grained sub-categories. The completed dataset comprises over 1,000 annotated citations, distributed as 302 “Correct”, 302 “Incorrect”, and 430 “Unrelated” instances. We establish a benchmark by evaluating different Large Language Models (LLMs), providing baseline performance and a detailed analysis. We release SciCiteVal as a resource to support the development of citation verification systems and to facilitate research on evidence-based tasks.",
+    "authors": [
+     {
+      "authorId": "2380415858",
+      "name": "Qin-Yue Liu"
+     },
+     {
+      "authorId": "2464862277",
+      "name": "Yong-Xing Zhou"
+     },
+     {
+      "authorId": "2026267633",
+      "name": "C. Labbé"
+     }
+    ],
+    "externalIds": {
+     "CorpusId": 291745795,
+     "DBLP": "conf/lrec/LiuZL26",
+     "DOI": "10.63317/4m84m2k77g97"
+    },
+    "matchScore": 248.84076,
+    "openAccessPdf": {
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.63317/4m84m2k77g97?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.63317/4m84m2k77g97, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+     "license": "CCBYNC",
+     "status": "HYBRID",
+     "url": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.125.pdf"
+    },
+    "paperId": "969d4f84fe005c4a3d0db35c351860f9aa9ab713",
+    "title": "SciCiteVal: A Multi-Domain Dataset for Scientific Citation Verification",
+    "venue": "International Conference on Language Resources and Evaluation",
+    "year": 2026
+   }
+  ]
+ }
+}

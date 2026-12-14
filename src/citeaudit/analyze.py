@@ -79,6 +79,7 @@ def _metrics(s: dict) -> dict:
             "hidden_ratio": s["full_flag"] / s["exist_flag"],
             "hidden_ratio_strict": s["full_flag_strict"] / s["exist_flag"],
             "missed_share": (s["full_flag"] - s["exist_flag"]) / s["full_flag"],
+            "missed_share_strict": (s["full_flag_strict"] - s["exist_flag"]) / s["full_flag_strict"],
         })
     return m
 
@@ -171,8 +172,16 @@ def _agreement(ref: dict, other: dict) -> dict:
     hb = ["supported" if x == "supported" else "not" for x in h]
     jb = ["supported" if x == "supported" else "not" for x in j]
     labels = list(SUPPORT_LABELS)
+    # Treating "not supported" (topical_only or unsupported) as a flag raised by the judge:
+    # precision = flags the reference agrees with; recall = reference flags the judge raised.
+    flagged = [(a != "supported", b != "supported") for a, b in pairs]
+    n_judge_flags = sum(b for _, b in flagged)
+    n_ref_flags = sum(a for a, _ in flagged)
+    n_both = sum(a and b for a, b in flagged)
     return {
         "n": len(pairs),
+        "flag_precision": _f(n_both / n_judge_flags) if n_judge_flags else None,
+        "flag_recall": _f(n_both / n_ref_flags) if n_ref_flags else None,
         "agreement": _f(np.mean([a == b for a, b in pairs])),
         "kappa_3way": _f(cohen_kappa_score(h, j, labels=labels)),
         "kappa_binary": _f(cohen_kappa_score(hb, jb)),
@@ -297,6 +306,22 @@ def write_numbers_tex(summary: dict, path) -> None:
     def add(name, value):
         lines.append(f"\\newcommand{{\\{_macro(name)}}}{{{value}}}")
 
+    st = summary.get("settings") or {}
+    if st:
+        add("set title match", f"{st['title_match']:.2f}")
+        add("set title partial", f"{st['title_partial']:.2f}")
+        add("set year tolerance", str(st["year_tolerance"]))
+        add("set top k", str(st["top_k"]))
+        add("set abstract chars", str(st["abstract_chars"]))
+        add("set n citations", str(st["n_citations"]))
+        add("set n bootstrap", f"{st['n_bootstrap']:,}")
+        add("set n per stratum", str(st["n_per_stratum"]))
+        add("set n exist per label", str(st["n_exist_per_label"]))
+    cn = summary.get("counts") or {}
+    if cn:
+        add("n paragraphs generated", f"{cn['generations']:,}")
+        add("n references checked", f"{cn['references_checked']:,}")
+        add("n support judgments", f"{cn['support_judgments']:,}")
     allall = summary["groups"]["ALL|ALL"]
     add("n instances total", f"{allall['n_instances']:,}")
     add("n generations total", f"{allall['n_generations']:,}")
@@ -311,7 +336,7 @@ def write_numbers_tex(summary: dict, path) -> None:
         for k in ["pct_fabricated", "pct_unresolved", "pct_meta_err", "pct_unsupported",
                   "pct_topical_only", "pct_supported", "pct_cannot_judge", "pct_exist_flag",
                   "pct_full_flag", "pct_full_flag_strict", "unsup_given_exists",
-                  "unsup_or_topical_given_exists", "missed_share"]:
+                  "unsup_or_topical_given_exists", "missed_share", "missed_share_strict"]:
             v = g[k]
             add(p + k.replace("_", " "), _pct(v["value"]))
             add(p + k.replace("_", " ") + " lo", _pct(v["ci95"][0]))
@@ -348,6 +373,12 @@ def write_numbers_tex(summary: dict, path) -> None:
             add(f"{prefix} kappa", _num(a["kappa_3way"]))
             add(f"{prefix} kappa binary", _num(a["kappa_binary"]))
             add(f"{prefix} agreement", _pct(a["agreement"]))
+            add(f"{prefix} flag precision", _pct(a.get("flag_precision")))
+            add(f"{prefix} flag recall", _pct(a.get("flag_recall")))
+            for lab in a["labels"]:
+                add(f"{prefix} rate {lab.replace('_', ' ')}", _pct(a["judge_rates"][lab]))
+                if key != "judge2_vs_judge1":
+                    add(f"{prefix} ref rate {lab.replace('_', ' ')}", _pct(a["ref_rates"][lab]))
     # Layer-1 validation. Shares here are per cited reference, not per citation instance.
     ev = summary.get("exist_validation") or {}
     if ev:
@@ -374,26 +405,54 @@ def write_numbers_tex(summary: dict, path) -> None:
     path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
+MODEL_DISPLAY = {"gemini-3.5-flash-lite": "Gemini 3.5 Flash-Lite", "llama3.1-8b": "Llama 3.1 8B",
+                 "qwen2.5-7b": "Qwen2.5 7B", "claude-opus-5.5": "Claude Opus 5.5"}
+
+
 def write_main_table(summary: dict, path) -> None:
+    """Per model x condition rates. `Missed' = share of strictly flagged citations
+    (existence error, unsupported or topical-only) that an existence-only check misses."""
     head = ("\\begin{tabular}{llrrrrrrr}\n\\toprule\n"
-            "Model & Condition & $N$ & Fabr. & Unres. & Meta err. & Unsupp. & Topical & Hidden ratio \\\\\n"
+            "Model & Condition & $N$ & Fabr. & Unres. & Meta err. & Unsupp. & Topical & Missed \\\\\n"
             "\\midrule\n")
     body = []
     for key, g in summary["groups"].items():
         model, cond = key.split("|")
         if model == "ALL" and cond == "ALL":
             continue
-        name = "All models" if model == "ALL" else model.replace("_", "\\_")
+        if model == "ALL" and body and not body[-1].startswith(("\\midrule", "All models")):
+            body.append("\\midrule")
+        name = "All models" if model == "ALL" else MODEL_DISPLAY.get(model, model).replace("_", "\\_")
         body.append(" & ".join([
             name, cond, str(g["n_instances"]),
             _pct(g["pct_fabricated"]["value"]), _pct(g["pct_unresolved"]["value"]),
             _pct(g["pct_meta_err"]["value"]), _pct(g["pct_unsupported"]["value"]),
-            _pct(g["pct_topical_only"]["value"]), _num(g["hidden_ratio"]["value"]),
+            _pct(g["pct_topical_only"]["value"]), _pct(g["missed_share_strict"]["value"]),
         ]) + " \\\\")
     tex = ("% AUTO-GENERATED by citeaudit.analyze -- do not edit by hand.\n" + head +
            "\n".join(body) + "\n\\bottomrule\n\\end{tabular}\n")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(tex, encoding="utf-8", newline="\n")
+
+
+def _settings(cfg: dict) -> dict:
+    """Method constants the paper states, so the text cannot drift from the config."""
+    v, r, a = cfg["verification"], cfg["retrieval"], cfg["annotation"]
+    return {"title_match": v["title_match"], "title_partial": v["title_partial"],
+            "year_tolerance": v["year_tolerance"], "top_k": r["top_k"],
+            "abstract_chars": r["abstract_chars"], "n_citations": cfg["generation"]["n_citations"],
+            "n_bootstrap": cfg["analysis"]["n_bootstrap"], "n_per_stratum": a["n_per_stratum"],
+            "n_exist_per_label": a.get("n_exist_per_label", 15)}
+
+
+def copy_prompts(paper_dir) -> None:
+    """Copy the prompt templates next to the paper for its appendix (\\VerbatimInput)."""
+    from .config import repo_path
+
+    out = paper_dir / "prompts"
+    out.mkdir(parents=True, exist_ok=True)
+    for p in sorted(repo_path("prompts").glob("*.txt")):
+        (out / p.name).write_text(p.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
 
 
 # --- main ------------------------------------------------------------------------
@@ -440,11 +499,18 @@ def main(argv=None) -> None:
         "judge_agreement": judge_agreement(cfg),
         "exist_validation": exist_validation(cfg),
         "unparseable_generations": sum(1 for g in iter_generations(cfg) if not g["parsed"]),
+        "counts": {
+            "generations": sum(1 for _ in iter_generations(cfg)),
+            "references_checked": sum(1 for _ in read_jsonl(results / "exist.jsonl")),
+            "support_judgments": sum(1 for _ in read_jsonl(results / "support.jsonl")),
+        },
+        "settings": _settings(cfg),
     }
     write_json(results / "summary.json", summary)
     paper = cfg_path(cfg, "paper")
     write_numbers_tex(summary, paper / "numbers.tex")
     write_main_table(summary, paper / "tables" / "main_table.tex")
+    copy_prompts(paper)
 
     a = groups["ALL|ALL"]
     print(f"{a['n_instances']} citation instances, {a['n_generations']} paragraphs, "

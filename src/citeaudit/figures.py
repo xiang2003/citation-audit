@@ -26,6 +26,16 @@ STACK = [
 ]
 
 
+# Short display names for axis labels; unknown model ids are shown as they are.
+DISPLAY = {"gemini-3.5-flash-lite": "Gemini 3.5\nFlash-Lite", "llama3.1-8b": "Llama 3.1\n8B",
+           "qwen2.5-7b": "Qwen2.5\n7B", "claude-opus-5.5": "Claude\nOpus 5.5"}
+
+
+def _group_label(key: str) -> str:
+    model, cond = key.split("|")
+    return f"{DISPLAY.get(model, model)}\n({cond})"
+
+
 def _style():
     plt.rcParams.update({"font.size": 9, "axes.spines.top": False,
                          "axes.spines.right": False, "savefig.bbox": "tight"})
@@ -33,8 +43,8 @@ def _style():
 
 def fig_breakdown(summary: dict, out_dir) -> None:
     keys = [k for k in summary["groups"] if not k.startswith("ALL|") and not k.endswith("|ALL")]
-    labels = [k.replace("|", "\n") for k in keys]
-    fig, ax = plt.subplots(figsize=(max(4.0, 1.0 * len(keys) + 2), 3.2))
+    labels = [_group_label(k) for k in keys]
+    fig, ax = plt.subplots(figsize=(max(4.0, 1.0 * len(keys) + 2), 3.4))
     bottom = np.zeros(len(keys))
     for cat, name, color in STACK:
         vals = np.array([summary["groups"][k][f"pct_{cat}"]["value"] or 0 for k in keys]) * 100
@@ -51,10 +61,11 @@ def fig_breakdown(summary: dict, out_dir) -> None:
 def fig_detection(summary: dict, out_dir) -> None:
     conds = summary["conditions"]
     metrics = [("pct_exist_flag", "Existence check only", "#56B4E9"),
-               ("pct_full_flag", "Existence + support", "#D55E00")]
+               ("pct_full_flag", "+ unsupported", "#E69F00"),
+               ("pct_full_flag_strict", "+ unsupported or topical only", "#D55E00")]
     x = np.arange(len(conds))
-    w = 0.38
-    fig, ax = plt.subplots(figsize=(4.2, 3.0))
+    w = 0.26
+    fig, ax = plt.subplots(figsize=(4.6, 3.0))
     for i, (m, name, color) in enumerate(metrics):
         vals, err = [], [[], []]
         for c in conds:
@@ -64,10 +75,10 @@ def fig_detection(summary: dict, out_dir) -> None:
             vals.append(v)
             err[0].append(max(0, v - lo))
             err[1].append(max(0, hi - v))
-        ax.bar(x + (i - 0.5) * w, vals, w, yerr=err, capsize=3, color=color, label=name)
+        ax.bar(x + (i - (len(metrics) - 1) / 2) * w, vals, w, yerr=err, capsize=3, color=color, label=name)
     ax.set_xticks(x, conds)
     ax.set_ylabel("Citations flagged as erroneous (%)")
-    ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)
+    ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=1)
     fig.savefig(out_dir / "fig2_detection.pdf")
     fig.savefig(out_dir / "fig2_detection.png", dpi=200)
     plt.close(fig)

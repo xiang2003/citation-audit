@@ -15,13 +15,26 @@
 \usepackage{url}
 \usepackage{booktabs}
 \usepackage{amsfonts}
+\usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage{natbib}
 \usepackage{xcolor}
+\usepackage{fvextra}
 
 \input{numbers}
 
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+% Numbers reported by prior work (not produced by this pipeline).
+\newcommand{\prior}[1]{#1}
+% Model names and fixed constants (names contain version numbers, so they are macros).
+\newcommand{\Llama}{Llama~3.1~8B}
+\newcommand{\Qwen}{Qwen2.5~7B}
+\newcommand{\Gemini}{Gemini~3.5 Flash-Lite}
+\newcommand{\PhiFour}{Phi-4~14B}
+\newcommand{\ClaudeModel}{Claude Opus~5.5}
+\newcommand{\CiLevel}{95\%}
+\newcommand{\lab}[1]{\textsf{#1}}
+\newcommand{\repo}{\url{https://github.com/xiang2003/citation-audit}}
 
 \title{Real but Wrong: How Much Do Existence Checks Miss in LLM-Generated Citations?}
 
@@ -35,93 +48,360 @@
 \maketitle
 
 \begin{abstract}
-\todo{Write last. One sentence each: problem (LLM citations are checked only for existence),
-gap (a real paper can still fail to support the sentence citing it), method (two-layer audit of
-\NInstancesTotal{} citation instances from \NModels{} models under closed-book and
-retrieval-grounded prompting), main result (hidden ratio \AllHiddenRatio{}), implication.}
+Tools that audit citations produced by large language models (LLMs) almost always ask a single
+question: does the cited paper exist? A citation can, however, point to a real paper that does not
+say what the citing sentence attributes to it. We measure how much of this error an existence-only
+check misses. Three generator models wrote related-work paragraphs on \NTopics{} computer-science
+topics, both closed-book and grounded in retrieved candidate papers, yielding \NInstancesTotal{}
+citation instances. A two-layer audit first verifies each reference against three bibliographic
+databases and then asks a local LLM judge whether the cited paper's abstract supports the citing
+sentence; both layers are validated against blind human labels. Existence checking flags
+\AllPctExistFlag{} of citations. Outright contradictions are rare, but citations to real papers that
+are only on the topic, without the specific claim, are common: counting them, \AllPctFullFlagStrict{}
+of citations are problematic, and the existence check misses \AllMissedShareStrict{} of them.
+Retrieval grounding removes fabrication entirely, yet \RetrievalPctTopicalOnly{} of retrieval-grounded
+citations remain topical only, so an existence check misses \RetrievalMissedShareStrict{} of the
+problems in that condition. The local judge agrees with the human annotator moderately
+($\kappa = \JudgeOneKappa$) and better than a commercial model ($\kappa = \JudgeTwoKappa$), which
+flags far fewer citations than the annotator. Existence is therefore a weak proxy for citation correctness, and the gap
+widens exactly where retrieval makes citations look trustworthy.
 \end{abstract}
 
-\keywords{citation hallucination \and AI-assisted writing \and citation faithfulness \and LLM evaluation}
+\keywords{citation hallucination \and AI-assisted writing \and citation faithfulness \and LLM-as-a-judge}
 
+% ---------------------------------------------------------------------------
 \section{Introduction}
-\todo{AI-assisted academic writing is common. Fabricated references are well documented
-\citep{walters2023fabrication,naser2026cite,zhao2026deployment}, and detection tools check whether a cited
-paper exists \citep{badalova2026tools}. But existence is not correctness: a real paper can be cited
-for a claim it does not make. State RQ1--RQ3 and the contributions.}
 
+LLMs are now routinely used to draft academic text, including the related-work sections where
+citations concentrate. Their tendency to invent references is well documented: generated
+bibliographies contain titles, authors and venues that do not exist
+\citep{walters2023fabrication,naser2026cite,zhao2026deployment}. In response, a family of tools
+verifies that each cited reference can be found in a bibliographic database
+\citep{badalova2026tools,shi2026citeaudit}.
+
+Existence, however, is a necessary but not a sufficient condition for a correct citation. A citation
+is correct only if the cited paper actually supports what the sentence says about it. A model that
+cites a real, well-known paper for a claim the paper never makes passes every existence check, and
+the error is harder for a reader to notice precisely because the reference looks legitimate. Recent
+studies of fabricated citations acknowledge this blind spot explicitly: \citet{zhao2026deployment}
+note that they do not check whether a verified citation supports the claim, and list the comparison
+of closed-book and retrieval-augmented generation as future work.
+
+This paper measures the blind spot. We generate related-work paragraphs with three LLMs under two
+conditions and audit every (sentence, reference) pair in two layers: existence and bibliographic
+correctness, then support of the sentence by the cited paper's abstract. We ask:
+
+\begin{description}
+  \item[RQ1] How many erroneous citations does an existence-only check miss?
+  \item[RQ2] Does grounding generation in retrieved papers remove these errors, or only the
+             fabricated ones?
+  \item[RQ3] How reliably can an LLM judge decide support, compared with a human annotator, and does
+             a small local judge do worse than a commercial one?
+\end{description}
+
+Our contributions are: (i) a reproducible two-layer citation audit whose every reported number is
+regenerated from cached model and API responses; (ii) evidence that most citations an existence
+check accepts but that fail the support check are \emph{topical-only} rather than contradictory, and
+that retrieval grounding removes fabrication but not this error; and (iii) a blind human validation of both
+layers, which also shows where the existence layer's labels go wrong.
+
+% ---------------------------------------------------------------------------
 \section{Related Work}
-\paragraph{Fabricated references.} \todo{Prevalence studies \citep{walters2023fabrication,naser2026cite,zhao2026deployment}.}
-\paragraph{Detection tools.} \todo{Existence checkers and their limits \citep{badalova2026tools}; CiteAudit \citep{shi2026citeaudit}.}
-\paragraph{Citation faithfulness.} \todo{Attribution of generated text to sources, e.g.\ ALCE \citep{gao2023alce}.}
 
+\paragraph{Fabricated references.}
+\citet{walters2023fabrication} showed that ChatGPT-generated bibliographies contain many fabricated
+and erroneous references. Larger audits followed. \citet{naser2026cite} checked \prior{69,557}
+citations from ten commercial models across four domains and found fabrication rates between
+\prior{11.4\%} and \prior{56.8\%}; most erroneous references were distortions of real papers rather
+than wholly invented ones. \citet{zhao2026deployment} studied four models under five prompting
+regimes (\prior{17,443} citations) and found that only \prior{6.8\%} of \Llama{}'s citations in the
+baseline condition could be verified as existing. Both studies evaluate existence and bibliographic
+accuracy without retrieval and do not examine content.
+
+\paragraph{Detection tools.}
+\citet{badalova2026tools} compared six citation checkers on \prior{104} manually verified references
+and found that the tools catching the most problems also raised the most false alarms; they describe
+whether a source's content is represented correctly as a complementary question outside their scope.
+CiteAudit \citep{shi2026citeaudit} provides a benchmark and a multi-agent verifier, but its verdict
+depends on bibliographic fields (title, authors, venue, year, identifiers), not on what the cited
+paper says.
+
+\paragraph{Citation support.}
+A separate line of work asks whether citations support the text. ALCE \citep{gao2023alce} evaluates
+LLMs that answer questions with citations to retrieved passages, scoring citation quality with an
+entailment model. For scientific writing, VeriCite \citep{liu2026vericite} proposes a taxonomy of
+citation misrepresentation and annotates \prior{1,453} citations from human-written papers, and
+SciCiteVal \citep{liu2026scicitval} labels citations as correct, incorrect or unrelated. These
+datasets target human-written papers and ask whether LLMs can judge support. We instead audit
+LLM-generated text and ask a different question: how much an existence-only check misses, and
+whether retrieval grounding changes that.
+
+% ---------------------------------------------------------------------------
 \section{Method}
-\subsection{Generation}
-\todo{Topics, models, the two conditions, structured JSON output, prompts (Appendix).}
-\subsection{Layer 1: existence and metadata}
-\todo{Semantic Scholar, Crossref, OpenAlex; title similarity thresholds; first author and year; labels.}
-\subsection{Layer 2: support}
-\todo{Abstract retrieval; judge model (different family from all generators); labels; human annotation and $\kappa$.
-Layer-1 validation: \verb|\ExistHumanN| references sampled per pipeline label and looked up by hand;
-report \verb|\ExistKappa|, the precision of each label (\verb|\ExistPrecFabricated|, ...), the share of
-unresolved that is fabricated (\verb|\ExistUnresolvedFabricated|), and the re-weighted fabricated share
-(\verb|\ExistCorrectedPctFabricated|, per reference). Compare with the $\kappa$ that Zhao et al.\ report for their existence pipeline.
-Remove the \verb|\verb| wrappers once annotation is done.}
-\subsection{Metrics}
-\todo{Unit of analysis = citation instance. Existence-flagged vs.\ fully flagged; hidden ratio;
-topic-level cluster bootstrap with \texttt{n\_bootstrap} resamples.}
 
-\section{Results}
-\subsection{RQ1: what existence checks miss}
-\todo{Existence-only checking flags \AllPctExistFlag{} of citation instances; the two-layer check
-flags \AllPctFullFlag{} [\AllPctFullFlagLo, \AllPctFullFlagHi], a hidden ratio of \AllHiddenRatio.}
+Figure~\ref{fig:pipeline} summarises the pipeline. The code, prompts, configuration and every cached
+model and API response are available at \repo{}; one command regenerates every number, table and
+figure in this paper offline.
 
 \begin{figure}[t]
-  \centering
-  \includegraphics[width=0.75\linewidth]{figures/fig1_breakdown.pdf}
-  \caption{Outcome of every citation instance, by model and condition.}
-  \label{fig:breakdown}
+\centering
+\small
+\begin{verbatim}
+generate --> verify_exist --> verify_support --> judge2 --> analyze
+(3 LLMs x     (layer 1: S2,     (layer 2: local     (2nd judge   (bootstrap CIs,
+ 2 conditions) Crossref,         judge reads the     on human     kappa, macros
+               OpenAlex)         cited abstract)     sample)      for this paper)
+\end{verbatim}
+\caption{Pipeline. Every stage reads and writes a content-addressed cache, so an offline run
+reproduces all results.}
+\label{fig:pipeline}
 \end{figure}
+
+\subsection{Generation}
+We fixed \NTopics{} related-work topics in natural language processing and machine learning
+(Appendix~\ref{app:topics}). For each topic, each of three generator models wrote one related-work
+paragraph of five to eight sentences citing exactly \SetNCitations{} papers. The generators come from
+three different families: \Llama{} (Meta) and \Qwen{} (Alibaba), run locally with Ollama at
+temperature zero, and \Gemini{} (Google), called through its API with the default temperature.
+
+Each model wrote under two conditions. In the \emph{closed-book} condition it relied on its own
+knowledge. In the \emph{retrieval} condition the prompt listed the top \SetTopK{} papers returned by
+an OpenAlex search for the topic, each with its title, authors, year, venue and an abstract truncated
+to \SetAbstractChars{} characters, and the model could cite only those papers. Both prompts
+(Appendix~\ref{app:prompts}) require a JSON object that lists each sentence with the keys of the
+references it cites, which avoids extracting citations from free text. The unit of analysis is the
+\emph{citation instance}: one (sentence, cited reference) pair. Of the \NParagraphsGenerated{}
+paragraphs, one (\Qwen{}, closed-book) wrote its citation markers only inline and left the structured
+field empty; it contributes no instances, leaving \NGenerationsTotal{} paragraphs and
+\NInstancesTotal{} citation instances.
+
+\subsection{Layer 1: existence and bibliographic correctness}
+Each of the \NReferencesChecked{} distinct cited references is looked up in Semantic Scholar, then
+Crossref, then OpenAlex, stopping as soon as a candidate's normalised title similarity reaches
+\SetTitleMatch{}. The best candidate determines the label:
+\lab{exists\_correct} if the title matches and the first author's surname and the year (within
+$\pm$\SetYearTolerance{}) agree; \lab{exists\_metadata\_error} if the title matches but the first
+author or year does not; \lab{unresolved} if the best similarity lies in
+$[\SetTitlePartial, \SetTitleMatch)$ or a database could not be queried; and \lab{fabricated} if no
+database returns a title with similarity of at least \SetTitlePartial{}. Lookups that fail because of
+rate limits are retried in later passes so that labels do not depend on API load; in the final run
+no lookup failed.
+
+\subsection{Layer 2: support}
+For every citation instance whose reference exists (correct or with a metadata error), we retrieve
+the matched paper's abstract and ask a judge model whether the abstract supports the part of the
+sentence attributed to that paper. The judge chooses among \lab{supported} (the abstract states or
+directly implies the attributed content), \lab{topical\_only} (same topic, but the specific claim,
+method or finding is not in the abstract) and \lab{unsupported} (unrelated or contradictory); the
+pipeline adds \lab{cannot\_judge} when no abstract is available or the output cannot be parsed. The
+main judge is \PhiFour{} (Microsoft), run locally; it comes from a different family than every
+generator, so no judge grades output of its own family. It produced \NSupportJudgments{} judgments.
+
+\subsection{Human validation}
+A single annotator (the author) labelled two stratified samples without seeing any pipeline or judge
+label. For layer 1, \SetNExistPerLabel{} references were drawn per pipeline label
+(\ExistHumanN{} in total) and looked up by hand in Google Scholar and DBLP, with the additional
+option \lab{cannot\_verify}. For layer 2, \JudgeOneN{} citation instances were drawn by model and
+condition, up to \SetNPerStratum{} per stratum (the two small-model closed-book strata had fewer
+eligible instances and were taken whole); the annotator saw the sentence, the cited title and the
+abstract, i.e.\ exactly what the judge saw. A second judge, \Gemini{}, labelled the same layer-2
+sample, so the small local judge can be compared with a commercial one.
+
+\subsection{Metrics}
+An \emph{existence-only} check flags a citation instance whose reference is fabricated, unresolved or
+has a metadata error. The two-layer check additionally flags \lab{unsupported} citations
+(\emph{full flag}) and, in a strict variant, \lab{topical\_only} citations as well (\emph{strict
+flag}). The \emph{hidden ratio} is the number of fully flagged instances divided by the number of
+existence-flagged ones (1 means the existence check misses nothing), and the \emph{missed share} is
+the fraction of strictly flagged instances that the existence check does not flag. Confidence
+intervals are \CiLevel{} percentile intervals from a cluster bootstrap that resamples topics
+(\SetNBootstrap{} resamples), as in \citet{zhao2026deployment}; differences between conditions
+resample the same topics for both. Agreement is reported as Cohen's $\kappa$.
+
+% ---------------------------------------------------------------------------
+\section{Results}
 
 \begin{table}[t]
   \centering
-  \caption{Error rates per model and condition (share of citation instances).}
+  \caption{Outcome of citation instances per model and condition (share of $N$). \emph{Missed}: share
+  of strictly flagged instances (existence error, unsupported or topical-only) that an existence-only
+  check does not flag.}
   \label{tab:main}
   \small
   \input{tables/main_table}
 \end{table}
 
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\linewidth]{figures/fig1_breakdown.pdf}
+  \caption{Outcome of every citation instance, by model and condition.}
+  \label{fig:breakdown}
+\end{figure}
+
+\subsection{RQ1: what existence checks miss}
+Table~\ref{tab:main} and Figure~\ref{fig:breakdown} break down all \NInstancesTotal{} citation
+instances. An existence-only check flags \AllPctExistFlag{}
+[\AllPctExistFlagLo, \AllPctExistFlagHi] of them. If only contradicting or unrelated citations count
+as errors, the two-layer check adds little: \AllPctFullFlag{} are flagged, a hidden ratio of
+\AllHiddenRatio{} [\AllHiddenRatioLo, \AllHiddenRatioHi], because the judge labels only
+\AllPctUnsupported{} of instances \lab{unsupported}.
+
+The picture changes once topical-only citations are counted. These cite a real paper on the right
+topic for a claim its abstract does not make, and they account for \AllPctTopicalOnly{}
+[\AllPctTopicalOnlyLo, \AllPctTopicalOnlyHi] of all instances. Among citations whose reference
+exists, \AllUnsupOrTopicalGivenExists{} are not supported by the cited abstract. Under the strict
+definition the two-layer check flags \AllPctFullFlagStrict{}
+[\AllPctFullFlagStrictLo, \AllPctFullFlagStrictHi] of instances (hidden ratio
+\AllHiddenRatioStrict{}), and the existence check misses \AllMissedShareStrict{} of the problematic
+citations. The models differ in where their errors lie (Table~\ref{tab:main}): in the closed-book
+condition the two small models mostly fabricate or produce unresolvable references, while \Gemini{}
+cites real papers far more often but cites them for unsupported or topical-only claims.
+
 \subsection{RQ2: does retrieval grounding help?}
-\todo{Fabrication closed \ClosedPctFabricated{} vs retrieval \RetrievalPctFabricated;
-unsupported given existence closed \ClosedUnsupGivenExists{} vs retrieval \RetrievalUnsupGivenExists.}
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=0.55\linewidth]{figures/fig2_detection.pdf}
-  \caption{Share of citations flagged by an existence-only check versus the two-layer check (95\% bootstrap CI).}
+  \caption{Share of citation instances flagged by an existence-only check and by the two-layer check,
+  without and with topical-only citations (\CiLevel{} cluster-bootstrap intervals).}
   \label{fig:detection}
 \end{figure}
 
+Retrieval grounding removes the errors that existence checks are built for. Fabricated references fall
+from \ClosedPctFabricated{} of closed-book instances to \RetrievalPctFabricated{} (paired difference
+\DiffPctFabricated{}), unresolved references from \ClosedPctUnresolved{} to
+\RetrievalPctUnresolved{}, and the remaining existence flags under retrieval
+(\RetrievalPctMetaErr{}) are metadata mismatches. Grounding also improves support among real
+references: the share of existing-reference citations that the abstract does not support drops from
+\ClosedUnsupOrTopicalGivenExists{} to \RetrievalUnsupOrTopicalGivenExists{}.
+
+It does not remove topical-only citations, however. They make up \ClosedPctTopicalOnly{} of
+closed-book and \RetrievalPctTopicalOnly{} [\RetrievalPctTopicalOnlyLo, \RetrievalPctTopicalOnlyHi]
+of retrieval-grounded instances, even though the retrieval prompt asked the model to attribute only
+claims supported by the abstract it was shown. Because the existence errors disappear while the
+topical-only ones remain, retrieval is exactly the setting where an existence check is least
+informative (Figure~\ref{fig:detection}): it flags \RetrievalPctExistFlag{} of retrieval-grounded
+citations, the strict two-layer check flags \RetrievalPctFullFlagStrict{}
+[\RetrievalPctFullFlagStrictLo, \RetrievalPctFullFlagStrictHi], and the existence check misses
+\RetrievalMissedShareStrict{} of the problems. A retrieval-grounded paragraph that passes an
+existence check is therefore not a verified paragraph.
+
 \subsection{RQ3: is the LLM judge reliable?}
-\todo{Agreement with human labels on the stratified sample: local judge (Phi-4) $\kappa$ = \verb|\JudgeOneKappa|,
-commercial judge (Gemini Flash-Lite) $\kappa$ = \verb|\JudgeTwoKappa|; replace the \verb|\verb| wrappers with the
-macros once annotation is done (they are undefined until then).}
+On the \JudgeOneN{} human-labelled instances, the local judge \PhiFour{} agrees with the annotator on
+\JudgeOneAgreement{} of labels ($\kappa = \JudgeOneKappa$; binary supported vs.\ not supported,
+$\kappa = \JudgeOneKappaBinary$), which is moderate agreement. The commercial judge \Gemini{} agrees
+less ($\kappa = \JudgeTwoKappa$; binary $\kappa = \JudgeTwoKappaBinary$). The difference lies in
+leniency: \Gemini{} labels \JudgeTwoRateSupported{} of the sample \lab{supported}, against
+\JudgeOneRefRateSupported{} for the annotator, and labels \JudgeTwoRateUnsupported{}
+\lab{unsupported}. Treating ``not supported'' as a flag, every \Gemini{} flag is one the annotator
+agrees with (precision \JudgeTwoFlagPrecision{}), but it raises only \JudgeTwoFlagRecall{} of the
+annotator's flags; \PhiFour{} trades some precision (\JudgeOneFlagPrecision{}) for higher recall
+(\JudgeOneFlagRecall{}). A small local judge from a different model family is thus the better
+instrument here, and the commercial model would understate the problem.
 
+The annotator was also stricter than \PhiFour{}, labelling \JudgeOneRefRateTopicalOnly{} of the
+sample \lab{topical\_only} against \JudgeOneRateTopicalOnly{} for the judge. Because the sample is
+stratified by model and condition, these rates describe the sample rather than the population, but
+they indicate that the judge-based estimates in RQ1 and RQ2 are, if anything, conservative.
+
+\subsection{Validity of the existence layer}
+Human lookups confirm the existence layer where it matters most for layer 2: \ExistPrecExistsCorrect{}
+of the sampled \lab{exists\_correct} references were real and correctly described. Over the
+\ExistHumanNDecided{} references where both sides reached a decision, agreement with the annotator is
+$\kappa = \ExistKappa$ (exists vs.\ fabricated, $\kappa = \ExistKappaBinary$), comparable to the
+\prior{0.63} that \citet{zhao2026deployment} report for their pipeline. Of the sampled
+\lab{unresolved} references, \ExistUnresolvedFabricated{} were in fact fabricated, so treating
+unresolved references as existence errors is justified. The \lab{exists\_metadata\_error} label is the
+least reliable (precision \ExistPrecExistsMetadataError{}): some of these references are fabrications
+whose generic title happens to match an unrelated paper, and some are correct references whose
+author names differ only in format. Re-weighting the pipeline's label shares by the human sample
+gives \ExistCorrectedPctExistsCorrect{} of references correct, \ExistCorrectedPctExistsMetadataError{}
+with metadata errors and \ExistCorrectedPctFabricated{} fabricated (per reference, not per citation
+instance).
+
+Because a fabricated reference matched to an unrelated paper would expose the judge to the wrong
+abstract, we repeated the layer-2 analysis on \lab{exists\_correct} references only, dropping
+\SensNExcludedMetadataError{} instances. The share of existing-reference citations that are not
+supported moves from \AllUnsupOrTopicalGivenExists{} to \SensAllUnsupOrTopicalGivenExists{}, and the
+topical-only share under retrieval from \RetrievalPctTopicalOnly{} to \SensRetrievalPctTopicalOnly{}
+[\SensRetrievalPctTopicalOnlyLo, \SensRetrievalPctTopicalOnlyHi]; the conclusions do not depend on the
+metadata-error references.
+
+% ---------------------------------------------------------------------------
 \section{Limitations}
-\todo{Abstract-only evidence (hence the topical-only label); single annotator; CS topics only;
-model versions drift; database coverage drives the unresolved share.}
 
+\paragraph{Abstract-only evidence.} Both the judge and the annotator saw only the abstract. A
+topical-only citation may be supported somewhere in the full text, so \lab{topical\_only} means ``not
+verifiable from the abstract''. This is the information a reader skimming a reference usually has,
+but it makes the strict estimates an upper bound on full-text unsupported citations.
+
+\paragraph{One annotator, small samples.} All human labels come from the author, who also designed
+the pipeline, and inter-annotator agreement could not be measured. The layer-2 sample has
+\JudgeOneN{} instances and the layer-1 sample \ExistHumanN{} references, so the agreement statistics
+are imprecise.
+
+\paragraph{Scope.} We studied \NTopics{} topics in one field, three small or low-cost generators, and
+one prompt per condition. In the retrieval condition the model may cite only the candidates it is
+shown, so existence errors are low by construction; the result of interest there is the support
+error that remains.
+
+\paragraph{Databases and models.} Layer 1 depends on database coverage and on name formats; the
+validation above quantifies the resulting errors but does not remove them. Hosted models change
+over time; the cached responses, not the model names, are the record from which every number is
+reproduced.
+
+% ---------------------------------------------------------------------------
 \section{Conclusion}
-\todo{}
 
+Checking that a cited paper exists catches fabricated references, but it says little about whether a
+citation is correct. In our audit, a third of the problematic citations (\AllMissedShareStrict{}) pass
+an existence check, almost all of them real papers cited for claims their abstracts do not make.
+Retrieval grounding eliminates fabrication and therefore makes citations look trustworthy, yet about
+one retrieval-grounded citation in six remains topical only, and the existence check misses
+\RetrievalMissedShareStrict{} of the problems there. Citation auditing for LLM-assisted writing should
+check support, not only existence; a small local judge is a reasonable first filter, but its moderate
+agreement with a human means that flagged citations still need a human reader.
+
+% ---------------------------------------------------------------------------
 \section*{AI Usage Statement}
-\todo{Which tools (e.g.\ Claude Code for code and drafting), for which parts, and what you changed
-or verified yourself. Keep it specific.}
+
+\todo{Review every sentence of this statement and change it to match what you actually did.}
+This work was carried out with Claude Code, an AI coding assistant running \ClaudeModel{} (Anthropic).
+The assistant helped narrow the research question from the author's initial ideas, summarised the four
+core papers after the author downloaded them, implemented the pipeline, its tests and its
+documentation, ran the experiments, and drafted the text of this paper from the generated results.
+The author chose the topic and the experimental design (models, conditions, number of topics),
+performed all human annotation blind to pipeline and judge labels, and \todo{state what you checked
+and rewrote yourself: e.g.\ which sections you revised, which claims about prior work you verified
+against the papers}. The generator and judge models in Section~3 are objects of study, not writing
+aids. Every number in the paper is generated by the pipeline and inserted through macros, which a
+script checks; the bibliography was checked with the same two-layer citation audit described here.
 
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 
 \appendix
+\section{Topics}
+\label{app:topics}
+The \NTopics{} topics, in order: retrieval-augmented generation for open-domain question answering;
+parameter-efficient fine-tuning of large language models; detecting hallucinations in large language
+model outputs; chain-of-thought prompting for mathematical reasoning; knowledge distillation for
+compressing transformer models; evaluation of machine translation with learned metrics; contrastive
+learning for sentence embeddings; bias and fairness in word embeddings; abstractive text summarization
+with pretrained encoders; code generation with large language models.
+
 \section{Prompts}
-\todo{Include prompts/generate\_closed.txt, prompts/generate\_retrieval.txt, prompts/judge\_support.txt.}
+\label{app:prompts}
+\texttt{\$topic}, \texttt{\$n\_citations}, \texttt{\$candidates}, \texttt{\$sentence}, \texttt{\$title}
+and \texttt{\$abstract} are filled in per request.
+
+\paragraph{Closed-book generation.}
+\VerbatimInput[breaklines,fontsize=\footnotesize,frame=single]{prompts/generate_closed.txt}
+
+\paragraph{Retrieval-grounded generation.}
+\VerbatimInput[breaklines,fontsize=\footnotesize,frame=single]{prompts/generate_retrieval.txt}
+
+\paragraph{Support judge.}
+\VerbatimInput[breaklines,fontsize=\footnotesize,frame=single]{prompts/judge_support.txt}
 
 \end{document}
